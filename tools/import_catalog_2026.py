@@ -80,7 +80,7 @@ PRODUCTS = [
     ('nl-lts', 'computer-networks', 'NL-LTS: Local Area Network Trainer Kit', f'{CN}/NL-LTS .pdf', f'{CN}/Product Image/NL-LTS.jpg', True),
 
     ('cl-plc', 'controls-instrumentation', 'CL-PLC: Programmable Logic Controller Trainer Kit', f'{CI}/CL_PLC.pdf', f'{CI}/Product Items/CL_PLC.jpg', True),
-    ('pcb-b', 'controls-instrumentation', 'PCB-B: Basic PCB Manufacturing Lab Setup', f'{CI}/PCB_B.pdf', f'{CI}/Product Items/PCB-B.jpg', False),
+    ('pcb-b', 'controls-instrumentation', 'PCB-B: Basic PCB Manufacturing Lab Setup', f'{CI}/PCB_B.pdf', f'{CI}/Product Items/PCB-B.jpg', True),
 
     ('dcs-a', 'digital-communication', 'DCS-A: Advanced Digital Communication Training System', f'{DC}/DCS_A.pdf', f'{DC}/product image/DCS-A.jpg', True),
     ('dcs-b', 'digital-communication', 'DCS-B: Basic Digital Communication Training System', f'{DC}/DCS_B.pdf', f'{DC}/product image/DCS-B .jpg', True),
@@ -129,7 +129,7 @@ PRODUCTS = [
     ('rfl-mmtlt', 'rf-microwave-antenna', 'RFL-MMTLT: Motorised Transmission Line Training System', f'{RF}/RFL-MMTLT.pdf', f'{RF}/Product Image/RFL-MMTLT.jpg', True),
     ('rf_trainer', 'rf-microwave-antenna', 'RFL-RFT: RF Circuit Trainer System', f'{RF}/RFL-RFT.pdf', f'{RF}/Product Image/RFL-RFT .jpg', True),
     ('sa3600tg', 'rf-microwave-antenna', 'SA3600TG: 3GHz Spectrum Analyser with Tracking Generator', f'{RF}/SA3600TG .pdf', f'{RF}/Product Image/SA3600TG.jpg', False),
-    ('vna-libre', 'rf-microwave-antenna', 'VNA-LIBRE: 6GHz PC Based Vector Network Analyser', f'{RF}/VNA-LIBRE.pdf', f'{RF}/Product Image/VNA-LIBRE.jpg', False),
+    ('vna-libre', 'rf-microwave-antenna', 'VNA-LIBRE: 6GHz PC Based Vector Network Analyser', f'{RF}/VNA-LIBRE.pdf', f'{RF}/Product Image/VNA-LIBRE.jpg', True),
 
     ('sdr-b', 'sdr-mobile-telephony', 'SDR-B: Software Defined Radio', f'{SDR}/SDR_B .pdf', f'{SDR}/Product Image/SDR-B.jpg', True),
     ('sdr-mimo', 'sdr-mobile-telephony', 'SDR-MIMO: 2x2 MIMO Software Defined Radio', f'{SDR}/SDR_MIMO.pdf', f'{SDR}/Product Image/SDR-MIMO.jpg', True),

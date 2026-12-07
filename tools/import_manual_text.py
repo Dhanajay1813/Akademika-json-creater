@@ -380,12 +380,37 @@ def is_index_page(page):
     return bool(re.search(r'\b(INDEX|CONTENTS)\b', head) and exp_lines >= 2) or exp_lines >= 4
 
 
-def divider_number(page):
+def heading_word(text):
+    """Which kind of numbered heading a line is: EXPERIMENT, EXAMPLE, TUTORIAL or PRACTICAL."""
+    w = text.strip().upper()
+    for word in ('EXAMPLE', 'TUTORIAL', 'PRACTICAL'):
+        if w.startswith(word):
+            return word
+    return 'EXPERIMENT'
+
+
+def divider_page(page, running=frozenset()):
+    """(number, title, word) for a divider page holding only an experiment number
+    and, in newer manuals, a short title (e.g. "EXAMPLE NO:-1 / GLCD INTERFACE")."""
     H = page.rect.height
     body = fitz.Rect(0, H * HEADER_FRAC, page.rect.width, H * FOOTER_FRAC)
-    text = re.sub(r'\s+', ' ', page.get_text(clip=body)).strip()
-    m = re.fullmatch(r'(?:EXPERIMENT|TUTORIAL|EXAMPLE|PRACTICAL)\s*(?:NO\.?|NUMBER)?[\s:.\-]*(\d+)', text, re.I)
-    return int(m.group(1)) if m else None
+    parts = []
+    for b in page.get_text('dict', clip=body)['blocks']:
+        for l in b.get('lines', []):
+            t = ''.join(s['text'] for s in l['spans']).strip()
+            y0, y1 = l['bbox'][1], l['bbox'][3]
+            if t and not ((y0 < H * 0.14 or y1 > H * 0.86) and running_key(t) in running):
+                parts.append(t)
+    text = re.sub(r'\s+', ' ', clean(' '.join(parts))).strip()
+    m = re.fullmatch(r'((?:EXPERIMENT|TUTORIAL|EXAMPLE|PRACTICAL)\s*(?:NO\.?|NUMBER)?[\s:.\-]*(\d+))(?:[\s:.\-]+([A-Za-z][A-Za-z0-9 /&,()\-]{1,79}))?', text, re.I)
+    if not m:
+        return None
+    return int(m.group(2)), (m.group(3) or '').strip(), heading_word(m.group(1))
+
+
+def divider_number(page):
+    d = divider_page(page)
+    return d[0] if d else None
 
 
 class Builder:
@@ -402,6 +427,7 @@ class Builder:
         self.fig_count = 0
         self.images_written = []
         self.awaiting_title = False
+        self.exp_word = None      # EXPERIMENT / EXAMPLE ...: the word this manual numbers experiments with
         self.pending_caption_for = None
         self.pending_bullet = False
         self.right_edge = 550
@@ -519,8 +545,22 @@ class Builder:
                 self.flush()
                 self.cur_key = 'theory'
             return False
+        sub = re.match(r'^\s*EXPE?R?I?MENT\s*(?:NO\.?)?[\s:.\-]*(\d+)\.(\d+)[\s:.\-]*$', clean(raw), re.I)
+        if sub and ln.size >= 13 and self.exp_word in (None, 'EXPERIMENT'):
+            # "EXPERIMENT NO. 9.1": part 1 of experiment 9; later parts stay in its text as sub-headings
+            num = int(sub.group(1))
+            if self.cur_exp is not None and self.cur_exp['number'] == num:
+                return False
+            self.flush()
+            self.exp_word = 'EXPERIMENT'
+            self.start_experiment(num)
+            self.awaiting_title = True
+            return True
         m = EXPERIMENT_RE.match(clean(raw))
+        if m and ln.size >= 13 and self.exp_word not in (None, heading_word(raw)):
+            m = None  # e.g. "Example 3" worked inside an EXPERIMENT: content, not a new experiment
         if m and ln.size >= 13:
+            self.exp_word = heading_word(raw)
             num = int(m.group(2))
             if self.cur_exp is not None and self.cur_exp['number'] == num:
                 return True  # separator page then the real heading
@@ -668,15 +708,41 @@ def convert(product_id, pdf_path, out_root, meta, dry=False, single=False):
         if b.awaiting_title and b.cur_exp is not None and b.cur_exp['title'] and not b.single:
             b.flush()
             b.awaiting_title = False
-        divider = divider_number(page)
-        if divider is not None and not b.single:
+        div = divider_page(page, running)
+        if div is not None and b.exp_word not in (None, div[2]):
+            div = None
+        items = None
+        if div is not None and not b.single:
+            divider, div_title, b.exp_word = div
+            items = page_items(page, logo_xrefs, running)
+            has_figures = any(kind != 'line' for _, kind, _ in items)
             b.flush()
             b.awaiting_title = False
             if b.cur_exp is None or b.cur_exp['number'] != divider:
                 b.start_experiment(divider)
                 b.awaiting_title = True
+            if div_title and not has_figures:
+                b.cur_exp['divider_title'] = div_title  # used only if the pages give no title
+            if has_figures:
+                # the divider page also shows a setup figure: keep it at the start of the experiment
+                waiting = b.awaiting_title
+                for _, kind, payload in items:
+                    if kind == 'figure':
+                        b.cur_key = 'skip'
+                        b.figure(page, payload, dry)
+                    elif kind == 'table':
+                        b.cur_exp.setdefault('orphans', []).append(
+                            {'type': 'table', 'columns': [], 'rows': payload[1]})
+                    elif b.pending_caption_for is not None and payload.text and len(payload.text.strip()) < 150 \
+                            and not EXPERIMENT_RE.match(clean(payload.text.strip())):
+                        b.pending_caption_for['caption'] = payload.text.strip()
+                        b.pending_caption_for = None
+                b.pending_caption_for = None
+                b.cur_key = 'skip'
+                b.awaiting_title = waiting
             continue
-        items = page_items(page, logo_xrefs, running)
+        if items is None:
+            items = page_items(page, logo_xrefs, running)
         xs = sorted(p.rect.x1 for _, k, p in items if k == 'line')
         if xs:
             b.right_edge = xs[int(len(xs) * 0.9) - 1 if len(xs) > 1 else 0]
@@ -748,8 +814,11 @@ def convert(product_id, pdf_path, out_root, meta, dry=False, single=False):
         title = re.sub(r'\s+', ' ', e['title']).strip(' :-–')
         # an experiment heading (even misspelt, e.g. "EXPEIMENT NO.3") is not a name
         title = re.sub(r'^(EXP\w*|TUTORIAL|EXAMPLE|PRACTICAL)\s*(NO|NUMBER)?[\s.:\-]*\d+[\s.:\-]*', '', title, flags=re.I).strip()
+        title = re.split(r'\s+(?:AIMS?|OBJECTIVES?)\s*[:\-–]', title)[0]  # heading ran into the aim
+        title = re.split(r'(?<=[.)])\s+\d+\.\d+\s+[A-Z]{3}', title)[0]   # ...then a "5.1 SECTION" heading
+        title = re.sub(r'(?<=[A-Z])(CHARACTERI[SZ]ATION)\b', r' \1', title).strip(' :-–')
         if not re.search(r'[A-Za-z]{3}', title):
-            title = ''
+            title = e.get('divider_title', '')
         if not title:
             first = next((b['text'] for b in s['objective'] if b['type'] == 'text'), '')
             first = next((re.sub(r'^(- |\d+[.)]\s*)', '', ln).strip() for ln in first.split('\n')
@@ -782,8 +851,87 @@ def convert(product_id, pdf_path, out_root, meta, dry=False, single=False):
         old_pdf = out_dir / 'manual.pdf'
         if old_pdf.exists():
             old_pdf.unlink()
+        # figures of a skipped duplicate experiment are written but never used: drop them
+        used = set(re.findall(r'"(images/[^"]+)"', json.dumps(experiments, ensure_ascii=False)))
+        for p in list(b.images_written):
+            if p.relative_to(out_dir).as_posix() not in used:
+                p.unlink()
+                b.images_written.remove(p)
     size = sum(p.stat().st_size for p in b.images_written)
     return manual, len(b.images_written), size
+
+
+def convert_parts(product_id, parts, out_root, meta, dry=False):
+    """One product whose kit comes with several manuals (e.g. RFL-RFT boards A, M and C):
+    import each PDF, then join their experiments in order as exp1..N, titles prefixed with the
+    part's label. The first part's experiments keep their numbers."""
+    import shutil
+    import tempfile
+    out_dir = out_root / 'src' / 'content' / 'manuals' / product_id
+    experiments, images, sources = [], [], []
+    with tempfile.TemporaryDirectory() as tmp:
+        for i, part in enumerate(parts):
+            part_root = Path(tmp) / f'part{i}'
+            manual, _, _ = convert(product_id, LIBRARY / part['pdf'], part_root, meta, dry)
+            sources.append({'label': part['label'], 'pdf': manual['source']['pdf']})
+            slug = re.sub(r'[^a-z0-9]+', '-', part['label'].lower()).strip('-')
+            part_dir = part_root / 'src' / 'content' / 'manuals' / product_id
+            for e in manual['experiments']:
+                num = len(experiments) + 1
+                old_prefix = f'images/{e["id"]}/'
+                moves = {}
+
+                def relink(value):
+                    if isinstance(value, dict):
+                        return {k: relink(v) for k, v in value.items()}
+                    if isinstance(value, list):
+                        return [relink(v) for v in value]
+                    if isinstance(value, str) and value.startswith('images/'):
+                        if value.startswith(old_prefix):
+                            new = f'images/exp{num}/' + value[len(old_prefix):]
+                        elif value.startswith('images/general/'):
+                            new = f'images/general-{slug}/' + value[len('images/general/'):]
+                        else:
+                            new = value
+                        moves[value] = new
+                        return new
+                    return value
+
+                experiments.append({
+                    'id': f'exp{num}',
+                    'experimentNumber': f'Experiment {num}',
+                    'title': f'{part["label"]}: {e["title"]}',
+                    'displayOrder': num,
+                    'sections': relink(e['sections']),
+                })
+                images += [(part_dir / old, new) for old, new in moves.items()]
+        if not dry:
+            if (out_dir / 'images').exists():
+                shutil.rmtree(out_dir / 'images')
+            done = set()
+            for src, new in images:
+                if new in done:
+                    continue
+                done.add(new)
+                dest = out_dir / new
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(src, dest)
+    manual = {
+        'manualId': product_id,
+        'productId': product_id,
+        'categoryId': meta.get('categoryId', ''),
+        'productName': meta.get('productName', product_id),
+        'categoryName': meta.get('categoryName', ''),
+        'contentMode': 'blocks',
+        'source': {'pdf': sources[0]['pdf'], 'parts': sources, 'importedBy': 'tools/import_manual_text.py'},
+        'experiments': experiments,
+    }
+    size = 0
+    if not dry:
+        (out_dir / 'manualContent.json').write_text(
+            json.dumps({'manuals': {product_id: manual}}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        size = sum(p.stat().st_size for p in (out_dir / 'images').rglob('*') if p.is_file())
+    return manual, len({new for _, new in images}), size
 
 
 def catalog_meta(app_root):
@@ -840,7 +988,10 @@ def main():
         if pid not in meta:
             print(f'{pid}: not a product in catalogIndex.json, skipped', file=sys.stderr)
             continue
-        manual, nimg, size = convert(pid, LIBRARY / manifest[pid], out_root, meta[pid], args.dry_run)
+        if isinstance(manifest[pid], list):
+            manual, nimg, size = convert_parts(pid, manifest[pid], out_root, meta[pid], args.dry_run)
+        else:
+            manual, nimg, size = convert(pid, LIBRARY / manifest[pid], out_root, meta[pid], args.dry_run)
         exps = manual['experiments']
         empty = [e['id'] for e in exps if not any(e['sections'][k] for k in ('objective', 'theory', 'procedure'))]
         print(f'{pid}: {len(exps)} experiments, {nimg} figures, {size / 1e6:.1f} MB images'
