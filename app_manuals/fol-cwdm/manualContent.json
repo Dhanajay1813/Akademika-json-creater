@@ -537,7 +537,7 @@
                 "id": "functionalBlock_065",
                 "type": "text",
                 "order": 65,
-                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni.\nContinuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
+                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni. Continuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
               },
               {
                 "id": "functionalBlock_066",
@@ -665,7 +665,7 @@
                 "id": "functionalBlock_081",
                 "type": "text",
                 "order": 81,
-                "text": "2.\nModulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
+                "text": "2. Modulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
               },
               {
                 "id": "functionalBlock_082",
@@ -681,7 +681,7 @@
                 "id": "functionalBlock_083",
                 "type": "text",
                 "order": 83,
-                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni.\nInternal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
+                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni. Internal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
               },
               {
                 "id": "functionalBlock_084",
@@ -713,7 +713,7 @@
                 "id": "functionalBlock_087",
                 "type": "text",
                 "order": 87,
-                "text": "ii.\nExternal Modulation :"
+                "text": "ii. External Modulation :"
               },
               {
                 "id": "functionalBlock_088",
@@ -857,7 +857,7 @@
                 "id": "functionalBlock_105",
                 "type": "text",
                 "order": 105,
-                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII.\nHelp :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII.\nEXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
+                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII. Help :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII. EXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
               },
               {
                 "id": "functionalBlock_106",
@@ -1007,7 +1007,7 @@
                 "id": "theory_001",
                 "type": "text",
                 "order": 1,
-                "text": "Insertion Loss = -10 log (Pout/Pin)\n\nPin is the transmitted optical power without Mux and Pout is the transmitted power with Mux.\n\nCross talk = 10 log (Pj/Pi)\n\nPi is the optical output power at the specific wavelength designated for the port i, and Pj is the output power at the same port (i) for adjacent/other channel wavelengths.\n\nWDM Mux and Demux\n\nA WDM mux is a device that combines a set of different wavelengths propagating in different fibers connected at the input ports of the device into one output fiber. Similarly a WDM Demux is a device that separates different wavelengths propagating through a single fiber into separate fibers. These devices are very important components in a wavelength division multiplexed fiber optic communication system. In such a system, different wavelengths carry independent information and all the wavelengths use the same fiber to propagate from one terminal to the other. Thus they all use the same transmission fiber which results in an increased capacity of the link. Thus if there are 4 wavelength channels each carrying bit rates of 2.5 Gb/s, then when multiplexed into the fiber link the fiber link would be carrying a total\n\ncapacity of 4 x 2.5 = 10 Gb/s. Larger the number of multiplexed channels larger would be the total capacity of the communication link.\n\nWDM began in the late 1980s using the two widely spaced wavelengths in the 1310 nm and 1550 nm (or 850 nm and 1310 nm) regions, sometimes called wideband WDM. The early 1990s saw a second generation of WDM, sometimes called narrowband WDM, in which two to eight channels were used. These channels were now spaced at an interval of about 400 GHz in the 1550-nm window. By the mid-1990s, dense WDM (CWDM) systems were emerging with 16 to 40 channels and spacing from 100 to 200 GHz. By the late 1990s CWDM systems had evolved to the point where they were capable of 64 to 160 parallel channels, densely packed at 50 or even 25 GHz intervals.\n\nA WDM mux or demux is characterized by some important operating characteristics. These include:\n\na.\nInsertion loss: If P1 is the power entering the mux at a specific wavelength and P2 is the power exiting the mux then the insertion loss of the mux at this wavelength is defined by"
+                "text": "Insertion Loss = -10 log (Pout/Pin)\n\nPin is the transmitted optical power without Mux and Pout is the transmitted power with Mux.\n\nCross talk = 10 log (Pj/Pi)\n\nPi is the optical output power at the specific wavelength designated for the port i, and Pj is the output power at the same port (i) for adjacent/other channel wavelengths.\n\nWDM Mux and Demux\n\nA WDM mux is a device that combines a set of different wavelengths propagating in different fibers connected at the input ports of the device into one output fiber. Similarly a WDM Demux is a device that separates different wavelengths propagating through a single fiber into separate fibers. These devices are very important components in a wavelength division multiplexed fiber optic communication system. In such a system, different wavelengths carry independent information and all the wavelengths use the same fiber to propagate from one terminal to the other. Thus they all use the same transmission fiber which results in an increased capacity of the link. Thus if there are 4 wavelength channels each carrying bit rates of 2.5 Gb/s, then when multiplexed into the fiber link the fiber link would be carrying a total\n\ncapacity of 4 x 2.5 = 10 Gb/s. Larger the number of multiplexed channels larger would be the total capacity of the communication link.\n\nWDM began in the late 1980s using the two widely spaced wavelengths in the 1310 nm and 1550 nm (or 850 nm and 1310 nm) regions, sometimes called wideband WDM. The early 1990s saw a second generation of WDM, sometimes called narrowband WDM, in which two to eight channels were used. These channels were now spaced at an interval of about 400 GHz in the 1550-nm window. By the mid-1990s, dense WDM (CWDM) systems were emerging with 16 to 40 channels and spacing from 100 to 200 GHz. By the late 1990s CWDM systems had evolved to the point where they were capable of 64 to 160 parallel channels, densely packed at 50 or even 25 GHz intervals.\n\nA WDM mux or demux is characterized by some important operating characteristics. These include:\n\na. Insertion loss: If P1 is the power entering the mux at a specific wavelength and P2 is the power exiting the mux then the insertion loss of the mux at this wavelength is defined by"
               },
               {
                 "id": "theory_002",
@@ -1559,7 +1559,7 @@
                 "id": "functionalBlock_065",
                 "type": "text",
                 "order": 65,
-                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni.\nContinuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
+                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni. Continuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
               },
               {
                 "id": "functionalBlock_066",
@@ -1687,7 +1687,7 @@
                 "id": "functionalBlock_081",
                 "type": "text",
                 "order": 81,
-                "text": "2.\nModulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
+                "text": "2. Modulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
               },
               {
                 "id": "functionalBlock_082",
@@ -1703,7 +1703,7 @@
                 "id": "functionalBlock_083",
                 "type": "text",
                 "order": 83,
-                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni.\nInternal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
+                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni. Internal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
               },
               {
                 "id": "functionalBlock_084",
@@ -1735,7 +1735,7 @@
                 "id": "functionalBlock_087",
                 "type": "text",
                 "order": 87,
-                "text": "ii.\nExternal Modulation :"
+                "text": "ii. External Modulation :"
               },
               {
                 "id": "functionalBlock_088",
@@ -1879,7 +1879,7 @@
                 "id": "functionalBlock_105",
                 "type": "text",
                 "order": 105,
-                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII.\nHelp :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII.\nEXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
+                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII. Help :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII. EXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
               },
               {
                 "id": "functionalBlock_106",
@@ -1961,7 +1961,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nC-Band Lasers - 4\n\n2.\n4 channel WDM Mux\n\n3.\n4 channel WDM Demux\n\n4.\nPhotodetectors - 4"
+                "text": "1. C-Band Lasers - 4\n\n2. 4 channel WDM Mux\n\n3. 4 channel WDM Demux\n\n4. Photodetectors - 4"
               }
             ],
             "result": [
@@ -2530,7 +2530,7 @@
                 "id": "functionalBlock_065",
                 "type": "text",
                 "order": 65,
-                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni.\nContinuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
+                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni. Continuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
               },
               {
                 "id": "functionalBlock_066",
@@ -2658,7 +2658,7 @@
                 "id": "functionalBlock_081",
                 "type": "text",
                 "order": 81,
-                "text": "2.\nModulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
+                "text": "2. Modulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
               },
               {
                 "id": "functionalBlock_082",
@@ -2674,7 +2674,7 @@
                 "id": "functionalBlock_083",
                 "type": "text",
                 "order": 83,
-                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni.\nInternal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
+                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni. Internal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
               },
               {
                 "id": "functionalBlock_084",
@@ -2706,7 +2706,7 @@
                 "id": "functionalBlock_087",
                 "type": "text",
                 "order": 87,
-                "text": "ii.\nExternal Modulation :"
+                "text": "ii. External Modulation :"
               },
               {
                 "id": "functionalBlock_088",
@@ -2850,7 +2850,7 @@
                 "id": "functionalBlock_105",
                 "type": "text",
                 "order": 105,
-                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII.\nHelp :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII.\nEXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
+                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII. Help :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII. EXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
               },
               {
                 "id": "functionalBlock_106",
@@ -3497,7 +3497,7 @@
                 "id": "functionalBlock_065",
                 "type": "text",
                 "order": 65,
-                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni.\nContinuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
+                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni. Continuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
               },
               {
                 "id": "functionalBlock_066",
@@ -3625,7 +3625,7 @@
                 "id": "functionalBlock_081",
                 "type": "text",
                 "order": 81,
-                "text": "2.\nModulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
+                "text": "2. Modulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
               },
               {
                 "id": "functionalBlock_082",
@@ -3641,7 +3641,7 @@
                 "id": "functionalBlock_083",
                 "type": "text",
                 "order": 83,
-                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni.\nInternal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
+                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni. Internal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
               },
               {
                 "id": "functionalBlock_084",
@@ -3673,7 +3673,7 @@
                 "id": "functionalBlock_087",
                 "type": "text",
                 "order": 87,
-                "text": "ii.\nExternal Modulation :"
+                "text": "ii. External Modulation :"
               },
               {
                 "id": "functionalBlock_088",
@@ -3817,7 +3817,7 @@
                 "id": "functionalBlock_105",
                 "type": "text",
                 "order": 105,
-                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII.\nHelp :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII.\nEXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
+                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII. Help :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII. EXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
               },
               {
                 "id": "functionalBlock_106",
@@ -3899,7 +3899,7 @@
                 "id": "procedure_007",
                 "type": "text",
                 "order": 7,
-                "text": "iv.\nExternal Modulation :"
+                "text": "iv. External Modulation :"
               },
               {
                 "id": "procedure_008",
@@ -4493,7 +4493,7 @@
                 "id": "functionalBlock_065",
                 "type": "text",
                 "order": 65,
-                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni.\nContinuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
+                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni. Continuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
               },
               {
                 "id": "functionalBlock_066",
@@ -4621,7 +4621,7 @@
                 "id": "functionalBlock_081",
                 "type": "text",
                 "order": 81,
-                "text": "2.\nModulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
+                "text": "2. Modulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
               },
               {
                 "id": "functionalBlock_082",
@@ -4637,7 +4637,7 @@
                 "id": "functionalBlock_083",
                 "type": "text",
                 "order": 83,
-                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni.\nInternal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
+                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni. Internal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
               },
               {
                 "id": "functionalBlock_084",
@@ -4669,7 +4669,7 @@
                 "id": "functionalBlock_087",
                 "type": "text",
                 "order": 87,
-                "text": "ii.\nExternal Modulation :"
+                "text": "ii. External Modulation :"
               },
               {
                 "id": "functionalBlock_088",
@@ -4813,7 +4813,7 @@
                 "id": "functionalBlock_105",
                 "type": "text",
                 "order": 105,
-                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII.\nHelp :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII.\nEXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
+                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII. Help :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII. EXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
               },
               {
                 "id": "functionalBlock_106",
@@ -5526,7 +5526,7 @@
                 "id": "functionalBlock_065",
                 "type": "text",
                 "order": 65,
-                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni.\nContinuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
+                "text": "OPERATION MODES\n\n1. Continuous Wave Mode :\n\nThe Continuous wave mode is further divided into two categories; Continuous wave (CW) and VI Characteristics.\n\ni. Continuous Wave (CW):\n\nThis is the default operation mode. To navigate to the continuous mode, go to;\n\nMenu bar >> Operation Modes >> Continuous wave mode >> Continuous wave"
               },
               {
                 "id": "functionalBlock_066",
@@ -5654,7 +5654,7 @@
                 "id": "functionalBlock_081",
                 "type": "text",
                 "order": 81,
-                "text": "2.\nModulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
+                "text": "2. Modulation Mode:\n\nTo navigate to the modulation mode, go to;\n\nMenu bar >> Operation modes >> Modulation"
               },
               {
                 "id": "functionalBlock_082",
@@ -5670,7 +5670,7 @@
                 "id": "functionalBlock_083",
                 "type": "text",
                 "order": 83,
-                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni.\nInternal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
+                "text": "At the device end, connect the Detector O/P (electrical) externally to oscilloscope.\n\ni. Internal Modulation :\n\n- Select ‘Internal Modulation’ in Modulation mode selector dropdown.\n- To turn ON individual Laser diodes select the appropriate checkbox corresponding to laser wavelength.\n- Set the control voltage sliders and modulation frequency among 100Hz, 200Hz, 500Hz and 1 KHz for each of the sources and click the ‘RUN’ Button.\n- Observe the modulated signals on the graph. These modulated signals can also be seen on the oscilloscope externally by connecting the electrical detector output to oscilloscope by using BNC to BNC cable.\n- Click ‘STOP’ button to stop the experiment."
               },
               {
                 "id": "functionalBlock_084",
@@ -5702,7 +5702,7 @@
                 "id": "functionalBlock_087",
                 "type": "text",
                 "order": 87,
-                "text": "ii.\nExternal Modulation :"
+                "text": "ii. External Modulation :"
               },
               {
                 "id": "functionalBlock_088",
@@ -5846,7 +5846,7 @@
                 "id": "functionalBlock_105",
                 "type": "text",
                 "order": 105,
-                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII.\nHelp :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII.\nEXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
+                "text": "VI. Theory :\n\nGo to;\n\nMenu bar >>Theory\n\nSelect any of the topics available to open *.pdf document.\n\nVII. Help :\n\nGo to\n\nMenu bar >> Help\n\nSelect any of the topics available to open *.pdf document.\n\nVIII. EXIT :\n\nExit from the software, go to;\n\nMenu bar << File << Exit"
               },
               {
                 "id": "functionalBlock_106",

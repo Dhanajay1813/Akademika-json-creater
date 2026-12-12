@@ -428,7 +428,7 @@
                 "id": "theory_001",
                 "type": "text",
                 "order": 1,
-                "text": "Cutback Method\n\n1.\nPerforming the desired measurements on a long length of the fiber under test, 2.\ncutting the fiber under test at a point near the launching end,\n3.\nRepeating the measurements on the short length of fiber, and\n4.\nSubtracting the results obtained on the short length to determine the results for the residual long length.\n\nThe benefit of this technique is that it allows measurement of the fiber characteristics without introducing errors due to variation in the launch conditions. For example, the coupling efficiency of the light source is kept consistent between the initial and the cutback measurements"
+                "text": "Cutback Method\n\n1. Performing the desired measurements on a long length of the fiber under test, 2.\ncutting the fiber under test at a point near the launching end,\n3. Repeating the measurements on the short length of fiber, and\n4. Subtracting the results obtained on the short length to determine the results for the residual long length.\n\nThe benefit of this technique is that it allows measurement of the fiber characteristics without introducing errors due to variation in the launch conditions. For example, the coupling efficiency of the light source is kept consistent between the initial and the cutback measurements"
               },
               {
                 "id": "theory_002",
@@ -979,7 +979,7 @@
                 "id": "observation_013",
                 "type": "text",
                 "order": 13,
-                "text": "COMPONENTS & ASSEMBLY REFERENCE IMAGES\n\n1)\nOPTICAL BREADBOARD:"
+                "text": "COMPONENTS & ASSEMBLY REFERENCE IMAGES\n\n1) OPTICAL BREADBOARD:"
               },
               {
                 "id": "observation_014",
@@ -995,7 +995,7 @@
                 "id": "observation_015",
                 "type": "text",
                 "order": 15,
-                "text": "2)\nX-Y- Z TRANSLATION STAGE:"
+                "text": "2) X-Y- Z TRANSLATION STAGE:"
               },
               {
                 "id": "observation_016",
@@ -1079,7 +1079,7 @@
                 "id": "observation_025",
                 "type": "text",
                 "order": 25,
-                "text": "6)\nPHOTO DETECTOR HOLDER WITH ADJUSTABLE STAND:"
+                "text": "6) PHOTO DETECTOR HOLDER WITH ADJUSTABLE STAND:"
               },
               {
                 "id": "observation_026",
@@ -1121,7 +1121,7 @@
                 "id": "observation_030",
                 "type": "text",
                 "order": 30,
-                "text": "8)\nHe-Ne LASER SOURCE WITH STAND"
+                "text": "8) He-Ne LASER SOURCE WITH STAND"
               },
               {
                 "id": "observation_031",
@@ -1137,7 +1137,7 @@
                 "id": "observation_032",
                 "type": "text",
                 "order": 32,
-                "text": "9)\nOPTICAL POWER METER:"
+                "text": "9) OPTICAL POWER METER:"
               },
               {
                 "id": "observation_033",

@@ -256,7 +256,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "A. For Positive Output\nI. Without Load.\n- Make sure that power supply must be OFF.\n- Refer block diagram & carry out the following connections.\n- Connect power supply in proper polarity to kit BEL-PET.\n- Connect M1 & M2 terminal in MOSFET Bridge CKT to 4 OT winding of transformer. i.e. pin no.11 & 12 resp.\n- Now select 1 OT winding of transformer and connect pin no.1 to GND.\n- Next pin no 2 is connected to the anode of diode 1N5819 from diode bank.\n- Cathode of same diode is connected to the terminal of 10uF/63V capacitor.\n\n- Connect -ve terminal of capacitor to the GND.\n- Observe the Amplitude of AC square wave at 4 OT winding & 2 OT winding.\n- Put pot 6 at MAX position for without load condition & observe the O/P voltage & compare with load value.\n- Observe the DC O/P at the terminal of capacitor .we get DC value is less than 12V DC which is used as input in MOSFET Bridge.\n- Hence we obtain DC to DC conversion using Dual conversion method. II. With Load.\n- Repeat the same procedure for With Load experiment, just connect resistive 560E/2W load across the capacitor.\n- Observe the O/P across the load, you will get the ripples at the O/P.\n- If the voltage is less, then vary the pot 6 of PWM section to change the duty cycle. It will compensate the difference in the load value & the actual value when load is connected.\n\nB. For Negative Output\nI.\nWithout Load\n- Repeat the steps (1) to (4) from previous expt.\n- Select 1OT winding of transformer & connect pin 2 to GND.\n- Next pin no 1 to be connected to the cathode of diode 1N5819 from diode bank.\n- Anode of same diode is connected to the -ve terminal of 10uF/63V capacitor & +ve terminal to the GND.\n- Observe DC –ve voltage at –ve terminal of capacitor.\n\nII.\nWith Load\n- Repeat the same procedure for With load condition, just connect resistive load 560E/2W load across the capacitor.\n- Observe the O/P across the load; you will get ripples at the O/P."
+                "text": "A. For Positive Output\nI. Without Load.\n- Make sure that power supply must be OFF.\n- Refer block diagram & carry out the following connections.\n- Connect power supply in proper polarity to kit BEL-PET.\n- Connect M1 & M2 terminal in MOSFET Bridge CKT to 4 OT winding of transformer. i.e. pin no.11 & 12 resp.\n- Now select 1 OT winding of transformer and connect pin no.1 to GND.\n- Next pin no 2 is connected to the anode of diode 1N5819 from diode bank.\n- Cathode of same diode is connected to the terminal of 10uF/63V capacitor.\n\n- Connect -ve terminal of capacitor to the GND.\n- Observe the Amplitude of AC square wave at 4 OT winding & 2 OT winding.\n- Put pot 6 at MAX position for without load condition & observe the O/P voltage & compare with load value.\n- Observe the DC O/P at the terminal of capacitor .we get DC value is less than 12V DC which is used as input in MOSFET Bridge.\n- Hence we obtain DC to DC conversion using Dual conversion method. II. With Load.\n- Repeat the same procedure for With Load experiment, just connect resistive 560E/2W load across the capacitor.\n- Observe the O/P across the load, you will get the ripples at the O/P.\n- If the voltage is less, then vary the pot 6 of PWM section to change the duty cycle. It will compensate the difference in the load value & the actual value when load is connected.\n\nB. For Negative Output\nI. Without Load\n- Repeat the steps (1) to (4) from previous expt.\n- Select 1OT winding of transformer & connect pin 2 to GND.\n- Next pin no 1 to be connected to the cathode of diode 1N5819 from diode bank.\n- Anode of same diode is connected to the -ve terminal of 10uF/63V capacitor & +ve terminal to the GND.\n- Observe DC –ve voltage at –ve terminal of capacitor.\n\nII. With Load\n- Repeat the same procedure for With load condition, just connect resistive load 560E/2W load across the capacitor.\n- Observe the O/P across the load; you will get ripples at the O/P."
               }
             ],
             "observation": [],
@@ -1013,7 +1013,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nRefer the circuit diagram carry out the following connections.\n2.\nConnect power supply in proper polarity to the kit BEL-PET"
+                "text": "1. Refer the circuit diagram carry out the following connections.\n2. Connect power supply in proper polarity to the kit BEL-PET"
               }
             ],
             "observation": [],
@@ -1335,7 +1335,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nRefer the circuit diagram carry out the following connections.\n2.\nConnect power supply in proper polarity to the kit BEL-PET"
+                "text": "1. Refer the circuit diagram carry out the following connections.\n2. Connect power supply in proper polarity to the kit BEL-PET"
               }
             ],
             "observation": [],
@@ -1492,7 +1492,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nMake the Connection as per circuit diagram.\n2.\nKeep frequency pot of 555 at MAX (1.7 HZ) position."
+                "text": "1. Make the Connection as per circuit diagram.\n2. Keep frequency pot of 555 at MAX (1.7 HZ) position."
               }
             ],
             "observation": [
@@ -1682,7 +1682,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nConnect the circuit as per circuit diagram."
+                "text": "1. Connect the circuit as per circuit diagram."
               }
             ],
             "observation": [

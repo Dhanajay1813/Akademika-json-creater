@@ -54,7 +54,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "- Download the program of respective gate to PLC. During this process “Downloading……..” message will be displayed on PLC LCD screen.\n- Once the program is downloaded successfully, ‘WELCOME TO AKADEMIKA’ will be displayed along with name of the that particular gate on PLC screen\n- Do the connection as shown in table below;\n- Press F11 key of PLC to display page of input &output with its status.\n- Press F12 key of PLC to display page of the basic gate name.\n\nA)\nNOT GATE"
+                "text": "- Download the program of respective gate to PLC. During this process “Downloading……..” message will be displayed on PLC LCD screen.\n- Once the program is downloaded successfully, ‘WELCOME TO AKADEMIKA’ will be displayed along with name of the that particular gate on PLC screen\n- Do the connection as shown in table below;\n- Press F11 key of PLC to display page of input &output with its status.\n- Press F12 key of PLC to display page of the basic gate name.\n\nA) NOT GATE"
               },
               {
                 "id": "procedure_002",
@@ -129,7 +129,7 @@
                 "id": "procedure_008",
                 "type": "text",
                 "order": 8,
-                "text": "B)\nAND GATE"
+                "text": "B) AND GATE"
               },
               {
                 "id": "procedure_009",
@@ -204,7 +204,7 @@
                 "id": "procedure_015",
                 "type": "text",
                 "order": 15,
-                "text": "C)\nOR GATE"
+                "text": "C) OR GATE"
               },
               {
                 "id": "procedure_016",
@@ -582,7 +582,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "CL-PLC board, patch chords, Programming Cable, PC with SELPRO VER 5.3.6.exe software installed.\n\nSOFTWARE\n\nThe ladder programming basic objects is given as below:\n1.\nNormally Open contact will allow power flow if it has logic 1 input.\n\n2.\nNormally Closed Contact will allow power flow if it has logic 0 input."
+                "text": "CL-PLC board, patch chords, Programming Cable, PC with SELPRO VER 5.3.6.exe software installed.\n\nSOFTWARE\n\nThe ladder programming basic objects is given as below:\n1. Normally Open contact will allow power flow if it has logic 1 input.\n\n2. Normally Closed Contact will allow power flow if it has logic 0 input."
               }
             ],
             "result": [],

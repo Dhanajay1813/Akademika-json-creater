@@ -90,7 +90,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -227,7 +227,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "9.\nTotal packets formed for that file will be indicated on computers."
+                "text": "9. Total packets formed for that file will be indicated on computers."
               },
               {
                 "id": "procedure_006",
@@ -243,7 +243,7 @@
                 "id": "procedure_007",
                 "type": "text",
                 "order": 7,
-                "text": "10.\nSame details of file will appear on remote computer to which file is to be transmitted.\n11.\nClick on file transfer button to transfer file."
+                "text": "10. Same details of file will appear on remote computer to which file is to be transmitted.\n11. Click on file transfer button to transfer file."
               },
               {
                 "id": "procedure_008",
@@ -275,7 +275,7 @@
                 "id": "procedure_011",
                 "type": "text",
                 "order": 11,
-                "text": "12.\nDuring file transfer process you can insert errors into data packets being transmitted through softwarewindow.\n13.\nSee the effect of Bad packet error, Packet negative acknowledgment error or auto errors on filetransfer."
+                "text": "12. During file transfer process you can insert errors into data packets being transmitted through softwarewindow.\n13. See the effect of Bad packet error, Packet negative acknowledgment error or auto errors on filetransfer."
               },
               {
                 "id": "procedure_012",
@@ -291,7 +291,7 @@
                 "id": "procedure_013",
                 "type": "text",
                 "order": 13,
-                "text": "14.\nSelect BAD PACKET error and click on Generate button in the transmitter window when say 7^(th)packet is in the transmission state."
+                "text": "14. Select BAD PACKET error and click on Generate button in the transmitter window when say 7^(th)packet is in the transmission state."
               },
               {
                 "id": "procedure_014",
@@ -355,7 +355,7 @@
                 "id": "procedure_021",
                 "type": "text",
                 "order": 21,
-                "text": "18.\nSelect ACK LOST error and click on Generate button in the transmitter window when say 23^(rd)packet is in the transmission state."
+                "text": "18. Select ACK LOST error and click on Generate button in the transmitter window when say 23^(rd)packet is in the transmission state."
               },
               {
                 "id": "procedure_022",
@@ -419,7 +419,7 @@
                 "id": "procedure_029",
                 "type": "text",
                 "order": 29,
-                "text": "22.\nSelect AUTO ERROR and click on Generate button in the transmitter window at any packet is in the transmission state, errors are generated at random intervals and no other error insertion facility will be available to user."
+                "text": "22. Select AUTO ERROR and click on Generate button in the transmitter window at any packet is in the transmission state, errors are generated at random intervals and no other error insertion facility will be available to user."
               },
               {
                 "id": "procedure_030",
@@ -435,7 +435,7 @@
                 "id": "procedure_031",
                 "type": "text",
                 "order": 31,
-                "text": "23.\nStatus of packets received when auto error is selected.\n24.\nFile transfer from one computer to another will take place.\n25.\nMultiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n26.\nClose file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created.\n\n27.\nUnder Network analyzer window click on Graph analyzer button. 28.\nCalculate through put and click on Plot graph button.\n29.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n30.\nThis plot can be printed by clicking on print button."
+                "text": "23. Status of packets received when auto error is selected.\n24. File transfer from one computer to another will take place.\n25. Multiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n26. Close file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created.\n\n27. Under Network analyzer window click on Graph analyzer button. 28.\nCalculate through put and click on Plot graph button.\n29. Detailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n30. This plot can be printed by clicking on print button."
               },
               {
                 "id": "procedure_032",
@@ -487,7 +487,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -608,7 +608,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "1.\nConnect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS & Computers.\n3.\nRun L-SIM software on all the computers, one should be server and others should beclients.\n4.\nOn the server computer select type of network as LAN.\n5.\nOn the server computer select the topology as STAR, select protocol as Go Back N click on createnetwork button.\n6.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can selectanyfile,whichistobetransmitted.\n8.\nFile size will appear in the software window, select the packet size, inter packet delay, window size and click OK."
+                "text": "1. Connect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS & Computers.\n3. Run L-SIM software on all the computers, one should be server and others should beclients.\n4. On the server computer select type of network as LAN.\n5. On the server computer select the topology as STAR, select protocol as Go Back N click on createnetwork button.\n6. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7. Select the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can selectanyfile,whichistobetransmitted.\n8. File size will appear in the software window, select the packet size, inter packet delay, window size and click OK."
               },
               {
                 "id": "procedure_004",
@@ -624,7 +624,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "9.\nTotal packets formed for that file will be indicated on computers."
+                "text": "9. Total packets formed for that file will be indicated on computers."
               },
               {
                 "id": "procedure_006",
@@ -640,7 +640,7 @@
                 "id": "procedure_007",
                 "type": "text",
                 "order": 7,
-                "text": "10.\nSame details of file will appear on remote computer to which file is to be transmitted.\n11.\nClick on file transfer button to transfer file."
+                "text": "10. Same details of file will appear on remote computer to which file is to be transmitted.\n11. Click on file transfer button to transfer file."
               },
               {
                 "id": "procedure_008",
@@ -672,7 +672,7 @@
                 "id": "procedure_011",
                 "type": "text",
                 "order": 11,
-                "text": "12.\nDuring file transfer process you can insert errors into data packets being transmitted through software window.\n13.\nSee the effect of Bad packet error, Packet negative acknowledgment error or auto errors on file transfer; observe carefully which packet/packets are transmitted."
+                "text": "12. During file transfer process you can insert errors into data packets being transmitted through software window.\n13. See the effect of Bad packet error, Packet negative acknowledgment error or auto errors on file transfer; observe carefully which packet/packets are transmitted."
               },
               {
                 "id": "procedure_012",
@@ -688,7 +688,7 @@
                 "id": "procedure_013",
                 "type": "text",
                 "order": 13,
-                "text": "14.\nSelect BAD PACKET error and click on Generate button in the transmitter window when say 15^(th)packet is in the transmission state."
+                "text": "14. Select BAD PACKET error and click on Generate button in the transmitter window when say 15^(th)packet is in the transmission state."
               },
               {
                 "id": "procedure_014",
@@ -752,7 +752,7 @@
                 "id": "procedure_021",
                 "type": "text",
                 "order": 21,
-                "text": "18.\nSelect ACK LOST error and click on Generate button in the transmitter window when say 21^(st)packet is in the transmission state."
+                "text": "18. Select ACK LOST error and click on Generate button in the transmitter window when say 21^(st)packet is in the transmission state."
               },
               {
                 "id": "procedure_022",
@@ -816,7 +816,7 @@
                 "id": "procedure_029",
                 "type": "text",
                 "order": 29,
-                "text": "22.\nSelect AUTO ERROR and click on Generate button in the transmitter window at any packet is in the transmission state, errors are generated at random intervals and no other error insertion facility will be available to user."
+                "text": "22. Select AUTO ERROR and click on Generate button in the transmitter window at any packet is in the transmission state, errors are generated at random intervals and no other error insertion facility will be available to user."
               },
               {
                 "id": "procedure_030",
@@ -832,7 +832,7 @@
                 "id": "procedure_031",
                 "type": "text",
                 "order": 31,
-                "text": "23.\nStatus of packets received when auto error is selected.\n24.\nFile transfer from one computer to another will take place.\n\n25.\nMultiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n26.\nClose file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created. 27.\nUnder Network analyzer window click on Graph analyzer button.\n28.\nCalculate through put and click on Plot graph button.\n29.\nDetailed graph of throughput v/s packet size for the total file transfer activity will appear on graph window."
+                "text": "23. Status of packets received when auto error is selected.\n24. File transfer from one computer to another will take place.\n\n25. Multiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n26. Close file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created. 27.\nUnder Network analyzer window click on Graph analyzer button.\n28. Calculate through put and click on Plot graph button.\n29. Detailed graph of throughput v/s packet size for the total file transfer activity will appear on graph window."
               },
               {
                 "id": "procedure_032",
@@ -848,7 +848,7 @@
                 "id": "procedure_033",
                 "type": "text",
                 "order": 33,
-                "text": "Graph for Go Back N protocol without any packet errors\n\n30.\nThis plot can be printed by clicking on print button."
+                "text": "Graph for Go Back N protocol without any packet errors\n\n30. This plot can be printed by clicking on print button."
               }
             ],
             "observation": [],
@@ -868,7 +868,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -989,7 +989,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "31.\nConnect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 32.\nSwitch on the NL-LTS&Computers.\n33.\nRun L-SIM software on all the computers, one should be server and others should beclients.\n34.\nOn the server computer select type of network as LAN.\n35.\nOn the server computer select the topology as STAR, select protocol as Selective Repeat click on create network button.\n36.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see onlyserver.\n37.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n38.\nFile size will appear in the software window, select the packet size, inter packet delay, window size and click OK."
+                "text": "31. Connect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 32.\nSwitch on the NL-LTS&Computers.\n33. Run L-SIM software on all the computers, one should be server and others should beclients.\n34. On the server computer select type of network as LAN.\n35. On the server computer select the topology as STAR, select protocol as Selective Repeat click on create network button.\n36. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see onlyserver.\n37. Select the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n38. File size will appear in the software window, select the packet size, inter packet delay, window size and click OK."
               },
               {
                 "id": "procedure_004",
@@ -1005,7 +1005,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "39.\nTotal packets formed for that file will be indicated on computers."
+                "text": "39. Total packets formed for that file will be indicated on computers."
               },
               {
                 "id": "procedure_006",
@@ -1021,7 +1021,7 @@
                 "id": "procedure_007",
                 "type": "text",
                 "order": 7,
-                "text": "40.\nSame details of file will appear on remote computer to which file is to be transmitted.\n41.\nClick on file transfer button to transfer file."
+                "text": "40. Same details of file will appear on remote computer to which file is to be transmitted.\n41. Click on file transfer button to transfer file."
               },
               {
                 "id": "procedure_008",
@@ -1037,7 +1037,7 @@
                 "id": "procedure_009",
                 "type": "text",
                 "order": 9,
-                "text": "42.\nTransmission started screen in transmitter clearly show window size of 3 with 3 packets are transmitted at atime"
+                "text": "42. Transmission started screen in transmitter clearly show window size of 3 with 3 packets are transmitted at atime"
               },
               {
                 "id": "procedure_010",
@@ -1053,7 +1053,7 @@
                 "id": "procedure_011",
                 "type": "text",
                 "order": 11,
-                "text": "43.\nTransmission started screen in receiver\n\n44.\nDuring file transfer process you can insert errors into data packets being transmitted through softwarewindow.\n45.\nSee the effect of Bad packet error, Packet negative acknowledgment error or auto errors on file transfer; observe carefully which packet/packets are transmitted."
+                "text": "43. Transmission started screen in receiver\n\n44. During file transfer process you can insert errors into data packets being transmitted through softwarewindow.\n45. See the effect of Bad packet error, Packet negative acknowledgment error or auto errors on file transfer; observe carefully which packet/packets are transmitted."
               },
               {
                 "id": "procedure_012",
@@ -1069,7 +1069,7 @@
                 "id": "procedure_013",
                 "type": "text",
                 "order": 13,
-                "text": "46.\nSelect BAD PACKET error and click on Generate button in the transmitter window when say 13^(th)packet is in the transmission state."
+                "text": "46. Select BAD PACKET error and click on Generate button in the transmitter window when say 13^(th)packet is in the transmission state."
               },
               {
                 "id": "procedure_014",
@@ -1133,7 +1133,7 @@
                 "id": "procedure_021",
                 "type": "text",
                 "order": 21,
-                "text": "50.\nSelect ACK LOST error and click on Generate button in the transmitter window when say 26^(th)packet is in the transmission state."
+                "text": "50. Select ACK LOST error and click on Generate button in the transmitter window when say 26^(th)packet is in the transmission state."
               },
               {
                 "id": "procedure_022",
@@ -1197,7 +1197,7 @@
                 "id": "procedure_029",
                 "type": "text",
                 "order": 29,
-                "text": "54.\nSelect AUTO ERROR and click on Generate button in the transmitter window at any packet is in the transmission state, errors are generated at random intervals and no other error insertion facility will be available to user."
+                "text": "54. Select AUTO ERROR and click on Generate button in the transmitter window at any packet is in the transmission state, errors are generated at random intervals and no other error insertion facility will be available to user."
               },
               {
                 "id": "procedure_030",
@@ -1213,7 +1213,7 @@
                 "id": "procedure_031",
                 "type": "text",
                 "order": 31,
-                "text": "55.\nStatus of packets received when auto error is selected.\n56.\nFile transfer from one computer to another will take place.\n57.\nMultiple file transfer between various server-client combinations should beperformed to observe throughput v/s packet size graph on transmitter computer.\n58.\nClose file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created.\n\n59.\nUnder Network analyzer window click on Graph analyzer button. 60.\nCalculate through put and click on Plot graph button.\n61.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window."
+                "text": "55. Status of packets received when auto error is selected.\n56. File transfer from one computer to another will take place.\n57. Multiple file transfer between various server-client combinations should beperformed to observe throughput v/s packet size graph on transmitter computer.\n58. Close file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created.\n\n59. Under Network analyzer window click on Graph analyzer button. 60.\nCalculate through put and click on Plot graph button.\n61. Detailed graph of through put v/s packet size for the total file transfer activity will appear on graph window."
               },
               {
                 "id": "procedure_032",
@@ -1229,7 +1229,7 @@
                 "id": "procedure_033",
                 "type": "text",
                 "order": 33,
-                "text": "62.\nGraph for Selective Repeat protocol without any packet errors 63.\nThis plot can be printed by clicking on print button."
+                "text": "62. Graph for Selective Repeat protocol without any packet errors 63.\nThis plot can be printed by clicking on print button."
               }
             ],
             "observation": [],
@@ -1249,7 +1249,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -1323,7 +1323,7 @@
                 "id": "objective_001",
                 "type": "text",
                 "order": 1,
-                "text": "Study CSMA-CA protocol using Ethernet LAN\n\nA.\nTo study CSMA-CA protocol using Ethernet LAN."
+                "text": "Study CSMA-CA protocol using Ethernet LAN\n\nA. To study CSMA-CA protocol using Ethernet LAN."
               }
             ],
             "theory": [],
@@ -1370,7 +1370,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "1.\nConnect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS &Computers.\n3.\nRun L-SIM software on all the computers, one should be server and others should beclients.\n4.\nOn the server computer select type of network as LAN.\n5.\nOn the server computer select the topology as STAR, select protocol as CSMA-CA click on create networkbutton.\n6.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see onlyserver.\n7.\nClick on the Send RTS button to get your computer in to transmitter mode. 8.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n9.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n10.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n11.\nClick on file transfer button to transfer file."
+                "text": "1. Connect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS &Computers.\n3. Run L-SIM software on all the computers, one should be server and others should beclients.\n4. On the server computer select type of network as LAN.\n5. On the server computer select the topology as STAR, select protocol as CSMA-CA click on create networkbutton.\n6. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see onlyserver.\n7. Click on the Send RTS button to get your computer in to transmitter mode. 8.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n9. File size will appear in the software window, select the packet size, inter packet delay and click OK.\n10. Total packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n11. Click on file transfer button to transfer file."
               },
               {
                 "id": "procedure_004",
@@ -1386,7 +1386,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "12.\nDuring file transfer process try to get access to transmit file by clicking on Send RTS button, you will be prompted with channel is busy message. 13.\nThus collision of two packets transmitted simultaneously from two senders is avoided.\n14.\nFile transfer from one computer to another will take place.\n15.\nMultiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n16.\nClose file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created. 17.\nUnder Network analyzer window click on Graph analyzer button.\n18.\nCalculate through put and click on Plot graph button."
+                "text": "12. During file transfer process try to get access to transmit file by clicking on Send RTS button, you will be prompted with channel is busy message. 13.\nThus collision of two packets transmitted simultaneously from two senders is avoided.\n14. File transfer from one computer to another will take place.\n15. Multiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n16. Close file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created. 17.\nUnder Network analyzer window click on Graph analyzer button.\n18. Calculate through put and click on Plot graph button."
               },
               {
                 "id": "procedure_006",
@@ -1402,7 +1402,7 @@
                 "id": "procedure_007",
                 "type": "text",
                 "order": 7,
-                "text": "Graph for CSMA-CA protocol without any packet errors\n19.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n\n20.\nThis plot can be printed by clicking on print button.\n\nB.\nTo study CSMA-CA protocol using Wireless LAN.\n\n1.\nInstall the driver for Wireless USB Adapter on the computers you are going to use for the experiment, using the driver CD for the same (see for the installation details at the beginning of this manual).\n2.\nConnect wireless access point to one of the ports in Star topology using RJ- 45 to RJ-45 LAN connecting cable provided with the wireless access point. 3.\nConnect Wireless USB adapters to the USB ports of the computers you are going to use for the experiment.\n4.\nYou will find wireless LAN detection on your computers, Assign IP address to the detected wireless LAN and connect it. Connection of wireless LAN will be indicated on your computers.\n5.\nSwitch on the NL-LTS &.\n6.\nRun L-SIM software on all the computers, one should be server and others should be clients.\n7.\nOn the server computer select type of network as WLAN.\n8.\nOn the server computer select the topology as STAR, select protocol as CSMA-CA click on create network button.\n9.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n10.\nClick on the Send RTS button to get your computer in to transmitter mode. 11.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n12.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n13.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n14.\nClick on file transfer button to transfer file.\n15.\nDuring file transfer process try to get access to transmit file by clicking on Send RTS button, you will be prompted with channel is busy message.\n\n16.\nThus collision of two packets transmitted simultaneously from two senders is avoided.\n17.\nFile transfer from one computer to another will take place.\n18.\nMultiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n19.\nClose file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created. 20.\nUnder Network analyzer window click on Graph analyzer button.\n21.\nCalculate through put and click on Plot graph button.\n21.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window."
+                "text": "Graph for CSMA-CA protocol without any packet errors\n19. Detailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n\n20. This plot can be printed by clicking on print button.\n\nB. To study CSMA-CA protocol using Wireless LAN.\n\n1. Install the driver for Wireless USB Adapter on the computers you are going to use for the experiment, using the driver CD for the same (see for the installation details at the beginning of this manual).\n2. Connect wireless access point to one of the ports in Star topology using RJ- 45 to RJ-45 LAN connecting cable provided with the wireless access point. 3.\nConnect Wireless USB adapters to the USB ports of the computers you are going to use for the experiment.\n4. You will find wireless LAN detection on your computers, Assign IP address to the detected wireless LAN and connect it. Connection of wireless LAN will be indicated on your computers.\n5. Switch on the NL-LTS &.\n6. Run L-SIM software on all the computers, one should be server and others should be clients.\n7. On the server computer select type of network as WLAN.\n8. On the server computer select the topology as STAR, select protocol as CSMA-CA click on create network button.\n9. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n10. Click on the Send RTS button to get your computer in to transmitter mode. 11.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n12. File size will appear in the software window, select the packet size, inter packet delay and click OK.\n13. Total packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n14. Click on file transfer button to transfer file.\n15. During file transfer process try to get access to transmit file by clicking on Send RTS button, you will be prompted with channel is busy message.\n\n16. Thus collision of two packets transmitted simultaneously from two senders is avoided.\n17. File transfer from one computer to another will take place.\n18. Multiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n19. Close file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created. 20.\nUnder Network analyzer window click on Graph analyzer button.\n21. Calculate through put and click on Plot graph button.\n21. Detailed graph of through put v/s packet size for the total file transfer activity will appear on graph window."
               },
               {
                 "id": "procedure_008",
@@ -1418,7 +1418,7 @@
                 "id": "procedure_009",
                 "type": "text",
                 "order": 9,
-                "text": "22.\nThis plot can be printed by clicking on print button."
+                "text": "22. This plot can be printed by clicking on print button."
               }
             ],
             "observation": [],
@@ -1438,7 +1438,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -1559,7 +1559,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "1.\nConnect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS &Computers.\n3.\nRun L-SIM software on all the computers, one should be server and others should be clients.\n4.\nOn the server computer select type of network as LAN.\n5.\nOn the server computer select the topology as STAR, select protocol as CSMA-CD click on create network button.\n6.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n8.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n9.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n10.\nClick on file transfer button to transfer file.\n11.\nDuring file transfer process try to send file to same receiver from another computer, file transfer from second transmitter will also gets initiated."
+                "text": "1. Connect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS &Computers.\n3. Run L-SIM software on all the computers, one should be server and others should be clients.\n4. On the server computer select type of network as LAN.\n5. On the server computer select the topology as STAR, select protocol as CSMA-CD click on create network button.\n6. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7. Select the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n8. File size will appear in the software window, select the packet size, inter packet delay and click OK.\n9. Total packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n10. Click on file transfer button to transfer file.\n11. During file transfer process try to send file to same receiver from another computer, file transfer from second transmitter will also gets initiated."
               },
               {
                 "id": "procedure_004",
@@ -1585,7 +1585,7 @@
                 "id": "procedure_006",
                 "type": "text",
                 "order": 6,
-                "text": "12.\nWhen packet from second sender collides with first sender it will be indicated as collision packet on server & Client-1."
+                "text": "12. When packet from second sender collides with first sender it will be indicated as collision packet on server & Client-1."
               },
               {
                 "id": "procedure_007",
@@ -1601,7 +1601,7 @@
                 "id": "procedure_008",
                 "type": "text",
                 "order": 8,
-                "text": "13.\nFile from first sender will resume after some time and second sender file will be kept on hold till first file transfer gets completed."
+                "text": "13. File from first sender will resume after some time and second sender file will be kept on hold till first file transfer gets completed."
               },
               {
                 "id": "procedure_009",
@@ -1617,7 +1617,7 @@
                 "id": "procedure_010",
                 "type": "text",
                 "order": 10,
-                "text": "14.\nOnce the first sender file reached to server its display is refreshed and server will show packet status for second sender.\n15.\nSecond sender file transfer will also get completed and thus collision of two packets transmitted simultaneously from two senders is detected and cleared.\n\n16.\nMultiple file transfer between various server-client combinations should be performed to observe through put v/s packet size graph on transmitter computer.\n17.\nClose file transfer window and click on protocol analyzer and Network analyzerbuttonsontransmittercomputertoviewdetailsofthelogcreated.\n18.\nUnder Network analyzer window click on Graph analyzer button.\n19.\nCalculate through put and click on Plot graph button."
+                "text": "14. Once the first sender file reached to server its display is refreshed and server will show packet status for second sender.\n15. Second sender file transfer will also get completed and thus collision of two packets transmitted simultaneously from two senders is detected and cleared.\n\n16. Multiple file transfer between various server-client combinations should be performed to observe through put v/s packet size graph on transmitter computer.\n17. Close file transfer window and click on protocol analyzer and Network analyzerbuttonsontransmittercomputertoviewdetailsofthelogcreated.\n18. Under Network analyzer window click on Graph analyzer button.\n19. Calculate through put and click on Plot graph button."
               },
               {
                 "id": "procedure_011",
@@ -1633,7 +1633,7 @@
                 "id": "procedure_012",
                 "type": "text",
                 "order": 12,
-                "text": "20.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n21.\nThis plot can be printed by clicking on print button."
+                "text": "20. Detailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n21. This plot can be printed by clicking on print button."
               }
             ],
             "observation": [],
@@ -1653,7 +1653,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -1874,7 +1874,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -2143,7 +2143,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -2280,7 +2280,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "5.\nOn the server computer select the topology as BUS, select protocol as Token Bus and select token activation time as desired, click on create network button.\n6.\nTo just observe how token passes from one computer to another computer and effect of token time keep token duration from 5 to 40 seconds and to do actual file transfer keep token duration as 50 or 60 seconds.\n7.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n8.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n9.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n10.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n11.\nClick on file transfer button to transfer file.\n12.\nFile transfer from one computer to another will take place.\n13.\nRemove connection of last client and see the effect on file transfer or token transfer. You will find that token will process till the client who is connected in network.\n14.\nRemove connection of client which is in between the server and last client and see the effect on file transfer or token transfer. You will find that token will process till the client who is connected in network from client and will not process for the client get disconnected from network."
+                "text": "5. On the server computer select the topology as BUS, select protocol as Token Bus and select token activation time as desired, click on create network button.\n6. To just observe how token passes from one computer to another computer and effect of token time keep token duration from 5 to 40 seconds and to do actual file transfer keep token duration as 50 or 60 seconds.\n7. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n8. Select the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n9. File size will appear in the software window, select the packet size, inter packet delay and click OK.\n10. Total packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n11. Click on file transfer button to transfer file.\n12. File transfer from one computer to another will take place.\n13. Remove connection of last client and see the effect on file transfer or token transfer. You will find that token will process till the client who is connected in network.\n14. Remove connection of client which is in between the server and last client and see the effect on file transfer or token transfer. You will find that token will process till the client who is connected in network from client and will not process for the client get disconnected from network."
               }
             ],
             "observation": [],
@@ -2300,7 +2300,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -2437,7 +2437,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "5.\nOn the server computer select the topology as RING, select protocol as Token Ring and select token activation time as desired, click on create network button.\n6.\nTo just observe how token passes from one computer to another computer and effect of token time keep token duration from 5 to 40 seconds and to do actual file transfer keep token duration as 50 or 60 seconds.\n7.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n8.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n9.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n10.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n11.\nClick on file transfer button to transfer file.\n12.\nFile transfer from one computer to another will take place.\n13.\nTo see the effect of ring break state remove any of the client from the hardware and close L-SIM window for that client. Ring broken message will be prompted on server computer and network will get destroyed, you need to reconfigure the network. Since the network is created with logical ring physical removal of computer from hardware will be detected when token completes its cycle and reaches to the client whose connection is removed, hence it will take some time to show disconnection of computer in case of unplugging of computer."
+                "text": "5. On the server computer select the topology as RING, select protocol as Token Ring and select token activation time as desired, click on create network button.\n6. To just observe how token passes from one computer to another computer and effect of token time keep token duration from 5 to 40 seconds and to do actual file transfer keep token duration as 50 or 60 seconds.\n7. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n8. Select the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n9. File size will appear in the software window, select the packet size, inter packet delay and click OK.\n10. Total packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n11. Click on file transfer button to transfer file.\n12. File transfer from one computer to another will take place.\n13. To see the effect of ring break state remove any of the client from the hardware and close L-SIM window for that client. Ring broken message will be prompted on server computer and network will get destroyed, you need to reconfigure the network. Since the network is created with logical ring physical removal of computer from hardware will be detected when token completes its cycle and reaches to the client whose connection is removed, hence it will take some time to show disconnection of computer in case of unplugging of computer."
               }
             ],
             "observation": [],
@@ -2457,7 +2457,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -2594,7 +2594,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "12.\nYou will see actual file selected packet content and encrypted data content in encryption details window."
+                "text": "12. You will see actual file selected packet content and encrypted data content in encryption details window."
               },
               {
                 "id": "procedure_006",
@@ -2610,7 +2610,7 @@
                 "id": "procedure_007",
                 "type": "text",
                 "order": 7,
-                "text": "13.\nYou can type any text at the bottom box, which you want to encrypt and provide key text for encryption. Similarly same key can be typed again to decrypt and recover encrypted text. If the key at decryption stage differ from key at encryption stage, decrypted data will not be perfect as per original data."
+                "text": "13. You can type any text at the bottom box, which you want to encrypt and provide key text for encryption. Similarly same key can be typed again to decrypt and recover encrypted text. If the key at decryption stage differ from key at encryption stage, decrypted data will not be perfect as per original data."
               },
               {
                 "id": "procedure_008",
@@ -2626,7 +2626,7 @@
                 "id": "procedure_009",
                 "type": "text",
                 "order": 9,
-                "text": "14.\nTo understand the working of how encryption took place you can view visual explanation of encryption and decryption process by clicking on visual help button."
+                "text": "14. To understand the working of how encryption took place you can view visual explanation of encryption and decryption process by clicking on visual help button."
               },
               {
                 "id": "procedure_010",
@@ -2642,7 +2642,7 @@
                 "id": "procedure_011",
                 "type": "text",
                 "order": 11,
-                "text": "15.\nVisual help showing decryption procedure.\n16.\nYou can resume file transfer by clicking on continue button.\n17.\nEncrypted format of each packet can thus be seen if you pause the file transfer at respective packet when it is under transmission state.\n18.\nFile transfer from one computer to another will take place.\n19.\nTo study programming of Cryptography with Encryption and Decryption process sample executable file & program is provided inside program files\n- L-SIM Folder – Sample Cryptography.\n\n20.\nWhen user extracts this folder he will find cryptography folder inside which cryptography.cpp & cryptography.exe files are provided."
+                "text": "15. Visual help showing decryption procedure.\n16. You can resume file transfer by clicking on continue button.\n17. Encrypted format of each packet can thus be seen if you pause the file transfer at respective packet when it is under transmission state.\n18. File transfer from one computer to another will take place.\n19. To study programming of Cryptography with Encryption and Decryption process sample executable file & program is provided inside program files\n- L-SIM Folder – Sample Cryptography.\n\n20. When user extracts this folder he will find cryptography folder inside which cryptography.cpp & cryptography.exe files are provided."
               },
               {
                 "id": "procedure_012",
@@ -2658,7 +2658,7 @@
                 "id": "procedure_013",
                 "type": "text",
                 "order": 13,
-                "text": "21.\nIf user runs the cryptography.exe file screen with browse option for selection of file to be encrypted and enter key for encryption option will get open for user to select the file and enter encryption key."
+                "text": "21. If user runs the cryptography.exe file screen with browse option for selection of file to be encrypted and enter key for encryption option will get open for user to select the file and enter encryption key."
               },
               {
                 "id": "procedure_014",
@@ -2674,7 +2674,7 @@
                 "id": "procedure_015",
                 "type": "text",
                 "order": 15,
-                "text": "22.\nWhen user clicks on Encrypt button a message with Encryption completed will popup. Encrypted file will be stored at the same location from where file for encryption is selected."
+                "text": "22. When user clicks on Encrypt button a message with Encryption completed will popup. Encrypted file will be stored at the same location from where file for encryption is selected."
               },
               {
                 "id": "procedure_016",
@@ -2690,7 +2690,7 @@
                 "id": "procedure_017",
                 "type": "text",
                 "order": 17,
-                "text": "23.\nUser has to select file to be decrypted and enter decryption key."
+                "text": "23. User has to select file to be decrypted and enter decryption key."
               },
               {
                 "id": "procedure_018",
@@ -2706,7 +2706,7 @@
                 "id": "procedure_019",
                 "type": "text",
                 "order": 19,
-                "text": "24.\nWhen user clicks on Decrypt button a message with Decryption completed will popup. Decrypted file will be stored at the same location from where file for decryption is selected.\n25.\nTo verify encryption and decrypted files user has to close the cryptography.exe file be for e opening the encrypted and decrypted files. 26.\nActual programming can be checked from cryptography.cpp program."
+                "text": "24. When user clicks on Decrypt button a message with Decryption completed will popup. Decrypted file will be stored at the same location from where file for decryption is selected.\n25. To verify encryption and decrypted files user has to close the cryptography.exe file be for e opening the encrypted and decrypted files. 26.\nActual programming can be checked from cryptography.cpp program."
               }
             ],
             "observation": [],
@@ -2726,7 +2726,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -2847,7 +2847,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "1.\nConnect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS & Computers.\n3.\nRun L-SIM software on all the computers, one should be server and other should be clients.\n4.\nOn the server computer select type of network as LAN.\n5.\nOn the server computer select the topology as STAR, select protocol as desired let say Stop & Wait click on create network button.\n6.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n8.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n9.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n10.\nClick on file transfer button to transfer file.\n11.\nDuring file transfer process you can insert errors into data packets being transmitted through software window.\n12.\nSee the effect of Bad packet error, Packet no acknowledgment error or auto errors on file transfer.\n13.\nFile transfer from one computer to another will take place.\n\n14.\nMultiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n15.\nClose file transfer window and click on protocol analyzer and Network analyzerbuttonsontransmittercomputertoviewdetailsofthelogcreated. 16.\nUnder Network analyzer window click on Graph analyzer button. 17.\nCalculate through put and click on Plot graph button.\n18.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n19.\nThis plot can be printed by clicking on print button.\n20.\nNetwork connection can be destroyed by clicking on destroy\nnetwork button.\n21.\nSimilarly other networks can be created with selection of topology and protocol.\n22.\nSimilar file transfers activity can be performed to observe throughput v/s packet size plot for the selected topology and protocol."
+                "text": "1. Connect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS & Computers.\n3. Run L-SIM software on all the computers, one should be server and other should be clients.\n4. On the server computer select type of network as LAN.\n5. On the server computer select the topology as STAR, select protocol as desired let say Stop & Wait click on create network button.\n6. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7. Select the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n8. File size will appear in the software window, select the packet size, inter packet delay and click OK.\n9. Total packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n10. Click on file transfer button to transfer file.\n11. During file transfer process you can insert errors into data packets being transmitted through software window.\n12. See the effect of Bad packet error, Packet no acknowledgment error or auto errors on file transfer.\n13. File transfer from one computer to another will take place.\n\n14. Multiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n15. Close file transfer window and click on protocol analyzer and Network analyzerbuttonsontransmittercomputertoviewdetailsofthelogcreated. 16.\nUnder Network analyzer window click on Graph analyzer button. 17.\nCalculate through put and click on Plot graph button.\n18. Detailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n19. This plot can be printed by clicking on print button.\n20. Network connection can be destroyed by clicking on destroy\nnetwork button.\n21. Similarly other networks can be created with selection of topology and protocol.\n22. Similar file transfers activity can be performed to observe throughput v/s packet size plot for the selected topology and protocol."
               }
             ],
             "observation": [],
@@ -2867,7 +2867,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",
@@ -3080,7 +3080,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                  "text": "Hardware:\n\nTopology\ni) Star\nii) Bus\niii) Ring\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
                 },
                 {
                   "id": "datasheet_002",

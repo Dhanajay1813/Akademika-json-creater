@@ -2029,7 +2029,7 @@
                 "id": "observation_001",
                 "type": "text",
                 "order": 1,
-                "text": "(\n)\n=\n+\n+ + V\nI\nI\nR\nIR V CC\nC\nB\nC B B BE\n\n−\nV\nV\n=\nCC\nBE\nI\nB\n+\n+ h\nR\nR (\n1)\nFE\nC\nB\n\n=\nI\nh\nI\nCQ\nFE\nB\n\n(\n) =\n−\n+ V\nV\nh\nIR 1 CEQ\nCC\nFE\nB C −\nV\nI\nR\nCC\nCQ\nC\n\nConsider 2N2222 parameter\n1) β = 75 when VCE = 10V and IC = 10mA\n2) VBE = 0.7V VCC = (IC +IB) RC + IB RB +VBE IB = (VCC – VBE) / ((β+1) RC +RB) IB = (20-0.7) / ((76)2.7K + 1M) IB = (19.3) / (1.2052M) IB = 16.01uA IC = β X IB = 1.2 mA IE = IC + IB = 1.217 mA VRC = (IC+IB) X 2.7K VRC = 3.286V VCE = VCC-VRC-VE Where, VE=0 VCE = 20-3.286-0 VCE = 16.71V"
+                "text": "(\n)\n=\n+\n+ + V\nI\nI\nR\nIR V CC\nC\nB\nC B B BE\n\n−\nV\nV\n=\nCC\nBE\nI\nB\n+\n+ h\nR\nR (\n1) FE\nC\nB\n\n=\nI\nh\nI\nCQ\nFE\nB\n\n(\n) =\n−\n+ V\nV\nh\nIR 1 CEQ\nCC\nFE\nB C −\nV\nI\nR\nCC\nCQ\nC\n\nConsider 2N2222 parameter\n1) β = 75 when VCE = 10V and IC = 10mA\n2) VBE = 0.7V VCC = (IC +IB) RC + IB RB +VBE IB = (VCC – VBE) / ((β+1) RC +RB) IB = (20-0.7) / ((76)2.7K + 1M) IB = (19.3) / (1.2052M) IB = 16.01uA IC = β X IB = 1.2 mA IE = IC + IB = 1.217 mA VRC = (IC+IB) X 2.7K VRC = 3.286V VCE = VCC-VRC-VE Where, VE=0 VCE = 20-3.286-0 VCE = 16.71V"
               },
               {
                 "id": "observation_002",
@@ -4880,7 +4880,7 @@
                   "id": "referenceSignal_003",
                   "type": "text",
                   "order": 3,
-                  "text": "b)\nCh1:- Vin = 2Vp-p, 110Hz, Square wave. Ch2:- VE2 output = waveform at the emitter of Q2 transistor."
+                  "text": "b) Ch1:- Vin = 2Vp-p, 110Hz, Square wave. Ch2:- VE2 output = waveform at the emitter of Q2 transistor."
                 },
                 {
                   "id": "referenceSignal_004",
@@ -4896,7 +4896,7 @@
                   "id": "referenceSignal_005",
                   "type": "text",
                   "order": 5,
-                  "text": "c)\nCh1:- VB2 output = waveform at the base of Q2 transistor. Ch2:- VE2 output = waveform at the emitter of Q2 transistor."
+                  "text": "c) Ch1:- VB2 output = waveform at the base of Q2 transistor. Ch2:- VE2 output = waveform at the emitter of Q2 transistor."
                 },
                 {
                   "id": "referenceSignal_006",
@@ -4928,7 +4928,7 @@
                   "id": "referenceSignal_009",
                   "type": "text",
                   "order": 9,
-                  "text": "b)\nCh1:- Vin = 2Vp-p, 75Hz, Square wave. Ch2:- VE2 output = waveform at the emitter of Q2 transistor."
+                  "text": "b) Ch1:- Vin = 2Vp-p, 75Hz, Square wave. Ch2:- VE2 output = waveform at the emitter of Q2 transistor."
                 },
                 {
                   "id": "referenceSignal_010",
@@ -4944,7 +4944,7 @@
                   "id": "referenceSignal_011",
                   "type": "text",
                   "order": 11,
-                  "text": "c)\nCh1:- VB2 output = waveform at the base of Q2 transistor.\nCh2:- VE2 output = waveform at the emitter of Q2 transistor."
+                  "text": "c) Ch1:- VB2 output = waveform at the base of Q2 transistor.\nCh2:- VE2 output = waveform at the emitter of Q2 transistor."
                 },
                 {
                   "id": "referenceSignal_012",
@@ -5123,7 +5123,7 @@
                   "id": "referenceSignal_001",
                   "type": "text",
                   "order": 1,
-                  "text": "a)\nCh1:- 10Vp-p,1Khz sine wave input\nCh2:- square wave output with UTP = 4.40V & LTP = 3.40V observed."
+                  "text": "a) Ch1:- 10Vp-p,1Khz sine wave input\nCh2:- square wave output with UTP = 4.40V & LTP = 3.40V observed."
                 },
                 {
                   "id": "referenceSignal_002",
@@ -5139,7 +5139,7 @@
                   "id": "referenceSignal_003",
                   "type": "text",
                   "order": 3,
-                  "text": "b)\nHysteresis graph (X-Y mode)"
+                  "text": "b) Hysteresis graph (X-Y mode)"
                 },
                 {
                   "id": "referenceSignal_004",
