@@ -815,7 +815,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -831,7 +831,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -847,7 +847,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -863,7 +863,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -879,7 +879,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -895,7 +895,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -911,7 +911,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -927,7 +927,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -943,7 +943,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -959,7 +959,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -975,7 +975,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -991,7 +991,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -1007,7 +1007,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -1023,7 +1023,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -1049,7 +1049,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -1081,7 +1081,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -1097,7 +1097,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -1123,7 +1123,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -1139,7 +1139,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -1165,7 +1165,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -1191,7 +1191,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -1217,7 +1217,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -1233,7 +1233,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -1259,7 +1259,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],
@@ -2061,7 +2061,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -2077,7 +2077,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -2093,7 +2093,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -2109,7 +2109,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -2125,7 +2125,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -2141,7 +2141,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -2157,7 +2157,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -2173,7 +2173,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -2189,7 +2189,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -2205,7 +2205,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -2221,7 +2221,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -2237,7 +2237,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -2253,7 +2253,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -2269,7 +2269,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -2295,7 +2295,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -2327,7 +2327,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -2343,7 +2343,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -2369,7 +2369,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -2385,7 +2385,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -2411,7 +2411,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -2437,7 +2437,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -2463,7 +2463,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -2479,7 +2479,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -2505,7 +2505,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],
@@ -3655,7 +3655,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -3671,7 +3671,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -3687,7 +3687,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -3703,7 +3703,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -3719,7 +3719,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -3735,7 +3735,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -3751,7 +3751,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -3767,7 +3767,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -3783,7 +3783,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -3799,7 +3799,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -3815,7 +3815,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -3831,7 +3831,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -3847,7 +3847,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -3863,7 +3863,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -3889,7 +3889,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -3921,7 +3921,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -3937,7 +3937,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -3963,7 +3963,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -3979,7 +3979,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -4005,7 +4005,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -4031,7 +4031,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -4057,7 +4057,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -4073,7 +4073,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -4099,7 +4099,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],
@@ -4952,7 +4952,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -4968,7 +4968,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -4984,7 +4984,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -5000,7 +5000,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -5016,7 +5016,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -5032,7 +5032,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -5048,7 +5048,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -5064,7 +5064,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -5080,7 +5080,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -5096,7 +5096,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -5112,7 +5112,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -5128,7 +5128,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -5144,7 +5144,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -5160,7 +5160,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -5186,7 +5186,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -5218,7 +5218,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -5234,7 +5234,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -5260,7 +5260,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -5276,7 +5276,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -5302,7 +5302,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -5328,7 +5328,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -5354,7 +5354,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -5370,7 +5370,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -5396,7 +5396,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],
@@ -6264,7 +6264,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -6280,7 +6280,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -6296,7 +6296,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -6312,7 +6312,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -6328,7 +6328,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -6344,7 +6344,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -6360,7 +6360,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -6376,7 +6376,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -6392,7 +6392,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -6408,7 +6408,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -6424,7 +6424,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -6440,7 +6440,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -6456,7 +6456,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -6472,7 +6472,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -6498,7 +6498,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -6530,7 +6530,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -6546,7 +6546,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -6572,7 +6572,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -6588,7 +6588,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -6614,7 +6614,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -6640,7 +6640,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -6666,7 +6666,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -6682,7 +6682,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -6708,7 +6708,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],
@@ -7620,7 +7620,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -7636,7 +7636,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -7652,7 +7652,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -7668,7 +7668,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -7684,7 +7684,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -7700,7 +7700,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -7716,7 +7716,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -7732,7 +7732,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -7748,7 +7748,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -7764,7 +7764,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -7780,7 +7780,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -7796,7 +7796,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -7812,7 +7812,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -7828,7 +7828,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -7854,7 +7854,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -7886,7 +7886,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -7902,7 +7902,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -7928,7 +7928,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -7944,7 +7944,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -7970,7 +7970,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -7996,7 +7996,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -8022,7 +8022,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -8038,7 +8038,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -8064,7 +8064,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],
@@ -8920,7 +8920,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -8936,7 +8936,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -8952,7 +8952,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -8968,7 +8968,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -8984,7 +8984,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -9000,7 +9000,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -9016,7 +9016,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -9032,7 +9032,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -9048,7 +9048,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -9064,7 +9064,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -9080,7 +9080,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -9096,7 +9096,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -9112,7 +9112,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -9128,7 +9128,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -9154,7 +9154,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -9186,7 +9186,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -9202,7 +9202,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -9228,7 +9228,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -9244,7 +9244,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -9270,7 +9270,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -9296,7 +9296,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -9322,7 +9322,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -9338,7 +9338,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -9364,7 +9364,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],
@@ -10223,7 +10223,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -10239,7 +10239,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -10255,7 +10255,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -10271,7 +10271,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -10287,7 +10287,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -10303,7 +10303,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -10319,7 +10319,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -10335,7 +10335,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -10351,7 +10351,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -10367,7 +10367,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -10383,7 +10383,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -10399,7 +10399,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -10415,7 +10415,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -10431,7 +10431,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -10457,7 +10457,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -10489,7 +10489,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -10505,7 +10505,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -10531,7 +10531,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -10547,7 +10547,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -10573,7 +10573,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -10599,7 +10599,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -10625,7 +10625,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -10641,7 +10641,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -10667,7 +10667,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],
@@ -10820,7 +10820,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "1.\nSet up the experiment as per shown in figure above (for 3D pattern\nvisualization follow ANNEXURE-1 for antenna orientation).\n2𝐷²\n2.\nSet the distance between the antennas to be around 60 cm or >\n𝜆 (for dipole, D = 21cm and f = 700MHz then the distance will be around 20.58cm). 3.\nTurn ON the module, select control mode.\n4.\nOpen the AMS-A.exe file, select the corresponding COM PORT and Click on Run, Now the software will be in running mode.\n5.\nGo in FAR FIELD PATTERN, select CO-POLARIZATION, select RX antenna then click on START.\n6.\nThen readings from 0 degree to 360 degree will be plotted in the software. Check Antenna parameters in AMS-A:\n7.\nGo to Measurement tab in the software, select type of antenna, select Receiver antenna then click on Antenna Test wavelength, Near Field Boundary, Gain, HPBW etc.\n(For the formulas used to calculate the above parameters refer Annexure-1)"
+                "text": "1. Set up the experiment as per shown in figure above (for 3D pattern\nvisualization follow ANNEXURE-1 for antenna orientation).\n2𝐷²\n2. Set the distance between the antennas to be around 60 cm or >\n𝜆 (for dipole, D = 21cm and f = 700MHz then the distance will be around 20.58cm). 3.\nTurn ON the module, select control mode.\n4. Open the AMS-A.exe file, select the corresponding COM PORT and Click on Run, Now the software will be in running mode.\n5. Go in FAR FIELD PATTERN, select CO-POLARIZATION, select RX antenna then click on START.\n6. Then readings from 0 degree to 360 degree will be plotted in the software. Check Antenna parameters in AMS-A:\n7. Go to Measurement tab in the software, select type of antenna, select Receiver antenna then click on Antenna Test wavelength, Near Field Boundary, Gain, HPBW etc.\n(For the formulas used to calculate the above parameters refer Annexure-1)"
               },
               {
                 "id": "procedure_004",
@@ -10836,7 +10836,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "antenna by 90° and observe the plot and parameters values.\n9.\nFrom SAVE option, the plot can be saved in CSV and image format and take the printout whenever required.\n\nExample 1: -"
+                "text": "antenna by 90° and observe the plot and parameters values.\n9. From SAVE option, the plot can be saved in CSV and image format and take the printout whenever required.\n\nExample 1: -"
               },
               {
                 "id": "procedure_006",
@@ -12087,7 +12087,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -12103,7 +12103,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -12119,7 +12119,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -12135,7 +12135,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -12151,7 +12151,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -12167,7 +12167,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -12183,7 +12183,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -12199,7 +12199,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -12215,7 +12215,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -12231,7 +12231,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -12247,7 +12247,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -12263,7 +12263,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -12279,7 +12279,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -12295,7 +12295,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -12321,7 +12321,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -12353,7 +12353,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -12369,7 +12369,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -12395,7 +12395,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -12411,7 +12411,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -12437,7 +12437,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -12463,7 +12463,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -12489,7 +12489,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -12505,7 +12505,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -12531,7 +12531,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],
@@ -13355,7 +13355,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -13371,7 +13371,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -13387,7 +13387,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -13403,7 +13403,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -13419,7 +13419,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -13435,7 +13435,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -13451,7 +13451,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -13467,7 +13467,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -13483,7 +13483,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -13499,7 +13499,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -13515,7 +13515,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -13531,7 +13531,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -13547,7 +13547,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -13563,7 +13563,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -13589,7 +13589,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -13621,7 +13621,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -13637,7 +13637,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -13663,7 +13663,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -13679,7 +13679,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -13705,7 +13705,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -13731,7 +13731,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -13757,7 +13757,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -13773,7 +13773,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -13799,7 +13799,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],
@@ -14637,7 +14637,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -14653,7 +14653,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -14669,7 +14669,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -14685,7 +14685,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -14701,7 +14701,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -14717,7 +14717,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -14733,7 +14733,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -14749,7 +14749,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -14765,7 +14765,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -14781,7 +14781,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -14797,7 +14797,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -14813,7 +14813,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -14829,7 +14829,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -14845,7 +14845,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -14871,7 +14871,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -14903,7 +14903,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -14919,7 +14919,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -14945,7 +14945,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -14961,7 +14961,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -14987,7 +14987,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -15013,7 +15013,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -15039,7 +15039,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -15055,7 +15055,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -15081,7 +15081,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],
@@ -16719,7 +16719,7 @@
                   "id": "datasheet_029",
                   "type": "text",
                   "order": 29,
-                  "text": "PC control mode selection in Panel:\n\n1.\nOn the AMS Trainer Kit, Press Menu button on Front Panel:"
+                  "text": "PC control mode selection in Panel:\n\n1. On the AMS Trainer Kit, Press Menu button on Front Panel:"
                 },
                 {
                   "id": "datasheet_030",
@@ -16735,7 +16735,7 @@
                   "id": "datasheet_031",
                   "type": "text",
                   "order": 31,
-                  "text": "2.\n\n3.\nMake sure that Software is running then press ENTER."
+                  "text": "2.\n\n3. Make sure that Software is running then press ENTER."
                 },
                 {
                   "id": "datasheet_032",
@@ -16751,7 +16751,7 @@
                   "id": "datasheet_033",
                   "type": "text",
                   "order": 33,
-                  "text": "4.\nA continuous Window will be appeared throughout."
+                  "text": "4. A continuous Window will be appeared throughout."
                 },
                 {
                   "id": "datasheet_034",
@@ -16767,7 +16767,7 @@
                   "id": "datasheet_035",
                   "type": "text",
                   "order": 35,
-                  "text": "5.\nPress MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
+                  "text": "5. Press MENU key for PC control mode.\nRun the Software in PC control mode as discussed earlier. Select – Main Experiment\nExperiment\nType of Antenna\nName of Receiver Antenna\n\nClick on START."
                 },
                 {
                   "id": "datasheet_036",
@@ -16783,7 +16783,7 @@
                   "id": "datasheet_037",
                   "type": "text",
                   "order": 37,
-                  "text": "6.\nStart the Experiment. Processing bar will be appeared until the Plot has been plotted."
+                  "text": "6. Start the Experiment. Processing bar will be appeared until the Plot has been plotted."
                 },
                 {
                   "id": "datasheet_038",
@@ -16799,7 +16799,7 @@
                   "id": "datasheet_039",
                   "type": "text",
                   "order": 39,
-                  "text": "7.\nPlot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
+                  "text": "7. Plot will be plotted. You can save Plot image (.PNG format) and Readings (.CSV format which can be viewed in MS EXCEL) from Menu- File: Save: Polar Plot Image & File: Save: Readings."
                 },
                 {
                   "id": "datasheet_040",
@@ -16815,7 +16815,7 @@
                   "id": "datasheet_041",
                   "type": "text",
                   "order": 41,
-                  "text": "8.\nYou can Open the Readings from Menu - File: Open: Polar Plot Readings."
+                  "text": "8. You can Open the Readings from Menu - File: Open: Polar Plot Readings."
                 },
                 {
                   "id": "datasheet_042",
@@ -16831,7 +16831,7 @@
                   "id": "datasheet_043",
                   "type": "text",
                   "order": 43,
-                  "text": "9.\nYou can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
+                  "text": "9. You can switch over the Polar Plot to Cartesian Graph from MENU: Plot: Cartesian Graph and can save the graph trough File: Save: Cartesian Graph."
                 },
                 {
                   "id": "datasheet_044",
@@ -16847,7 +16847,7 @@
                   "id": "datasheet_045",
                   "type": "text",
                   "order": 45,
-                  "text": "10.\nFor Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
+                  "text": "10. For Measurements view, Click on Menu option Measurement. A tab will be opened at left corner. Select Type and Name of Receiver Antenna and click on the List of various Antenna parameters provided, and get values."
                 },
                 {
                   "id": "datasheet_046",
@@ -16863,7 +16863,7 @@
                   "id": "datasheet_047",
                   "type": "text",
                   "order": 47,
-                  "text": "11.\nYou can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
+                  "text": "11. You can RESET the AMS trainer Kit for changing the control mode trough MENU option Reset AMS. Then close the software and re-open to change the control mode."
                 },
                 {
                   "id": "datasheet_048",
@@ -16879,7 +16879,7 @@
                   "id": "datasheet_049",
                   "type": "text",
                   "order": 49,
-                  "text": "PANEL CONTROL MODE:\n\n1.\nSelect Control Mode as PANEL by Pressing BACK button on PANEL."
+                  "text": "PANEL CONTROL MODE:\n\n1. Select Control Mode as PANEL by Pressing BACK button on PANEL."
                 },
                 {
                   "id": "datasheet_050",
@@ -16895,7 +16895,7 @@
                   "id": "datasheet_051",
                   "type": "text",
                   "order": 51,
-                  "text": "2.\nSelect Main Experiment as Far Field Pattern."
+                  "text": "2. Select Main Experiment as Far Field Pattern."
                 },
                 {
                   "id": "datasheet_052",
@@ -16911,7 +16911,7 @@
                   "id": "datasheet_053",
                   "type": "text",
                   "order": 53,
-                  "text": "3.\nSelect Co-Polarization as Experiment from the panel."
+                  "text": "3. Select Co-Polarization as Experiment from the panel."
                 },
                 {
                   "id": "datasheet_054",
@@ -16927,7 +16927,7 @@
                   "id": "datasheet_055",
                   "type": "text",
                   "order": 55,
-                  "text": "4.\nUse SHIFT button to Scroll. Select Type of Antenna as PLANNER."
+                  "text": "4. Use SHIFT button to Scroll. Select Type of Antenna as PLANNER."
                 },
                 {
                   "id": "datasheet_056",
@@ -16953,7 +16953,7 @@
                   "id": "datasheet_058",
                   "type": "text",
                   "order": 58,
-                  "text": "5.\n\n6.\nInformation of selected antenna will be shown as below;"
+                  "text": "5.\n\n6. Information of selected antenna will be shown as below;"
                 },
                 {
                   "id": "datasheet_059",
@@ -16985,7 +16985,7 @@
                   "id": "datasheet_062",
                   "type": "text",
                   "order": 62,
-                  "text": "8.\nAntenna will start rotating and reading will be taken."
+                  "text": "8. Antenna will start rotating and reading will be taken."
                 },
                 {
                   "id": "datasheet_063",
@@ -17001,7 +17001,7 @@
                   "id": "datasheet_064",
                   "type": "text",
                   "order": 64,
-                  "text": "9.\nAfter completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
+                  "text": "9. After completion of all the 68 readings, it will ask to upload the Readings on Computer. Confirm the selection using ENTER button. Make sure the software is Running and press ENTER again."
                 },
                 {
                   "id": "datasheet_065",
@@ -17027,7 +17027,7 @@
                   "id": "datasheet_067",
                   "type": "text",
                   "order": 67,
-                  "text": "10.\nIt will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
+                  "text": "10. It will then plot the graph on Software screen PULLING UP the Experiment details and Antenna selected, as shown in fig."
                 },
                 {
                   "id": "datasheet_068",
@@ -17043,7 +17043,7 @@
                   "id": "datasheet_069",
                   "type": "text",
                   "order": 69,
-                  "text": "11.\nAfter completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
+                  "text": "11. After completion of the readings, it will ask to Save the Readings, press ENTER to save the readings. Enter Roll number where the readings will be saved (Roll no. Limit is 60)."
                 },
                 {
                   "id": "datasheet_070",
@@ -17069,7 +17069,7 @@
                   "id": "datasheet_072",
                   "type": "text",
                   "order": 72,
-                  "text": "12.\nTo Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
+                  "text": "12. To Open the Readings, Select PANEL control from AMS Trainer kit and Select RECALL READINGS from experiment."
                 },
                 {
                   "id": "datasheet_073",
@@ -17095,7 +17095,7 @@
                   "id": "datasheet_075",
                   "type": "text",
                   "order": 75,
-                  "text": "13.\n\n14.\nAvailable list of Experiments will be shown. Select any Experiment and Press ENTER."
+                  "text": "13.\n\n14. Available list of Experiments will be shown. Select any Experiment and Press ENTER."
                 },
                 {
                   "id": "datasheet_076",
@@ -17121,7 +17121,7 @@
                   "id": "datasheet_078",
                   "type": "text",
                   "order": 78,
-                  "text": "15.\n\n16.\nSelect View Readings to see the readings present at that roll no."
+                  "text": "15.\n\n16. Select View Readings to see the readings present at that roll no."
                 },
                 {
                   "id": "datasheet_079",
@@ -17137,7 +17137,7 @@
                   "id": "datasheet_080",
                   "type": "text",
                   "order": 80,
-                  "text": "17.\nSelect Plot Graph to see the graph over AMS Software."
+                  "text": "17. Select Plot Graph to see the graph over AMS Software."
                 },
                 {
                   "id": "datasheet_081",
@@ -17163,7 +17163,7 @@
                   "id": "datasheet_083",
                   "type": "text",
                   "order": 83,
-                  "text": "19.\nAt Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20.\nThere are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
+                  "text": "19. At Software part (in Hardware control mode), again the Save Readings, Save Image, Open Readings, Plot Selection (Polar, Cartesian) &\n\nMeasurements selection is same as for the Software Control mode discussed earlier.\n\n20. There are again more Experiments such as,\noProof Of Theorems\n- Reciprocity\n- Inverse Square Law oUser Defined Experiments oRSSI (Received signal strength Indicator) etc. They all can be achieved using above procedure."
                 }
               ],
               "blockDiagram": [],

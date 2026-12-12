@@ -61,7 +61,7 @@
                 "id": "procedure_002",
                 "type": "text",
                 "order": 2,
-                "text": "Measurement Of Input Offset Voltage (Vio) 1)\nMake the connections as shown in the diagram. 2)\nApply + VCC & - VEE as ± 12V\n3)\nMeasure the output voltage on DMM. 4)\nFind the input offset voltage using formula Vio = Vo * R1 / (R1+RF)\n\nMeasurement Of I/P Offset Current (Iio) And I/P Bias Current (Ib)"
+                "text": "Measurement Of Input Offset Voltage (Vio) 1)\nMake the connections as shown in the diagram.\n2) Apply + VCC & - VEE as ± 12V\n3) Measure the output voltage on DMM.\n4) Find the input offset voltage using formula Vio = Vo * R1 / (R1+RF)\n\nMeasurement Of I/P Offset Current (Iio) And I/P Bias Current (Ib)"
               },
               {
                 "id": "procedure_003",

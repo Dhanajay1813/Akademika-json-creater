@@ -951,7 +951,7 @@
                 "id": "objective_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nIIR Low pass filter using: -\na. Butterworth filter\nb. Chebyshev\n\n2.\nIIR High pass filter using: -\na. Butterworth filter\nb. Chebyshev\n\n3.\nIIR Band pass filter using: -\na. Butterworth filter\nb. Chebyshev"
+                "text": "1. IIR Low pass filter using: -\na. Butterworth filter\nb. Chebyshev\n\n2. IIR High pass filter using: -\na. Butterworth filter\nb. Chebyshev\n\n3. IIR Band pass filter using: -\na. Butterworth filter\nb. Chebyshev"
               }
             ],
             "theory": [
@@ -1091,7 +1091,7 @@
                 "id": "theory_017",
                 "type": "text",
                 "order": 17,
-                "text": "where ω is the angular frequency in radians per second and n is the number of reactive elements (poles) in the filter\n\nb.\nChebyshev\n\nChebyshev filters are analog or digitalfilters having a steeper roll-off and more passband ripple (type I) or stopband ripple (type II) than Butterworth filters. Chebyshev filters have the property that they minimize the error between the idealized and the actual filter characteristic over the range of the filter, but with ripples in the passband. This type of filter is named in honor of PafnutyChebyshev because its mathematical characteristics are derived from Chebyshev polynomials.\n\nBecause of the passband ripple inherent in Chebyshev filters, the ones that have a smoother response in the passband but a more irregular response in the stopband are preferred for some applications.\n\nThese are the most common Chebyshev filters. The gain (or amplitude) response as a function of angular frequency ω of the nth-order low-pass filter is"
+                "text": "where ω is the angular frequency in radians per second and n is the number of reactive elements (poles) in the filter\n\nb. Chebyshev\n\nChebyshev filters are analog or digitalfilters having a steeper roll-off and more passband ripple (type I) or stopband ripple (type II) than Butterworth filters. Chebyshev filters have the property that they minimize the error between the idealized and the actual filter characteristic over the range of the filter, but with ripples in the passband. This type of filter is named in honor of PafnutyChebyshev because its mathematical characteristics are derived from Chebyshev polynomials.\n\nBecause of the passband ripple inherent in Chebyshev filters, the ones that have a smoother response in the passband but a more irregular response in the stopband are preferred for some applications.\n\nThese are the most common Chebyshev filters. The gain (or amplitude) response as a function of angular frequency ω of the nth-order low-pass filter is"
               },
               {
                 "id": "theory_018",
@@ -6097,7 +6097,7 @@
                 "id": "objective_001",
                 "type": "text",
                 "order": 1,
-                "text": "a)\nSignal shifting.\nb)\nSignal folding.\nc)\nSignal addition.\nd)\nSignal Multiplication. e)\nConvolution of signal."
+                "text": "a) Signal shifting.\nb) Signal folding.\nc) Signal addition.\nd) Signal Multiplication. e)\nConvolution of signal."
               }
             ],
             "theory": [

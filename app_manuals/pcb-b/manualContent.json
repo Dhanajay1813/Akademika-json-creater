@@ -175,7 +175,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nExposure PCB Laminate\n3.\nChemical for Delivering 2.\nPlastic Tray\n4.\nWater 1 Litre"
+                "text": "1. Exposure PCB Laminate\n3. Chemical for Delivering 2.\nPlastic Tray\n4. Water 1 Litre"
               }
             ],
             "result": [],
@@ -235,7 +235,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "3.\nWater 1 Litre\n1.\nDeveloped PCB Laminate\n4.\nTemperature Meter\n2.\nEtching Tank with Pump and\nHeater"
+                "text": "3. Water 1 Litre\n1. Developed PCB Laminate\n4. Temperature Meter\n2. Etching Tank with Pump and\nHeater"
               }
             ],
             "result": [],
@@ -315,7 +315,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nEtching PCB laminate\n2.\nDrilling machine\n3.\nCarbide drill bits"
+                "text": "1. Etching PCB laminate\n2. Drilling machine\n3. Carbide drill bits"
               }
             ],
             "result": [],

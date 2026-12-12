@@ -47,7 +47,7 @@
                 "id": "theory_003",
                 "type": "text",
                 "order": 3,
-                "text": "Where, is the length of the conductor, measured in meters (m)\nA is the cross-sectional area, measured in square meters (m²)\nρ (Greek: rho) is the electrical resistivity (also called specific electrical resistance) of the material, measured in Ohm · meter (Ω m).\nResistivity is a measure of the material's ability to oppose electric current.\n\nAC resistance:\nIf a wire conducts high-frequency alternating current then the effective cross sectional area of the wire is reduced because of the skin effect. If several conductors are together, then due to proximity effect, the effective resistance of each is higher than if that conductor were alone.\nAll modern resistors can be classified into four broad groups;\n1.\nCarbon Composition Resistor - Made of carbon dust or graphite paste, low wattage values.\n\n2.\nFilm or Cermet Resistor - Made from conductive metal oxide paste, very low wattage values.\n3.\nWire-Wound Resistors. - Metallic bodies for heatsink mounting, very high wattage ratings.\n4.\nSemiconductor Resistors - High frequency/precision surface mount thin film technology.\n\nThere are a large variety of fixed and variable resistor types with different construction styles available for each group, with each one having its own particular Characteristics, Advantages and Disadvantages. To include all types would make this section very large so I shall limit it to the most commonly used, and readily available general purpose resistor types."
+                "text": "Where, is the length of the conductor, measured in meters (m)\nA is the cross-sectional area, measured in square meters (m²)\nρ (Greek: rho) is the electrical resistivity (also called specific electrical resistance) of the material, measured in Ohm · meter (Ω m).\nResistivity is a measure of the material's ability to oppose electric current.\n\nAC resistance:\nIf a wire conducts high-frequency alternating current then the effective cross sectional area of the wire is reduced because of the skin effect. If several conductors are together, then due to proximity effect, the effective resistance of each is higher than if that conductor were alone.\nAll modern resistors can be classified into four broad groups;\n1. Carbon Composition Resistor - Made of carbon dust or graphite paste, low wattage values.\n\n2. Film or Cermet Resistor - Made from conductive metal oxide paste, very low wattage values.\n3. Wire-Wound Resistors. - Metallic bodies for heatsink mounting, very high wattage ratings.\n4. Semiconductor Resistors - High frequency/precision surface mount thin film technology.\n\nThere are a large variety of fixed and variable resistor types with different construction styles available for each group, with each one having its own particular Characteristics, Advantages and Disadvantages. To include all types would make this section very large so I shall limit it to the most commonly used, and readily available general purpose resistor types."
               },
               {
                 "id": "theory_004",
@@ -108,7 +108,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nIdentify the resistors value, which are used for experiment using color code.\n2.\nMake the connections on BEL-COT board as shown in fig. below for series and parallel combination.\n\n1.\nSeries Combination :-"
+                "text": "1. Identify the resistors value, which are used for experiment using color code.\n2. Make the connections on BEL-COT board as shown in fig. below for series and parallel combination.\n\n1. Series Combination :-"
               },
               {
                 "id": "procedure_002",
@@ -124,7 +124,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "2.\nParallel Combination :-"
+                "text": "2. Parallel Combination :-"
               },
               {
                 "id": "procedure_004",
@@ -140,7 +140,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "3.\nCalculate the series and parallel combination of resistors value. 4.\nUse the multi-meter to read the series and parallel combination of resistor value. 5.\nVerify the calculated and observed value.\n\nDESIGN:-\nConsider\nR1 = 1K resistor.\nR2 = 2K resistor.\nR3 = 10K resistor."
+                "text": "3. Calculate the series and parallel combination of resistors value. 4.\nUse the multi-meter to read the series and parallel combination of resistor value. 5.\nVerify the calculated and observed value.\n\nDESIGN:-\nConsider\nR1 = 1K resistor.\nR2 = 2K resistor.\nR3 = 10K resistor."
               }
             ],
             "observation": [
@@ -175,7 +175,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meters as current and volt meters."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meters as current and volt meters."
               }
             ],
             "result": [],
@@ -193,7 +193,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -371,7 +371,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nIdentify the capacitor value, which are used for experiment using no. on it.\n2.\nMake the connections on BEL-COT board as shown below for series and parallel combination.\n1.\nSeries Combination :-"
+                "text": "1. Identify the capacitor value, which are used for experiment using no. on it.\n2. Make the connections on BEL-COT board as shown below for series and parallel combination.\n1. Series Combination :-"
               },
               {
                 "id": "procedure_002",
@@ -403,7 +403,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "2.\n\nFor parallel-connected capacitors the equivalent capacitance can be expressed as, C = C1 + C2 + . . + Cn\nWhere, C = capacitance (Farad, F, μF)\n\n3.\nCalculate the series and parallel combination of capacitor value. 4.\nUse the multi-meter to read the series and parallel combination of capacitor value. 5.\nVerify the calculated and observed value.\n\nDESIGN:-\nConsider\nC1 = .1uf capacitor.\nC2 = 1uf capacitor.\nC3 = 100uf capacitor."
+                "text": "2.\n\nFor parallel-connected capacitors the equivalent capacitance can be expressed as, C = C1 + C2 + . . + Cn\nWhere, C = capacitance (Farad, F, μF)\n\n3. Calculate the series and parallel combination of capacitor value. 4.\nUse the multi-meter to read the series and parallel combination of capacitor value. 5.\nVerify the calculated and observed value.\n\nDESIGN:-\nConsider\nC1 = .1uf capacitor.\nC2 = 1uf capacitor.\nC3 = 100uf capacitor."
               }
             ],
             "observation": [
@@ -438,7 +438,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nLCR meter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. LCR meter."
               }
             ],
             "result": [],
@@ -456,7 +456,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -573,7 +573,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nIdentify the inductor value, which are used for experiment using color code on it. 2.\nMake the connections on COT-01 board as shown below for series and parallel combination."
+                "text": "1. Identify the inductor value, which are used for experiment using color code on it. 2.\nMake the connections on COT-01 board as shown below for series and parallel combination."
               },
               {
                 "id": "procedure_002",
@@ -599,7 +599,7 @@
                 "id": "procedure_004",
                 "type": "text",
                 "order": 4,
-                "text": "3.\nCalculate the series and parallel combination of inductor value. 4.\nUse the multi-meter to read the series and parallel combination of inductor value. 5.\nVerify the calculated and observed value.\n\nDESIGN:-\nConsider\nL1 = L2 = 1 mH Inductor."
+                "text": "3. Calculate the series and parallel combination of inductor value. 4.\nUse the multi-meter to read the series and parallel combination of inductor value. 5.\nVerify the calculated and observed value.\n\nDESIGN:-\nConsider\nL1 = L2 = 1 mH Inductor."
               }
             ],
             "observation": [
@@ -634,7 +634,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nLCR meter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. LCR meter."
               }
             ],
             "result": [],
@@ -652,7 +652,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -689,7 +689,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nIdentify the different terminals of potentiometer like two fixed and one variable. 2.\nMake the connections on COT-01 board as shown below for voltage divider design."
+                "text": "1. Identify the different terminals of potentiometer like two fixed and one variable. 2.\nMake the connections on COT-01 board as shown below for voltage divider design."
               },
               {
                 "id": "procedure_002",
@@ -705,7 +705,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "3.\nApply Vin 5V DC as input to potentiometer.\n4.\nCalculate output voltage using voltage divider rule.\n5.\nObserve the Vout readings on multi-meter.\n6.\nVerify the calculated and observed value.\n\nDESIGN:-\nConsider, Pot = 10KΩ"
+                "text": "3. Apply Vin 5V DC as input to potentiometer.\n4. Calculate output voltage using voltage divider rule.\n5. Observe the Vout readings on multi-meter.\n6. Verify the calculated and observed value.\n\nDESIGN:-\nConsider, Pot = 10KΩ"
               }
             ],
             "observation": [
@@ -756,7 +756,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter."
               }
             ],
             "result": [],
@@ -774,7 +774,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -827,7 +827,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nUsing Multi-meter, determine the terminal connections of the coil, no. of contacts, NO / NC contacts.\n2.\nMeasure the coil resistance using ohm-meter. Make a note in observation table. 3.\nMake the connections on BEL-COT board as shown in practical circuit for relay operation study."
+                "text": "1. Using Multi-meter, determine the terminal connections of the coil, no. of contacts, NO / NC contacts.\n2. Measure the coil resistance using ohm-meter. Make a note in observation table. 3.\nMake the connections on BEL-COT board as shown in practical circuit for relay operation study."
               },
               {
                 "id": "procedure_002",
@@ -843,7 +843,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "Zero resistance. Observe and record the minimum current requires tripping the relay. This is called Pickup-current of the relay.\n6.\nSlowly reduce the Dc voltage, observing the reading on the ohm-meter. When relay resets, the ohm-meter will read infinite resistance. Observe and record the value of current at which relay is resets. This is called Reset current of the relay.\n7.\nRepeat the 4 and 5 steps to get the average (approximately correct) value.\n\nDESIGN:-\nConsider, Rin = 200 E/5W and Diode = 1N4148"
+                "text": "Zero resistance. Observe and record the minimum current requires tripping the relay. This is called Pickup-current of the relay.\n6. Slowly reduce the Dc voltage, observing the reading on the ohm-meter. When relay resets, the ohm-meter will read infinite resistance. Observe and record the value of current at which relay is resets. This is called Reset current of the relay.\n7. Repeat the 4 and 5 steps to get the average (approximately correct) value.\n\nDESIGN:-\nConsider, Rin = 200 E/5W and Diode = 1N4148"
               }
             ],
             "observation": [
@@ -885,7 +885,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter."
               }
             ],
             "result": [],
@@ -903,7 +903,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -956,7 +956,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1)\nMake the connections as shown in the circuit diagram on BEL-COT board.\nOpto-coupler characteristics"
+                "text": "1) Make the connections as shown in the circuit diagram on BEL-COT board.\nOpto-coupler characteristics"
               },
               {
                 "id": "procedure_002",
@@ -972,7 +972,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "2)\nGive TTL input from function generator as per given in the observation table. 3)\nVary the TTL signal input and note down the readings as per shown in the observation table.\n4)\nPlot the graph for opto-coupler’s frequency response.\n\nDESIGN:-\nConsider, Rin = 330 E, Rout = 1K"
+                "text": "2) Give TTL input from function generator as per given in the observation table.\n3) Vary the TTL signal input and note down the readings as per shown in the observation table.\n4) Plot the graph for opto-coupler’s frequency response.\n\nDESIGN:-\nConsider, Rin = 330 E, Rout = 1K"
               }
             ],
             "observation": [
@@ -1103,7 +1103,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nFunction Generator.\n5.\nOscilloscope."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Function Generator.\n5. Oscilloscope."
               }
             ],
             "result": [],
@@ -1121,7 +1121,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -1158,7 +1158,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nMake the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "1. Make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_002",
@@ -1174,7 +1174,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "2.\nApply dc voltage to forward bias the diode and vary the voltages as per the observation table.\n\n3.\nNote down the corresponding forward voltage VF, across the diode and the forward current, IF.\n4.\nSimilarly, make the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "2. Apply dc voltage to forward bias the diode and vary the voltages as per the observation table.\n\n3. Note down the corresponding forward voltage VF, across the diode and the forward current, IF.\n4. Similarly, make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_004",
@@ -1190,7 +1190,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "5.\nApply dc voltage to reverse bias the diode and vary the voltages as per the observation table.\n6.\nNote down the corresponding reverse bias voltage VR, across the diode and the reverse bias current, IR.\n7.\nPlot the forward and reverse biased voltage Vs current graph.\n\nDESIGN:-\nDiode = 1N4007\nResistance = 220E / 5W"
+                "text": "5. Apply dc voltage to reverse bias the diode and vary the voltages as per the observation table.\n6. Note down the corresponding reverse bias voltage VR, across the diode and the reverse bias current, IR.\n7. Plot the forward and reverse biased voltage Vs current graph.\n\nDESIGN:-\nDiode = 1N4007\nResistance = 220E / 5W"
               }
             ],
             "observation": [
@@ -1359,7 +1359,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMultimeter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multimeter."
               }
             ],
             "result": [],
@@ -1377,7 +1377,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -1414,7 +1414,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nMake the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "1. Make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_002",
@@ -1430,7 +1430,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "2.\nApply dc voltage to forward bias the diode and vary the voltages as per the observation table.\n3.\nNote down the corresponding forward voltage VF, across the diode and the forward current, IF.\n4.\nSimilarly, make the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "2. Apply dc voltage to forward bias the diode and vary the voltages as per the observation table.\n3. Note down the corresponding forward voltage VF, across the diode and the forward current, IF.\n4. Similarly, make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_004",
@@ -1446,7 +1446,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "5.\nApply dc voltage to reverse bias the diode and vary the voltages as per the observation table.\n6.\nNote down the corresponding reverse bias voltage VR, across the diode and the reverse bias current, IR.\n7.\nPlot the forward and reverse biased voltage Vs current graph.\n8.\nMake the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "5. Apply dc voltage to reverse bias the diode and vary the voltages as per the observation table.\n6. Note down the corresponding reverse bias voltage VR, across the diode and the reverse bias current, IR.\n7. Plot the forward and reverse biased voltage Vs current graph.\n8. Make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_006",
@@ -1462,7 +1462,7 @@
                 "id": "procedure_007",
                 "type": "text",
                 "order": 7,
-                "text": "9.\nNow apply the TTL signal across the diode and note down its response as per the observation table.\n10. Replace the 1N4148 with 1N4007. Repeat the procedure no.9.\n11. Plot the frequency response for the diode.\n\nDESIGN:-\nDIODE=1N4148\nRESISTANCE = 200E / 5W"
+                "text": "9. Now apply the TTL signal across the diode and note down its response as per the observation table.\n10. Replace the 1N4148 with 1N4007. Repeat the procedure no.9.\n11. Plot the frequency response for the diode.\n\nDESIGN:-\nDIODE=1N4148\nRESISTANCE = 200E / 5W"
               }
             ],
             "observation": [
@@ -1796,7 +1796,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nFunction Generator.\n5.\nOscilloscope.\n6.\nMultimeter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Function Generator.\n5. Oscilloscope.\n6. Multimeter."
               }
             ],
             "result": [],
@@ -1814,7 +1814,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -1867,7 +1867,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nMake the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "1. Make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_002",
@@ -1883,7 +1883,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "2.\nApply dc voltage to forward bias the diode and vary the voltages as per the observation table.\n3.\nNote down the corresponding forward voltage VF, across the diode and the forward current, IF.\n4.\nSimilarly, make the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "2. Apply dc voltage to forward bias the diode and vary the voltages as per the observation table.\n3. Note down the corresponding forward voltage VF, across the diode and the forward current, IF.\n4. Similarly, make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_004",
@@ -1899,7 +1899,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "5.\nApply dc voltage to reverse bias the diode and vary the voltages as per the observation table.\n6.\nNote down the corresponding reverse bias voltage VR, across the diode and the reverse bias current, IR.\n7.\nPlot the forward and reverse biased voltage Vs current graph.\n\nDESIGN:-\nDiode =Ge_1N60\nResistance = 200E/5W"
+                "text": "5. Apply dc voltage to reverse bias the diode and vary the voltages as per the observation table.\n6. Note down the corresponding reverse bias voltage VR, across the diode and the reverse bias current, IR.\n7. Plot the forward and reverse biased voltage Vs current graph.\n\nDESIGN:-\nDiode =Ge_1N60\nResistance = 200E/5W"
               }
             ],
             "observation": [
@@ -2078,7 +2078,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMultimeter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multimeter."
               }
             ],
             "result": [],
@@ -2096,7 +2096,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -2133,7 +2133,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nMake the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "1. Make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_002",
@@ -2149,7 +2149,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "2.\nApply dc voltage to forward bias the diode and vary the voltages as per the observation table.\n3.\nNote down the corresponding forward voltage VF, across the diode and the forward current, IF.\n4.\nSimilarly, make the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "2. Apply dc voltage to forward bias the diode and vary the voltages as per the observation table.\n3. Note down the corresponding forward voltage VF, across the diode and the forward current, IF.\n4. Similarly, make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_004",
@@ -2165,7 +2165,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "5.\nApply dc voltage to reverse bias the diode and vary the voltages as per the observation table.\n6.\nNote down the corresponding reverse bias voltage VR, across the diode and the reverse bias current, IR.\n7.\nPlot the forward and reverse biased voltage Vs current graph.\n\nDESIGN:-\nDiode= zener 5.1V\nResistance=470E/5W"
+                "text": "5. Apply dc voltage to reverse bias the diode and vary the voltages as per the observation table.\n6. Note down the corresponding reverse bias voltage VR, across the diode and the reverse bias current, IR.\n7. Plot the forward and reverse biased voltage Vs current graph.\n\nDESIGN:-\nDiode= zener 5.1V\nResistance=470E/5W"
               }
             ],
             "observation": [
@@ -2350,7 +2350,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter"
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter"
               }
             ],
             "result": [],
@@ -2368,7 +2368,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -2405,7 +2405,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nMake the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "1. Make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_002",
@@ -2421,7 +2421,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "2.\nApply dc voltage to forward bias the LED and vary the voltages as per the observation table.\n\n3.\nNote down the corresponding forward voltage VF, across the LED and the forward current, IF.\n4.\nSimilarly, make the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "2. Apply dc voltage to forward bias the LED and vary the voltages as per the observation table.\n\n3. Note down the corresponding forward voltage VF, across the LED and the forward current, IF.\n4. Similarly, make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_004",
@@ -2437,7 +2437,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "5.\nApply dc voltage to reverse bias the LED and vary the voltages as per the observation table.\n6.\nNote down the corresponding reverse bias voltage VR, across the LED and the reverse bias current, IR.\n7.\nPlot the forward and reverse biased voltage Vs current graph.\n\nDESIGN:-\nDiode = Green LED 5mm\nResistance = 470E/5W"
+                "text": "5. Apply dc voltage to reverse bias the LED and vary the voltages as per the observation table.\n6. Note down the corresponding reverse bias voltage VR, across the LED and the reverse bias current, IR.\n7. Plot the forward and reverse biased voltage Vs current graph.\n\nDESIGN:-\nDiode = Green LED 5mm\nResistance = 470E/5W"
               }
             ],
             "observation": [
@@ -2616,7 +2616,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter."
               }
             ],
             "result": [],
@@ -2634,7 +2634,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -2671,7 +2671,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nMake the connections as shown in following circuit diagram on COT-01 board."
+                "text": "1. Make the connections as shown in following circuit diagram on COT-01 board."
               },
               {
                 "id": "procedure_002",
@@ -2687,7 +2687,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "2.\nApply dc voltage to forward bias the Varactor diode and vary the voltages as per the observation table.\n3.\nNote down the corresponding forward voltage VF, across the Varactor diode and the forward current, IF.\n4.\nSimilarly, make the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "2. Apply dc voltage to forward bias the Varactor diode and vary the voltages as per the observation table.\n3. Note down the corresponding forward voltage VF, across the Varactor diode and the forward current, IF.\n4. Similarly, make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_004",
@@ -2703,7 +2703,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "5.\nApply dc voltage to reverse bias the Varactor diode and vary the voltages as per the observation table.\n6.\nNote down the corresponding reverse bias voltage VR, across the Varactor diode and the reverse bias current, IR.\n7.\nPlot the forward and reverse biased voltage Vs current graph.\n8.\nMake the connections as shown in following circuit diagram on BEL-COT board.\n\nCapacitor Vs Reverse voltage Characteristics"
+                "text": "5. Apply dc voltage to reverse bias the Varactor diode and vary the voltages as per the observation table.\n6. Note down the corresponding reverse bias voltage VR, across the Varactor diode and the reverse bias current, IR.\n7. Plot the forward and reverse biased voltage Vs current graph.\n8. Make the connections as shown in following circuit diagram on BEL-COT board.\n\nCapacitor Vs Reverse voltage Characteristics"
               },
               {
                 "id": "procedure_006",
@@ -2719,7 +2719,7 @@
                 "id": "procedure_007",
                 "type": "text",
                 "order": 7,
-                "text": "9.\nAgain apply dc reverse voltage to the varactor diode and note down the corresponding capacitance across it, as per the observation table.\n10. Plot the capacitive response for the varactor diode.\n\nDESIGN:-\nDiode =MV209\nResistance = 200E/5W"
+                "text": "9. Again apply dc reverse voltage to the varactor diode and note down the corresponding capacitance across it, as per the observation table.\n10. Plot the capacitive response for the varactor diode.\n\nDESIGN:-\nDiode =MV209\nResistance = 200E/5W"
               }
             ],
             "observation": [
@@ -3005,7 +3005,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter"
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter"
               }
             ],
             "result": [],
@@ -3023,7 +3023,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -3060,7 +3060,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nMake the connections as shown in following circuit diagram on BEL-COT board."
+                "text": "1. Make the connections as shown in following circuit diagram on BEL-COT board."
               },
               {
                 "id": "procedure_002",
@@ -3076,7 +3076,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "2.\nApply dc voltage to VDR as per the observation table.\n3.\nNote down the corresponding voltage across the VDR, current flowing through it and the resistance.\n4.\nPlot the Resistive response for the corresponding voltage across VDR.\n\nDESIGN:-\nRin = 100 E / 5W\n\nDiode = 14V VDR"
+                "text": "2. Apply dc voltage to VDR as per the observation table.\n3. Note down the corresponding voltage across the VDR, current flowing through it and the resistance.\n4. Plot the Resistive response for the corresponding voltage across VDR.\n\nDESIGN:-\nRin = 100 E / 5W\n\nDiode = 14V VDR"
               }
             ],
             "observation": [
@@ -3232,7 +3232,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter"
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter"
               }
             ],
             "result": [],
@@ -3250,7 +3250,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -3287,7 +3287,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "Input Characteristics (CE):-\n1.\nConnect the circuit for BJT in CE (common emitter) mode as per circuit diagram. 2.\nSwitch on power supply.\n3.\nKeep output voltage VCE = 0V by varying VCC.\n4.\nVarying VBB gradually, note down the corresponding base-emitter voltage VBE and base current IBas per the observation table.\n5.\nRepeat the above procedure (step 3) for VCE = 5V and then 10V.\n6.\nPlot the BJT input characteristics for its CE mode."
+                "text": "Input Characteristics (CE):-\n1. Connect the circuit for BJT in CE (common emitter) mode as per circuit diagram. 2.\nSwitch on power supply.\n3. Keep output voltage VCE = 0V by varying VCC.\n4. Varying VBB gradually, note down the corresponding base-emitter voltage VBE and base current IBas per the observation table.\n5. Repeat the above procedure (step 3) for VCE = 5V and then 10V.\n6. Plot the BJT input characteristics for its CE mode."
               },
               {
                 "id": "procedure_002",
@@ -3303,7 +3303,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "Output Characteristics (CE):-\nNow keep IB = 50 µA by varying VBB.\n1.\n2.\nVarying Vcc gradually, note down the corresponding collector-emitter voltage VCE and collector current IC as per the observation table.\nRepeat the above (step 2) for IB = 75 µA and then 100 µA. 3.\n4.\nPlot the BJT output characteristics for its CE mode.\n\nDESIGN:-\nBJT = BC547\nResistor = 1KΩ and 20KΩ."
+                "text": "Output Characteristics (CE):-\nNow keep IB = 50 µA by varying VBB.\n1.\n2. Varying Vcc gradually, note down the corresponding collector-emitter voltage VCE and collector current IC as per the observation table.\nRepeat the above (step 2) for IB = 75 µA and then 100 µA. 3.\n4. Plot the BJT output characteristics for its CE mode.\n\nDESIGN:-\nBJT = BC547\nResistor = 1KΩ and 20KΩ."
               }
             ],
             "observation": [
@@ -3719,7 +3719,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter as voltmeter and as a current meter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter as voltmeter and as a current meter."
               }
             ],
             "result": [],
@@ -3737,7 +3737,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -3774,7 +3774,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "Input Characteristics (CB):-\n1.\nConnect the circuit for BJT in CB (common Base) mode as per circuit diagram. 2.\nSwitch on power supply.\n3.\nKeep VCB = 0V by varying VCC.\n4.\nVary the VEE gradually, note down the corresponding collector-base voltage VEB and emitter current IEas per the observation table.\n5.\nRepeat the above (step3) for VCB = 4V and then 10V.\n6.\nPlot the BJT input characteristics for its CB mode."
+                "text": "Input Characteristics (CB):-\n1. Connect the circuit for BJT in CB (common Base) mode as per circuit diagram. 2.\nSwitch on power supply.\n3. Keep VCB = 0V by varying VCC.\n4. Vary the VEE gradually, note down the corresponding collector-base voltage VEB and emitter current IEas per the observation table.\n5. Repeat the above (step3) for VCB = 4V and then 10V.\n6. Plot the BJT input characteristics for its CB mode."
               },
               {
                 "id": "procedure_002",
@@ -3790,7 +3790,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "Output Characteristics (CB):-\n1.\nNow keep IE = 2 mA by varying VEE.\n2.\nVary VCC gradually, note down the corresponding collector-base voltage VCB and collector current IC as per the observation table.\n3.\nRepeat the above (step 2) for IE= 5mA and then 10mA.\n4.\nPlot the BJT output characteristics for its CB mode.\n\nDESIGN:-\nBJT = BC547\nResistor = 200Ω / 5W and 470Ω/5W."
+                "text": "Output Characteristics (CB):-\n1. Now keep IE = 2 mA by varying VEE.\n2. Vary VCC gradually, note down the corresponding collector-base voltage VCB and collector current IC as per the observation table.\n3. Repeat the above (step 2) for IE= 5mA and then 10mA.\n4. Plot the BJT output characteristics for its CB mode.\n\nDESIGN:-\nBJT = BC547\nResistor = 200Ω / 5W and 470Ω/5W."
               }
             ],
             "observation": [
@@ -4218,7 +4218,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter as voltmeter and as a current meter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter as voltmeter and as a current meter."
               }
             ],
             "result": [],
@@ -4236,7 +4236,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -4273,7 +4273,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "Input Characteristics (CC):-\n1.\nConnect the circuit for BJT in CC (Common Collector) mode as per circuit diagram. 2.\nSwitch on power supply.\n3.\nKeep VCE = 0V by varying V2.\n4.\nVary the V1 gradually, note down the corresponding base-collector voltage VBC and base current IBas per the observation table.\n5.\nRepeat the above (step 3) for VCE = 1.045V and 1.53V.\n6.\nPlot the BJT input characteristics for its CC mode."
+                "text": "Input Characteristics (CC):-\n1. Connect the circuit for BJT in CC (Common Collector) mode as per circuit diagram. 2.\nSwitch on power supply.\n3. Keep VCE = 0V by varying V2.\n4. Vary the V1 gradually, note down the corresponding base-collector voltage VBC and base current IBas per the observation table.\n5. Repeat the above (step 3) for VCE = 1.045V and 1.53V.\n6. Plot the BJT input characteristics for its CC mode."
               },
               {
                 "id": "procedure_002",
@@ -4289,7 +4289,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "2.\nNow vary the V2 gradually, note down the corresponding collector-emitter voltage VCE and emitter current IE as per the observation table. Repeat the above (step2) for IB= 75µA and then 100µA. 3.\n4.\nPlot the BJT output characteristics for its CC mode.\n\nDESIGN:-\nBJT = BC547\nResistor = 1KΩ and 20KΩ."
+                "text": "2. Now vary the V2 gradually, note down the corresponding collector-emitter voltage VCE and emitter current IE as per the observation table. Repeat the above (step2) for IB= 75µA and then 100µA. 3.\n4. Plot the BJT output characteristics for its CC mode.\n\nDESIGN:-\nBJT = BC547\nResistor = 1KΩ and 20KΩ."
               }
             ],
             "observation": [
@@ -4683,7 +4683,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter as voltmeter and as a current meter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter as voltmeter and as a current meter."
               }
             ],
             "result": [],
@@ -4701,7 +4701,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -4770,7 +4770,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "Drain Characteristics:\n1.\nConnect the circuit for JFET Characteristics mode as per circuit diagram.\n2.\nSwitch ON power supply.\n3.\nKeep VGS = 0 by varying VGG.\n4.\nVary the VDD step by step and note down the corresponding Drain-source voltage VDS and Drain current ID as per shown in the observation table.\n5.\nRepeat the above (step3) for VGS = 1V and 2V."
+                "text": "Drain Characteristics:\n1. Connect the circuit for JFET Characteristics mode as per circuit diagram.\n2. Switch ON power supply.\n3. Keep VGS = 0 by varying VGG.\n4. Vary the VDD step by step and note down the corresponding Drain-source voltage VDS and Drain current ID as per shown in the observation table.\n5. Repeat the above (step3) for VGS = 1V and 2V."
               },
               {
                 "id": "procedure_002",
@@ -4786,7 +4786,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "Transfer Characteristics:\n1.\nNow keep VDS = 1V by varying VDD.\n2.\nVary the VGG step by step and note down the corresponding Gate-source voltage VGS and Drain current ID as per shown in the observation table. 3.\nRepeat the above step2 for VDS = 3V and 5V. 4.\nPlot the JFET transfer characteristics.\n\nDESIGN:-\nJFET = BF245C\nResistor = 1KΩ"
+                "text": "Transfer Characteristics:\n1. Now keep VDS = 1V by varying VDD.\n2. Vary the VGG step by step and note down the corresponding Gate-source voltage VGS and Drain current ID as per shown in the observation table. 3.\nRepeat the above step2 for VDS = 3V and 5V. 4.\nPlot the JFET transfer characteristics.\n\nDESIGN:-\nJFET = BF245C\nResistor = 1KΩ"
               }
             ],
             "observation": [
@@ -5083,7 +5083,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter."
               }
             ],
             "result": [],
@@ -5101,7 +5101,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -5138,7 +5138,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "Drain Characteristics:\n1.\nConnect the circuit for MOSFET Characteristics mode as per circuit diagram.\n2.\nSwitch ON power supply.\n3.\nKeep VGS = 3V by varying V2.\n4.\nVary the V1 step by step and note down the corresponding Drain-source voltage VDS and Drain current ID as per shown in the observation table.\n5.\nRepeat the above (step3) for VGS = 5V and 8V.\n6.\nPlot the MOSFET drain characteristics."
+                "text": "Drain Characteristics:\n1. Connect the circuit for MOSFET Characteristics mode as per circuit diagram.\n2. Switch ON power supply.\n3. Keep VGS = 3V by varying V2.\n4. Vary the V1 step by step and note down the corresponding Drain-source voltage VDS and Drain current ID as per shown in the observation table.\n5. Repeat the above (step3) for VGS = 5V and 8V.\n6. Plot the MOSFET drain characteristics."
               },
               {
                 "id": "procedure_002",
@@ -5154,7 +5154,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "Transfer Characteristics:\n1.\nNow keep VDS = 4V by varying V1.\n\n2.\nVary the V2 step by step and note down the corresponding Gate-source voltage VGS and Drain current ID as per shown in the observation table. 3.\nRepeat the above step2 for VDS = 8V and 10V. 4.\nPlot the MOSFET transfer characteristics.\n\nDESIGN:-\nMOSFET = IRF Z44N.\nResistor = 200E/5W."
+                "text": "Transfer Characteristics:\n1. Now keep VDS = 4V by varying V1.\n\n2. Vary the V2 step by step and note down the corresponding Gate-source voltage VGS and Drain current ID as per shown in the observation table. 3.\nRepeat the above step2 for VDS = 8V and 10V. 4.\nPlot the MOSFET transfer characteristics.\n\nDESIGN:-\nMOSFET = IRF Z44N.\nResistor = 200E/5W."
               }
             ],
             "observation": [
@@ -5510,7 +5510,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter"
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter"
               }
             ],
             "result": [],
@@ -5528,7 +5528,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -5575,7 +5575,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nConnect the circuit for UJT Characteristics as per circuit diagram.\n2.\nSwitch ON power supply.\n3.\nApply fix VBB= 12V.\n4.\nBy varying Vin, note the corresponding emitter-base1 voltage VBE and emitter current IE, as per shown in the observation table.\n5.\nPlot the UJT characteristics."
+                "text": "1. Connect the circuit for UJT Characteristics as per circuit diagram.\n2. Switch ON power supply.\n3. Apply fix VBB= 12V.\n4. By varying Vin, note the corresponding emitter-base1 voltage VBE and emitter current IE, as per shown in the observation table.\n5. Plot the UJT characteristics."
               },
               {
                 "id": "procedure_002",
@@ -5681,7 +5681,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter"
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter"
               }
             ],
             "result": [],
@@ -5699,7 +5699,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -5736,7 +5736,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nConnect the circuit for PUT Characteristics as per circuit diagram.\n2.\nSwitch ON power supply.\n3.\nApply fix VBB= 12V.\n4.\nBy varying Vin, note the corresponding anode-cathode voltage VAK and anode current IA, as per shown in the observation table.\n5.\nPlot the PUT characteristics.\n\nPUT Characteristics"
+                "text": "1. Connect the circuit for PUT Characteristics as per circuit diagram.\n2. Switch ON power supply.\n3. Apply fix VBB= 12V.\n4. By varying Vin, note the corresponding anode-cathode voltage VAK and anode current IA, as per shown in the observation table.\n5. Plot the PUT characteristics.\n\nPUT Characteristics"
               },
               {
                 "id": "procedure_002",
@@ -5863,7 +5863,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter"
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter"
               }
             ],
             "result": [],
@@ -5881,7 +5881,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -5928,7 +5928,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nVoltage requirement is more than 30V; therefore connect on-board power sec-1in series with power sec-2. So we get 0-60V variable dc power source. Connect gnd terminal of power sec-1 to +ve terminal of power sec-1. Take 0 to 60V from +ve terminal of power sec-1 and gnd terminal of power sec-2.\n2.\nConnect the circuit for DIAC Characteristics as per circuit diagram.\n3.\nSwitch ON power supply.\n4.\nConnect DIAC terminals in forward bias and by varying Vin, note the corresponding VMT1MT2 and current through DIAC, as per shown in the observation table.\n5.\nPlot the DIAC forward characteristics.\n6.\nReverse the terminals of DIAC, by varying Vin, note the corresponding VMT2MT1 and current through DIAC, as per shown in the observation table.\n7.\nPlot the DIAC reverse characteristics."
+                "text": "1. Voltage requirement is more than 30V; therefore connect on-board power sec-1in series with power sec-2. So we get 0-60V variable dc power source. Connect gnd terminal of power sec-1 to +ve terminal of power sec-1. Take 0 to 60V from +ve terminal of power sec-1 and gnd terminal of power sec-2.\n2. Connect the circuit for DIAC Characteristics as per circuit diagram.\n3. Switch ON power supply.\n4. Connect DIAC terminals in forward bias and by varying Vin, note the corresponding VMT1MT2 and current through DIAC, as per shown in the observation table.\n5. Plot the DIAC forward characteristics.\n6. Reverse the terminals of DIAC, by varying Vin, note the corresponding VMT2MT1 and current through DIAC, as per shown in the observation table.\n7. Plot the DIAC reverse characteristics."
               },
               {
                 "id": "procedure_002",
@@ -6278,7 +6278,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter"
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter"
               }
             ],
             "result": [],
@@ -6296,7 +6296,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -6333,7 +6333,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "TRIAC CHARACTERISTICS = MODE 1:-\n1.\nConnect the circuit for TRIAC Characteristics mode 1 as per circuit diagram.\n2.\nSwitch on power supply.\n3.\nConnect TRIAC terminals in forward bias and keep IG = 1.3mA using Vgg.\n4.\nBy varying Vin, note the corresponding VMT1MT2 and forward current through TRIAC, IA, as per shown in the observation table.\n5.\nPlot the TRIAC forward characteristics for mode 1."
+                "text": "TRIAC CHARACTERISTICS = MODE 1:-\n1. Connect the circuit for TRIAC Characteristics mode 1 as per circuit diagram.\n2. Switch on power supply.\n3. Connect TRIAC terminals in forward bias and keep IG = 1.3mA using Vgg.\n4. By varying Vin, note the corresponding VMT1MT2 and forward current through TRIAC, IA, as per shown in the observation table.\n5. Plot the TRIAC forward characteristics for mode 1."
               },
               {
                 "id": "procedure_002",
@@ -6349,7 +6349,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "TRIAC CHARACTERISTICS = MODE 2:-\n1.\nConnect the circuit for TRIAC Characteristics mode 2 as per circuit diagram. 2.\nSwitch on power supply.\n3.\nConnect TRIAC terminals in forward bias and keep IG = 2.4mA using Vgg. 4.\nBy varying Vin, note the corresponding VMT1MT2 and forward current through TRIAC, IA, as per shown in the observation table.\n5.\nPlot the TRIAC forward characteristics for mode 2."
+                "text": "TRIAC CHARACTERISTICS = MODE 2:-\n1. Connect the circuit for TRIAC Characteristics mode 2 as per circuit diagram. 2.\nSwitch on power supply.\n3. Connect TRIAC terminals in forward bias and keep IG = 2.4mA using Vgg. 4.\nBy varying Vin, note the corresponding VMT1MT2 and forward current through TRIAC, IA, as per shown in the observation table.\n5. Plot the TRIAC forward characteristics for mode 2."
               },
               {
                 "id": "procedure_004",
@@ -6365,7 +6365,7 @@
                 "id": "procedure_005",
                 "type": "text",
                 "order": 5,
-                "text": "TRIAC CHARACTERISTICS = MODE 3:-\n1.\nConnect the circuit for TRIAC Characteristics mode 3 as per circuit diagram. 2.\nSwitch on power supply.\n3.\nConnect TRIAC terminals in forward bias and keep IG = 5.9mA using Vgg. 4.\nBy varying Vin, note the corresponding VMT1MT2 and reverse current through TRIAC, IA, as per shown in the observation table.\n5.\nPlot the TRIAC reverse characteristics for mode 3."
+                "text": "TRIAC CHARACTERISTICS = MODE 3:-\n1. Connect the circuit for TRIAC Characteristics mode 3 as per circuit diagram. 2.\nSwitch on power supply.\n3. Connect TRIAC terminals in forward bias and keep IG = 5.9mA using Vgg. 4.\nBy varying Vin, note the corresponding VMT1MT2 and reverse current through TRIAC, IA, as per shown in the observation table.\n5. Plot the TRIAC reverse characteristics for mode 3."
               },
               {
                 "id": "procedure_006",
@@ -6381,7 +6381,7 @@
                 "id": "procedure_007",
                 "type": "text",
                 "order": 7,
-                "text": "TRIAC CHARACTERISTICS = MODE 4:-\n1.\nConnect the circuit for TRIAC Characteristics mode 4 as per circuit diagram. 2.\nSwitch on power supply.\n3.\nConnect TRIAC terminals in forward bias and keep IG = 2.89mA using Vgg. 4.\nBy varying Vin, note the corresponding VMT1MT2 and reverse current through TRIAC, IA, as per shown in the observation table.\n5.\nPlot the TRIAC reverse characteristics for mode 4."
+                "text": "TRIAC CHARACTERISTICS = MODE 4:-\n1. Connect the circuit for TRIAC Characteristics mode 4 as per circuit diagram. 2.\nSwitch on power supply.\n3. Connect TRIAC terminals in forward bias and keep IG = 2.89mA using Vgg. 4.\nBy varying Vin, note the corresponding VMT1MT2 and reverse current through TRIAC, IA, as per shown in the observation table.\n5. Plot the TRIAC reverse characteristics for mode 4."
               },
               {
                 "id": "procedure_008",
@@ -6655,7 +6655,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter"
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter"
               }
             ],
             "result": [],
@@ -6673,7 +6673,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -6710,7 +6710,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nConnect the circuit for SCR forward Characteristics as per circuit diagram.\n2.\nSwitch ON power supply.\n3.\nConnect SCR terminals in forward bias and keep IG = 2.937mA by varying Vgg. 4.\nBy varying Vaa, note the corresponding VAK and forward current through SCR, IG, as per shown in the observation table.\n5.\nSimilarly, repeat the above step 4 for IG = 3.5mA by varying Vgg.\n6.\nPlot the SCR forward characteristics."
+                "text": "1. Connect the circuit for SCR forward Characteristics as per circuit diagram.\n2. Switch ON power supply.\n3. Connect SCR terminals in forward bias and keep IG = 2.937mA by varying Vgg. 4.\nBy varying Vaa, note the corresponding VAK and forward current through SCR, IG, as per shown in the observation table.\n5. Similarly, repeat the above step 4 for IG = 3.5mA by varying Vgg.\n6. Plot the SCR forward characteristics."
               },
               {
                 "id": "procedure_002",
@@ -6870,7 +6870,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter."
               }
             ],
             "result": [],
@@ -6888,7 +6888,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],
@@ -6941,7 +6941,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "COLLECTOR CHARACTERISTICS:-\n1.\nConnect the circuit for IGBT Characteristics as per circuit diagram.\n2.\nSwitch ON power supply.\n3.\nConnect IGBT terminals in forward bias and keep VGE = 5.5V by varying V2.\n4.\nBy varying V1, note the collector–emitter voltage VCE corresponding current through IGBT, Ic, as per shown in the observation table.\n5.\nSimilarly, repeat the above step 3 for VGE = 6V by varying V2.\n6.\nPlot the IGBT characteristics.\n\nTRANSCONDUCTANCE CHARACTERISTICS:-\n1.\nConnect the circuit for IGBT Characteristics as per circuit diagram. 2.\nSwitch ON power supply.\n3.\nConnect IGBT terminals in forward bias and keep VCE = 0.8V by varying V1. 4.\nBy varying V2, note the gate–emitter voltage VGE corresponding current through IGBT, IC, as per shown in the observation table.\n5.\nSimilarly, repeat the above step 3 for VCE = 1V by varying V1. 6.\nPlot the IGBT characteristics."
+                "text": "COLLECTOR CHARACTERISTICS:-\n1. Connect the circuit for IGBT Characteristics as per circuit diagram.\n2. Switch ON power supply.\n3. Connect IGBT terminals in forward bias and keep VGE = 5.5V by varying V2.\n4. By varying V1, note the collector–emitter voltage VCE corresponding current through IGBT, Ic, as per shown in the observation table.\n5. Similarly, repeat the above step 3 for VGE = 6V by varying V2.\n6. Plot the IGBT characteristics.\n\nTRANSCONDUCTANCE CHARACTERISTICS:-\n1. Connect the circuit for IGBT Characteristics as per circuit diagram. 2.\nSwitch ON power supply.\n3. Connect IGBT terminals in forward bias and keep VCE = 0.8V by varying V1. 4.\nBy varying V2, note the gate–emitter voltage VGE corresponding current through IGBT, IC, as per shown in the observation table.\n5. Similarly, repeat the above step 3 for VCE = 1V by varying V1. 6.\nPlot the IGBT characteristics."
               },
               {
                 "id": "procedure_002",
@@ -7201,7 +7201,7 @@
                 "id": "equipments_001",
                 "type": "text",
                 "order": 1,
-                "text": "1.\nBEL-COT Trainer kit.\n2.\nPower Supply.\n3.\nPatch cords.\n4.\nMulti-meter."
+                "text": "1. BEL-COT Trainer kit.\n2. Power Supply.\n3. Patch cords.\n4. Multi-meter."
               }
             ],
             "result": [],
@@ -7212,7 +7212,7 @@
                   "id": "datasheet_001",
                   "type": "text",
                   "order": 1,
-                  "text": "7\n\n9 3\nEXP. 1\nTO STUDY THE WORKING OF RESISTORS.\n15 4\nEXP. 2\nTO STUDY THE WORKING OF CAPACITORS.\n21 5\nEXP. 3\nTO STUDY THE WORKING OF INDUCTORS.\n27 6\nEXP. 4\nTO STUDY THE WORKING OF POTENTIOMETER.\n31 7\nEXP. 5\nTO STUDY THE WORKING OF RELAY.\n35 8\nEXP.6\nTO STUDY THE FREQUENCY RESPONSE WORKING OF OPTO-\nCOUPLAR.\n39 9\nEXP.7\nTO STUDY THE CHARACTERISTICS OF Si-DIODE.\n45 10\nEXP. 8\nTO STUDY THE CHARACTERISTICS OF FSD-DIODE.\n51 11\nEXP. 9\nTO STUDY THE CHARACTERISTICS OF Ge-DIODE.\n57 12\nEXP.10\nTO STUDY THE CHARACTERISTICS OF ZENER DIODE\n63 13\nEXP. 11\nTO STUDY THE CHARACTERISTICS OF LED.\n67 14\nEXP.12\nTO STUDY THE CHARACTERISTICS OF VARACTOR DIODE.\n73 15\nEXP.13\nTO STUDY THE CHARACTERISTICS OF VDR.\n77 16\nEXP.14\nTO STUDY THE CHARACTERISTICS OF BJT IN CE MODE.\n83 17\nEXP.15\nTO STUDY THE CHARACTERISTICS OF BJT IN CB MODE.\n89 18\nEXP.16\nTO STUDY THE CHARACTERISTICS OF BJT IN CC MODE.\n\n95 19\nEXP.17\nTO STUDY THE CHARACTERISTICS OF JFET.\n101 20\nEXP.18\nTO STUDY THE CHARACTERISTICS OF MOSFET.\n105 21\nEXP.19\nTO STUDY THE CHARACTERISTICS OF UJT.\n109 22\nEXP.20\nTO STUDY THE CHARACTERISTICS OF PUT.\n113 23\nEXP.21\nTO STUDY THE CHARACTERISTICS OF DIAC\n119 24\nEXP.22\nTO STUDY THE CHARACTERISTICS OF TRIAC.\n125 25\nEXP.23\nTO STUDY THE CHARACTERISTICS OF SCR.\n129 26\nEXP.24\nTO STUDY THE CHARACTERISTICS OF IGBT.\n\n1)\nDual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA. 2)\nDual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3)\nBasic component study like resistors, capacitors, inductors and potentiometer. 4)\n6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5)\n5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6)\n4 different types of power component study like DIAC, TRIAC, SCR and IGBT. 7)\nOpto-copular and relay study.\n8)\n16 Resistors bank with different wattage.\n9)\n6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
+                  "text": "1) Dual Isolated power supply +35V,-12V, GND and +35VA,-12VA, AGND 500mA.\n2) Dual DC 0 to 30V, 0 to 30VA Variable On-Board power supply.\n3) Basic component study like resistors, capacitors, inductors and potentiometer.\n4) 6 different types of diode characteristics study like General purpose diode, Ge Diode, FSD, Zener Diode, LED and Varactor Diode.\n5) 5 different types of transistors characteristics study like BJT, JFET, MOSFET, UJT and PUT.\n6) 4 different types of power component study like DIAC, TRIAC, SCR and IGBT.\n7) Opto-copular and relay study.\n8) 16 Resistors bank with different wattage.\n9) 6 Capacitors bank.\n10) 2 inductors.\n11) 1 Potentiometer.\n12) 3 diodes.\n13) 1 Bread board."
                 }
               ],
               "blockDiagram": [],

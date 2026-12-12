@@ -31,7 +31,7 @@
                 "id": "theory_001",
                 "type": "text",
                 "order": 1,
-                "text": "1)\nInput Offset Voltage\nIn an operational amplifier, the input offset voltage is the difference in the voltage between the + and - input pins when negative feedback is applied. In a comparator, the input offset voltage is the comparison voltage (threshold voltage) error. Although ideally 0, in an operational amplifier, there is a difference between VBE of the + and - input transistors in the input-stage differential amplifier, which becomes the input offset voltage.\n\nIn actual use; for example when using an operational amplifier with an input offset voltage of VlO ≤ ±5mV, if ×100 amplification is created, there will be an error of up to ±5×100= ±500mV at the output. Therefore, when using a circuit that handles very small input signals, you must either select a product with a small input offset voltage, or adjust the offset externally."
+                "text": "1) Input Offset Voltage\nIn an operational amplifier, the input offset voltage is the difference in the voltage between the + and - input pins when negative feedback is applied. In a comparator, the input offset voltage is the comparison voltage (threshold voltage) error. Although ideally 0, in an operational amplifier, there is a difference between VBE of the + and - input transistors in the input-stage differential amplifier, which becomes the input offset voltage.\n\nIn actual use; for example when using an operational amplifier with an input offset voltage of VlO ≤ ±5mV, if ×100 amplification is created, there will be an error of up to ±5×100= ±500mV at the output. Therefore, when using a circuit that handles very small input signals, you must either select a product with a small input offset voltage, or adjust the offset externally."
               },
               {
                 "id": "theory_002",
@@ -141,7 +141,7 @@
                 "id": "procedure_011",
                 "type": "text",
                 "order": 11,
-                "text": "- Measure the output voltage and mark as Vo’. Calculate the IB2 using formula, IB2= Vo’/ 220K.\n- Now by using IB1and IB2calculate input offset current Iio= | IB1 – IB2| and input bias current IB = | IB1 + IB2| / 2\n\nEXAMPLE\nVo” is measured as 2.4V. Therefore IB1=2.4/ 220K\nIB1 = 10.4uA.\nVo’ is measured as -0.5V. Therefore IB2 =-0.5/ 220K\nIB2= -2.27uA.\nInput bias current IB can be calculated by using IB1 & IB2.\nThus Input bias current = |10.4| + | 2.27| / 2\n= 6.585uA.\nAnd Input offset current = |10.4| - | 2.27|\n= 8.63uA\n\n2)\nResponse Time\nThe response time prescribes the time between when a signal input to the comparator exceeds the reference voltage (Vref) and when the output amplitude reaches 50%. See figure below."
+                "text": "- Measure the output voltage and mark as Vo’. Calculate the IB2 using formula, IB2= Vo’/ 220K.\n- Now by using IB1and IB2calculate input offset current Iio= | IB1 – IB2| and input bias current IB = | IB1 + IB2| / 2\n\nEXAMPLE\nVo” is measured as 2.4V. Therefore IB1=2.4/ 220K\nIB1 = 10.4uA.\nVo’ is measured as -0.5V. Therefore IB2 =-0.5/ 220K\nIB2= -2.27uA.\nInput bias current IB can be calculated by using IB1 & IB2.\nThus Input bias current = |10.4| + | 2.27| / 2\n= 6.585uA.\nAnd Input offset current = |10.4| - | 2.27|\n= 8.63uA\n\n2) Response Time\nThe response time prescribes the time between when a signal input to the comparator exceeds the reference voltage (Vref) and when the output amplitude reaches 50%. See figure below."
               },
               {
                 "id": "procedure_012",
@@ -394,7 +394,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7V using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Adjust 10Vp-p triangular wave of frequency 1 KHz from function generator and connect to pin 3 of LM710.\n- Observe the output on DSO at pin 9 of LM710.\n- O/p of the comparator switches to Positive level when i/p is greater than 0v and o/p of the comparator switches to Negative level when i/p is less than 0v\n\nOBSERVATION & WAVEFORMS:-\n\nOutput of comparatoris up to 3.2V when it is switches to positive level and -0.5V when it switches to negative level.\n\n1)\nComparator output for\n2) Comparator output for input frequency of 1 KHz input frequency of 10 KHz"
+                "text": "- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7V using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Adjust 10Vp-p triangular wave of frequency 1 KHz from function generator and connect to pin 3 of LM710.\n- Observe the output on DSO at pin 9 of LM710.\n- O/p of the comparator switches to Positive level when i/p is greater than 0v and o/p of the comparator switches to Negative level when i/p is less than 0v\n\nOBSERVATION & WAVEFORMS:-\n\nOutput of comparatoris up to 3.2V when it is switches to positive level and -0.5V when it switches to negative level.\n\n1) Comparator output for\n2) Comparator output for input frequency of 1 KHz input frequency of 10 KHz"
               },
               {
                 "id": "procedure_004",
@@ -420,7 +420,7 @@
                 "id": "procedure_006",
                 "type": "text",
                 "order": 6,
-                "text": "3)\nComparator output for\n4) Comparator output for input frequency of 10 KHz. input frequency of 2MHz."
+                "text": "3) Comparator output for\n4) Comparator output for input frequency of 10 KHz. input frequency of 2MHz."
               },
               {
                 "id": "procedure_007",
@@ -874,7 +874,7 @@
                 "id": "procedure_003",
                 "type": "text",
                 "order": 3,
-                "text": "- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7V using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Adjust 6VDC triangular wave of frequency 10 KHz from function generator and connect to pin 4 of LM710. it will act as carrier.\n- Adjust 2Vp-p sine wave of frequency 500Hz from function generator and connect to pin 3 of LM710. This will act as modulating signal.\n- Observe the output of comparator with respect to input modulating signal.\n- Observe the effect of output by varying the frequency and amplitude of the modulating signal.\n\nOBSERVATION AND WAVEFORMS:-\n\n1)\nPWM output for modulating signal\n2) PWM output for modulating signal of 500Hz. of 1 KHz"
+                "text": "- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7V using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Adjust 6VDC triangular wave of frequency 10 KHz from function generator and connect to pin 4 of LM710. it will act as carrier.\n- Adjust 2Vp-p sine wave of frequency 500Hz from function generator and connect to pin 3 of LM710. This will act as modulating signal.\n- Observe the output of comparator with respect to input modulating signal.\n- Observe the effect of output by varying the frequency and amplitude of the modulating signal.\n\nOBSERVATION AND WAVEFORMS:-\n\n1) PWM output for modulating signal\n2) PWM output for modulating signal of 500Hz. of 1 KHz"
               },
               {
                 "id": "procedure_004",
@@ -3295,7 +3295,7 @@
                 "id": "procedure_001",
                 "type": "text",
                 "order": 1,
-                "text": "A) Study of VCO, Lock Range and Capture Range.\n\n1.\nConnect the circuit using the component values as shown in the figure below."
+                "text": "A) Study of VCO, Lock Range and Capture Range.\n\n1. Connect the circuit using the component values as shown in the figure below."
               },
               {
                 "id": "procedure_002",
