@@ -1,0 +1,441 @@
+{
+  "source": "src/data/products.js",
+  "categories": [
+    {
+      "categoryId": "analog-communication",
+      "categoryName": "Analog Communication",
+      "hiddenInApp": false,
+      "products": [
+        {
+          "productId": "acs",
+          "productName": "ACS: Analog Communication Training System",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "acl-am",
+          "productName": "ACL-AM: Amplitude Modulation Transmitter",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "acl-ad",
+          "productName": "ACL-AD: Amplitude Demodulation Receiver",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "acl-am-fm",
+          "productName": "ACL-AM-FM: AM - FM Radio Receiver Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "acl-fm",
+          "productName": "ACL-FM: Frequency Modulation Transmitter",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "acl-fd",
+          "productName": "ACL-FD: Frequency Demodulation Receiver",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "acl-np",
+          "productName": "ACL-NP: Noise Power Spectral Density Measurement Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "acl-fdm",
+          "productName": "ACL-FDM: Frequency Division Multiplexing Trainer Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "acl-fil",
+          "productName": "ACL-FIL: Filter / Noise and Audio Amplifier",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "acl-fs",
+          "productName": "ACL-FS: Fourier Synthesis Kit",
+          "hiddenInApp": false
+        }
+      ]
+    },
+    {
+      "categoryId": "ai-machine-learning",
+      "categoryName": "Artificial Intelligence",
+      "hiddenInApp": true,
+      "products": [
+        {
+          "productId": "ai-orin-nano",
+          "productName": "AI-ORIN-NANO: Jetson Orin Nano Developer Kit",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "ai-sensor",
+          "productName": "AI-SENSOR: AI Sensor Kit",
+          "hiddenInApp": true
+        }
+      ]
+    },
+    {
+      "categoryId": "basic-electronics",
+      "categoryName": "Basic Electronics",
+      "hiddenInApp": false,
+      "products": [
+        {
+          "productId": "bel-cot",
+          "productName": "BEL-COT: Discrete Component Trainer Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "bel-tat",
+          "productName": "BEL-TAT: Transistor Application Trainer Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "bel-opt",
+          "productName": "BEL-OPT: Op-Amp Trainer Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "bel-nbt",
+          "productName": "BEL-NBT: Networks And Bridges Trainer Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "bel-ada",
+          "productName": "BEL-ADA: Analog To Digital And Digital To Analog Converter Trainer",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "bel-lit",
+          "productName": "BEL-LIT: Linear IC Trainer Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "bel-dit",
+          "productName": "BEL-DIT: Digital IC Trainer Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "basic_electronics",
+          "productName": "BEL-ADT: Analog And Digital Trainer Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "bel-pet",
+          "productName": "BEL-PET: Power Electronics Trainer Kit",
+          "hiddenInApp": false
+        }
+      ]
+    },
+    {
+      "categoryId": "computer-networks",
+      "categoryName": "Computer Networks",
+      "hiddenInApp": true,
+      "products": [
+        {
+          "productId": "nl-lts",
+          "productName": "NL-LTS: Local Area Network Trainer Kit",
+          "hiddenInApp": true
+        }
+      ]
+    },
+    {
+      "categoryId": "controls-instrumentation",
+      "categoryName": "Controls and Instrumentation",
+      "hiddenInApp": true,
+      "products": [
+        {
+          "productId": "cl-plc",
+          "productName": "CL-PLC: Programmable Logic Controller Trainer Kit",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "pcb-b",
+          "productName": "PCB-B: Basic PCB Manufacturing Lab Setup",
+          "hiddenInApp": true
+        }
+      ]
+    },
+    {
+      "categoryId": "digital-communication",
+      "categoryName": "Digital Communication",
+      "hiddenInApp": false,
+      "products": [
+        {
+          "productId": "dcs-a",
+          "productName": "DCS-A: Advanced Digital Communication Training System",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "dcs-b",
+          "productName": "DCS-B: Basic Digital Communication Training System",
+          "hiddenInApp": false
+        }
+      ]
+    },
+    {
+      "categoryId": "embedded-system",
+      "categoryName": "Embedded System",
+      "hiddenInApp": true,
+      "products": [
+        {
+          "productId": "embedded_trainer",
+          "productName": "PL-ARM: LPC2478 ARM 7 Trainer Kit",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "pl-dsp",
+          "productName": "PL-DSP: TMS320C6745-Based DSP Trainer Kit",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "pl-stm",
+          "productName": "PL-STM: STM32 Series Cortex-M7 Based Embedded Development Kit",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "pl-universal",
+          "productName": "PL-UNIVERSAL: Universal Embedded Trainer Kit (Arduino, Raspberry Pi, ESP32, STM32, MSP)",
+          "hiddenInApp": true
+        }
+      ]
+    },
+    {
+      "categoryId": "fiber-optics",
+      "categoryName": "Fiber Optics",
+      "hiddenInApp": false,
+      "products": [
+        {
+          "productId": "fol-physics",
+          "productName": "FOL-PHYSICS: Physics of Fiber Optic Lab",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-b-p",
+          "productName": "FOL-B-P: Fiber Optic Communication Trainer",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-a-f",
+          "productName": "FOL-A-P: Advanced Fiber Optic Communication Trainer Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-m-gp",
+          "productName": "FOL-M-GP: Fiber Optic Trainer Kit for Glass and Plastic Fiber",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-mi",
+          "productName": "FOL-MI: Michelson Interferometer Experimental Setup",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-mzm",
+          "productName": "FOL-MZ: Mach-Zehnder Interferometer Experimental Setup",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-wave",
+          "productName": "FOL-WAVE: Construction and Study of Mode Properties of Planar Waveguide",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-dual",
+          "productName": "FOL-DUAL: Dual-Wavelength Fiber Optics Laser Source and Detector Module",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-passive",
+          "productName": "FOL-PASSIVE: Fiber Optic Passive Component Module",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-fiber",
+          "productName": "FOL-FIBER / FOL-CD: Fiber Optic Cable Module and Chromatic Dispersion Module",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-cwdm",
+          "productName": "FOL-CWDM: Coarse WDM and Bragg Grating Module",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-edfa",
+          "productName": "FOL-EDFA: Erbium-Doped Fiber Amplifier Module",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "fol-event",
+          "productName": "FOL-EVENT: Fiber Optic Event Module",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "al-dl-series",
+          "productName": "AL & DL Series: Fiber Optic Links",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "al-dl-fol-apd",
+          "productName": "AL-DL / FOL-APD: Analog/Digital Link for Plastic Fiber and Avalanche Photodiode Detector Module",
+          "hiddenInApp": false
+        }
+      ]
+    },
+    {
+      "categoryId": "iot-laboratory",
+      "categoryName": "Internet of Things",
+      "hiddenInApp": true,
+      "products": [
+        {
+          "productId": "iot-laboratory",
+          "productName": "WL-WSN: Wireless Sensor and IoT Network Laboratory",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "wl-iot",
+          "productName": "WL-IOT: Universal IoT Training System",
+          "hiddenInApp": true
+        }
+      ]
+    },
+    {
+      "categoryId": "quantum-physics",
+      "categoryName": "Quantum Physics",
+      "hiddenInApp": false,
+      "products": [
+        {
+          "productId": "qp-crypto",
+          "productName": "QP-CRYPTO: Quantum Cryptography Analogy Demonstration Kit",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "qp-diffraction",
+          "productName": "QP-DIFFRACTION: Detector Based Apparatus for Diffraction Experiments",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "qp-eiv",
+          "productName": "QP-EIV: Quantum Efficiency and IV Measurement System",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "qp-esr",
+          "productName": "QP-ESR: Quantum Efficiency and Spectral Response Measurement System",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "qp-mi",
+          "productName": "QP-MI: Michelson Interferometer Experimental Setup",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "qp-mz",
+          "productName": "QP-MZ: Mach-Zehnder Interferometer Experimental Setup",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "qp-pw",
+          "productName": "QP-PW: Apparatus for the Study of Polarisation by Waveplates",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "qp-solar",
+          "productName": "QP-SOLAR: Solar Cell / Photo Detector Characterisation System",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "qp-srm",
+          "productName": "QP-SRM: Spectral Response Measurement Apparatus",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "qp-zeeman",
+          "productName": "QP-ZEEMAN: Zeeman Effect Apparatus",
+          "hiddenInApp": false
+        }
+      ]
+    },
+    {
+      "categoryId": "rf-microwave-antenna",
+      "categoryName": "RF / Microwave / Antenna / Radar",
+      "hiddenInApp": false,
+      "products": [
+        {
+          "productId": "antenna_trainer",
+          "productName": "RFL-AMS-A: 4GHz Motorised Antenna Training System",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "rfl-drt",
+          "productName": "RFL-DRT: 24GHz FSK Doppler Radar Training System",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "rfl-mct-a-3g",
+          "productName": "RFL-MCT: 3GHz Microstrip Component Training System",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "rfl-mmtlt",
+          "productName": "RFL-MMTLT: Motorised Transmission Line Training System",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "rf_trainer",
+          "productName": "RFL-RFT: RF Circuit Trainer System",
+          "hiddenInApp": false
+        },
+        {
+          "productId": "vna-libre",
+          "productName": "VNA-LIBRE: 6GHz PC Based Vector Network Analyser",
+          "hiddenInApp": true
+        }
+      ]
+    },
+    {
+      "categoryId": "sdr-mobile-telephony",
+      "categoryName": "SDR and Mobile Telephony",
+      "hiddenInApp": true,
+      "products": [
+        {
+          "productId": "sdr-b",
+          "productName": "SDR-B: Software Defined Radio",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "sdr-mimo",
+          "productName": "SDR-MIMO: 2x2 MIMO Software Defined Radio",
+          "hiddenInApp": true
+        }
+      ]
+    },
+    {
+      "categoryId": "vlsi",
+      "categoryName": "VLSI",
+      "hiddenInApp": true,
+      "products": [
+        {
+          "productId": "vl-cpld-basic",
+          "productName": "VL-CPLD: CPLD Trainer Kit",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "vl-kria",
+          "productName": "VL-KRIA: Zynq UltraScale+ MPSoC Based Vision AI Starter Kit",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "spartan-7-platform",
+          "productName": "VL-SPARTAN7: Spartan-7 SoM with Basic Carrier Board",
+          "hiddenInApp": true
+        },
+        {
+          "productId": "vl-zynq",
+          "productName": "VL-ZYNQ: Zynq 7000 Series SoM with Advanced Carrier Board",
+          "hiddenInApp": true
+        }
+      ]
+    }
+  ]
+}

@@ -280,3 +280,40 @@ def get_product_defaults(category_name: str, product_name: str):
 
 def product_count():
     return sum(len(category['products']) for category in PRODUCT_CATALOG)
+
+
+# --- App product list (Dec 2026) -------------------------------------------------------------------------
+# When app_products.json is present (made by tools/sync_product_list.py from the app's src/data/products.js),
+# the filler shows exactly the app's products and IDs instead of the old list above.
+import json as _json
+from pathlib import Path as _Path
+
+_APP_PRODUCTS = _Path(__file__).resolve().parent / 'app_products.json'
+_APP_IDS_BY_NAME = {}
+
+if _APP_PRODUCTS.exists():
+    _data = _json.loads(_APP_PRODUCTS.read_text(encoding='utf-8'))
+    PRODUCT_CATALOG = []
+    for _category in _data.get('categories', []):
+        _label = _category['categoryName'] + (' (hidden in app)' if _category.get('hiddenInApp') else '')
+        _names = []
+        for _product in _category['products']:
+            _name = _product['productName']
+            _names.append(_name)
+            _APP_IDS_BY_NAME[(_label, _name)] = (_category['categoryId'], _product['productId'], _category['categoryName'])
+        PRODUCT_CATALOG.append({'categoryName': _label, 'categoryId': _category['categoryId'], 'products': _names})
+
+    _old_get_product_defaults = get_product_defaults
+
+    def get_product_defaults(category_name: str, product_name: str):
+        found = _APP_IDS_BY_NAME.get((category_name, product_name))
+        if not found:
+            return _old_get_product_defaults(category_name, product_name)
+        category_id, product_id, plain_category_name = found
+        return {
+            'categoryName': plain_category_name,
+            'categoryId': category_id,
+            'productName': product_name,
+            'productId': product_id,
+            'manualId': product_id,
+        }
