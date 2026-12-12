@@ -1,0 +1,1691 @@
+{
+  "manuals": {
+    "vl-cpld-basic": {
+      "manualId": "vl-cpld-basic",
+      "productId": "vl-cpld-basic",
+      "categoryId": "vlsi",
+      "productName": "VL-CPLD: CPLD Trainer Kit",
+      "categoryName": "VLSI",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/DSP.EMBEDDED.VLSI/VL-CPLD_VER-26.0/VL-CPLD-VER.26.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "Ceate new VHDL design project using Xilinx ISE (13.4).",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp1/fig_003.webp",
+                "imageFiles": [
+                  "images/exp1/fig_003.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_002",
+                "type": "text",
+                "order": 2,
+                "text": "5.2 DESIGN FLOW\n- DESIGN ENTRY\n- SIMULATION\n- SYNTHESIS\n- IMPLEMENTATION\n- DEVICE PROGRAMMING\n\nSample Design of Half Adder is used to explain the Design Flow. 5.3 DESIGN DESCRIPTION"
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp1/fig_004.webp",
+                "imageFiles": [
+                  "images/exp1/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_004",
+                "type": "text",
+                "order": 4,
+                "text": "5.4 TRUTH TABLE OF HALF ADDER: -"
+              },
+              {
+                "id": "theory_005",
+                "type": "table",
+                "order": 5,
+                "columns": [
+                  "Inputs",
+                  "",
+                  "Output",
+                  ""
+                ],
+                "rows": [
+                  [
+                    "A",
+                    "B",
+                    "Sum",
+                    "Carry"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "1",
+                    "0",
+                    "1",
+                    "0"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "0",
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "id": "theory_006",
+                "type": "text",
+                "order": 6,
+                "text": "5.5 VHDL CODE FOR HALF ADDER Library IEEE;\nUse IEEE.STD_LOGIC_1164.ALL; Use IEEE.STD_LOGIC_ARITH.ALL;\n\nUse IEEE.STD_LOGIC_UNSIGNED.ALL;\n\nEntity half_adder is\nPort (a: in std_logic;\nb: in std_logic;\nsum: out std_logic;\ncarry: out std_logic);\nend full_adder;\n\narchitecture Behavioural of half_adder is\n\nbegin\n\nsum <= a xor b;\ncarry <= a and b;\n\nend Behavioural;\n\n5.6 STEPS TO IMPLEMENT THE HALF ADDER IN CPLD USING XILINX ISE (13.4)\n\nStep 1\nStart the Xilinx Project Navigator by using the desktop shortcut or by using the :\nStart →Programs →Xilinx ISE design suite(13.4)"
+              },
+              {
+                "id": "theory_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp1/fig_005.webp",
+                "imageFiles": [
+                  "images/exp1/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_008",
+                "type": "text",
+                "order": 8,
+                "text": "Step 2\nTo Create a new project, Click on file, select New Project"
+              },
+              {
+                "id": "theory_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp1/fig_006.webp",
+                "imageFiles": [
+                  "images/exp1/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_010",
+                "type": "text",
+                "order": 10,
+                "text": "Step 3: enter project location, project name and programming language as HDL. Click on NEXT."
+              },
+              {
+                "id": "theory_011",
+                "type": "image",
+                "order": 11,
+                "imageFile": "images/exp1/fig_007.webp",
+                "imageFiles": [
+                  "images/exp1/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_012",
+                "type": "text",
+                "order": 12,
+                "text": "Step 4: enter information about the target CPLD as shown in below window. Click on NEXT."
+              },
+              {
+                "id": "theory_013",
+                "type": "image",
+                "order": 13,
+                "imageFile": "images/exp1/fig_008.webp",
+                "imageFiles": [
+                  "images/exp1/fig_008.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_014",
+                "type": "text",
+                "order": 14,
+                "text": "Step 5: right click on device and select New source."
+              },
+              {
+                "id": "theory_015",
+                "type": "image",
+                "order": 15,
+                "imageFile": "images/exp1/fig_009.webp",
+                "imageFiles": [
+                  "images/exp1/fig_009.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_016",
+                "type": "text",
+                "order": 16,
+                "text": "Step 6: Select VHDL module, give file name and click on Next."
+              },
+              {
+                "id": "theory_017",
+                "type": "image",
+                "order": 17,
+                "imageFile": "images/exp1/fig_010.webp",
+                "imageFiles": [
+                  "images/exp1/fig_010.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_018",
+                "type": "text",
+                "order": 18,
+                "text": "Step 7: Enter IO port name and their directions in respective fields and click on Next."
+              },
+              {
+                "id": "theory_019",
+                "type": "image",
+                "order": 19,
+                "imageFile": "images/exp1/fig_011.webp",
+                "imageFiles": [
+                  "images/exp1/fig_011.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_020",
+                "type": "text",
+                "order": 20,
+                "text": "Step 8: follow the onscreen instruction, finally a workspace will open as follows. Write code for half adder as shown. Save the project."
+              },
+              {
+                "id": "theory_021",
+                "type": "image",
+                "order": 21,
+                "imageFile": "images/exp1/fig_012.webp",
+                "imageFiles": [
+                  "images/exp1/fig_012.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_022",
+                "type": "text",
+                "order": 22,
+                "text": "Step 9:To synthesize the design, double click on Synthesize-XST"
+              },
+              {
+                "id": "theory_023",
+                "type": "image",
+                "order": 23,
+                "imageFile": "images/exp1/fig_013.webp",
+                "imageFiles": [
+                  "images/exp1/fig_013.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_024",
+                "type": "text",
+                "order": 24,
+                "text": "Step 10:To apply constraints, Right click on device select new file."
+              },
+              {
+                "id": "theory_025",
+                "type": "image",
+                "order": 25,
+                "imageFile": "images/exp1/fig_014.webp",
+                "imageFiles": [
+                  "images/exp1/fig_014.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_026",
+                "type": "text",
+                "order": 26,
+                "text": "Step 11:Select Implementation Constraint file, enter file name and click next and finish."
+              },
+              {
+                "id": "theory_027",
+                "type": "image",
+                "order": 27,
+                "imageFile": "images/exp1/fig_015.webp",
+                "imageFiles": [
+                  "images/exp1/fig_015.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_028",
+                "type": "text",
+                "order": 28,
+                "text": "Step 12:A constraint file will be created and save under main .VHD file as shown. Double click on edit constraints to apply the constraint in text format."
+              },
+              {
+                "id": "theory_029",
+                "type": "image",
+                "order": 29,
+                "imageFile": "images/exp1/fig_016.webp",
+                "imageFiles": [
+                  "images/exp1/fig_016.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_030",
+                "type": "text",
+                "order": 30,
+                "text": "Step13: Apply the input and output constraint by referring the appendix A. click on save. Step14: To generate the programming file click on .VHD file and then double click on generate programming file."
+              },
+              {
+                "id": "theory_031",
+                "type": "image",
+                "order": 31,
+                "imageFile": "images/exp1/fig_017.webp",
+                "imageFiles": [
+                  "images/exp1/fig_017.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_032",
+                "type": "text",
+                "order": 32,
+                "text": "Step 15: Once all the processes are completed successfully the following screen appears"
+              },
+              {
+                "id": "theory_033",
+                "type": "image",
+                "order": 33,
+                "imageFile": "images/exp1/fig_018.webp",
+                "imageFiles": [
+                  "images/exp1/fig_018.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_034",
+                "type": "text",
+                "order": 34,
+                "text": "Step 16:To download the generated .bit file into target device, go to Start- all Programs- Xilinx ISE Design Suite- ISE Design Tool – Tool - Impact and click on OK."
+              },
+              {
+                "id": "theory_035",
+                "type": "image",
+                "order": 35,
+                "imageFile": "images/exp1/fig_019.webp",
+                "imageFiles": [
+                  "images/exp1/fig_019.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_036",
+                "type": "text",
+                "order": 36,
+                "text": "Step 17:Blank utility will open as follows,"
+              },
+              {
+                "id": "theory_037",
+                "type": "image",
+                "order": 37,
+                "imageFile": "images/exp1/fig_020.webp",
+                "imageFiles": [
+                  "images/exp1/fig_020.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_038",
+                "type": "text",
+                "order": 38,
+                "text": "Step 18:Double click on Boundary Scan."
+              },
+              {
+                "id": "theory_039",
+                "type": "image",
+                "order": 39,
+                "imageFile": "images/exp1/fig_021.webp",
+                "imageFiles": [
+                  "images/exp1/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_040",
+                "type": "text",
+                "order": 40,
+                "text": "Step 19:Go to output and select Cable Setup."
+              },
+              {
+                "id": "theory_041",
+                "type": "image",
+                "order": 41,
+                "imageFile": "images/exp1/fig_022.webp",
+                "imageFiles": [
+                  "images/exp1/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_042",
+                "type": "text",
+                "order": 42,
+                "text": "Step 20:Check mark on Digilent USB JTAG Cable and select the setting shown in below image"
+              },
+              {
+                "id": "theory_043",
+                "type": "image",
+                "order": 43,
+                "imageFile": "images/exp1/fig_023.webp",
+                "imageFiles": [
+                  "images/exp1/fig_023.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_044",
+                "type": "text",
+                "order": 44,
+                "text": "Step 21: Right click and select Initialize chain."
+              },
+              {
+                "id": "theory_045",
+                "type": "image",
+                "order": 45,
+                "imageFile": "images/exp1/fig_024.webp",
+                "imageFiles": [
+                  "images/exp1/fig_024.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_046",
+                "type": "text",
+                "order": 46,
+                "text": "Step 22: If the device is identified successfully it will show message as “Identify Succeeded”"
+              },
+              {
+                "id": "theory_047",
+                "type": "image",
+                "order": 47,
+                "imageFile": "images/exp1/fig_025.webp",
+                "imageFiles": [
+                  "images/exp1/fig_025.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_048",
+                "type": "text",
+                "order": 48,
+                "text": "Step 23: Right click on the device and select “Assign new Configuration File”"
+              },
+              {
+                "id": "theory_049",
+                "type": "image",
+                "order": 49,
+                "imageFile": "images/exp1/fig_026.webp",
+                "imageFiles": [
+                  "images/exp1/fig_026.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_050",
+                "type": "text",
+                "order": 50,
+                "text": "Step 24: give path of the .jed file generated."
+              },
+              {
+                "id": "theory_051",
+                "type": "image",
+                "order": 51,
+                "imageFile": "images/exp1/fig_027.webp",
+                "imageFiles": [
+                  "images/exp1/fig_027.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_052",
+                "type": "text",
+                "order": 52,
+                "text": "Step 25: Right click on the device and select Program."
+              },
+              {
+                "id": "theory_053",
+                "type": "image",
+                "order": 53,
+                "imageFile": "images/exp1/fig_028.webp",
+                "imageFiles": [
+                  "images/exp1/fig_028.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_054",
+                "type": "text",
+                "order": 54,
+                "text": "Step 26: select from the available options as shown below and click on OK."
+              },
+              {
+                "id": "theory_055",
+                "type": "image",
+                "order": 55,
+                "imageFile": "images/exp1/fig_029.webp",
+                "imageFiles": [
+                  "images/exp1/fig_029.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_056",
+                "type": "text",
+                "order": 56,
+                "text": "Step 27: After successful programming following window appear."
+              },
+              {
+                "id": "theory_057",
+                "type": "image",
+                "order": 57,
+                "imageFile": "images/exp1/fig_030.webp",
+                "imageFiles": [
+                  "images/exp1/fig_030.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_058",
+                "type": "text",
+                "order": 58,
+                "text": "To test the behavior of half adder give proper input from Switch IL0 (a) and IL1 (b) and observe the output on LD0 (sum) and LD1 (carry). To verify the output refer below truth table for half adder.\n\nTruth Table:"
+              },
+              {
+                "id": "theory_059",
+                "type": "image",
+                "order": 59,
+                "imageFile": "images/exp1/fig_031.webp",
+                "imageFiles": [
+                  "images/exp1/fig_031.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VL-CPLD COMPONENT SIDE"
+              },
+              {
+                "id": "functionalBlock_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [],
+            "observation": [],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "5\n\n2. Functional Block Diagram for VL-CPLD 6\n\n- XC2C64A-5VQG100C CPLD device.\n- On board power supply with a polarity free power connector.\n- On board 4 MHz clock and Power On reset circuit.\n- 2X2 Matrix Keyboard.\n- 16 Digital I/Ps and O/Ps with LED indication.\n- Four seven segment Multiplexed Displays.\n- Probing facility: All I/O’s of the device are accessible to the user for external use.\n- Compatible with Xilinx Foundation Series Software. POWER SUPPLY. Adapter is supplied with VL-CPLD Trainer. Required supply voltage for CPLD is generated on board. CPLD The CPLD XC2C64A-5 is in 100-pin VQG100C package designated with site name U1. For detailed pin assignments Refer VL-CPLD circuit provided SEVEN SEGMENT LED DISPLAY Four multiplexed 7-Segment LED displays are provided. For pin assignments of displays Refer Appendix A LEDS There are total 34 LEDs on the Trainer, which are grouped as follows.\n- Sixteen LEDs [IL0 to IL15] indicate the inputs applied by user.\n- Sixteen LEDs [LD0 to LD15] indicate output conditions.\n- POWER-ON LED, is used for power supply indication. For pin assignments of LEDs Refer Appendix A\n\nTEST POINTS [TPS]\nUser can use these points to verify 5V, Ground and Clock\nDIP SWITCHES\nTwo 8 way DIP switches SW1 and SW2 are provided as inputs whose status can be observed on LEDs LD0 to LD15.\nFor Detail pin interface Refer Appendix A\n\nKEYS\nFour keys are provided, in 2X2 matrix configuration.\nFor detail Refer Appendix A\n\nDOWNLOADING CABLE\nFor downloading the design from PC, a 14 Pin box Type connector is provided on board (JTAG). The trainer can be connected to PC's USB port with cable provided."
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "IO test and keyboard display test",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) To write the program to test Inputs switches and output LEDs B) To write the program to interface keys and seven segment display."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VL-CPLD COMPONENT SIDE"
+              },
+              {
+                "id": "functionalBlock_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1) Follow the procedure from step 22 by referring experiment no 1.\n2) Select the given program IO_KEYS_DISPLAY.jed for testing input switches, output LEDs and keys and seven segment display.\n3) Download the program to target board\n4) Corresponding to the changes made on the input switch (IL0-IL15) output (LD0- LD15) will change. E.g. IL0 (S0) => high then LD0 =>glow\n5) Displays DIS0, DIS1, DIS2, &DIS3 will display: - 1 when key K0 is pressed, 2 when key K1 is pressed, 3 when key K2 is pressed & 4 when key K3 is pressed.\n\nPROGRAM\n\nLibrary IEEE;\nUse IEEE.STD_LOGIC_1164.ALL;\nUse IEEE.STD_LOGIC_arith.ALL;\nUse IEEE.STD_LOGIC_unsigned.ALL;\n\nEntity test_board is\nPort ( rst : in STD_LOGIC;\nclk : in STD_LOGIC;\nsl : out STD_LOGIC_VECTOR (1 downto 0);\nrl : in STD_LOGIC_VECTOR (1 downto 0);\nseg7 : out STD_LOGIC_VECTOR (6 downto 0); sel : out STD_LOGIC_VECTOR (3 downto 0); input_s : in STD_LOGIC_VECTOR (15 downto 0); output_s : out STD_LOGIC_VECTOR (15 downto 0)); end test_board;\n\n----------------------------------------------------------------------architecture Behavioral of test_board is\n----------------------------------------------------------------------signal divider\n: std_logic_vector(20 downto 0); signal d\n: std_logic_vector(3 downto 0); signal sclock\n: std_logic;\nsignal dclock\n: std_logic;\nsignal ored\n: std_logic;\nsignal interupt\n: std_logic;\nsignal scan\n: std_logic;\nsignal sl_s\n: std_logic_vector(1 downto 0); signal display_s\n: std_logic_vector(3 downto 0); signal seg7_s\n: std_logic_vector(6 downto 0); ----------------------------------------------------------------------begin\n----------------------------------------------------------------------process(rst, clk)\nbegin\nif(rst = '1')then\ndivider <= (others=>'0');\nelsif(clk'event and clk = '1')then\ndivider <= divider + 1;\nend if;\nend process;\n\nsclock <= divider(16);\ndclock <= divider(13);\n\nprocess(sclock, rst)\nbegin\nif(rst = '1')then\nscan <= '0';\nelsif(sclock'event and sclock='1')then\nscan <= not scan;\nend if;\nend process;\n\nsl_s <= \"01\" when scan = '1' else\n\"10\";\n\nsl <= sl_s;\n\nored <= (not rl(0)) or (not rl(1));\n\nprocess(rst,dclock)\nbegin\nif(rst = '1')then\nd <=(others => '0');\nelsif(dclock'event and dclock = '1')then\nd <= d(2 downto 0) & ored;\nend if;\nend process;\n\ninterupt <= '1' when(d = \"1111\")else\n'0';\n\nprocess(interupt, rst)\nbegin\nif(rst = '1')then\ndisplay_s <= (others=>'0');\nelsif(interupt'event and interupt = '1')then\ndisplay_s <= sl_s & rl;\nend if;\nend process;\n\n-----------------------------------------------------------------------\n\nseg7_s <= \"0110000\" when display_s =\"0101\" else --1 \"1111001\" when display_s =\"1010\" else --20110011 \"0110011\" when display_s =\"1001\" else --31101101 \"1101101\" when display_s =\"0110\" else --41111001 \"0000000\";\n\nseg7 <= not seg7_s;\nsel <= (others=>'1');\n\noutput_s <= input_s;\n\n----------------------------------------------------------------------end Behavioral;\n-----------------------------------------------------------------------\n\nUSER CONSTRAINT:\n\nnet rst loc = p99;\nnet clk loc = p22;\n\nnet sl<0> loc = p89;\nnet sl<1> loc = p90;\n\nnet rl<0> loc = p79;\nnet rl<1> loc = p81;\n\nnet seg7<6> loc = p92;\nnet seg7<5> loc = p91;\nnet seg7<4> loc = p97;\nnet seg7<3> loc = p1;\nnet seg7<2> loc = p2;\nnet seg7<1> loc = p3;\nnet seg7<0> loc = p4;\n\nnet sel<0> loc = p6;\nnet sel<1> loc = p7;\nnet sel<2> loc = p8;\nnet sel<3> loc = p9;\n\nnet input_s<0> loc = p49;\nnet input_s<1> loc = p43;\nnet input_s<2> loc = p42;\nnet input_s<3> loc = p41;\nnet input_s<4> loc = p40;\n\nnet input_s<5> loc = p39; net input_s<6> loc = p37; net input_s<7> loc = p36; net input_s<8> loc = p35; net input_s<9> loc = p34; net input_s<10> loc = p33; net input_s<11> loc = p32; net input_s<12> loc = p30; net input_s<13> loc = p29; net input_s<14> loc = p28; net input_s<15> loc = p27;\n\nnet output_s<0> loc = p77; net output_s<1> loc = p74; net output_s<2> loc = p72; net output_s<3> loc = p71; net output_s<4> loc = p70; net output_s<5> loc = p68; net output_s<6> loc = p67; net output_s<7> loc = p64; net output_s<8> loc = p61; net output_s<9> loc = p60; net output_s<10> loc = p58; net output_s<11> loc = p56; net output_s<12> loc = p55; net output_s<13> loc = p53; net output_s<14> loc = p52; net output_s<15> loc = p50;"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "VL-CPLD-B board and its power supply."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "5\n\n2. Functional Block Diagram for VL-CPLD 6\n\n- XC2C64A-5VQG100C CPLD device.\n- On board power supply with a polarity free power connector.\n- On board 4 MHz clock and Power On reset circuit.\n- 2X2 Matrix Keyboard.\n- 16 Digital I/Ps and O/Ps with LED indication.\n- Four seven segment Multiplexed Displays.\n- Probing facility: All I/O’s of the device are accessible to the user for external use.\n- Compatible with Xilinx Foundation Series Software. POWER SUPPLY. Adapter is supplied with VL-CPLD Trainer. Required supply voltage for CPLD is generated on board. CPLD The CPLD XC2C64A-5 is in 100-pin VQG100C package designated with site name U1. For detailed pin assignments Refer VL-CPLD circuit provided SEVEN SEGMENT LED DISPLAY Four multiplexed 7-Segment LED displays are provided. For pin assignments of displays Refer Appendix A LEDS There are total 34 LEDs on the Trainer, which are grouped as follows.\n- Sixteen LEDs [IL0 to IL15] indicate the inputs applied by user.\n- Sixteen LEDs [LD0 to LD15] indicate output conditions.\n- POWER-ON LED, is used for power supply indication. For pin assignments of LEDs Refer Appendix A\n\nTEST POINTS [TPS]\nUser can use these points to verify 5V, Ground and Clock\nDIP SWITCHES\nTwo 8 way DIP switches SW1 and SW2 are provided as inputs whose status can be observed on LEDs LD0 to LD15.\nFor Detail pin interface Refer Appendix A\n\nKEYS\nFour keys are provided, in 2X2 matrix configuration.\nFor detail Refer Appendix A\n\nDOWNLOADING CABLE\nFor downloading the design from PC, a 14 Pin box Type connector is provided on board (JTAG). The trainer can be connected to PC's USB port with cable provided."
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "To test the Free IOs by generating wave pattern..",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) To write the program to test free IOS"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VL-CPLD COMPONENT SIDE"
+              },
+              {
+                "id": "functionalBlock_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1) Follow the procedure from step 22 by referring experiment no 1.\n2) Select the given program FREE_IO.jed for testing free IOs by generating wave pattern on those lines.\n3) Download the program to target board.\n4) The following should be observed on free ios mentioned in table\na) On C.R.O. measure test points of Clock (4MHz)\nb) On C.R.O observe waveforms for all I/Os present on-board Note - There are total 19 Free I/O’s for TQ100 package, you will have to check all of them.\n5) On every I/O a pulse train is observed\n\nFREE IOS AVAILABLE"
+              },
+              {
+                "id": "procedure_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "LOCATION",
+                  "PIN NO."
+                ],
+                "rows": [
+                  [
+                    "J2-1",
+                    "3"
+                  ],
+                  [
+                    "J2-2",
+                    "1"
+                  ],
+                  [
+                    "J2-3",
+                    "6"
+                  ],
+                  [
+                    "J2-4",
+                    "4"
+                  ],
+                  [
+                    "J2-5",
+                    "8"
+                  ],
+                  [
+                    "J2-6",
+                    "10"
+                  ],
+                  [
+                    "J2-8",
+                    "9"
+                  ],
+                  [
+                    "J2-9",
+                    "12"
+                  ],
+                  [
+                    "J2-10",
+                    "11"
+                  ],
+                  [
+                    "J2-11",
+                    "13"
+                  ],
+                  [
+                    "J2-14",
+                    "14"
+                  ],
+                  [
+                    "J2-16",
+                    "15"
+                  ],
+                  [
+                    "J2-18",
+                    "16"
+                  ],
+                  [
+                    "J2-20",
+                    "17"
+                  ],
+                  [
+                    "J2-22",
+                    "18"
+                  ],
+                  [
+                    "J3-21",
+                    "25"
+                  ],
+                  [
+                    "J3-22",
+                    "28"
+                  ],
+                  [
+                    "J4-1",
+                    "77"
+                  ],
+                  [
+                    "J4-3",
+                    "74"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "PROGRAM\n\n----------------------------------------------------------------------library IEEE;\nuse IEEE.STD_LOGIC_1164.ALL;\nuse IEEE.STD_LOGIC_ARITH.ALL;\nuse IEEE.STD_LOGIC_UNSIGNED.ALL;\n\nentity io_check is\nPort (clk : in std_logic;\nrst : in std_logic;\nIO_S : out std_logic_vector(18 downto 0) );\nend io_check;\n----------------------------------------------------------------------architecture Behavioral of io_check is\n----------------------------------------------------------------------signal shift_s : std_logic_vector(3 downto 0);\n\nbegin\nprocess(clk,rst,shift_s)\nbegin\nif(rst = '1') then\nshift_s(0) <= '1';\nshift_s(3 downto 1) <= (others => '0'); elsif clk'event and clk='1' then\nshift_s <= shift_s(2 downto 0) & shift_s(3); end if;\nend process;\n\nIO_S(18 downto 16 )<=shift_s (2 downto 0) ; IO_S(15 downto 12)<=shift_s ;\nIO_S(11 downto 8)<=shift_s ;\nIO_S(7 downto 4)<=shift_s ;\nIO_S(3 downto 0 )<=shift_s ;\n\nend Behavioral;\n\nUSER CONSTRAINT:\n\n# CLOCK #\nNET clk\nLOC = P22; #J2-2\n\n# RESET #\nNET rst LOC = P99; #J4-1\n\n# IO'S #\nNET IO_S<0>\nLOC = P11; #J2-1 NET IO_S<1>\nLOC = P10; #J2-2 NET IO_S<2>\nLOC = P13; #J2-3 NET IO_S<3>\nLOC = P12; #J2-4 NET IO_S<4>\nLOC = P14; #J2-5 NET IO_S<5>\nLOC = P16; #J2-7 NET IO_S<6>\nLOC = P15; #J2-8 NET IO_S<7>\nLOC = P18; #J2-9 NET IO_S<8>\nLOC = P17; #J2-10 NET IO_S<9>\nLOC = P19; #J2-11 NET IO_S<10>\nLOC = P23; #J3-21 NET IO_S<11>\nLOC = P24; #J3-22 NET IO_S<12>\nLOC = P78; #J4-1 NET IO_S<13>\nLOC = P76; #J4-3\n\nAPPENDIX A:\n\nPIN ASSIGNMENTS FOR VL-CPLD-B\n\nDEDICATED PINS"
+              },
+              {
+                "id": "procedure_004",
+                "type": "table",
+                "order": 4,
+                "columns": [
+                  "FUNCTION",
+                  "PIN NOS"
+                ],
+                "rows": [
+                  [
+                    "GND",
+                    "21, 31, 62, 69, 84,100"
+                  ],
+                  [
+                    "VCCIO, VCCINT",
+                    "26, 57, 38, 51, 88, 98"
+                  ],
+                  [
+                    "TMS",
+                    "47"
+                  ],
+                  [
+                    "TCK",
+                    "48"
+                  ],
+                  [
+                    "TDO",
+                    "83"
+                  ],
+                  [
+                    "TDI",
+                    "45"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "INPUTS\n\nA) SWITCHES:"
+              },
+              {
+                "id": "procedure_006",
+                "type": "table",
+                "order": 6,
+                "columns": [],
+                "rows": [
+                  [
+                    "SW1",
+                    "",
+                    "SW2",
+                    ""
+                  ],
+                  [
+                    "SW1 Pin NO.",
+                    "FPGAPIN NO.",
+                    "SW2 PIN NO.",
+                    "FPGA PIN NO."
+                  ],
+                  [
+                    "1",
+                    "36",
+                    "1",
+                    "27"
+                  ],
+                  [
+                    "2",
+                    "37",
+                    "2",
+                    "28"
+                  ],
+                  [
+                    "3",
+                    "39",
+                    "3",
+                    "29"
+                  ],
+                  [
+                    "4",
+                    "40",
+                    "4",
+                    "30"
+                  ],
+                  [
+                    "5",
+                    "41",
+                    "5",
+                    "32"
+                  ],
+                  [
+                    "6",
+                    "42",
+                    "6",
+                    "33"
+                  ],
+                  [
+                    "7",
+                    "43",
+                    "7",
+                    "34"
+                  ],
+                  [
+                    "8",
+                    "49",
+                    "8",
+                    "35"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "B) KEYS"
+              },
+              {
+                "id": "procedure_008",
+                "type": "table",
+                "order": 8,
+                "columns": [
+                  "FUNCTION",
+                  "PIN NOS"
+                ],
+                "rows": [
+                  [
+                    "SL0F",
+                    "89"
+                  ],
+                  [
+                    "SL1F",
+                    "90"
+                  ],
+                  [
+                    "RL0F",
+                    "79"
+                  ],
+                  [
+                    "RL1F",
+                    "81"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "KEY POSITIONS\nSCAN LINES"
+              },
+              {
+                "id": "procedure_010",
+                "type": "table",
+                "order": 10,
+                "columns": [],
+                "rows": [
+                  [
+                    "",
+                    "SL0F",
+                    "SL1F"
+                  ],
+                  [
+                    "RL0F",
+                    "K0",
+                    "K1"
+                  ],
+                  [
+                    "RL1F",
+                    "K2",
+                    "K3"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "RETURN LINES\n\nD) CLOCK AND POWER ON RESET"
+              },
+              {
+                "id": "procedure_012",
+                "type": "table",
+                "order": 12,
+                "columns": [
+                  "FUNCTION",
+                  "PIN NOS"
+                ],
+                "rows": [
+                  [
+                    "CLOCK",
+                    "22"
+                  ],
+                  [
+                    "RST",
+                    "99"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "OUTPUTS\n\nA) DISPLAY"
+              },
+              {
+                "id": "procedure_014",
+                "type": "table",
+                "order": 14,
+                "columns": [
+                  "SEGMENT",
+                  "PIN NOS"
+                ],
+                "rows": [
+                  [
+                    "SEG AF",
+                    "92"
+                  ],
+                  [
+                    "SEG BF",
+                    "91"
+                  ],
+                  [
+                    "SEG CF",
+                    "97"
+                  ],
+                  [
+                    "SEG DF",
+                    "1"
+                  ],
+                  [
+                    "SEG EF",
+                    "2"
+                  ],
+                  [
+                    "SEG FF",
+                    "3"
+                  ],
+                  [
+                    "SEG GF",
+                    "4"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "B) COMMON CONTROL FOR DISPLAY - COMMON ANODE"
+              },
+              {
+                "id": "procedure_016",
+                "type": "table",
+                "order": 16,
+                "columns": [
+                  "SELECT LINE",
+                  "PIN NOS"
+                ],
+                "rows": [
+                  [
+                    "DIS0F",
+                    "6"
+                  ],
+                  [
+                    "DIS1F",
+                    "7"
+                  ],
+                  [
+                    "DIS2F",
+                    "8"
+                  ],
+                  [
+                    "DIS3F",
+                    "9"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "C) OUTPUT LEDs"
+              },
+              {
+                "id": "procedure_018",
+                "type": "table",
+                "order": 18,
+                "columns": [
+                  "FUNCTION",
+                  "PIN NO.",
+                  "FUNCTION",
+                  "PIN NO."
+                ],
+                "rows": [
+                  [
+                    "LD0F",
+                    "77",
+                    "LD8F",
+                    "61"
+                  ],
+                  [
+                    "LD1F",
+                    "74",
+                    "LD9F",
+                    "60"
+                  ],
+                  [
+                    "LD2F",
+                    "72",
+                    "LD10F",
+                    "58"
+                  ],
+                  [
+                    "LD3F",
+                    "71",
+                    "LD11F",
+                    "56"
+                  ],
+                  [
+                    "LD4F",
+                    "70",
+                    "LD12F",
+                    "55"
+                  ],
+                  [
+                    "LD5F",
+                    "68",
+                    "LD13F",
+                    "53"
+                  ],
+                  [
+                    "LD6F",
+                    "67",
+                    "LD14F",
+                    "52"
+                  ],
+                  [
+                    "LD7F",
+                    "64",
+                    "LD15F",
+                    "50"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "FREE IOS AVAILABLE"
+              },
+              {
+                "id": "procedure_020",
+                "type": "table",
+                "order": 20,
+                "columns": [
+                  "LOCATION",
+                  "PIN NO."
+                ],
+                "rows": [
+                  [
+                    "J2-1",
+                    "11"
+                  ],
+                  [
+                    "J2-2",
+                    "10"
+                  ],
+                  [
+                    "J2-3",
+                    "13"
+                  ],
+                  [
+                    "J2-4",
+                    "12"
+                  ],
+                  [
+                    "J2-5",
+                    "14"
+                  ],
+                  [
+                    "J2-7",
+                    "16"
+                  ],
+                  [
+                    "J2-8",
+                    "15"
+                  ],
+                  [
+                    "J2-9",
+                    "18"
+                  ],
+                  [
+                    "J2-10",
+                    "17"
+                  ],
+                  [
+                    "J2-11",
+                    "19"
+                  ],
+                  [
+                    "J3-21",
+                    "23"
+                  ],
+                  [
+                    "J3-22",
+                    "24"
+                  ],
+                  [
+                    "J4-1",
+                    "78"
+                  ],
+                  [
+                    "J4-3",
+                    "76"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_021",
+                "type": "text",
+                "order": 21,
+                "text": "APPENDIX B:\n\nREFERENCES\n\nBooks on VHDL\n- Fundamentals of Logic Design, by Charles Roth Jr\n- Digital Systems Design using VHDL by Charles Roth Jr,\n- VHDL by Douglas Perry,\n- The Designers Guide to VHDL by Peter Ashenden.\n- VHDL Primer by Jayram Bhaskar.\n- XILINX data book, 2003\n\nBooks on Digital Design\n- Digital Design Principles and Practices by John F. Wakerly\n- Digital design by Morris Mano.\n- An Engineering Approach to Digital Designs by William Fletcher.\n- Digital Logic and computer Design by Morris Mano.\n- Computer Organization by Hamacher, Vranesic and Zaky.\n- Digital System Design and Microprocessors by John P. Hayes.\n- Computer Architecture and Organization by John P. Hayes.\n\nBooks on Verilog\n- Verilog HDL- A Guide To Digital Design & Synthesis By Sameer Palnitkar\n- A Verilog HDL Primer By J. Bhaskar\n- A Verilog HDL Synthesis-A Practical Primer By J. Bhaskar\n\nBooks on CMOS VLSI\n- Principles Of CMOS VLSI Design 2e By Neil H. E. Weste, Kamran Eshraghian\n- Digital Integrated Circuits: A Design Perspective by J. Rabaey.\n- CMOS Digital Integrated Circuits by Pucknell and Eshraghian.\n- Principles of CMOS VLSI Design by Pucknell and Eshraghian\n\nAPPENDIX C:\n\nGLOSSARY\n\nASIC - APPLICATION SPECIFIC INTEGRATED CIRCUIT\nThe common name for semi-custom integrated circuits. These can include digital, linear and mixed-level circuits.\n\nBASIC CELL\nThe smallest physical area on an ASIC array repeated in both the X and Y direction to populate the core matrix. Contains unconnected components that can be programmed individually or in-groups to form macros of varying complexity.\n\nBUILT IN SELF TEST (BIST)\nThe capability of a product to carry out a functional test of itself. Some support from external equipment may be required. BIST usually involves special hardware in the product to generate input stimuli and to analyze test responses.\n\nCPLD - COMPLEX PROGRAMMABLE LOGIC DEVICES\nCPLD's are made up of smaller common macro cells, which are programmable. These are EPROM based devices i.e. their configuration.\n\nCONFIGURATION\nConfiguration is the process of loading design specific programming data into one or more FPGA's to define the functional operation of the internal blocks and their interconnections.\n\nDESIGN FOR TESTABILITY (DFT)\nA strategy to test your ASIC defined at the start of the design process rather than at the end.\n\nEDIF - ELECTRONIC DESING INTERCHANGE FORMAT.\nA textual language designed to allow all forms of electronic design information transfer between different CAD systems. Currently implemented for netlist and schematic circuit descriptions, although there are significant differences between different tool vendor implementations (which may impair portability).\n\nFPGA - FIELD PROGRAMMABLE GATE ARRAY\nThey are arrays of logic blocks, which can be interconnected to form complex logic implementation.\nThey are RAM based devices.\n\nGATE COUNT\nA measure of the size of a design, usually expressed in terms of the equivalent number of basic 2 input nand gates required.\n\nJTAG - Joint Test Action Group\nThis group created the foundation for the IEEE work, to set specifications, that enables board and chip level functional verification of a board during production. It was the Committee that established the Test Access Port (TAP) and boundaryscan architecture defined in IEEE Standard 1149.1-1990.\n\nLIBRARY\n(ASIC library) Set of macros offered by ASIC vendor. Contains hard macro gates (for example, 2-input NAND gate); can also contain soft macro functions (for example, 74161 counter) for improved design productivity.\n\nNETLIST\n(ASIC usage) A representation of an ASIC design as a set of library cells and their interconnections. Frequently, but not necessarily, a text file or set of text files.\n\nRTL - REGISTER TRANSFER LEVEL.\nA subset of behavioural modelling constructs, which can be used to model a circuit at the level of data flowing between a set of registers. This level of abstraction typically contains little timing information, except references to a set of clock edges and features.\n\nSPROM\nSerial Programmable Read Only Memory\n\nUCF - USER CONSTRAINT FILE\nThis is a file where the user has to give the constraints of pin locking according to the Trainer hardware.\nPin locking is - assigning the signals of the code to specific pins of Target Device.\n\nVHDL - VERY HIGH SPEED INTEGRATED CIRCUIT HARDWARE DESCRIPTION LANGUAGE\nDeveloped under guidelines from the U.S. Department of Defence and adapted as IEEE Standard 1076.\n\nXNF - Xillinx Netlist Format.\n\nSOFTWARE INSTALLATION GUIDE\n\nStep1: Browse to the location where you have copied the setup file of the Xilinx Software and click on setup as shown below."
+              },
+              {
+                "id": "procedure_022",
+                "type": "image",
+                "order": 22,
+                "imageFile": "images/exp3/fig_032.webp",
+                "imageFiles": [
+                  "images/exp3/fig_032.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_023",
+                "type": "text",
+                "order": 23,
+                "text": "Step2: The following window opens as shown below, and then click on next."
+              },
+              {
+                "id": "procedure_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp3/fig_033.webp",
+                "imageFiles": [
+                  "images/exp3/fig_033.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_025",
+                "type": "text",
+                "order": 25,
+                "text": "Step3: After step 2the following window opens as shown below, click on Next after accepting the terms and condition."
+              },
+              {
+                "id": "procedure_026",
+                "type": "image",
+                "order": 26,
+                "imageFile": "images/exp3/fig_034.webp",
+                "imageFiles": [
+                  "images/exp3/fig_034.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_027",
+                "type": "text",
+                "order": 27,
+                "text": "Step4: After step 3the following window opens as shown below, click on next after accepting the terms and condition."
+              },
+              {
+                "id": "procedure_028",
+                "type": "image",
+                "order": 28,
+                "imageFile": "images/exp3/fig_035.webp",
+                "imageFiles": [
+                  "images/exp3/fig_035.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_029",
+                "type": "text",
+                "order": 29,
+                "text": "Step5: After step 4the following window opens. Make sure that ISE WebPACK\n\nIcon is check marked as shown below and then click next."
+              },
+              {
+                "id": "procedure_030",
+                "type": "image",
+                "order": 30,
+                "imageFile": "images/exp3/fig_036.webp",
+                "imageFiles": [
+                  "images/exp3/fig_036.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_031",
+                "type": "text",
+                "order": 31,
+                "text": "Step6: After step 5 the following window opens. Make sure that all the icons in the select installation option are checkmarked as shown below and then click next."
+              },
+              {
+                "id": "procedure_032",
+                "type": "image",
+                "order": 32,
+                "imageFile": "images/exp3/fig_037.webp",
+                "imageFiles": [
+                  "images/exp3/fig_037.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_033",
+                "type": "text",
+                "order": 33,
+                "text": "Step7: After step 6 the following window opens. Select the directory where you want the software installed and check mark the import tool preferences\n\nand click next."
+              },
+              {
+                "id": "procedure_034",
+                "type": "image",
+                "order": 34,
+                "imageFile": "images/exp3/fig_038.webp",
+                "imageFiles": [
+                  "images/exp3/fig_038.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_035",
+                "type": "text",
+                "order": 35,
+                "text": "Step8: After step 7 the following window opens. Click on install."
+              },
+              {
+                "id": "procedure_036",
+                "type": "image",
+                "order": 36,
+                "imageFile": "images/exp3/fig_039.webp",
+                "imageFiles": [
+                  "images/exp3/fig_039.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_037",
+                "type": "text",
+                "order": 37,
+                "text": "Step9: On successful installation the following window appears, then click on Finish tab."
+              },
+              {
+                "id": "procedure_038",
+                "type": "image",
+                "order": 38,
+                "imageFile": "images/exp3/fig_040.webp",
+                "imageFiles": [
+                  "images/exp3/fig_040.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_039",
+                "type": "text",
+                "order": 39,
+                "text": "Step10: After step 9 please make sure you shut down and restart your computer. Once you restart the computer follow XILINX 13.4 license download guide.\n\nXILINX13.4 LICENSE FILE DOWNLOAD GUIDE\n\nStep1: Go to All Programs, in that select Xilinx ISE Design Suite 13.4 software tab, in that go to Accessories and after that click on Manage Xilinx Licenses."
+              },
+              {
+                "id": "procedure_040",
+                "type": "image",
+                "order": 40,
+                "imageFile": "images/exp3/fig_041.webp",
+                "imageFiles": [
+                  "images/exp3/fig_041.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_041",
+                "type": "text",
+                "order": 41,
+                "text": "Step2: The following window opens. Then click on Acquire License tab and make sure Get free ISE Web pack license icon is selected as shown"
+              },
+              {
+                "id": "procedure_042",
+                "type": "image",
+                "order": 42,
+                "imageFile": "images/exp3/fig_042.webp",
+                "imageFiles": [
+                  "images/exp3/fig_042.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_043",
+                "type": "text",
+                "order": 43,
+                "text": "Step3: The following window opens after step2. Then click on connect now tab."
+              },
+              {
+                "id": "procedure_044",
+                "type": "image",
+                "order": 44,
+                "imageFile": "images/exp3/fig_043.webp",
+                "imageFiles": [
+                  "images/exp3/fig_043.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_045",
+                "type": "text",
+                "order": 45,
+                "text": "Step4: The following window opens after step3. Then sign in to the Xilinx licensing site using a valid Xilinx user Id and password. If you don’t have Xilinx account then create an account."
+              },
+              {
+                "id": "procedure_046",
+                "type": "image",
+                "order": 46,
+                "imageFile": "images/exp3/fig_044.webp",
+                "imageFiles": [
+                  "images/exp3/fig_044.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_047",
+                "type": "text",
+                "order": 47,
+                "text": "Step5: Once you sign in fill the proper details required for product licensing as shown below and click next."
+              },
+              {
+                "id": "procedure_048",
+                "type": "image",
+                "order": 48,
+                "imageFile": "images/exp3/fig_045.webp",
+                "imageFiles": [
+                  "images/exp3/fig_045.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_049",
+                "type": "text",
+                "order": 49,
+                "text": "Step6: After step 5 the following window appears in that select ISE Design Suite web pack License and click on Generate node lock license."
+              },
+              {
+                "id": "procedure_050",
+                "type": "image",
+                "order": 50,
+                "imageFile": "images/exp3/fig_046.webp",
+                "imageFiles": [
+                  "images/exp3/fig_046.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_051",
+                "type": "text",
+                "order": 51,
+                "text": "Step7: After step 6 the following window appears with checkmark on ISE Design Suite and then click next."
+              },
+              {
+                "id": "procedure_052",
+                "type": "image",
+                "order": 52,
+                "imageFile": "images/exp3/fig_047.webp",
+                "imageFiles": [
+                  "images/exp3/fig_047.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_053",
+                "type": "text",
+                "order": 53,
+                "text": "Step8: After step 7 the following window appears, click next."
+              },
+              {
+                "id": "procedure_054",
+                "type": "image",
+                "order": 54,
+                "imageFile": "images/exp3/fig_048.webp",
+                "imageFiles": [
+                  "images/exp3/fig_048.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_055",
+                "type": "text",
+                "order": 55,
+                "text": "Step9: The following window appears stating that congratulations the license file has been generated and will be mailed to your email ID."
+              },
+              {
+                "id": "procedure_056",
+                "type": "image",
+                "order": 56,
+                "imageFile": "images/exp3/fig_049.webp",
+                "imageFiles": [
+                  "images/exp3/fig_049.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_057",
+                "type": "text",
+                "order": 57,
+                "text": "Step10: Once you get the licence file copy the licence file to the desired location in your computer and then repeat step1 and step2. In step 2 now select Manage Xilinx License tab and then click on Copy License."
+              },
+              {
+                "id": "procedure_058",
+                "type": "image",
+                "order": 58,
+                "imageFile": "images/exp3/fig_050.webp",
+                "imageFiles": [
+                  "images/exp3/fig_050.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_059",
+                "type": "text",
+                "order": 59,
+                "text": "Step11: Select the location where you have copied your License file and click Open."
+              },
+              {
+                "id": "procedure_060",
+                "type": "image",
+                "order": 60,
+                "imageFile": "images/exp3/fig_051.webp",
+                "imageFiles": [
+                  "images/exp3/fig_051.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_061",
+                "type": "text",
+                "order": 61,
+                "text": "Step12: The following window appears after successful license installation."
+              },
+              {
+                "id": "procedure_062",
+                "type": "image",
+                "order": 62,
+                "imageFile": "images/exp3/fig_052.webp",
+                "imageFiles": [
+                  "images/exp3/fig_052.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_063",
+                "type": "text",
+                "order": 63,
+                "text": "Step13: Browse the location where you have copied the Digilent plug-in setup as shown below. Click on digilent adept system_v2.9.4."
+              },
+              {
+                "id": "procedure_064",
+                "type": "image",
+                "order": 64,
+                "imageFile": "images/exp3/fig_053.webp",
+                "imageFiles": [
+                  "images/exp3/fig_053.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_065",
+                "type": "text",
+                "order": 65,
+                "text": "Step14: Following window appears, Click next."
+              },
+              {
+                "id": "procedure_066",
+                "type": "image",
+                "order": 66,
+                "imageFile": "images/exp3/fig_054.webp",
+                "imageFiles": [
+                  "images/exp3/fig_054.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_067",
+                "type": "text",
+                "order": 67,
+                "text": "Step15: After step 14 following window appears. Agree the terms and condition by clicking I agree."
+              },
+              {
+                "id": "procedure_068",
+                "type": "image",
+                "order": 68,
+                "imageFile": "images/exp3/fig_055.webp",
+                "imageFiles": [
+                  "images/exp3/fig_055.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_069",
+                "type": "text",
+                "order": 69,
+                "text": "Step16: After step 15 following window appears. Make sure that the check marks are as shown below and then click next."
+              },
+              {
+                "id": "procedure_070",
+                "type": "image",
+                "order": 70,
+                "imageFile": "images/exp3/fig_056.webp",
+                "imageFiles": [
+                  "images/exp3/fig_056.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_071",
+                "type": "text",
+                "order": 71,
+                "text": "Step17: After step 16 following window appears, click install."
+              },
+              {
+                "id": "procedure_072",
+                "type": "image",
+                "order": 72,
+                "imageFile": "images/exp3/fig_057.webp",
+                "imageFiles": [
+                  "images/exp3/fig_057.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_073",
+                "type": "text",
+                "order": 73,
+                "text": "Step18: On successful installation following window appears after that click next."
+              },
+              {
+                "id": "procedure_074",
+                "type": "image",
+                "order": 74,
+                "imageFile": "images/exp3/fig_058.webp",
+                "imageFiles": [
+                  "images/exp3/fig_058.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_075",
+                "type": "text",
+                "order": 75,
+                "text": "Step19: After step 18 following window appears, Make sure that the check marks are as shown below and then click finish."
+              },
+              {
+                "id": "procedure_076",
+                "type": "image",
+                "order": 76,
+                "imageFile": "images/exp3/fig_059.webp",
+                "imageFiles": [
+                  "images/exp3/fig_059.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "VL-CPLD-B board and its power supply."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "5\n\n2. Functional Block Diagram for VL-CPLD 6\n\n- XC2C64A-5VQG100C CPLD device.\n- On board power supply with a polarity free power connector.\n- On board 4 MHz clock and Power On reset circuit.\n- 2X2 Matrix Keyboard.\n- 16 Digital I/Ps and O/Ps with LED indication.\n- Four seven segment Multiplexed Displays.\n- Probing facility: All I/O’s of the device are accessible to the user for external use.\n- Compatible with Xilinx Foundation Series Software. POWER SUPPLY. Adapter is supplied with VL-CPLD Trainer. Required supply voltage for CPLD is generated on board. CPLD The CPLD XC2C64A-5 is in 100-pin VQG100C package designated with site name U1. For detailed pin assignments Refer VL-CPLD circuit provided SEVEN SEGMENT LED DISPLAY Four multiplexed 7-Segment LED displays are provided. For pin assignments of displays Refer Appendix A LEDS There are total 34 LEDs on the Trainer, which are grouped as follows.\n- Sixteen LEDs [IL0 to IL15] indicate the inputs applied by user.\n- Sixteen LEDs [LD0 to LD15] indicate output conditions.\n- POWER-ON LED, is used for power supply indication. For pin assignments of LEDs Refer Appendix A\n\nTEST POINTS [TPS]\nUser can use these points to verify 5V, Ground and Clock\nDIP SWITCHES\nTwo 8 way DIP switches SW1 and SW2 are provided as inputs whose status can be observed on LEDs LD0 to LD15.\nFor Detail pin interface Refer Appendix A\n\nKEYS\nFour keys are provided, in 2X2 matrix configuration.\nFor detail Refer Appendix A\n\nDOWNLOADING CABLE\nFor downloading the design from PC, a 14 Pin box Type connector is provided on board (JTAG). The trainer can be connected to PC's USB port with cable provided."
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

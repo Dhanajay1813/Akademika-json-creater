@@ -38,7 +38,7 @@ from pdf_optimizer import (
     render_page_thumbnail,
     validate_pdf,
 )
-from typist_pack import APP_SECTION_ORDER, build_pack, experiment_has_content, manual_from_pack, read_pack
+from typist_pack import APP_SECTION_ORDER, app_experiment_for_editing, app_experiments, build_pack, experiment_has_content, manual_from_pack, read_pack
 from validation import human_size, total_upload_size, validate_submission
 from image_optimizer import (
     PROFILES,
@@ -468,11 +468,34 @@ def experiments_panel():
             experiments.sort(key=lambda exp: int(exp.get('displayOrder') or 0))
             st.session_state.selected_experiment_index = next(i for i, exp in enumerate(experiments) if exp['displayOrder'] == int(number))
             st.rerun()
+
+    in_app = app_experiments(manual['productId'])
+    if in_app:
+        st.markdown('**Or fix an experiment that is already in the app**')
+        st.caption('Loads the text, tables and pictures the app has now. Correct only what is wrong, '
+                   'then download the pack as usual.')
+        fix_cols = st.columns([3, 1])
+        options = {f"{e['experimentNumber']} - {e['title']}": e for e in in_app}
+        chosen_label = fix_cols[0].selectbox('Experiment in the app', list(options), key=f"fixpick_{manual['productId']}")
+        if fix_cols[1].button('Load for fixing', use_container_width=True):
+            chosen = options[chosen_label]
+            if any(exp['id'] == chosen['id'] for exp in experiments):
+                st.error(f"{chosen['experimentNumber']} is already in your list. Remove it first to load the app's version.")
+            else:
+                experiment, images = app_experiment_for_editing(manual['productId'], chosen['id'])
+                experiments.append(experiment)
+                experiments.sort(key=lambda exp: int(exp.get('displayOrder') or 0))
+                st.session_state.image_files.update(images)
+                st.session_state.selected_experiment_index = next(i for i, exp in enumerate(experiments) if exp['id'] == chosen['id'])
+                st.rerun()
+    elif manual.get('productId'):
+        st.caption('This product has no experiments in the app yet, so there is nothing to fix; type new ones above.')
+
     if not experiments:
-        st.info('Add the first experiment you are going to type.')
+        st.info('Add the first experiment you are going to type, or load one from the app to fix it.')
         return None
 
-    labels = [f"{exp.get('experimentNumber')} - {exp.get('title') or 'no title yet'}" for exp in experiments]
+    labels = [f"{exp.get('experimentNumber')} - {exp.get('title') or 'no title yet'}" + (' (fixing the app version)' if exp.get('fixOfAppVersion') else '') for exp in experiments]
     index = min(st.session_state.selected_experiment_index, len(labels) - 1)
     index = cols[2].selectbox('Open experiment', range(len(labels)), format_func=lambda i: labels[i], index=index)
     st.session_state.selected_experiment_index = index
@@ -562,6 +585,10 @@ download one file (a *pack*) and send it to Dhananjay. Your typing is then added
 
    Keep the same order as the manual. Leave a tab empty if the manual has nothing for it. **Delete**
    removes a block you don't want.
+
+   **Fixing a mistake that is already in the app?** Instead of step 4, pick the experiment under **Or fix an
+   experiment that is already in the app** and click **Load for fixing**. Everything the app shows comes in.
+   Correct only what is wrong (text, a table, a wrong or blurry picture), then go on to step 7.
 7. **Download pack**: at the bottom, tick the experiments to send and click **Download pack**. If a list of
    things to fix appears, fix them first; the button works after that.
 8. **Send** the downloaded `.zip` file to Dhananjay as it is. Don't open it or rename it.

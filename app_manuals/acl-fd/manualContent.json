@@ -1,0 +1,2659 @@
+{
+  "manuals": {
+    "acl-fd": {
+      "manualId": "acl-fd",
+      "productId": "acl-fd",
+      "categoryId": "analog-communication",
+      "productName": "ACL-FD: Frequency Demodulation Receiver",
+      "categoryName": "Analog Communication",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/ANALOG COMMUNICATION/ACL-FM-FD_VER-26.0/ACL-FM.FD-VER 26.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "Study of Frequency Modulation",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "A.\nTo plot the modulation characteristic of varactor modulator.\nB.\nTo calculate the modulation sensitivity of varactor modulator.\nC.\nTo observe and measure frequency deviation and modulation index of FM. D.\nTo study frequency modulation using reactance modulator and measure the frequency deviation."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "1.1 Frequency Modulation\nIt is a type of modulation in which the frequency of the high frequency (Carrier) is varied in accordance with the instantaneous value of the modulating signal.\n\n1.2 Main Aspects\nConsider a sine wave signal vm(t) with pulse w (FIG. 1.1):\n\nvm(t) = B • sin(w•t)\n\nand another sine wave vc(t) with upper Ω pulse:\n\nvc(t) = A • sin(Ω•t)\n\nThe signal vm(t) is called modulating signal, the signal vc(t) is called carrier signal. Vary the frequency of the carrier vc(t) in a way proportional to the amplitude of the modulating signal vm(t). You obtain a vm(t) frequency modulated diagonal, which can be expressed by the relation:\n\nvm(t) = A • sin [θ(t)]\n\nwithθ(t) instantaneous angle function of vm(t).\n\n1.3 Mathematical Expression Of The Frequency Modulated Signal\nThe instantaneous pulse Ω(t) of the FM signal by definition:\n\nΩ(t) = Ω + K• vm(t)\n\nwithΩ = carrier pulse\nK= modulation sensitivity"
+              },
+              {
+                "id": "theory_002",
+                "type": "table",
+                "order": 2,
+                "columns": [],
+                "rows": [
+                  [
+                    "24",
+                    "J1 J2 J4 J5"
+                  ],
+                  [
+                    "23",
+                    "J3"
+                  ],
+                  [
+                    "22",
+                    ""
+                  ],
+                  [
+                    "21",
+                    "J6"
+                  ],
+                  [
+                    "20",
+                    "J5"
+                  ],
+                  [
+                    "19 2 J13",
+                    "J0 J2"
+                  ],
+                  [
+                    "18 J12",
+                    "J1 J3J4"
+                  ],
+                  [
+                    "17 J11",
+                    "J5"
+                  ],
+                  [
+                    "16 1 J10",
+                    "J2 J"
+                  ],
+                  [
+                    "15 1 J13 J9",
+                    "J4 J6"
+                  ],
+                  [
+                    "14 J12 8",
+                    "J3 J5"
+                  ],
+                  [
+                    "13 J11 J8",
+                    "J0"
+                  ],
+                  [
+                    "12 J10 J7",
+                    "J6"
+                  ],
+                  [
+                    "11 J9",
+                    ""
+                  ],
+                  [
+                    "10 -0.1 -0.2",
+                    "J5"
+                  ],
+                  [
+                    "9 1 J8",
+                    "J2 J4"
+                  ],
+                  [
+                    "8 J6",
+                    "J3"
+                  ],
+                  [
+                    "7 J7",
+                    ""
+                  ],
+                  [
+                    "6 7 J5",
+                    ""
+                  ],
+                  [
+                    "5 6 J4",
+                    "J1"
+                  ],
+                  [
+                    "J3",
+                    ""
+                  ],
+                  [
+                    "0 0.1 0.2 0.3 J2 -0.1",
+                    ""
+                  ],
+                  [
+                    "J1",
+                    ""
+                  ],
+                  [
+                    "J0",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "The instantaneous angle Ω (t) to be used as subject of the sine to obtain the mathematical operation of the FM signal, is detected by integrating Ω (t):\n\nθ(t) = Ω(t) dt\n\nIn the case of modulating sine wave signal [vm(t) = B.sin (w.t)], θ (t) it results:\n\nθ(t) = Ω• (t) – (K•B/w) • cos(w•t)\n\nThe expression of the frequency modulated signal vm(t) becomes:\n\nvm(t) = A • sin[Ω• (t)- (K•B/w) • cos(w•t)]\n\n1.4 Frequency Deviation ΔF And Modulation Index MF\nThe instantaneous frequency F(t) of the carrier modulated by a sine wave, results:\n\nF(t) = Ω(t) = Ω + K•B•sin(w•t)\n2π 2π\n\nand oscillates between a minimum Fmin and a maximum value Fmax:\n\nFmin= Ω − K•B\nFmax= Ω+K•B\n2π 2π\n2π 2π\n\nThe frequency deviation ΔF represents the maximum shift between the modulated signal frequency, over and under the frequency of the carrier:\n\nΔF = Fmax – Fmin\n2\n\nWe define as modulation index mf the ratio between ΔF and the modulating frequency f:\n\nmf = ΔF\nf\n\n1.5 Frequency Modulation Generation\nThe circuits used to generate a frequency modulation must vary the frequency of a high frequency signal (carrier) as function of the amplitude of a low frequency signal (modulating signal). In practice there are two main methods used to generate the FM:\n\n1.5.1 Direct Method\nAn oscilloscope is used in which the reactance of one of the elements of the resonant circuit depends on the modulating voltage. The most common device with variable reactance is the Varactor or Varicap, which is a particular diode which capacity varies as function of the reverse bias voltage (the Varicap is described in the next chapter).The frequency of the carrier is established with AFC circuits (Automatic Frequency Control) or PLL (Phase Locked Loop).\n\n1.5.2 Indirect Method\nThe FM is obtained in this case by a Phase Modulation, after the modulating signal has been integrated. In the phase modulator the carrier can be generated by a quartz oscillator, and so its frequency stabilization is easier.\nIn the circuit used for the exercise, the frequency modulation is generated by a Hartley oscillator, which frequency is determined by a fixed inductance and by a capacity (variable) supplied by Varicap diodes."
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp1/fig_012.webp",
+                "imageFiles": [
+                  "images/exp1/fig_012.webp"
+                ],
+                "caption": "FIG.1.3 FM TRANSMITTER"
+              },
+              {
+                "id": "theory_005",
+                "type": "text",
+                "order": 5,
+                "text": "1.6 The Advantages Of FM\nThere are three advantages of frequency modulation for a communication system.\n- We saw that the information signal controlled the frequency of the carrier but had no effect on its amplitude. Now, when any transmission is affected by electrical noise, the noise signal is superimposed on the transmitted signal. In an AM system, the demodulator is designed to respond to changes in amplitude of the received signal but in an FM receiver the demodulator is only watching for changes in frequency and therefore ignores any changes in amplitude. Electrical noise thus has little or no effect on an FM communication system.\n- The bandwidth of the FM signal is very wide compared with an AM transmission. Typical broadcast bandwidths are in the order of 250 kHz. This allows a much better sound quality, so signals like music sound significantly better if frequency modulation is being used.\n- When an FM demodulator is receiving an FM signal, it follows the variations in Frequency of the incoming signal and is said to ‘lock on’ to the received transmission. This has a great advantage when two transmissions are received at the same time. The receiver\n\n‘locks on’ to the stronger of the two signals and ignores the other. This is called the ‘captured effect’ and it means that we can listen to an FM station on a radio without interference from other stations.\n\n1.7 The Disadvantage of FM\nThis is the wide bandwidth of the transmission.\nThe medium frequency broadcast band extends from about 550 KHz to 1,600 KHz, and is therefore only a little over 1MHz in width. If we tried to use FM using a bandwidth of 250 KHz for each station, it would mean that no more than four stations could be accommodated. This wide bandwidth forces us to use higher carrier frequencies, usually in the VHF band, which extends from about 85MHz to 110MHz. This is a width of 25MHz and would hold many more stations.\n\n1.8 The Bandwidth Of An FM Signal\nThe frequency modulation process generates a large number of side frequencies. Theoretically, the sidebands are infinitely wide with the power levels becoming lower and lower as we move away from the carrier frequency. The bandwidth of 250 kHz was chosen as a convenient value to ensure a low value of distortion in the received signal while allowing many stations to be accommodated in the VHF broadcast band.\nCommunication signals, which do not require the high quality, associated with broadcast stations can adopt a narrower bandwidth to enable more transmissions within their allotted frequency band. Marine communications for ship to shop communications, for example, use a bandwidth of only 25 kHz but this is only for speech and the quality is not important. These bandwidth figures bear no easy relationship with the frequency of the information signal or with the frequency deviation or, it seems, anything else. FM is unlike AM in this respect.\n\n1.9 An FM Transmitter\nThe audio oscillator supplies the information signal and could, if we wish, be replaced by a microphone and AF amplifier to provide speech and music instead of the sine wave signals that we are using with ACL-FM.\nThe FM modulator is used to combine the carrier wave and the information signal in much the same way as in the AM transmitter. The only difference in this case is that\nthe generation of the carrier wave and the modulation process is carried out in the same block. It doesn’t have to be, but in our case, it is.\nThe only real difference between the AM and FM transmitters are the modulators, so we are only going to consider this part of the transmitter.\nWe are going to investigate three types of modulator, they are called the VARACTOR MODULATOR, REACTANCE MODULATOR and the FM is obtained in this case by a Phase Modulation."
+              },
+              {
+                "id": "theory_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp1/fig_013.webp",
+                "imageFiles": [
+                  "images/exp1/fig_013.webp"
+                ],
+                "caption": "FIG 1.4 SYMBOL & EQUIVALENT CIRCUIT OF VARICAP DIODE"
+              },
+              {
+                "id": "theory_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp1/fig_014.webp",
+                "imageFiles": [
+                  "images/exp1/fig_014.webp"
+                ],
+                "caption": "FIGURE OF MERIT"
+              },
+              {
+                "id": "theory_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp1/fig_015.webp",
+                "imageFiles": [
+                  "images/exp1/fig_015.webp"
+                ],
+                "caption": "FIG. 1.5 CHARACTERISTIC CURVES OF THE VARICAP DIODE"
+              },
+              {
+                "id": "theory_009",
+                "type": "text",
+                "order": 9,
+                "text": "1.10 The Varicap Diode\nThe Varicap (or Varactor) is a diode which terminals are supplied with a capacity depending on the applied reverse voltage. The symbol and the equivalent circuit of the Varicap diode are shown in FIG. 1.4, where:\n- Cj = junction capacity\n- Rs= series resistance (it drops as the applied reverse voltage increase The junction capacity Cj depends on the reverse voltage VR applied to the diode, according to the relation:\n\nCj = C0 (1+VR)\nVD\nwhere:\nVR = reverse voltage applied to Varicap\nC0 = junction capacity for VR=0\nVD = junction potential (0.6 V in the silicon diodes)\n= it depends on the manufacturing process; it ranges between 0.3 and 0.6\napprox.\nThe factor of merit Q of the diode is expressed by: Q = 1/(w•Cj• Rs).\nFIG. 1.5 shows the “capacity/ VR” and “merit factor/ VR” curves of the Varicap diode used in the FM modulator.\n\nA.\nTo Plot The Modulation Characteristic Of Varactor Modulator."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "The characteristic modulation curve is given by the output frequency of the modulator as function of the input modulating voltage (FIG. 1.6). It is possible to plot the curve of FIG. 1.6 post by post, using a potentiometer to statically vary amplitude of the modulating signal, and measuring the corresponding output frequency of the modulator this is done using following procedure.\n- Connect the power supply with proper polarity to the kit ACL-FM. While connecting this, ensure that the power supply is OFF.\n- Switch ON the power supply and Carry out the following presetting as shown in FIG. 1.9."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_016.webp",
+                "imageFiles": [
+                  "images/exp1/fig_016.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "FREQUENCY MODULATOR: LEVEL about 2Vpp; FREQ. to the minimum; switch on 1500KHz Connect the oscilloscope and frequency meter to the output of the modulator FM/RF OUT.\n- Connect the voltmeter to the cursor of the frequency regulation potentiometer post V below SW2.\n- Vary the voltage in steps of 0.5 Volt and fill a table with the voltage values and the corresponding frequencies.\n- Plot a graph with the measured voltage and frequency values. You obtain a curve similar to the one of FIG. 1.8.\n- From the analysis of the curve you can note that some segments have not a linear behavior, while if you consider the whole characteristic you find a high non-linearity.\n\nB.\nTo Calculate The Modulation Sensitivity of Varactor Modulator\n\n- Connect the power supply with proper polarity to the kit ACL-FM. While connecting this, ensure that the power supply is OFF.\n- Switch ON the power supply and Carry out the following presetting as shown in FIG. 1.9.\n- FREQUENCY MODULATOR: LEVEL about 2Vpp; FREQ. to the minimum; switch on 1500 KHz.\n- Consider the modulator operation in the segment of curve within 700 to 1300 KHz. From the analysis of the curve of FIG. 1.8 it is possible to calculate the modulation sensitivity of the modulator.\n- The modulation sensitivity S is defined as: S= dF(v) dv\n- Where F(v) is the instantaneous frequency function of the modulating voltage v. The last relation can be approximated writing the incremental ratio: S= ΔF Δv\n- with reference to the curve of FIG. 1.8, ΔF= 50kHz v 125 mV from which: So = 50/125 = 0.4 KHz/ mv."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp1/fig_017.webp",
+                "imageFiles": [
+                  "images/exp1/fig_017.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "C.\nTo Observe And Measure Frequency Deviation And Modulation Index of FM.\n\n- Refer to the FIG.1.9 & Carry out the following connections.\n- Connect the power supply with proper polarity to the kit ACL-FM while connecting this; ensure that the power supply is OFF.\n- Connect the o/p of function generator OUT post to the modulation IN of FREQUENCYMODULATOR MOD IN post.\n- Switch ON the power supply and Carry out the following presetting:\n- FUNCTION GENERATOR: sine wave (JP1); LEVEL about 100mV; FREQ. about 1KHz.\n- FREQUENCY MODULATORLEVEL about 2Vpp; FREQ. on the center; switch on 1500KHz.\n- Connect the oscilloscope to the output of the modulator FM/RF OUT. You obtain a waveform similar to the one of FIG. 1.10.\n- The frequency deviation Δ F can be calculated as follows (refer to FIG. 1.11):\n- From the oscilloscope evaluate FM and Fm, detecting the periods of the respective sine waves The frequency deviation ΔF is defined as: ΔF= (FM – Fm)/2\n- You can note that if the modulator operates in a linear zone so FM and Fm are over and under the central frequency F of the same quantity ΔF, otherwise this does not occur.\n- The value of the modulation index mf is calculated by the relation mf = ΔF/f, where f is the frequency of the modulating signal.\n- Then observe the FM signal as shown in FIG. 1.10.\n- To observe the FM at lower frequencies apply Sine wave of 1KHz and 1Vpp from external function generator to MOD IN post of onboard Function Generator and keep JP4 at 10-100KHz position and adjust the frequency at about 20-25KHz and output level of Function generator at 2Vpp."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp1/fig_018.webp",
+                "imageFiles": [
+                  "images/exp1/fig_018.webp"
+                ],
+                "caption": "FIG 1.10"
+              },
+              {
+                "id": "procedure_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp1/fig_019.webp",
+                "imageFiles": [
+                  "images/exp1/fig_019.webp"
+                ],
+                "caption": "FIG 1.11"
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp1/fig_020.webp",
+                "imageFiles": [
+                  "images/exp1/fig_020.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp1/fig_021.webp",
+                "imageFiles": [
+                  "images/exp1/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_010",
+                "type": "text",
+                "order": 10,
+                "text": "Reactance Modulator\nThe basic idea of operation of the modulator is:\nThe modulator contains an RF oscillator to generate the carrier and the oscillator employs a parallel tuned circuit to determine the frequency of operation.\nAdding an additional capacitor in parallel will cause the total capacitance to increase, which will cause to decrease the resonance frequency.\nThe tuned circuit is used in the oscillator that generates the carrier signal so when the capacitance changes the carrier frequency also changes.\nTo produce a frequency modulated carrier all we have to do is to find a way of making the information signal increase and decrease the size of the capacitance and hence control the carrier frequency.\nThe operation of the reactance modulator can be well understood from the block diagram below:"
+              },
+              {
+                "id": "procedure_011",
+                "type": "image",
+                "order": 11,
+                "imageFile": "images/exp1/fig_022.webp",
+                "imageFiles": [
+                  "images/exp1/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_012",
+                "type": "text",
+                "order": 12,
+                "text": "As shown in circuit diagram the variable reactance circuit is basically the transistorized CE amplifier. When the modulating signal is applied to the base of transistor Q, the emitter to base bias varies at the modulation rate. This causes to change the collector voltage at the same modulation rate. When the collector voltage increases, output capacitance CCE decreases; when the collector voltage decreases, CCE increases. An increase in collector voltage has the effect of spreading the plates of CCE apart by increasing the width of the barrier. A decrease of collector voltage reduces the width of the P-N junction and has the same effect as pushing the capacitor plates together to provide more capacitance. When the output capacitance decreases, the instantaneous frequency of oscillator circuit increases. When the output capacitance increases instantaneous frequency of the oscillator circuit decreases Thus we can say that the transistorized circuit acts as a variable capacitor for the oscillator circuit whose capacitance varies with the change in the amplitude of the modulating signal.\nThus the frequency of the oscillator circuit increases and decreases at an audio frequency modulating rate. The output of oscillator is therefore the frequency modulated signal. The frequency deviation in this case depends upon the variation in the output capacitance of the transistor; more the variation in the capacitance more will be the frequency deviation.\n\nD) To Study The Frequency Modulation Using The\nReactance Modulator And Measure The Frequency Deviation\n\n- Refer the block diagram Fig.1.12 and carry out the connections as per the block diagram.\n- Connect the power supply with proper polarity to the kit ACL-FM while connecting this; ensure that the power supply is OFF.\n- Connect the o/p of function generator OUT post to the modulation IN of REACTANCE MODULATOR IN post.\n- Switch ON the power supply and Carry out the following presetting:\n- FUNCTION GENERATOR: sine wave (JP1); LEVEL about 0.1Vpp; FREQ. about 1KHz.\n- REACTANCE MODULATOR Level about 2Vpp; Observe the frequency of about 450 KHz we can set the frequency by varying TR6.\n- Connect the oscilloscope to the output of the modulator OUT post. You obtain a waveform similar to the one of FIG. 1.10.\n- The frequency deviation Δ F can be calculated as follows (refer to FIG. 1.11):\n- From the oscilloscope evaluate FM and Fm, detecting the periods of the respective sine waves The frequency deviation ΔF is defined as: ΔF= (FM – Fm)/2\n- The value of the modulation index mf is calculated by the relation mf = ΔF/f, where f is the frequency of the modulating signal.\n- Then observe the FM signal as shown in FIG. 1.10.\n\nEXPERIMENT NO.2"
+              },
+              {
+                "id": "procedure_013",
+                "type": "image",
+                "order": 13,
+                "imageFile": "images/exp1/fig_023.webp",
+                "imageFiles": [
+                  "images/exp1/fig_023.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-FM Kit.\n- Power supply.\n- Oscilloscope.\n- Volt meter.\n- Frequency meter.\n- Connecting Links.\n\nNOTE: keep all the switch faults in off position.\n\n- ACL-FM Kit.\n- Power supply.\n- 20MHz oscilloscope.\n- Voltmeter.\n- Frequency meter.\n- Connecting Links.\n\nNOTE: keep all the switch faults in off position.\n\n- Modules ACL-FM.\n- Power Supply.\n- Oscilloscope.\n- Volt meter.\n- Frequency meter.\n- Connecting Links.\n- Function Generator\n\nNOTE : Keep all the switch faults in off position\n\n- ACL-FM Kit\n- Power supply\n- Oscilloscope\n- Frequency meter\n- Connecting links\n\nNOTE : Keep all the switch faults in off position"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM Frequency Modulation Transmitter Kit\n\nSynchronous Function Generator\nWaveforms\n: Sine, Triangular, Square. Amplitude\n: 0 to 2Vp-p variable.\nFrequency Range\n: 1)1Hz to 10Hz.\n: 2)10Hz to 100Hz.\n: 3)100Hz to 1 KHz.\n: 4)1 KHz to 10 KHz.\n: 5)10 KHz to 100 KHz.\n\nAudio Input\n: Audio preamplifier with microphone.\n\nFM Modulators : 1) Varactor Modulator with carrier frequency adjustment\n2) Reactance modulator with variable carrier Frequency\n\nPM Modulator\nOperating Frequency\n: Adjustable from 400 KHz to 500 KHz. Input Amplitude\n: 1 V p-p with integration circuit for indirect frequency modulation.\n\nPre-Emphasis Circuit\n: Time period of 50us\n\nFrequency Converter (Mixer)\nDual gate MOSFET\nInputs\n: Local oscillator and RF Signal Output Frequency\n: 455 KHz adjustable\n\nFI Filter\n: Dual Tune LC.\nTransmitter Output Frequency\n: 455 KHz.\nInterconnection\n: 2mm banana socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nACL-FD Frequency Demodulation Receiver Kit\n\nAmplitude Limiter\nOperating Frequency\n: 455 KHz\nInput Amplitude\n: 0.5 to 5Vp-p\nOutput Amplitude\n: 1.5V p-p\n\nFM Demodulators : 1) Foster – Seely Detector\n2) Ratio Detector\n3) PLL Detector\n4) Quadrature Detector\n5) Detuned Resonance Detector\n\nFrequency Range\n: Adjustable from 400 KHz to 500 KHz\n\nInput Amplitude\n: 1.5Vp-p\n\nDe-emphasis Circuit\n: Time period of 50us\n\nLow Pass Filter\n: With Cut off Frequency of 3.4 KHz Audio Output\n: Amplifier with Speaker and Headphones. Interconnection\n: 2mm Banana Socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nAccessories:\nACL-FM\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Mini Links PCS2 Patch Cord Male To Male",
+                      "6"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch Cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "3",
+                      "ACL-FM & FD Experimental Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Headphone",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power Cord",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch Cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "2",
+                      "Jumper Caps Small ( 5 MM)",
+                      "5"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "FUNCTIONAL BLOCK ACL-FM"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM"
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "text",
+                  "order": 10,
+                  "text": "EXPERIMENT NO.1"
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": "FIG. 1.1. A ) CARRIER SIGNAL B ) MODULATING SIGNAL C ) MODULATED SIGNAL"
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "Study Of Pre-Emphasis Circuit And It’s Response",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "(A). To plot the characteristics of the pre-emphasis circuit"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Need For Pre Emphasis\nFrequencies contain in human speech mostly occupy the region from 100 to 10,000 Hz , but most of the power is contained in the region of 500 Hz for men and 800 Hz for women. Common voice characteristics emit low frequencies higher in amplitude than higher frequencies. The problem is that in FM system the noise output of the receiver increases linearly with the frequency, which means that the signal to noise ratio becomes poorer as the modulating frequency increases.\nAlso, noise can make radio reception less readable and unpleasant. This noise is greatest in frequencies above 3KHz.The high frequency noise causes interference to the already weak high frequency voice. To reduce the effect of this noise and ensure an even power spread of audio frequencies,\nPre emphasis is used at the Transmitter Side\nA pre-emphasis network in the transmitter accentuates the audio frequencies above 3 KHz, so providing the higher average deviation across the voice spectrum, thus improving the signal to noise ratio.\nThe pre-emphasis is obtained by using the simple audio filter, even simple RC filter will do the job. The pre-emphasis circuit produces higher output at higher frequencies because the capacitive reactance is decreased as the frequency increases.\nThe response of the pre-emphasis circuit will be as follows:\n\nGain(dB)\n\nFrequency"
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "The characteristic of pre-emphasis circuit is given by output voltage of the pre-emphasis circuit as the function of instantaneous input frequency. It is possible to plot the curve of fig. By varying the input frequency and measuring the corresponding output voltage.\n- Make the connections as shown in the block diagramFig.2.1.\n- Connect the power supply with proper polarity to the kit ACL-FM while connecting this; ensure that the power supply is OFF.\n- Connect the output of function generator to the IN of pre-emphasis circuit.\n- Switch on the power supply and carry out the following presetting.\n- FUNCTION GENERATOR: Frequency about 1KHz and level of 100mV p-p sine wave\n- Now vary the frequency in steps of 500Hz and note down the output voltage at the OUT post of pre-emphasis circuit.\n- Plot the graph of output voltage v/s input frequency on graph paper. The response should come as shown in the theory above.\n- From the response you can easily understand that using the pre-emphasis Circuit we can increase the amplitude of modulating signal at higher frequencies thus improving the Signal to Noise ratio at higher frequencies.\n\nEXPERIMENT NO. 3"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_024.webp",
+                "imageFiles": [
+                  "images/exp2/fig_024.webp"
+                ],
+                "caption": "FIG. 3.1"
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "t"
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp2/fig_025.webp",
+                "imageFiles": [
+                  "images/exp2/fig_025.webp"
+                ],
+                "caption": "FIG 3.2"
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "FIG 3.2A FREQUENCY DEMODULATOR CIRCUITS"
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp2/fig_026.webp",
+                "imageFiles": [
+                  "images/exp2/fig_026.webp"
+                ],
+                "caption": "FIG 3.3 LIMITER CHRACTERISTICS A) Ideal B) Actual"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-FM Kit\n- Power supply\n- Oscilloscope\n- Connecting links\n\nNOTE : Keep All The Switch Faults In Off Position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM Frequency Modulation Transmitter Kit\n\nSynchronous Function Generator\nWaveforms\n: Sine, Triangular, Square. Amplitude\n: 0 to 2Vp-p variable.\nFrequency Range\n: 1)1Hz to 10Hz.\n: 2)10Hz to 100Hz.\n: 3)100Hz to 1 KHz.\n: 4)1 KHz to 10 KHz.\n: 5)10 KHz to 100 KHz.\n\nAudio Input\n: Audio preamplifier with microphone.\n\nFM Modulators : 1) Varactor Modulator with carrier frequency adjustment\n2) Reactance modulator with variable carrier Frequency\n\nPM Modulator\nOperating Frequency\n: Adjustable from 400 KHz to 500 KHz. Input Amplitude\n: 1 V p-p with integration circuit for indirect frequency modulation.\n\nPre-Emphasis Circuit\n: Time period of 50us\n\nFrequency Converter (Mixer)\nDual gate MOSFET\nInputs\n: Local oscillator and RF Signal Output Frequency\n: 455 KHz adjustable\n\nFI Filter\n: Dual Tune LC.\nTransmitter Output Frequency\n: 455 KHz.\nInterconnection\n: 2mm banana socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nACL-FD Frequency Demodulation Receiver Kit\n\nAmplitude Limiter\nOperating Frequency\n: 455 KHz\nInput Amplitude\n: 0.5 to 5Vp-p\nOutput Amplitude\n: 1.5V p-p\n\nFM Demodulators : 1) Foster – Seely Detector\n2) Ratio Detector\n3) PLL Detector\n4) Quadrature Detector\n5) Detuned Resonance Detector\n\nFrequency Range\n: Adjustable from 400 KHz to 500 KHz\n\nInput Amplitude\n: 1.5Vp-p\n\nDe-emphasis Circuit\n: Time period of 50us\n\nLow Pass Filter\n: With Cut off Frequency of 3.4 KHz Audio Output\n: Amplifier with Speaker and Headphones. Interconnection\n: 2mm Banana Socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nAccessories:\nACL-FM\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Mini Links PCS2 Patch Cord Male To Male",
+                      "6"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch Cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "3",
+                      "ACL-FM & FD Experimental Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Headphone",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power Cord",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch Cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "2",
+                      "Jumper Caps Small ( 5 MM)",
+                      "5"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "FUNCTIONAL BLOCK ACL-FM"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM"
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "text",
+                  "order": 10,
+                  "text": "EXPERIMENT NO.1"
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": "FIG. 1.1. A ) CARRIER SIGNAL B ) MODULATING SIGNAL C ) MODULATED SIGNAL"
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "Study Of Frequency Demodulation",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "A.\nTo observe the Waveforms of the foster-seeley Demodulated Signal.\nB.\nTo Study the Ratio Demodulator.\nC.\nTo Study the phase locked loop Detector.\nD.\nTo Study the Quadrature Detector.\nE.\nTo Study the Detuned resonance detector"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "3.1 Frequency Demodulation\nTo demodulate a frequency modulated signal a circuit is necessary which supplies the output with proportional voltage to the frequency deviation of the input modulated signal. The ideal characteristic of the demodulator is a straight line, also if it is actually sufficient to obtain characteristics as the one of FIG. 3.1, which presents a linear behavior only for a certain frequency range (demodulator usage range). The figure reports:\na) The instantaneous frequency f of the modulated signal, oscillating between F1 and F2(Fc frequency of the carrier).\nb) The voltage/frequency characteristic curve of the demodulator.\nc) The detected signal.\n\n3.2 Sensitivity And Demodulation Non-Linearity\nThe Sensitivity and Non-Linearity are characteristic parameters of the frequency demodulator. Both parameters can be detected by the characteristic demodulation curve, shown in FIG. 3.2.\nSensitivity Sis defined by:\n\nDV (f)\nΔV\nS =\nΔ f\ndf\n\nWhere V(f)is the instantaneous output voltage, function of the instantaneous input frequency\nf. If Sc and S1 are the sensitivities calculated respectively in"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_027.webp",
+                "imageFiles": [
+                  "images/exp3/fig_027.webp"
+                ],
+                "caption": "FIG.3.4 AN IDEAL LINEAR VOLTAGE / FREQUENCY CHARACTERISTICS"
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "Correspondence to the central frequency and on post 1, the Non-Linearity N.L.in post 1 is defined by:\n\nN.L.= Sc-S1• 100\nSc\n\n3.3 Demodulation Of FM Signals\nAn FM receiver is very similar to an AM receiver. The most significant change is that the demodulator must now extract the information signal from a frequency, rather than amplitude, modulated wave.\nThe basic requirement of any FM demodulator is therefore to convert frequency changes into changes in voltage, with the minimum amount of distortion.\nTo achieve this, it should ideally have a linear voltage/frequency characteristic, similar to that shown in FIG. 3.4.\nA ‘demodulator’ can also be called a ‘discriminator’ or a ‘detector’.\nAny design of circuit that has a linear voltage/frequency characteristic would be acceptable and we are going to consider the five most popular types.\nIn each case the main points to look for are:\n- How do they convert FM signals into AM signals?\n- How linear is their response - this determines the amount of distortion in the final output?\n- How good are they at rejecting noise signals?\n\n3.4 Frequency Demodulator Circuits\nFor the detection of the frequency modulated signals different circuit solutions have been used, some are out of use and others are used at the moment. Among the first ones, we mention\n\n3.4.1 Travis Discrimination\nIt is based on amplitude variation, as function of frequency, introduced by a resonant circuit. The amplitude variation is detected via the diode.\n\n3.4.2 Foster-Seeley Discriminator\nIt is based on the phase variation as function of frequency, introduced by a resonant circuit. The originative modulated signal and the shifted one are properly added, and the resulting signal is detected with the diode.\n\n3.4.3 Ratio Discrimination\nIt has a behavior analogous to the Foster-Seeley one, but it is unaffected by the modulated signal amplitude.\n\n3.4.4 Quadrature Detector\nIt is used in integrated circuits. The direct FM signal and the same signal shifted of 90° are multiplied between them; the resulting signal is proportional to the frequency deviation of THE INPUT FM SIGNAL.\n\n3.4.5 PLL Detector\nIt constitutes one of the applications of the Phase Locked Loop and is, in respect to the last circuits, less sensitive to noise.\n\n3.4.6 Detuned Resonance Detector\nThis is the simplest form of the demodulator.\nIn this the parallel tuned circuit deliberately detuned so that the incoming FM signal are first converted to AM signal and then using the diode detector circuit we get back the original signal.\n\n3.5\nAmplitude Limiter\nThe frequency demodulators are generally sensitive to the amplitude variation of the input FM signal. The output of the demodulator depends only on the frequency variation of the input signal, but also on its eventual amplitude variation (caused for example by the noise or by disturbances of different nature). To minimize this inconvenience, insert a limiter circuit before it, which removes or reduces the unwished amplitude variations.\nThe characteristics curves of the ideal limiter and an actual limiter are shown in FIG. 3.3 In the first case, the amplitude of the output signal is constant for any input signal amplitude; in the second case the output amplitude keeps constant only if the input signal gets over the minimum value.\n\n3.6\nFoster-Seeley Discriminator\nFIG. 3.5 shows the typical circuit of a Foster-Seeley discriminator.\nThe FM signal is inductively coupled to the resonant circuit L2-C2, tuned to the central frequency of the modulated signal. The same signal is also taken, with C1, to the main socket of L2. The diodes D1 and D2, with the respective low pass filters C-R, form two envelope detectors.\nFo is the frequency at which the circuit L2-C2 is tuned. The operation of the circuit is analyzed in three situations:\n- Instantaneous frequency fof the input FM signal equal to Fo. f = Fo\n\nIn the two secondary of L2 we add two voltages FIG. 3.6(A). One is the one induced with L1 by the input signal vFM; the other is the input signal coupled directly via. C1. Being at the resonance frequency, the induced voltage vind will be shifted of 90° in respect to the voltage vFM. The voltage coupled directly through C1 can be considered, if the reactance of C1 is small at the signal frequency, in phase with the input vFM.\n\nThe voltages reaching D1 and D2 are the vectorial sum of vFMand +/-vind/2, and have the same amplitude but opposed sign. The output vo, which is the sum of the two detected signals, in this case will be null.\n\n- Instantaneous input frequency higher than Fo. f >Fo\n\nWhen the instantaneous frequency of the input FM signal is superior to Fo, the resonant circuit L2-C2 has an inductive behavior and the vectorial diagram\nFIG. 3.6(B) is obtained. The voltages of the diodes have in this case different amplitudes, and the resulting output voltage will be positive.\n\n- Instantaneous input frequency lower than Fo. f <Fo\n\nWhen instantaneous frequency of the input FM signal is lower than Fo, the resonant circuit L2-C2 has a capacitive behavior and the vectorial diagram of FIG. 3.6(C) is obtained. The voltages on the diodes have still different amplitudes, but the resulting voltage will be negative.\n\nThe main disadvantage of the Foster-Seeley demodulator is that it detects amplitude variations of the input signal, as the voltage amplitude vD1 and vD2 on the diodes\ndepends also on amplitude of the input signal. This inconvenience is minimized in the ratio demodulator."
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp3/fig_028.webp",
+                "imageFiles": [
+                  "images/exp3/fig_028.webp"
+                ],
+                "caption": "FIG. 3.5 FOSTER-SEELEY DISCRIMINATOR"
+              },
+              {
+                "id": "theory_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp3/fig_029.webp",
+                "imageFiles": [
+                  "images/exp3/fig_029.webp"
+                ],
+                "caption": "FIG 3.6 PHASE DIAGRAM"
+              },
+              {
+                "id": "theory_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp3/fig_030.webp",
+                "imageFiles": [
+                  "images/exp3/fig_030.webp"
+                ],
+                "caption": "FIG 3.7 RATIO DISCRIMINATOR"
+              },
+              {
+                "id": "theory_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp3/fig_031.webp",
+                "imageFiles": [
+                  "images/exp3/fig_031.webp"
+                ],
+                "caption": "FIG 3.8 QUADRATURE DETECTOR"
+              },
+              {
+                "id": "theory_008",
+                "type": "text",
+                "order": 8,
+                "text": "3.7 Ratio Discriminator\nThe operation of the circuit, as concerns the coupling of the FM signal to the two detection circuits and the vectorial diagrams, is similar to what seen for the Foster-Seeley discriminator. The capacitor C5, with higher value, has the purpose to highly reduce the amplitude voltage fluctuations vab, due to amplitude variations of the input signal. In this way the output voltage vo is not affected by unwished amplitude variations. We can write, in fact:\nvae + veb vae - veb\nvo = ________ - veb =\n________ =\n2\n2\n\nvae + veb\n(vae / veb) – 1\nvab\n(vae/ veb) – 1\nvo = __________ x ____________ = _____ x ____________\n2 (vae / veb) + 1 2 (vae / veb) + 1\n\nAs Veb is practically constant, the output vo depends only on the relation vae/veb, which varies only by the effect of the variations of the input frequency signal, and does not cause amplitude variations.\n\n3.8 Quadrature Detector\nFIG. 3.8 shows the functional diagram of the quadrature detector. A quadrature detector multiplies between them the direct FM signal and the same shifted signal by a resonant circuit LC.\nAt the frequency of resonance, corresponding to the central frequency of the FM signal, the shift is 90°. At variation of the input signal the shift introduced by the circuit LC will vary. The multiplication of the direct FM signal and the shifted FM signal produces many components, among which the low frequency component proportional to the information. The low pass filter separates this signal.\n\n3.9 The Phase – Locked Loop (Pll) Detector\nThis is another demodulator that employs a phase comparator circuit. It is a very good demodulator and has the advantage that it is available as a self-contained integrated circuit so there is no setting up required-you plug it in and it works. For these reasons it is often used in commercial broadcast receivers. It has very low levels of distortion and is almost immune from external noise signals and provides very low levels of distortion. Altogether a very nice circuit.\nThe overall action of the circuit may, at first, seem rather pointless. As we can see in FIG. 3.9 there is a voltage-controlled oscillator (VCO). The frequency of this oscillator is controlled by the DC output voltage from the output of the low pass filter. Now, this DC voltage keeps the oscillator running at the same frequency as the original input signal and 90⁰out of phase."
+              },
+              {
+                "id": "theory_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp3/fig_032.webp",
+                "imageFiles": [
+                  "images/exp3/fig_032.webp"
+                ],
+                "caption": "FIG.3.9 BLOCK DIAGRAM FOR PHASE LOCKED LOOP DETECTOR"
+              },
+              {
+                "id": "theory_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp3/fig_033.webp",
+                "imageFiles": [
+                  "images/exp3/fig_033.webp"
+                ],
+                "caption": "FIG.3.9A CHARACTERISTICS OF PHASE LOCKED LOOP DETECTOR"
+              },
+              {
+                "id": "theory_011",
+                "type": "text",
+                "order": 11,
+                "text": "The question often arises as to why we would want the oscillator to run at the same frequency and 90⁰out of phase. And if we did, then why not just add a phase shifting circuit at the input to give the 90⁰ phase shift?\n\nThe answer can be seen by imagining what happens when the input frequency changes – as it would with an FM signal.\nIf the input frequency increases and decreases, the VCO frequency is made to follow it. To do this, the input control voltage must increase and decrease. It is these changes of DC voltage level that form the demodulated signal.\nThe AM signal then passes through a signal buffer to prevent any loading effects from disturbing the VCO and then through an audio amplifier it necessary.\nThe Frequency response is highly linear as shown in FIG. 3.9A.\n\n3.10 Detuned Resonance Detector\nThis is the simplest form of demodulator.\nWe can easily say that as the input frequency to the circuit changes, the amplitude of the output signal will increase and decrease. For example, if the frequency of the incoming signal is increased, the operating point will move towards the right on the diagram. This would cause an increase in the amplitude of the output signal.\nAn FM signal will therefore result in the amplitude modulated signal at the output.\nThis amplitude modulated signal is then given to the diode detector (envelope detector) circuit which follows the amplitude variations in the signal and the final audio output appears across the cathode of the diode.\nThis output is then passed to the low pass filter to remove the unwanted DC component and the ripple.\n\nA.\nTo Observe The Waveforms Of Foster-Seeley Demodulated Signal"
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Refer to the FIG. 3.11 & Carry out the following connections.\n- Connect the o/p of Function Generator (ACL-FM) OUT post to the MOD IN (ACL-FM) post.\n- Connect the o/p of FREQUENCY MODULATOR FM/RF OUT post to the I/p of RF IN of mixer in ACL-FM.\n- Connect the power supply with proper polarity to the kit ACL-FM&ACL-FD, while connecting this; ensure that the power supply is OFF.\n- Switch ON the power supply and Carry out the following presetting:\n- Frequency Modulator: Switch on 500KHz; LEVEL about 1 Vpp; FREQ. about 450 KHz.\n- Frequency demodulator in Foster-Seeley mode (jumpers in FS position).\n- Function Generator: Sine wave (JP1); LEVEL about 100mVpp; FREQ. about 1 KHz.\n- Local Oscillator: LEVEL about 1 Vpp; FREQ. About1000 KHz on (Center).\n- Connect the LOCAL OSCILLATOR OUT to the LO IN of the MIXER and MIXER OUT to the LIMITER IN post with the help of shorting links.\n- Then connect the LIMITER OUT post to the FM IN of FOSTER- SEELEY DETECTOR and FS OUT to the IN of LOW PASS FILTER.\n- Then observe frequency modulated signal at FM/RF OUT post of FREQUENCY MODULATOR and achieve the same signal by setting frequency of LOCAL OSCILLATOR at OUT post of MIXER, then observe LIMITER OUT post where output is clear from noise and stabilize around a value of about 1.5Vpp.\n- Connect the oscilloscope across post FS OUT of ACL-FD (detected signal) and FUNCTION GENERATOR OUT post (modulating signal) of ACL-FD. If the central frequency of the discriminator and the carrier frequency of the FM signal and local oscillator frequency coincide, you obtain two signals The fact that there is still some high-frequency ripple at the output of the FOSTER-SEELEY DETECTOR block indicates that the passive low pass filter circuit at the block’s output (as shown in Figure) is not sufficient to remove this unwanted high-frequency component. We use the LOW PASS FILTER block to overcome this problem. The LOW - PASS FILTER block strongly attenuates the high-frequency ripple component at the detector’s output, and also blocks the d.c. offset voltage. Consequently, the signal at the output of the LOW - PASS FILTER block should very closely resemble the original audio modulating signal.\n- Note that the demodulated signal has null continuous component. Vary the amplitude of the FM signal and check that the amplitude of the detected signal varies, too.\n- Increase the carrier frequency and note that a positive voltage is added to the detected signal. Still increasing the frequency, the detected signal presents a distortion (in these condition you operate on a nonlinear zone of the discriminator.)"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_035.webp",
+                "imageFiles": [
+                  "images/exp3/fig_035.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Reduce the carrier frequency to its proper value (450 KHz). Increase the amplitude of the modulating signal (LEVEL of the FUNCTION GENERATOR) so to generate an FM signal with frequency deviation over the linear zone of the discriminator. You obtain a much distorted detected signal.\n\nSWITCHFAULTS\n\nNote: Keep the connections as per the procedure. Now put the corresponding switch fault button in ON position and observe the effect on the output. The faults are normally used one at a time\n\n- Put switch 1 of SF1 in ACL-FM switch fault section to ON position. This will open the capacitor C33 & Resistor R82 in the MIXER circuit. Hence the O/P signal will get disappear.\n- Put switch 1 of SF1 in ACL-FD switch fault section to ON position. This will open resistor R3 in limiter section. Due to this limiter action is disabled & the output of limiter will contain the amplitude variations\n- Put switch 4 of SF1 in ACL-FD switch fault section to ON position. This will open the capacitor C19 in low pass filter thus the output will contain noise.\n\nB.\nTo Study The Ratio Demodulator\n\n- Refer to the FIG. 3.12 & Carry out the following connections.\n- Connect the o/p of Function Generator (ACL-FM) OUT post to the MOD IN (ACL-FM) post.\n- Connect the o/p of FREQUENCY MODULATOR FM/RF OUT post to the I/p of RF IN of mixer in ACL-FM.\n- Connect the power supply with proper polarity to the kit ACL-FM & ACL-FD, while connecting this; ensure that the power supply is OFF.\n\n- Switch ON the power supply and Carry out the following presetting:\n- FREQUENCY MODULATOR: Switch on 500KHz; LEVEL about 1 Vpp; FREQ. about 450 KHz.\n- Frequency demodulator in Ratio mode (jumpers in R position).\n- FUNCTION GENERATOR: Sine wave (JP1); LEVEL about 100mVpp; FREQ. about 1KHz.\n- LOCAL OSCILLATOR: LEVEL about 1 Vpp; FREQ. About1000 KHz on (Center).\n- Connect the LOCAL OSCILLATOR OUT to the LO IN of the MIXER and MIXEROUT to the LIMITERIN post with the help of shorting links.\n- Then connect the LIMITEROUT post to the FM IN of RATIO DETECTOR and RATIO OUT to the IN of LOW PASS FILTER.\n- Then observe frequency modulated signal at FM/RFOUT post of FREQUENCY MODULATOR and achieve the same signal by setting frequency of LOCAL OSCILLATOR at OUT post of MIXER, then observe LIMITER OUT post where output is clear from noise and stabilize around a value of about 1.5Vpp.\n- Connect the oscilloscope across post RATIO OUT of ACL-FD (detected signal) and FUNCTION GENERATOR OUT post (modulating signal) of ACL-FD. If the central frequency of the discriminator and the carrier frequency of the FM signal and local oscillator frequency coincide, you obtain two signals. The fact that there is still some high-frequency ripple at the output of the RATIO DETECTOR block indicates that the passive low pass filter circuit at the block’s output (as shown in Figure) is not sufficient to remove this unwanted high-frequency component. We use the LOW PASS FILTER block to overcome this problem. The LOW - PASS FILTER block strongly attenuates the high-frequency ripple component at the detector’s output, and also blocks the d.c. offset voltage. Consequently, the signal at the output of the LOW\n- PASS FILTER block should very closely resemble the original audio modulating signal.\n- Note that the demodulated signal has null continuous component. Vary the amplitude of the FM signal and check that the amplitude of the detected signal varies, too.\n- Increase the carrier frequency and note that a positive voltage is added to the detected signal. Still increasing the frequency, the detected signal presents a distortion (in these condition you operate on a nonlinear zone of the discriminator.)\n- Reduce the carrier frequency to its proper value (450 KHz). Increase the amplitude of the modulating signal (LEVEL of the FUNCTION GENERATOR) so to generate an FM signal with frequency deviation over the linear zone of the discriminator. You obtain a much distorted detected signal.\n\nSWITCH FAULTS\n\nNote: Keep the connections as per the procedure. Now put the corresponding switch fault button in ON position and observe the effect on the output. The faults are normally used one at a time\n\n- Put switch 1 of SF1 in ACL-FM switch fault section to ON position. This will open the capacitor C33 & Resistor R82 in the MIXER circuit. Hence the O/P signal will get disappear.\n- Put switch 4 of SF1 in ACL-FM switch fault section to ON position. This will open resistor R58 in local oscillator so there will not be variation in frequency signal.\n- Put switch 1 of SF1 in ACL-FD switch fault section to ON position. This will open resistor R3 in limiter section. Due to this limiter action is disabled & the output of limiter will contain the amplitude variations\n- Put switch 4 of SF1 in ACL-FD switch fault section to ON position. This will open the capacitor C19 in low pass filter thus the output will contain noise."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp3/fig_036.webp",
+                "imageFiles": [
+                  "images/exp3/fig_036.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "C.\nTo Study The Phase Locked Loop Detector\n\n- Refer to the FIG. 3.13 & Carry out the following connections.\n- Connect the o/p of Function Generator (ACL-FM) OUT post to the MOD IN (ACL-FM) post.\n- Connect the o/p of FREQUENCY MODULATOR FM/RF OUT post to the I/p of RF IN of mixer in ACL-FM.\n- Connect the power supply with proper polarity to the kit ACL-FM&ACL-FD, while connecting this; ensure that the power supply is OFF.\n- Switch ON the power supply and Carry out the following presetting:\n- FREQUENCY MODULATOR: Switch on 500KHz; LEVEL about 1 Vpp; FREQ. About 450 KHz\n- Function Generator: Sine wave (JP1); LEVEL about 100mVpp; FREQ. about 1KHz.\n- LOCAL OSCILLATOR: LEVEL about 1 Vpp; FREQ. About 1000 KHz on (Center).\n- Connect the LOCAL OSCILLATOR OUT to the LO IN of the MIXER and MIXER OUT to the LIMITER IN post with the help of shorting links.\n- Then connect the LIMITER OUT post to the IN of phase locked loop Detector and OUT post to the IN of LOW PASS FILTER.\n- Then observe frequency modulated signal at FM/RF OUT post of FREQUENCY MODULATOR and achieve the same signal by setting frequency of LOCAL OSCILLATOR at OUT post of MIXER, then observe LIMITER OUT post where output is clear from noise and stabilize around a value of about 1.5Vpp.\n- Connect the oscilloscope across post OUT of PLL DETECT0R ACL-FD (detected signal) and FUNCTION GENERATOR OUT post (modulating signal) of ACL-FM. The incoming FM signal is taken to one input of the PHASE COMPARATOR CIRCUIT, where its phase is compared with the square-wave output from the VOLTAGE- CONTROLLED OSCILLATOR (VCO). If the central frequency of the detector and the carrier frequency of the FM signal and local oscillator frequency coincide, you obtain two signals. The fact that there is still some high-frequency ripple at the output of the PLL DETECT0R block, we use the LOW PASS FILTER block to overcome this problem. The LOW - PASS FILTER block strongly attenuates the high-frequency ripple component at the detector’s output, and also blocks the d.c. offset voltage.\n\nConsequently, the signal at the output of the LOW - PASS FILTER block should very closely resemble the original audio modulating signal.\n- Note that the demodulated signal has null continuous component. Vary the amplitude of the FM signal and check that the amplitude of the detected signal varies, too.\n\nSWITCHFAULTS\n\nNote: Keep the connections as per the procedure. Now put the corresponding switch fault button in ON position and observe the effect on the output. The faults are normally used one at a time\n- Put switch 1 of SF1 in ACL-FM switch fault section to ON position. This will open capacitor C33 & Resistor R82 in the MIXER circuit. Hence the O/P signal will get disappear.\n- Put switch 4 of SF1 in ACL-FM switch fault section to ON position. This will open resistor R58 in local oscillator so there will not be variation in frequency signal.\n- Put switch 1 of SF1 in ACL-FD switch fault section to ON position. This will open resistor R3 in limiter section. Due to this limiter action is disabled & the output of limiter will contain the amplitude variations.\n- Put switch 3 of SF1 in ACL-FD switch fault section to ON position. This will open the resistor R27 connected to pin 11 of U4 (4046). This changes the center frequency of PLL and thus no output is obtained.\n- Put switch 4 of SF1 in ACL-FD switch fault section to ON position. This will open the capacitor C19 in low pass filter thus the output will contain noise."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp3/fig_037.webp",
+                "imageFiles": [
+                  "images/exp3/fig_037.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "D.\nTo Study The Quadrature Detector\n\n- Refer to the FIG. 3.14 & Carry out the following connections.\n- Connect the o/p of Function Generator (ACL-FM) OUT post to the MOD IN (ACL-FM) post.\n- Connect the o/p of FREQUENCY MODULATOR FM/RF OUT post to the i/p of RF IN of mixer in ACL-FM.\n- Connect the power supply with proper polarity to the kitACL-FM&ACL-FD, while connecting this; ensure that the power supply is OFF.\n- Switch ON the power supply and Carry out the following presetting:\n- FREQUENCY MODULATOR: Switch on 500kHz; LEVEL about 1 Vpp; FREQ. About 450 kHz\n- FUNCTION GENERATOR: Sine wave (JP1); LEVEL about 100mVpp; FREQ. about 1KHz.\n- LOCAL OSCILLATOR: LEVEL about 1 Vpp; FREQ. About 1000 kHz on (Center).\n- Connect the LOCAL OSCILLATOR OUT to the LO IN of the MIXER and MIXER OUT to the LIMITER IN post with the help of shorting links.\n- Then connect the LIMITER OUT post to the FMIN of QUADRATURE DETECTOR.\n- Connect 0° post to IN1 post of the quadrature detector (ACL-FD) and Connect 90°post to IN2 post of the quadrature detector (ACL-FD) also connect OUT post to the IN of LOW PASS FILTER.\n- Then observe frequency modulated signal at FM/RF OUT post of FREQUENCY MODULATOR and achieve the same signal by setting frequency of LOCAL OSCILLATOR at OUT post of MIXER, then observe LIMITER OUT post where output is clear from noise and stabilize around a value of about 1.5Vpp.\n- Connect the oscilloscope across post OUT of QUADRATURE DETECT0R ACL-FD (detected signal) and FUNCTION GENERATOR OUT post (modulating signal) of ACL-FM also If the central frequency of the detector and the carrier frequency of the FM signal and local oscillator frequency coincides, you obtain two signals. Then connect the oscilloscope (probes 10:1) to the two inputs of the quadrature detector (posts IN1 and IN2). Check that the two signals are shifted nearly 90º. The fact that there is still some high-frequency"
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp3/fig_038.webp",
+                "imageFiles": [
+                  "images/exp3/fig_038.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "ripple at the output of the QUADRATURE DETECT0R block indicates that the passive low pass filter circuit at the block’s output (as shown in Figure) is not sufficient to remove this unwanted high-frequency component. We use the LOW PASS FILTER block to overcome this problem. The LOW - PASS FILTER block strongly attenuates the high-frequency ripple component at the detector’s output, and also blocks the dc. Offset voltage. Consequently, the signal at the output of the LOW\n- PASS FILTER block should very closely resemble the original audio modulating signal.\n- Note that the demodulated signal has null continuous component. Vary the amplitude of the FM signal and check that the amplitude of the detected signal varies, too.\n- Increase the carrier frequency and note that a positive voltage is added to the detected signal. Still increasing the frequency, the detected signal presents a distortion (In this condition you operate on a non-linear zone of the discriminator.)\n- Reduce the carrier frequency to its proper value (450 KHz). Increase the amplitude of the modulating signal (LEVEL of the FUNCTION GENERATOR) so to generate an FM signal with frequency deviation over the linear zone of the detector. You obtain a much distorted detected signal.\n\nSWITCHFAULTS\n\nNote: Keep the connections as per the procedure. Now put the corresponding switch fault button in ON position and observe the effect on the output. The faults are normally used one at a time\n\n- Put switch 1 of SF1 in ACL-FM switch fault section to ON position. This will open capacitor C33 & Resistor R82 in the MIXER circuit. Hence the O/P signal will get disappear.\n- Put switch 4 of SF1 in ACL-FM switch fault section to ON position. This will open resistor R58 in local oscillator so there will not be variation in frequency signal.\n- Put switch 1 of SF1 in ACL-FD switch fault section to ON position. This will open resistor R3 in limiter section. Due to this limiter action is disabled & the output of limiter will contain the amplitude variations.\n- Put switch 2 of SF1 in ACL-FD switch fault section to ON position. This will\n- Open the pin 4 of U2 (MC 1496) in quadrature detector section , this will disturb the output of the detector.\n- Put switch 4 of SF1 in ACL-FD switch fault section to ON position. This will open the capacitor C19 in low pass filter thus the output will contain noise.\n\nE.\nTo Study The Detuned Resonance Circuit\n\n- Refer to the FIG. 3.15 & Carry out the following connections.\n- Connect the o/p of Function Generator (ACL-FM) OUT post to the MOD IN (ACL- FM) post.\n- Connect the o/p of FREQUENCY MODULATOR FM/RF OUT post to the i/p of RF IN of mixer in ACL-FM.\n- Connect the power supply with proper polarity to the kit ACL-FM&ACL-FD, while connecting this; ensure that the power supply is OFF.\n- Switch ON the power supply and Carry out the following presetting:\n- FREQUENCY MODULATOR: Switch on 500kHz; LEVEL about 1 Vpp; FREQ. About 450 kHz\n- FUNCTION GENERATOR: Sine wave (JP1); LEVEL about 100mVpp; FREQ. about 1KHz.\n- LOCAL OSCILLATOR: LEVEL about 1 Vpp; FREQ. About 1000 kHz on (Center).\n- Connect the LOCAL OSCILLATOR OUT to the LO IN of the MIXER and MIXER OUT to the LIMITER IN post with the help of shorting links. Then connect the LIMITER OUT post to the IN of DETUNED RESONANCE DETECTOR\n- Connect the oscilloscope across post OUT of ACL-FD (detected signal) and FUNCTION GENERATOR OUT post (modulating signal) of ACL-FD. If the central frequency of the detector and the carrier frequency of the FM signal and local oscillator frequency coincide, you obtain two signals. The fact that there is still some high-frequency ripple at the output of the DETUNED RESONANCE DETECTOR block indicates that the passive low pass filter circuit at the block’s output (as shown in Figure) is not sufficient to remove this unwanted high-frequency component. We use the LOW PASS FILTER block to overcome this problem. The LOW - PASS FILTER block strongly attenuates the high-frequency ripple component at the detector’s output, and also blocks the d.c. offset voltage. Consequently, the signal at the output of the LOW - PASS FILTER block should very closely resemble the original audio modulating signal.\n\nSWITCHFAULTS\n\nNote: Keep the connections as per the procedure. Now put the corresponding switch fault button in ON position and observe the effect on the output. The faults are normally used one at a time\n- Put switch 1 of SF1 in ACL-FM switch fault section to ON position. This will open capacitor C33 & Resistor R82 in the MIXER circuit. Hence the O/P signal will get disappear.\n- Put switch 4 of SF1 in ACL-FM switch fault section to ON position. This will open the resistor R58 in local oscillator so there will not be variation in frequency signal.\n- Put switch 4 of SF1 in ACL-FD switch fault section to ON position. This will open the capacitor C19 in low pass filter thus the output will contain noise."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp3/fig_039.webp",
+                "imageFiles": [
+                  "images/exp3/fig_039.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "image",
+                "order": 11,
+                "imageFile": "images/exp3/fig_040.webp",
+                "imageFiles": [
+                  "images/exp3/fig_040.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp3/fig_041.webp",
+                "imageFiles": [
+                  "images/exp3/fig_041.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "image",
+                "order": 13,
+                "imageFile": "images/exp3/fig_042.webp",
+                "imageFiles": [
+                  "images/exp3/fig_042.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp3/fig_043.webp",
+                "imageFiles": [
+                  "images/exp3/fig_043.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "EXPERIMENT NO.4"
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp3/fig_044.webp",
+                "imageFiles": [
+                  "images/exp3/fig_044.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-FM&ACL-FD Kits.\n- Power supply.\n- Oscilloscope.\n- Volt meter.\n- Frequency meter.\n- Connecting Links.\n\nNOTE: Keep All The Switch Faults In Off Position"
+              },
+              {
+                "id": "equipments_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_034.webp",
+                "imageFiles": [
+                  "images/exp3/fig_034.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "equipments_003",
+                "type": "text",
+                "order": 3,
+                "text": "- ACL-FM&ACL-FD Kits.\n- Power supply.\n- Oscilloscope.\n- Volt meter.\n- Frequency meter.\n- Connecting Links.\n\nNOTE : Keep All The Switch Faults In Off Position\n\n- ACL-FM&ACL-FD Kits.\n- Power supply.\n- Oscilloscope.\n- Volt meter.\n- Frequency meter.\n- Connecting Links.\n\nNOTE: Keep All The Switch Faults In Off Position\n\n- ACL-FM&ACL-FD Kits.\n- Power supply.\n- Oscilloscope.\n- Frequency meter.\n- Connecting Links.\n\nNOTE: Keep All The Switch Faults In Off Position\n\n- Modules ACL-FM&ACL-FD.\n- Power supply\n- Oscilloscope.\n- Frequency meter.\n- Connecting Links.\n\nNOTE: Keep All The Switch Faults In Off Position"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM Frequency Modulation Transmitter Kit\n\nSynchronous Function Generator\nWaveforms\n: Sine, Triangular, Square. Amplitude\n: 0 to 2Vp-p variable.\nFrequency Range\n: 1)1Hz to 10Hz.\n: 2)10Hz to 100Hz.\n: 3)100Hz to 1 KHz.\n: 4)1 KHz to 10 KHz.\n: 5)10 KHz to 100 KHz.\n\nAudio Input\n: Audio preamplifier with microphone.\n\nFM Modulators : 1) Varactor Modulator with carrier frequency adjustment\n2) Reactance modulator with variable carrier Frequency\n\nPM Modulator\nOperating Frequency\n: Adjustable from 400 KHz to 500 KHz. Input Amplitude\n: 1 V p-p with integration circuit for indirect frequency modulation.\n\nPre-Emphasis Circuit\n: Time period of 50us\n\nFrequency Converter (Mixer)\nDual gate MOSFET\nInputs\n: Local oscillator and RF Signal Output Frequency\n: 455 KHz adjustable\n\nFI Filter\n: Dual Tune LC.\nTransmitter Output Frequency\n: 455 KHz.\nInterconnection\n: 2mm banana socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nACL-FD Frequency Demodulation Receiver Kit\n\nAmplitude Limiter\nOperating Frequency\n: 455 KHz\nInput Amplitude\n: 0.5 to 5Vp-p\nOutput Amplitude\n: 1.5V p-p\n\nFM Demodulators : 1) Foster – Seely Detector\n2) Ratio Detector\n3) PLL Detector\n4) Quadrature Detector\n5) Detuned Resonance Detector\n\nFrequency Range\n: Adjustable from 400 KHz to 500 KHz\n\nInput Amplitude\n: 1.5Vp-p\n\nDe-emphasis Circuit\n: Time period of 50us\n\nLow Pass Filter\n: With Cut off Frequency of 3.4 KHz Audio Output\n: Amplifier with Speaker and Headphones. Interconnection\n: 2mm Banana Socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nAccessories:\nACL-FM\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Mini Links PCS2 Patch Cord Male To Male",
+                      "6"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch Cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "3",
+                      "ACL-FM & FD Experimental Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Headphone",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power Cord",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch Cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "2",
+                      "Jumper Caps Small ( 5 MM)",
+                      "5"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "FUNCTIONAL BLOCK ACL-FM"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM"
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "text",
+                  "order": 10,
+                  "text": "EXPERIMENT NO.1"
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": "FIG. 1.1. A ) CARRIER SIGNAL B ) MODULATING SIGNAL C ) MODULATED SIGNAL"
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "Study of De-emphasis Circuit And It’s Response",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To plot the characteristics of the de-emphasis circuit"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The problem in FM broadcasting is that noise and hiss tends to be more noticeable, especially when receiving the weaker stations .To reduce this effect, the treble response of the audio signal is artificially boosted prior to transmission. This is known as pre emphasis. At the receiver side a corresponding filter or “de-emphasis” circuit is required to reduce the treble response to correct level. Since most noise and hiss tends to be at the higher frequencies, the de-emphasis removes a lot of this. Pre emphasis and de-emphasis thus allow an improved signal to noise ratio to be achieved while maintaining the frequency response of the original audio signal.\nThe de-emphasis stage is used after the detector stage.\nThe response of the de-emphasis circuit can be understood from the following graph:\n\nGain(dB)\n\nFrequency\n(KHz)\n\nA.) To Study The Response Of De-emphasis Circuit"
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "The characteristic of de-emphasis circuit is given by output voltage of the deemphasize circuit as the function of instantaneous input frequency. It is possible to plot the curve of fig. By varying the input frequency and measuring the corresponding output voltage.\n\n- Make the connections as shown in the block diagramFig.4.1.\n- Connect the power supply with proper polarity to the kit ACL-FD while connecting this; ensure that the power supply is OFF.\n- Connect the output of function generator (ACL-FM) to the IN of de-emphasis’ circuit (ACL-FD).\n- Switch on the power supply and carry out the following presetting.\n- FUNCTION GENERATOR: Frequency about 1KHz and level of 100mV p-p sine wave\n- Now vary the frequency in steps of 500Hz and note down the output voltage at the OUT post of de-emphasis circuit.\n- Plot the graph of input frequency v/s output voltage on graph paper. The response should come as shown in theory.\n\nEXPERIMENT NO.5"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_045.webp",
+                "imageFiles": [
+                  "images/exp4/fig_045.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-FM&ACL-FD Kits\n- Power supply\n- Oscilloscope\n- Frequency meter\n- Connecting links\n\nNOTE: Keep All The Switch Faults In Off Position"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM Frequency Modulation Transmitter Kit\n\nSynchronous Function Generator\nWaveforms\n: Sine, Triangular, Square. Amplitude\n: 0 to 2Vp-p variable.\nFrequency Range\n: 1)1Hz to 10Hz.\n: 2)10Hz to 100Hz.\n: 3)100Hz to 1 KHz.\n: 4)1 KHz to 10 KHz.\n: 5)10 KHz to 100 KHz.\n\nAudio Input\n: Audio preamplifier with microphone.\n\nFM Modulators : 1) Varactor Modulator with carrier frequency adjustment\n2) Reactance modulator with variable carrier Frequency\n\nPM Modulator\nOperating Frequency\n: Adjustable from 400 KHz to 500 KHz. Input Amplitude\n: 1 V p-p with integration circuit for indirect frequency modulation.\n\nPre-Emphasis Circuit\n: Time period of 50us\n\nFrequency Converter (Mixer)\nDual gate MOSFET\nInputs\n: Local oscillator and RF Signal Output Frequency\n: 455 KHz adjustable\n\nFI Filter\n: Dual Tune LC.\nTransmitter Output Frequency\n: 455 KHz.\nInterconnection\n: 2mm banana socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nACL-FD Frequency Demodulation Receiver Kit\n\nAmplitude Limiter\nOperating Frequency\n: 455 KHz\nInput Amplitude\n: 0.5 to 5Vp-p\nOutput Amplitude\n: 1.5V p-p\n\nFM Demodulators : 1) Foster – Seely Detector\n2) Ratio Detector\n3) PLL Detector\n4) Quadrature Detector\n5) Detuned Resonance Detector\n\nFrequency Range\n: Adjustable from 400 KHz to 500 KHz\n\nInput Amplitude\n: 1.5Vp-p\n\nDe-emphasis Circuit\n: Time period of 50us\n\nLow Pass Filter\n: With Cut off Frequency of 3.4 KHz Audio Output\n: Amplifier with Speaker and Headphones. Interconnection\n: 2mm Banana Socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nAccessories:\nACL-FM\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Mini Links PCS2 Patch Cord Male To Male",
+                      "6"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch Cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "3",
+                      "ACL-FM & FD Experimental Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Headphone",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power Cord",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch Cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "2",
+                      "Jumper Caps Small ( 5 MM)",
+                      "5"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "FUNCTIONAL BLOCK ACL-FM"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM"
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "text",
+                  "order": 10,
+                  "text": "EXPERIMENT NO.1"
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": "FIG. 1.1. A ) CARRIER SIGNAL B ) MODULATING SIGNAL C ) MODULATED SIGNAL"
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "To Study The Effect of Pre-emphasis And De-emphasis Circuit Using Varactor Modulator And Different Demodulator Circuit’s",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to Study effect of pre-emphasis and de-emphasis on various modulation and demodulation methods.\nA.\nTo Study effect of pre-emphasis and de-emphasis with varactor modulator and the PLL detector as Frequency Demodulator.\nB.\nTo Study effect of pre-emphasis and de-emphasis with varactor modulator and the detuned resonance detector as Frequency Demodulator."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Refer to the FIG. 5.1 & Carry out the following connections.\n- Connect the o/p of Function Generator (ACL-FM) OUT post to the IN post of preemphasis circuit (ACL-FM).\n- Connect the o/p of PREEMPHASIS OUT post to the I/p MOD IN of FM MODULATOR in ACL-FM.\n- Connect the o/p of FM MODULATOR RF/FM OUT post to the I/p RF IN of MIXER in ACL-FM.\n- Connect the power supply with proper polarity to the kit ACL-FM&ACL-FD, while connecting this; ensure that the power supply is OFF.\n- Switch ON the power supply and Carry out the following presetting:\n- FREQUENCY MODULATOR: Switch on 500KHz; LEVEL about 1 Vpp; FREQ. About 450 KHz\n- FUNCTION GENERATOR: Sine wave (JP1); LEVEL about 100mVpp; FREQ. about 500Hz.\n- LOCAL OSCILLATOR: LEVEL about 1 Vpp; FREQ. About 1000 KHz on (Center).\n- Connect the LOCAL OSCILLATOR OUT to the LO IN of the MIXER and MIXER OUT to the LIMITER IN post with the help of shorting links.\n\n- Then connect the LIMITER OUT post to the IN of phase locked loop Detector and OUT post to the IN of DEEMPHASIS CIRCUIT.\n- Connect the DEEMPHASIS OUT to the IN of the LOW PASS FILTER.\n- Then observe frequency modulated signal at FM/RF OUT post of FREQUENCY MODULATOR and achieve the same signal by setting frequency of LOCAL OSCILLATOR at OUT post of MIXER, then observe LIMITER OUT post where output is clear from noise and stabilize around a value of about 1.5Vpp.\n- Also observe the signal at the output of pre-emphasis circuit, at the output of PLL detector circuit and at the output of de-emphasis circuit, by varying in put modulating signal. From these observations you can clearly see the effect of the pre-emphasis and the deemphasis circuit.\n\nSWITCHFAULTS\n\nNote: Keep the connections as per the procedure. Now put the corresponding switch fault button in ON position and observe the effect on the output. The faults are normally used one at a time\n- Put switch 1 of SF1 in ACL-FM switch fault section to ON position. This will open capacitor C33 & Resistor R82 in the MIXER circuit. Hence the O/P signal will get disappear.\n- Put switch 4 of SF1 in ACL-FM switch fault section to ON position. This will open the resistor R58 in local oscillator so there will not be variation in frequency signal.\n- Put switch 1 of SF1 in ACL-FD switch fault section to ON position. This will open resistor R3 in limiter section. Due to this limiter action is disabled & the output of limiter will contain the amplitude variations.\n- Put switch 3 of SF1 in ACL-FD switch fault section to ON position. This will open the resistor R27 connected to pin 11 of U4 (4046). This changes the center frequency of PLL and thus no output is obtained.\n- Put switch 4 of SF1 in ACL-FD switch fault section to ON position. This will open the capacitor C19 in low pass filter thus the output will contain noise.\n\nThe Objective B Can Be Performed Same As The Procedure A Above, Just By Changing The Type Of The Demodulator As Per The Respective Objective.\n\nEXPERIMENT NO.6"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_046.webp",
+                "imageFiles": [
+                  "images/exp5/fig_046.webp"
+                ],
+                "caption": "FIG.7.1 BLOCK DIAGRAM FOR PHASE MODULATION"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-FM , ACL-FD Kits\n- Power supply\n- Oscilloscope\n- Frequency Meter\n\nNOTE: Keep All The Switch Faults In Off Position"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM Frequency Modulation Transmitter Kit\n\nSynchronous Function Generator\nWaveforms\n: Sine, Triangular, Square. Amplitude\n: 0 to 2Vp-p variable.\nFrequency Range\n: 1)1Hz to 10Hz.\n: 2)10Hz to 100Hz.\n: 3)100Hz to 1 KHz.\n: 4)1 KHz to 10 KHz.\n: 5)10 KHz to 100 KHz.\n\nAudio Input\n: Audio preamplifier with microphone.\n\nFM Modulators : 1) Varactor Modulator with carrier frequency adjustment\n2) Reactance modulator with variable carrier Frequency\n\nPM Modulator\nOperating Frequency\n: Adjustable from 400 KHz to 500 KHz. Input Amplitude\n: 1 V p-p with integration circuit for indirect frequency modulation.\n\nPre-Emphasis Circuit\n: Time period of 50us\n\nFrequency Converter (Mixer)\nDual gate MOSFET\nInputs\n: Local oscillator and RF Signal Output Frequency\n: 455 KHz adjustable\n\nFI Filter\n: Dual Tune LC.\nTransmitter Output Frequency\n: 455 KHz.\nInterconnection\n: 2mm banana socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nACL-FD Frequency Demodulation Receiver Kit\n\nAmplitude Limiter\nOperating Frequency\n: 455 KHz\nInput Amplitude\n: 0.5 to 5Vp-p\nOutput Amplitude\n: 1.5V p-p\n\nFM Demodulators : 1) Foster – Seely Detector\n2) Ratio Detector\n3) PLL Detector\n4) Quadrature Detector\n5) Detuned Resonance Detector\n\nFrequency Range\n: Adjustable from 400 KHz to 500 KHz\n\nInput Amplitude\n: 1.5Vp-p\n\nDe-emphasis Circuit\n: Time period of 50us\n\nLow Pass Filter\n: With Cut off Frequency of 3.4 KHz Audio Output\n: Amplifier with Speaker and Headphones. Interconnection\n: 2mm Banana Socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nAccessories:\nACL-FM\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Mini Links PCS2 Patch Cord Male To Male",
+                      "6"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch Cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "3",
+                      "ACL-FM & FD Experimental Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Headphone",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power Cord",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch Cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "2",
+                      "Jumper Caps Small ( 5 MM)",
+                      "5"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "FUNCTIONAL BLOCK ACL-FM"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM"
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "text",
+                  "order": 10,
+                  "text": "EXPERIMENT NO.1"
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": "FIG. 1.1. A ) CARRIER SIGNAL B ) MODULATING SIGNAL C ) MODULATED SIGNAL"
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp6",
+          "experimentNumber": "Experiment 6",
+          "title": "Study Of Phase Modulation",
+          "displayOrder": 6,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to Study Phase modulator."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Phase Modulation:\nIt is a type of modulation in which the phase of high frequency sine wave (carrier) is varied in accordance with the instantaneous value of the modulating signal."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "Wave Forms Of The Modulated Signal\n\n- Refer to the FIG. 7.1 & Carry out the following connections.\n- Connect the o/p of FREQUENCY MODULATOR (ACL-FM) FM/RF OUT post to I/p of Phase modulator RF IN post.\n- Connect the OUT post of Function Generator (ACL-FM) to the MOD IN post of PHASE MODULATOR block of (ACL-FM).\n- Connect the power supply with proper polarity to the kit ACL-FM&ACL-FD while connecting this; ensure that the power supply is OFF.\n- Switch ON the power supply and Carry out the following presetting:\n- FREQUENCY MODULATOR: LEVEL about 2 Vpp; switch on 500 kHz; FREQ. about 450 kHz.\n- FUNCTION GENERATOR: Triangular (JP2); LEVEL about 0.5 Vpp; FREQ about 1kHz."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp6/fig_047.webp",
+                "imageFiles": [
+                  "images/exp6/fig_047.webp"
+                ],
+                "caption": "FIG 7.2"
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Connect the oscilloscope (probes 10:1) to the input and output of the modulator (RF IN and OUT posts of PHASE MODULATOR.), and synchronize it to the input signal. Rotate the trimmer RV until the output signal reaches its maximum value. In this condition the resonant circuit is centered to the input carrier frequency (450 kHz). Check that the output signal is shifted of about 90° in respect to the input one. This shift is the global shift introduced by the modulator in absence of modulation.\n- Keep the oscilloscope (probes 10:1) connected to the input of the modulator and synchronize it to the input signal.\n- Gradually increase the amplitude of the modulating signal. If the modulator is calibrated to the carrier frequency, the oscilloscope detects wave forms as the ones of FIG. 7.2 (eventually vary RV to obtain such wave forms)\n- As the output waveform posts out, the width of the trace obtained by adding more phase shifted sine waves keeps constant. This does not occur in the case of frequency modulated signal, where the trace widens moving from right to left (see FIG. 7.2). The amplitude variation of the phase modulated signal is due to the analogous variation introduced by the resonant circuit used as modulator.\n- Vary P3 (which means the central frequency of the resonant circuit is varied) and examine how the output waveform of the modulator varies. Explain the reason. Tune the modulator again (via P3) to the carrier frequency.\n\nSWITCHFAULTS\n\nNote: Keep the connections as per the procedure. Now put the corresponding switch fault button in ON position and observe the effect on the output. The faults are normally used one at a time\n\n- Put switch 2 of SF1 in ACL-FM switch fault section to ON position. This will open resistor R49 from the phase modulator and hence no variation in phase is obtained.\n- Put switch 3 of SF1 in ACL-FM switch fault section to ON position. This will open the capacitor C24 .So NO modulation will take place."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp6/fig_048.webp",
+                "imageFiles": [
+                  "images/exp6/fig_048.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "EXPERIMENT NO.7"
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp6/fig_049.webp",
+                "imageFiles": [
+                  "images/exp6/fig_049.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-FM&ACL-FD Kits.\n- Power Supply.\n- 20MHz oscilloscope.\n- Frequency meter.\n- Connecting Links.\n\nNOTE: Keep All The Switch Faults In Off Position"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM Frequency Modulation Transmitter Kit\n\nSynchronous Function Generator\nWaveforms\n: Sine, Triangular, Square. Amplitude\n: 0 to 2Vp-p variable.\nFrequency Range\n: 1)1Hz to 10Hz.\n: 2)10Hz to 100Hz.\n: 3)100Hz to 1 KHz.\n: 4)1 KHz to 10 KHz.\n: 5)10 KHz to 100 KHz.\n\nAudio Input\n: Audio preamplifier with microphone.\n\nFM Modulators : 1) Varactor Modulator with carrier frequency adjustment\n2) Reactance modulator with variable carrier Frequency\n\nPM Modulator\nOperating Frequency\n: Adjustable from 400 KHz to 500 KHz. Input Amplitude\n: 1 V p-p with integration circuit for indirect frequency modulation.\n\nPre-Emphasis Circuit\n: Time period of 50us\n\nFrequency Converter (Mixer)\nDual gate MOSFET\nInputs\n: Local oscillator and RF Signal Output Frequency\n: 455 KHz adjustable\n\nFI Filter\n: Dual Tune LC.\nTransmitter Output Frequency\n: 455 KHz.\nInterconnection\n: 2mm banana socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nACL-FD Frequency Demodulation Receiver Kit\n\nAmplitude Limiter\nOperating Frequency\n: 455 KHz\nInput Amplitude\n: 0.5 to 5Vp-p\nOutput Amplitude\n: 1.5V p-p\n\nFM Demodulators : 1) Foster – Seely Detector\n2) Ratio Detector\n3) PLL Detector\n4) Quadrature Detector\n5) Detuned Resonance Detector\n\nFrequency Range\n: Adjustable from 400 KHz to 500 KHz\n\nInput Amplitude\n: 1.5Vp-p\n\nDe-emphasis Circuit\n: Time period of 50us\n\nLow Pass Filter\n: With Cut off Frequency of 3.4 KHz Audio Output\n: Amplifier with Speaker and Headphones. Interconnection\n: 2mm Banana Socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nAccessories:\nACL-FM\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Mini Links PCS2 Patch Cord Male To Male",
+                      "6"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch Cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "3",
+                      "ACL-FM & FD Experimental Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Headphone",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power Cord",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch Cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "2",
+                      "Jumper Caps Small ( 5 MM)",
+                      "5"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "FUNCTIONAL BLOCK ACL-FM"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM"
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "text",
+                  "order": 10,
+                  "text": "EXPERIMENT NO.1"
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": "FIG. 1.1. A ) CARRIER SIGNAL B ) MODULATING SIGNAL C ) MODULATED SIGNAL"
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp7",
+          "experimentNumber": "Experiment 7",
+          "title": "Study Of Phase Demodulation",
+          "displayOrder": 7,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to Study and observe the Waveforms of Phase Demodulated Signal."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "The quadrature detector supplies the output with the product of the two input signals. Consider the carrier signal and the phase modulated signal to be applied to the two inputs. The multiplication of the two signals produces different components, among which a low frequency component proportional to the phase difference between the same signals. This signal, which corresponds to the detected signal, is separated via the low pass filter.\n- Refer to the FIG. 8.1 & Carry out the following connections.\n- Connect the FM/RF OUT post of FREQUENCY MODULATOR block (ACL-FM) to the I/p of Phase modulator (ACL-FM) RF IN post.\n- Connect the OUT post of Function Generator (ACL-FM) to the MOD IN post of PHASE MODULATOR block of (ACL-FM).\n- Connect the OUT of Phase modulator (ACL-FM) post to the I/p of RF IN of mixer in ACL-FM post.\n- Connect the LOCAL OSCILLATOR OUT to the LO IN of the MIXER and MIXER OUT to the LIMITER IN post with the help of shorting links.\n- Then connect the LIMITER OUT post to the IN2 of quadrature detector in QUADRATURE DETECTOR block and connect the same post of FM/RF OUT of FREQUENCY MODULATOR block as carrier to the IN1 post.\n- Connect the power supply with proper polarity to the kit while connecting this; ensure that the power supply is OFF.\n- Switch ON the power supply and Carry out the following presetting:\n- FUNCTION GENERATOR: Triangular (JP2); LEVEL about 0.5 Vpp; FREQ about 1 kHz. PHASE MODULATOR: Switch on PM.\n\n- FREQUENCY MODULATOR: LEVEL about 2 Vpp; Switch on 500 kHz; FREQ. 450 kHz.\n- LOCAL OSCILLATOR (ACL-FM): LEVEL 1Vpp, Freq. About 1000 KHz.\n- Keep the demodulator selection switch in PM position\n- Connect the oscilloscope to the modulating signal and to the detected signal (posts OUT of FUNCTION GENERATOR and OUT of QUADRATURE DETECTOR block.) and examine the waveforms. The amplitude variation of the modulated signal can be removed by inserting a limiter Circuit.\n- Vary the amplitude of the modulating signal and observe the effect at outpost of QUADRATURE DETECTOR block.\n- If the central frequency of the detector and the carrier frequency of the PM signal and local oscillator frequency coincides, you will obtain two signals similar to the ones of triangular wave generated at OUT post of FUNCTION GENERATOR, by varying phase shift (pot P3) you will get the same result.\n\nSWITCHFAULTS\n\nNote: Keep the connections as per the procedure. Now put the corresponding switch fault button in ON position and observe the effect on the output. The faults are normally used one at a time\n- Put switch 1 of SF1 in ACL-FM switch fault section to ON position. This will open the capacitor C33 & Resistor R82 in the MIXER circuit. Hence the O/P signal will get disappear.\n- Put switch 2 of SF1 in ACL-FM switch fault section to ON position. This will open resistor R49 from the phase modulator and hence no variation in phase is obtained.\n- Put switch 3 of SF1 in ACL-FM switch fault section to ON position. This will open the capacitor C24 .So NO modulation will take place.\n- Put switch 4 of SF1 in ACL-FM switch fault section to ON position. This will open resistor R58 in local oscillator so there will not be variation in frequency signal.\n- Put switch 1 of SF1 in ACL-FD switch fault section to ON position. This will open resistor R3 in limiter section. Due to this limiter action is disabled & the output of limiter will contain the amplitude variations.\n- Put switch 2 of SF1 in ACL-FD switch fault section to ON position. This will open the pin 4 of U2 (MC 1496) in quadrature detector section , this will disturb the output of the detector."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp7/fig_050.webp",
+                "imageFiles": [
+                  "images/exp7/fig_050.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "EXPERIMENT NO.8"
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp7/fig_051.webp",
+                "imageFiles": [
+                  "images/exp7/fig_051.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Modules ACL-FM&ACL-FD.\n- Power Supply.\n- 20MHz oscilloscope.\n- Frequency meter.\n- Connecting Links.\n\nNOTE: Keep All The Switch Faults In Off Position"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM Frequency Modulation Transmitter Kit\n\nSynchronous Function Generator\nWaveforms\n: Sine, Triangular, Square. Amplitude\n: 0 to 2Vp-p variable.\nFrequency Range\n: 1)1Hz to 10Hz.\n: 2)10Hz to 100Hz.\n: 3)100Hz to 1 KHz.\n: 4)1 KHz to 10 KHz.\n: 5)10 KHz to 100 KHz.\n\nAudio Input\n: Audio preamplifier with microphone.\n\nFM Modulators : 1) Varactor Modulator with carrier frequency adjustment\n2) Reactance modulator with variable carrier Frequency\n\nPM Modulator\nOperating Frequency\n: Adjustable from 400 KHz to 500 KHz. Input Amplitude\n: 1 V p-p with integration circuit for indirect frequency modulation.\n\nPre-Emphasis Circuit\n: Time period of 50us\n\nFrequency Converter (Mixer)\nDual gate MOSFET\nInputs\n: Local oscillator and RF Signal Output Frequency\n: 455 KHz adjustable\n\nFI Filter\n: Dual Tune LC.\nTransmitter Output Frequency\n: 455 KHz.\nInterconnection\n: 2mm banana socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nACL-FD Frequency Demodulation Receiver Kit\n\nAmplitude Limiter\nOperating Frequency\n: 455 KHz\nInput Amplitude\n: 0.5 to 5Vp-p\nOutput Amplitude\n: 1.5V p-p\n\nFM Demodulators : 1) Foster – Seely Detector\n2) Ratio Detector\n3) PLL Detector\n4) Quadrature Detector\n5) Detuned Resonance Detector\n\nFrequency Range\n: Adjustable from 400 KHz to 500 KHz\n\nInput Amplitude\n: 1.5Vp-p\n\nDe-emphasis Circuit\n: Time period of 50us\n\nLow Pass Filter\n: With Cut off Frequency of 3.4 KHz Audio Output\n: Amplifier with Speaker and Headphones. Interconnection\n: 2mm Banana Socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nAccessories:\nACL-FM\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Mini Links PCS2 Patch Cord Male To Male",
+                      "6"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch Cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "3",
+                      "ACL-FM & FD Experimental Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Headphone",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power Cord",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch Cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "2",
+                      "Jumper Caps Small ( 5 MM)",
+                      "5"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "FUNCTIONAL BLOCK ACL-FM"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM"
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "text",
+                  "order": 10,
+                  "text": "EXPERIMENT NO.1"
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": "FIG. 1.1. A ) CARRIER SIGNAL B ) MODULATING SIGNAL C ) MODULATED SIGNAL"
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp8",
+          "experimentNumber": "Experiment 8",
+          "title": "Voice Transmission On Various Modulation And Demodulation Methods",
+          "displayOrder": 8,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to Study voice transmission on various modulation and demodulation methods.\nA.\nTo study voice transmission on Frequency Modulation with varactor modulator and the foster-seeley detector as Frequency Demodulator.\nB.\nTo Study voice transmission on Frequency Modulation with varactor modulator and the Ratio Detector as Frequency Demodulator.\nC. To Study voice transmission on Frequency Modulation with varactor modulator and the Phase Locked Loop Detector as Frequency Demodulator.\nD.\nTo Study voice transmission on Frequency Modulation with varactor modulator and the Quadrature Detector as Frequency Demodulator.\nE. To Study voice transmission on Frequency Modulation with varactor modulator and the Detuned resonance Detector as Frequency Demodulator\nF.\nTo Study voice transmission on Phase Modulation and Phase Demodulation technique.\n\nA."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "To Study Voice Transmission on Frequency Modulation With Varactor\nModulator\nAnd\nThe\nFoster-Seeley\nDetector As Frequency Demodulator\n\n- Refer to the FIG. 9.1 & Carry out the following connections.\n- Connect the dynamic microphone provided with the kit to the socket marked MIC IN of AUDIO PREAMPLIFIER block.\n\n- Connect the OUT post of AUDIO PREAMPLIFIER to MOD IN post of FREQUENCY MODULATOR block.\n- Connect the o/p of FREQUENCY MODULATOR FM/RF OUT post to the I/p of RF IN of mixer in ACL-FM.\n- Connect the power supply with proper polarity to the kit ACL-FM&ACL-FD, while connecting this; ensure that the power supply is OFF.\n- Switch ON the power supply and Carry out the following presetting:\n- FREQUENCY MODULATOR: Switch on 500KHz; LEVEL about 1 Vpp; FREQ. about 450 KHz.\n- Frequency demodulator in Foster-Seeley mode (jumpers in FS position)\n- FUNCTION GENERATOR: Sine wave (JP1); LEVEL about 100mVpp; FREQ. about 1KHz.\n- LOCAL OSCILLATOR: LEVEL about 1 Vpp; FREQ. About 1000 KHz on (Center).\n- Connect the LOCAL OSCILLATOR OUT to the LO IN of the MIXER and MIXER OUT to the LIMITER IN post with the help of shorting links.\n- Then connect the LIMITER OUT post to the FM IN of FOSTER- SEELEY DETECTOR and FS OUT to the IN of LOW PASS FILTER. Connect the OUT post of LOW PASS FILTER to AUDIO IN post of Audio Amplifier.\n- Connect headphones provided with the kit to the socket marked SPEAKER in the Audio Amplifier section of KIT.\n- If the central frequency of the discriminator and the carrier frequency of the FM signal and local oscillator frequency coincides, you obtain good voice reception signals, Adjust VOLUME knob for amplification of voice to form audio link.\n\nSWITCH FAULTS\n\nNote: Keep the connections as per the procedure. Now put the corresponding switch fault button in ON position and observe the effect on the output. The faults are normally used one at a time.\n\n- Put switch 1 of SF1 in ACL-FM switch fault section to ON position. This will open the capacitor C33 & Resistor R82 in the MIXER circuit. Hence the O/P signal will get disappear.\n- Put switch 4 of SF1 in ACL-FM switch fault section to ON position. This will open resistor R58 in local oscillator so there will not be variation in frequency signal.\n- Put switch 1 of SF1 in ACL-FD switch fault section to ON position. This will open resistor R3 in limiter section. Due to this limiter action is disabled & the output of limiter will contain the amplitude variations.\n- Put switch 4 of SF1 in ACL-FD switch fault section to ON position. This will open the capacitor C19 in low pass filter thus the output will contain noise.\n\nThe Objectives B, C, D, E, F Can Be Performed Same As The Procedure A Above, Just By Changing The Type Of The Modulator And Demodulator As Per The Respective Objective."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Modules ACL-FM&ACL-FD.\n- Power Supply.\n- 20MHz oscilloscope.\n- Frequency meter.\n- Connecting Link.\n- Dynamic Microphone.\n- Microphone With Headphone\n\nNOTE: Keep All The Switch Faults In Off Position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM Frequency Modulation Transmitter Kit\n\nSynchronous Function Generator\nWaveforms\n: Sine, Triangular, Square. Amplitude\n: 0 to 2Vp-p variable.\nFrequency Range\n: 1)1Hz to 10Hz.\n: 2)10Hz to 100Hz.\n: 3)100Hz to 1 KHz.\n: 4)1 KHz to 10 KHz.\n: 5)10 KHz to 100 KHz.\n\nAudio Input\n: Audio preamplifier with microphone.\n\nFM Modulators : 1) Varactor Modulator with carrier frequency adjustment\n2) Reactance modulator with variable carrier Frequency\n\nPM Modulator\nOperating Frequency\n: Adjustable from 400 KHz to 500 KHz. Input Amplitude\n: 1 V p-p with integration circuit for indirect frequency modulation.\n\nPre-Emphasis Circuit\n: Time period of 50us\n\nFrequency Converter (Mixer)\nDual gate MOSFET\nInputs\n: Local oscillator and RF Signal Output Frequency\n: 455 KHz adjustable\n\nFI Filter\n: Dual Tune LC.\nTransmitter Output Frequency\n: 455 KHz.\nInterconnection\n: 2mm banana socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nACL-FD Frequency Demodulation Receiver Kit\n\nAmplitude Limiter\nOperating Frequency\n: 455 KHz\nInput Amplitude\n: 0.5 to 5Vp-p\nOutput Amplitude\n: 1.5V p-p\n\nFM Demodulators : 1) Foster – Seely Detector\n2) Ratio Detector\n3) PLL Detector\n4) Quadrature Detector\n5) Detuned Resonance Detector\n\nFrequency Range\n: Adjustable from 400 KHz to 500 KHz\n\nInput Amplitude\n: 1.5Vp-p\n\nDe-emphasis Circuit\n: Time period of 50us\n\nLow Pass Filter\n: With Cut off Frequency of 3.4 KHz Audio Output\n: Amplifier with Speaker and Headphones. Interconnection\n: 2mm Banana Socket.\nPower Supply\n: (GND, +5V, +12V, -12V)\n\nAccessories:\nACL-FM\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Mini Links PCS2 Patch Cord Male To Male",
+                      "6"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch Cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "3",
+                      "ACL-FM & FD Experimental Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Headphone",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power Cord",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch Cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "2",
+                      "Jumper Caps Small ( 5 MM)",
+                      "5"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "FUNCTIONAL BLOCK ACL-FM"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "ACL-FD"
+                },
+                {
+                  "id": "datasheet_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "ACL-FM"
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "text",
+                  "order": 10,
+                  "text": "EXPERIMENT NO.1"
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": "FIG. 1.1. A ) CARRIER SIGNAL B ) MODULATING SIGNAL C ) MODULATED SIGNAL"
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

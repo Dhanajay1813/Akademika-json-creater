@@ -1,0 +1,2754 @@
+{
+  "manuals": {
+    "bel-pet": {
+      "manualId": "bel-pet",
+      "productId": "bel-pet",
+      "categoryId": "basic-electronics",
+      "productName": "BEL-PET: Power Electronics Trainer Kit",
+      "categoryName": "Basic Electronics",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/BASIC ELECTRONICS/BEL-PET_VER-26.0/BEL-PET-VER 26.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "Simple DC to AC Inverter",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study of simple DC to AC converter"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "In one simple inverter circuit, DC power is connected to a transformer through the centre tap of the primary winding. A switch is rapidly switched back and forth to allow current to flow back to the DC source following two alternate paths through one end of the primary winding and then the other. The alternation of the direction of current in the primary winding of the transformer produces alternating current (AC) in the secondary circuit.\n\nThe electromechanical version of the switching device includes two stationary contacts and a spring supported moving contact. The spring holds the movable contact against one of the stationary contacts and an electromagnet pulls the movable contact to the opposite stationary contact. The current in the electromagnet is interrupted by the action of the switch so that the switch continually switches rapidly back and forth. This type of electromechanical inverter switch, called a vibrato or buzzer, was once used in vacuum tube automobile radios. A similar mechanism has been used in door bells, buzzers and tattoo guns. As they became available with adequate power ratings, transistors and various other types of semiconductor switches have been incorporated into inverter circuit designs."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Make sure that power supply must be OFF.\n- Refer to the circuit diagram and carry out the following connections.\n- Connect power supply in proper polarity to kit BEL-PET.\n- Connect M1 and M2 terminals in the MOSFET bridge circuit to 4 OT winding of transformer i.e. pin no.11 and 12 respectively, you should not connect HPWM & LPWM anywhere. It is connected internally in circuit.\n- After connecting all connections power supply should be ON.\n- Check the PWM pulses at HPWM and LPWM and vary the POT 6 to change the duty cycle of PWM.\n- For perfect o/p keep POT 6 at Minimum position that give 50% duty cycle at o/p.\n- Then observe the o/p at M1 & M2, you will get AC square wave.\n\n- Also observe the waveform on the other winding of Transformer .you can observe same waveform in step down mode"
+              }
+            ],
+            "observation": [],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp1/fig_003.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "text",
+                  "order": 2,
+                  "text": "As per the above connection for 40T , you can also do same connections for different values."
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp1/fig_004.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp1/fig_005.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/exp1/fig_006.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "text",
+                  "order": 4,
+                  "text": "- Transformer TX1 output across 10T step down AC"
+                },
+                {
+                  "id": "referenceSignal_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/exp1/fig_007.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_006",
+                  "type": "text",
+                  "order": 6,
+                  "text": "- Transformer TX1 output across 20T step down AC"
+                },
+                {
+                  "id": "referenceSignal_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/exp1/fig_008.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_008",
+                  "type": "text",
+                  "order": 8,
+                  "text": "- Transformer TX1 output across 25T step down AC"
+                },
+                {
+                  "id": "referenceSignal_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/exp1/fig_009.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_009.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "DC To DC Converter (Dual Converter)",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study of DC-TO-DC converter (dual converter)"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Dc-dc power converters are employed in a variety of applications, including power supplies for personal computers, office equipment, spacecraft power systems, laptop computers, and telecommunications equipment, as well as dc motor drives. The input to a dc-dc converter is an unregulated dc voltage Vg. The converter produces a regulated output voltage V, having a magnitude (and possibly polarity) that differs from Vg. For example, in a computer off-line power supply, the120 V or 240 V ac utility voltage is rectified, producing a dc voltage of approximately 170 V or 340 V, respectively. A dc-dc converter then reduces the voltage to the regulated 5Vor 3.3 V required by the processor ICs. High efficiency is invariably required, since cooling of inefficient power converters is difficult.\nThe ideal dCconverterexhibits100%efficiency; in practice, efficiencies of 70% to 95% are typically obtained. This is achieved using switched-mode, or chopper, circuits whose elements dissipate negligible power. Pulse-width modulation (PWM) allows control and regulation of the total output voltage. This approach is also employed in applications involving alternating current, including high-efficiency dc-ac power converters (inverters and power amplifiers), ac-ac power converters, and some ac-dc power converters (lowharmonic rectifiers). A basic dc-dc converter circuit known as the buck converter."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "A. For Positive Output\nI. Without Load.\n- Make sure that power supply must be OFF.\n- Refer block diagram & carry out the following connections.\n- Connect power supply in proper polarity to kit BEL-PET.\n- Connect M1 & M2 terminal in MOSFET Bridge CKT to 4 OT winding of transformer. i.e. pin no.11 & 12 resp.\n- Now select 1 OT winding of transformer and connect pin no.1 to GND.\n- Next pin no 2 is connected to the anode of diode 1N5819 from diode bank.\n- Cathode of same diode is connected to the terminal of 10uF/63V capacitor.\n\n- Connect -ve terminal of capacitor to the GND.\n- Observe the Amplitude of AC square wave at 4 OT winding & 2 OT winding.\n- Put pot 6 at MAX position for without load condition & observe the O/P voltage & compare with load value.\n- Observe the DC O/P at the terminal of capacitor .we get DC value is less than 12V DC which is used as input in MOSFET Bridge.\n- Hence we obtain DC to DC conversion using Dual conversion method. II. With Load.\n- Repeat the same procedure for With Load experiment, just connect resistive 560E/2W load across the capacitor.\n- Observe the O/P across the load, you will get the ripples at the O/P.\n- If the voltage is less, then vary the pot 6 of PWM section to change the duty cycle. It will compensate the difference in the load value & the actual value when load is connected.\n\nB. For Negative Output\nI.\nWithout Load\n- Repeat the steps (1) to (4) from previous expt.\n- Select 1OT winding of transformer & connect pin 2 to GND.\n- Next pin no 1 to be connected to the cathode of diode 1N5819 from diode bank.\n- Anode of same diode is connected to the -ve terminal of 10uF/63V capacitor & +ve terminal to the GND.\n- Observe DC –ve voltage at –ve terminal of capacitor.\n\nII.\nWith Load\n- Repeat the same procedure for With load condition, just connect resistive load 560E/2W load across the capacitor.\n- Observe the O/P across the load; you will get ripples at the O/P."
+              }
+            ],
+            "observation": [],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp2/fig_010.webp",
+                  "imageFiles": [
+                    "images/exp2/fig_010.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "A. Without Load\n- DC Input (+12V)"
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp2/fig_011.webp",
+                  "imageFiles": [
+                    "images/exp2/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "- AC Signal at 10T of transformer"
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp2/fig_012.webp",
+                  "imageFiles": [
+                    "images/exp2/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/exp2/fig_013.webp",
+                  "imageFiles": [
+                    "images/exp2/fig_013.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_006",
+                  "type": "text",
+                  "order": 6,
+                  "text": "B. With Load (560ohm/2W)\n\n- DC output across Resistance (load) with ripples."
+                },
+                {
+                  "id": "referenceSignal_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/exp2/fig_014.webp",
+                  "imageFiles": [
+                    "images/exp2/fig_014.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_008",
+                  "type": "text",
+                  "order": 8,
+                  "text": "A. Without Load\n- DC input & AC signal is same as that of experiment NO.2."
+                },
+                {
+                  "id": "referenceSignal_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/exp2/fig_015.webp",
+                  "imageFiles": [
+                    "images/exp2/fig_015.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_010",
+                  "type": "text",
+                  "order": 10,
+                  "text": "C. With Load (560OHM/2w)\n- DC output across load with ripples."
+                },
+                {
+                  "id": "referenceSignal_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/exp2/fig_016.webp",
+                  "imageFiles": [
+                    "images/exp2/fig_016.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "Low Voltage Lamp Flasher (Using PUT & SCR)",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study of low voltage lamp flasher (using PUT & SCR)"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "A \"two-wire\" circuit and simply connects in series with the load and battery. The two resistors on the base of the PNP set a threshold voltage and when power is applied the capacitor begins charging toward this voltage. When the capacitor voltage is high enough the two transistors begin to conduct. The current flow causes the voltage across the circuit to drop slightly and this drop causes a drop in the threshold voltage. The lower threshold voltage causes even more current and this positive feedback causes the circuit to rapidly turn on. It stays on until the capacitor discharges at which point a reverse process causes the circuit to suddenly switch off."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Refer the circuit diagram carry out the following connections.\n- Connect power supply in proper polarity to the kit BEL-PET."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Led will flash continuously with same ON & OFF Time.\n- When we replace R5=R6=10K then LED will go ON for ½ second & OFF for same time."
+              }
+            ],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp3/fig_017.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_017.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- Waveform across PUT."
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp3/fig_018.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_018.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/exp3/fig_019.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_019.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp3/fig_020.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_020.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "LED Flasher with SCR and UJT",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study of LED flasher with SCR and UJT"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp4/fig_021.webp",
+                "imageFiles": [
+                  "images/exp4/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_002",
+                "type": "text",
+                "order": 2,
+                "text": "The Q1 will give the period of time of pulse for trigger. The work of SCR for drive LED. The circuit will pull current 2 mA from just Battery 9V. When the schedule is Flasher keep 12 time per second The SCR use at have 6A 50V.\nLED\nflashers\nare\ngreat\nfun\nfor\nthe\nnovice\nor\nseasoned\nbuilder In modern times, analog circuits such as the astable BJT multivibrator or a 555 timer IC driving 4017 decade counter(s) are being replaced with small microprocessor-based circuits such as the PIC Microcontroller. The QRP/SWL Home Builder web site has featured a number of multivibrator and LED flasher circuits over the past decade and each year at least 40 - 50 emails are received requesting help, specific designs or calling for more projects. Thus, another page of LED flasher circuits was added and building these circuit was quite enjoyable.\nLower LEDS were used for all the experiments. The 2N3904 transistor was used exclusively and the schematics do not indicate this part. By request, this web page these circuit using a lot of math."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1. Refer the circuit diagram & carry out the following connection.\n2. Connect power supply in proper polarity to the kit."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- When pot R1 is at minimum position, LED will remain ON.\n- As we increasing pot R1, OFF time of LED will increase and ON time of LED is for ½ second."
+              }
+            ],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp4/fig_022.webp",
+                  "imageFiles": [
+                    "images/exp4/fig_022.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- Waveform at point E of UJT (2N2646) at R1=13K waveform across LED."
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp4/fig_023.webp",
+                  "imageFiles": [
+                    "images/exp4/fig_023.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "- A waveform at R1=50K."
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp4/fig_024.webp",
+                  "imageFiles": [
+                    "images/exp4/fig_024.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "Lamp Dimmer Using DIAC and TRIAC.",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study of Lamp dimmer using Diac and Triac.."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Dimmers are devices used to vary the brightness of a light. By decreasing or increasing the RMS voltage and hence the mean power to the lamp it is possible to vary the intensity of the light output. Although variable-voltage devices are used for various purposes, the term dimmer is generally reserved for those intended to control resistiveincandescent, halogen and more recently compact fluorescent (CFL) lighting. More specialized pulsewidth modulation equipment is needed to dim fluorescent, mercury vapor, solid state and other arc lighting. Dimmers range in size from small units the size of a normal light switch used for domestic lighting to high power units used in large theatre or architectural lighting installations. Small domestic dimmers are generally directly controlled, although remote control systems (such as X10) are available. Modern professional dimmers are generally controlled by a digital control system like DMX or DALI. In newer systems these protocols are often used in conjunction with Ethernet. In the professional lighting industry changes in intensity are called “fades” and can be “fade up” or “fade down”. Dimmers with direct manual control had a limit on the speed they could be varied at but this issue has been largely eliminated with modern digital units (although very fast changes in brightness may still be avoided for other reasons like lamp life)."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_025.webp",
+                "imageFiles": [
+                  "images/exp5/fig_025.webp"
+                ],
+                "caption": "FIG: DIMMER USING DIAC AND TRIAC."
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "A triac may be considered as two SCR's (Silicon Controlled Rectifiers) connected in opposite directions. A diac is a gate trigger device. Triacs, diacs & SCR's are different types of Thyristors .A triac is a 3 terminal ac semiconductor switch which is triggered ON when a low energy signal is applied to its Gate. Switching is fast. The low energy of switching means that a wide range of low cost control circuits can be used, for example, optically coupled switches. Since the triac is bilateral (2 SCR's connected in opposite directions) the terms anode and cathode have no meaning. So the terms Main Terminal 1 and 2 (MT1, MT2) are used. It is standard to use MT1 as a reference point. The circuit here controls the average power to a load through the triac by phase control. The ac supply is applied to the load for only a controlled fraction of each cycle. The triac is held in an OFF condition for a portion of its cycle then is triggered ON at a time determined by the circuit. The main problem with this circuit is radiofrequency interference (RFI.)RFI. Each time the triac is turned on the load current changes very quickly - a few micro seconds - from zero to a value determined by the lamp resistance and the value of the mains voltage at that instant in time. This transition generates RFI. It is greatest when the triac is triggered at90o and least when it is triggered at close to zero or 180oof the mains AC waveform. Since there may be long lengths of mains wire between the triac and the lamp load which will radiate this RFI an L-C RFI suppression network is usually built into these types of circuits. You may detect this RFI by bringing an FM radio close to the dimmer circuit."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1. Connect the circuit as per shown in the diagram.\n2. Now vary the pot 500K, intensity of LED will vary."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Put pot 500K at minimum position, LED gives maximum intensity.\n- As we increasing pot 500K, then intensity of LED will goes on decreasing and LED will OFF at maximum position.\n- Keep CRO probe at 10X position.\n\nPot minimum → LED drops the current of 15 mA = MAX intensity. Pot at 100K → LED drops the current of 5 mA = MIN intensity."
+              }
+            ],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp5/fig_026.webp",
+                  "imageFiles": [
+                    "images/exp5/fig_026.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- Input AC waveform (across supply) probe at 10X."
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp5/fig_027.webp",
+                  "imageFiles": [
+                    "images/exp5/fig_027.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "- Output across LED (POT at minimum position)."
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp5/fig_028.webp",
+                  "imageFiles": [
+                    "images/exp5/fig_028.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "- Output across LED (POT at 40K)."
+                },
+                {
+                  "id": "referenceSignal_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/exp5/fig_029.webp",
+                  "imageFiles": [
+                    "images/exp5/fig_029.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/exp5/fig_030.webp",
+                  "imageFiles": [
+                    "images/exp5/fig_030.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/exp5/fig_031.webp",
+                  "imageFiles": [
+                    "images/exp5/fig_031.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp6",
+          "experimentNumber": "Experiment 6",
+          "title": "Half Wave Control Rectifier",
+          "displayOrder": 6,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study of half wave control rectifier"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "While half-wave and suffice to deliver a form of DC output, neither produces constantvoltage DC. In order to produce steady DC from a rectified AC supply, a smoothing circuit or filter is required In its simplest form this can be just a reservoir capacitor or smoothing capacitor, placed at the DC output of the rectifier. There will still remain an amount of AC ripple voltage where the voltage is not completely smoothed. RC-Filter Rectifier: This circuit was designed and simulated using Multisim 8 software. Sizing of the capacitor represents a tradeoff. For a given load, a larger capacitor will reduce ripple but will cost more and will create higher peak currents in the transformer secondary and in the supply feeding it. In extreme cases where many rectifiers are loaded onto a power distribution circuit, it may prove difficult for the power distribution authority to maintain a correctly shaped sinusoidal voltage curve. For a given tolerable ripple the required capacitor size is proportional to the load current and inversely proportional to the supply frequency and the number of output peaks of the rectifier per input cycle. The load current and the supply frequency are generally outside the control of the designer of the rectifier system but the number of peaks per input cycle can be affected by the choice of rectifier design. A halfwave rectifier will only give one peak per cycle and for this and other reasons is only used in very small power supplies. A full wave rectifier achieves two peaks per cycle and this is the best that can be done with single-phase input. For three-phase inputs a three-phase bridge will give six peaks per cycle and even higher numbers of peaks can be achieved by using transformer networks placed before the rectifier to convert to a higher phase order."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1.\nRefer the circuit diagram carry out the following connections.\n2.\nConnect power supply in proper polarity to the kit BEL-PET"
+              }
+            ],
+            "observation": [],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp6/fig_032.webp",
+                  "imageFiles": [
+                    "images/exp6/fig_032.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- Input AC waveform (Across supply) probe 10X."
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp6/fig_033.webp",
+                  "imageFiles": [
+                    "images/exp6/fig_033.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "- Half wave rectified output probe 10X."
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp6/fig_034.webp",
+                  "imageFiles": [
+                    "images/exp6/fig_034.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp7",
+          "experimentNumber": "Experiment 7",
+          "title": "Full Wave Control Rectifier",
+          "displayOrder": 7,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study of full wave control rectifier"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Single phase uncontrolled Full wave rectifiers suffer from poor output voltage and/or input current ripple factor. In addition, the input current contains a dc component which may cause problem (e.g. Transformer saturation etc.) in the power supply system. The output dc voltage is also relatively less. Some of these problems can be addressed using a full wave rectifier. They use more number of diodes but provide higher average and rms output voltage.\nThere are two types of full wave uncontrolled rectifiers commonly in use. If a split power supply is available (e.g. output from a split secondary transformer) only two diode will be required to produce a full wave rectifier. These are called split secondary rectifiers and are commonly used as the input stage of a linear dc voltage regulator. However, if no split supply is available the bridge configuration of the full wave rectifier is used. This is the more commonly used full wave uncontrolled rectifier configuration."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1. Refer the circuit diagram carry out the following connections.\n2. Connect power supply in proper polarity to the kit BEL-PET"
+              }
+            ],
+            "observation": [],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp7/fig_035.webp",
+                  "imageFiles": [
+                    "images/exp7/fig_035.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- AC input waveform"
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp7/fig_036.webp",
+                  "imageFiles": [
+                    "images/exp7/fig_036.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "- Full wave rectified output"
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp7/fig_037.webp",
+                  "imageFiles": [
+                    "images/exp7/fig_037.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp8",
+          "experimentNumber": "Experiment 8",
+          "title": "AC Power Flasher Using SCR",
+          "displayOrder": 8,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study of AC power flasher using SCR"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "A flash is a device used in photography producing a flash of artificial light (typically 1/1000 to 1/200 of a second) at a color temperature of about 5500 K to help illuminate a scene. A major purpose of a flash is to illuminate a dark scene. Other uses are capturing quickly moving objects or changing the quality of light. Flash refers either to the flash of light itself or to the electronic flash unit discharging the light. Most current flash units are electronic, having evolved from single-use flashbulbs and flammable powders. Modern cameras often activate flash units automatically. Flash units are commonly built directly into a camera. Some cameras allow separate flash units to be mounted via a standardized \"accessory mount\" bracket (hot shoe). In professional studio equipment, flashes may be large, standalone units, or studio strobes, powered by special battery packs or connected to mains power. They are either synchronized with the camera using a flash synchronization cable or radio signal, or are light-triggered, meaning that only one flash unit needs to be synchronized with the camera, and in turn triggers the other units"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp8/fig_038.webp",
+                "imageFiles": [
+                  "images/exp8/fig_038.webp"
+                ],
+                "caption": "FIG:LINE POWER FLASHER"
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "Here is an unusual flasher circuit for 120VAC loads. The circuit is similar to the twotransistor flasher seen in several circuits in techlib.com except that an SCR is used. A\n\nlittle circuit trick is hiding in the selection of the 0.1uF capacitor in series with the 1k resistor. When the SCR is off, this capacitor smoothest the ripple from the bridge sufficiently for the transistor flasher circuitry to work properly but when the SCR turns on, the capacitor immediately discharges and will not provide enough current to keep the SCR on. Also, the capacity is low enough to leave quite a bit of ripple voltage causing the circuit to trigger near zero volts - a desirable feature"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1.\nRefer the circuit diagram carry out the following connections.\n2.\nConnect power supply in proper polarity to the kit BEL-PET"
+              }
+            ],
+            "observation": [],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp8/fig_039.webp",
+                  "imageFiles": [
+                    "images/exp8/fig_039.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- Input AC waveform(Across supply) probe 10X"
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp8/fig_040.webp",
+                  "imageFiles": [
+                    "images/exp8/fig_040.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/exp8/fig_041.webp",
+                  "imageFiles": [
+                    "images/exp8/fig_041.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp8/fig_042.webp",
+                  "imageFiles": [
+                    "images/exp8/fig_042.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp9",
+          "experimentNumber": "Experiment 9",
+          "title": "SCR Triggering Using 555",
+          "displayOrder": 9,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study SCR triggering using 555"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "SCR triggering In the normal \"off\" state, the device restricts current to the leakage current. When the gate-to-cathode voltage exceeds a certain threshold, the device turns \"on\" and conducts current. The device will remain in the \"on\" state even after gate current is removed so long as current through the device remains above the holding current. Once current falls below the holding current for an appropriate period of time, the device will switch \"off\". If the gate is pulsed and the current through the device is below the holding current, the device will remain in the \"off\" state. If the applied voltage increases rapidly enough, capacitive coupling may induce enough charge into the gate to trigger the device into the \"on\" state; this is referred to as \"dv/dt triggering.\" This is usually prevented by limiting the rate of voltage rise across the device, perhaps by using a snubber. \"dv/dt triggering\" may not switch the SCR into full conduction rapidly and the partially-triggered SCR may dissipate more power than is usual, possibly harming the device. SCRs can also be triggered by increasing the forward voltage beyond their rated breakdown voltage (also called as break over voltage), but again, this does not rapidly switch the entire device into conduction and so may be harmful so this mode of operation is also usually avoided. Also, the actual breakdown voltage may be substantially higher than the rated breakdown voltage, so the exact trigger point will vary from device to device. This device is generally used in switching applications."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1.\nMake the Connection as per circuit diagram.\n2.\nKeep frequency pot of 555 at MAX (1.7 HZ) position."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Observe LED flashing at O/P.\n- Similarly by Varying Frequency pot of timer 555. Observe its effect on LED O/P, it will increase frequency.\n- We can observe LED flashing from 0 HZ to 35 HZ Freq."
+              }
+            ],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp9/fig_043.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_043.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- 555 o/p pulses (POT 5 maximum i.e. Frequency =1.45HZ) waveform across SCR."
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp9/fig_044.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_044.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/exp9/fig_045.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_045.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp9/fig_046.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_046.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "- Waveform at F=5HZ."
+                },
+                {
+                  "id": "referenceSignal_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/exp9/fig_047.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_047.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/exp9/fig_048.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_048.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp10",
+          "experimentNumber": "Experiment 10",
+          "title": "SCR Time Delay Relay",
+          "displayOrder": 10,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study SCR time delay relay"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Time delay relays are built in these four basic modes of contact operation:\n- Normally-open, timed-closed. Abbreviated \"NOTC\", these relays open immediately upon coil de-energization and close only if the coil is continuously energized for the time duration period. Also called normally-open, on-delay relays.\n- Normally-open, timed-open. Abbreviated \"NOTO\", these relays close immediately upon coil energization and open after the coil has been de-energized for the time duration period. Also called normally-open, off delay relays\n- Normally-closed, timed-open. Abbreviated \"NCTO\", these relays close immediately upon coil de-energization and open only if the coil is continuously energized for the time duration period. Also called normally-closed, on-delay relays.\n- Normally-closed, timed-closed. Abbreviated \"NCTC\", these relays open immediately upon coil energization and close after the coil has been de-energized for the time duration period. Also called normally-closed, off delay relays. One-shot timers provide a single contact pulse of specified duration for each coil energization (transition from coil off to coil on). Recycle timers provide a repeating sequence of on-off contact pulses as long as the coil is maintained in an energized state. Watchdog timers actuate their contacts only if the coil fails to be continuously sequenced on and off (energized and de-energized) at a minimum frequency."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1.\nConnect the circuit as per circuit diagram."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- At Min position of pot R1 we get 9.65V at output.(Relay ON)\n- At Max position of pot R1 we get 0.4V at output.(Relay OFF)"
+              }
+            ],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp10/fig_049.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_049.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- Waveform at emitter of UJT &Wave at gate of SCR POT at maximum position."
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp10/fig_050.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_050.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "- At POT-MID position."
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp10/fig_051.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_051.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "- At POT-MINIMUM position."
+                },
+                {
+                  "id": "referenceSignal_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/exp10/fig_052.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_052.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp11",
+          "experimentNumber": "Experiment 11",
+          "title": "DC Chopper",
+          "displayOrder": 11,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study DC chopper"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "In electronics, a chopper circuit is used to refer to numerous types of electronic switching devices and circuits used in power control and signal applications. A chopper is a switching device that converts fixed DC input to a variable DC output voltage directly. Essentially, a chopper is an electronic switch that is used to interrupt one signal under the control of another.\nIn power electronics applications, since the switching element is either fully on or fully off, its losses are low, and the circuit can provide high efficiency. However, the current supplied to the load is discontinuous and may require smoothing or a high switching frequency to avoid undesirable effects. In signal processing circuits, use of a chopper stabilizes a system against drift of electronic components; the original signal can be recovered after amplification or other processing by a synchronous demodulator that essentially un-does the \"chopping\" process.\nFor all the chopper configurations operating from a fixed DC input voltage, the average value of the output voltage is controlled by periodic opening and closing of the switches used in the chopper circuit. The average output voltage can be controlled by different techniques namely:\n\n- Pulse width modulation technique\n- Frequency modulation\n- Variable frequency, variable pulse width\n- CLC control"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Connect the circuit as per circuit diagram.\n- First create +9V by using 500K POT and 12V supply.\n- Then connect 9V to circuit as shown in fig.\n- Change the ON time of PWM wave then observed output."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Observe the waveform of PWM and note down the frequency.\n- Observe the waveform across load resistor 560 /2W."
+              }
+            ],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp11/fig_053.webp",
+                  "imageFiles": [
+                    "images/exp11/fig_053.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp12",
+          "experimentNumber": "Experiment 12",
+          "title": "Switched Mode Converter / Rectifier.",
+          "displayOrder": 12,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study Switched Mode Converter / Rectifier"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp12/fig_054.webp",
+                "imageFiles": [
+                  "images/exp12/fig_054.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_002",
+                "type": "text",
+                "order": 2,
+                "text": "The Switched Converter is used in SMPS circuits where the DC output voltage needs to be lower than the DC input voltage. The DC input can be derived from rectified AC or from any DC supply. It is useful where electrical isolation is not needed between the switching circuit and the output, but where the input is from a rectified AC source, isolation between the AC source and the rectifier could be provided by a mains isolating transformer.\n\nThe Switching Converter also known as Buck Converter. The switching transistor between the input and output of the Buck Converter continually switches on and off at high frequency. To maintain a continuous output, the circuit uses the energy stored in the inductor L, during the on periods of the switching transistor, to continue supplying the load during the off periods. The circuit operation depends on what is sometimes also called a Flywheel Circuit. This is because the circuit acts rather like a mechanical flywheel that, given regularly spaced pulses of energy keeps spinning smoothly (outputting energy) at a steady rate."
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp12/fig_055.webp",
+                "imageFiles": [
+                  "images/exp12/fig_055.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_004",
+                "type": "text",
+                "order": 4,
+                "text": "For negative supplies the circuit shown in above fig. can be used. This involves a change around in the positions of L1 and D1, and reversing the polarity of C compared to the circuit in Fig 3.1.2. This variation of the basic buck converter now inverts the positive DC input to produce a negative supply in the range of 0V to −VIN."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Connect the circuit as per circuit diagram.\n- Do the proper setting of DSO to observe o/p waveform.\n- Use HPWM/LPWM as oscillated signal."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Observe the waveform of PWM and note down the frequency.\n- Observe the waveform across Capacitor 47 F/63V."
+              }
+            ],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp12/fig_056.webp",
+                  "imageFiles": [
+                    "images/exp12/fig_056.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp12/fig_057.webp",
+                  "imageFiles": [
+                    "images/exp12/fig_057.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp13",
+          "experimentNumber": "Experiment 13",
+          "title": "SCR Turn ON Methods.",
+          "displayOrder": 13,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study SCR Turn ON Methods."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The various SCR triggering methods are\n\n- Forward Voltage Triggering\n- Thermal or Temperature Triggering\n- Radiation or Light triggering.\n- dv/dt Triggering\n- Gate Triggering\n\n(a) Forward Voltage Triggering:-\n\n- In this mode, an additional forward voltage is applied between anode and cathode.\n- When the anode terminal is positive with respect to cathode(VAK) , Junction J1 and J3 is forward biased and junction J2 is reverse biased.\n- No current flows due to depletion region in J2 is reverse biased (except leakage current).\n- As VAK is further increased, at a voltage VBO (Forward Break Over Voltage) the junction J2 undergoes avalanche breakdown and so a current flows and the device tends to turn ON(even when gate is open)\n\n(b) Thermal (or) Temperature Triggering:-\n\n- The width of depletion layer of SCR decreases with increase in junction temperature.\n- Therefore in SCR when VAR is very near its breakdown voltage, the device is triggered by increasing the junction temperature.\n- By increasing the junction temperature the reverse biased junction collapses thus the device starts to conduct.\n\n(c) Radiation Triggering (or) Light Triggering:-\n\n- For light triggered SCRs a special terminal niche is made inside the inner P layer instead of gate terminal.\n- When light is allowed to strike this terminal, free charge carriers are generated.\n\n- When intensity of light becomes more than a normal value, the thyristor starts conducting.\n- This type of SCRs are called as LASCR\n\n(d) dv/dt Triggering:-\n\n- When the device is forward biased, J1 and J3 are forward biased, J2 is reverse biased.\n- Junction J2 behaves as a capacitor, due to the charges existing across the junction.\n- If voltage across the device is V, the charge by Q and capacitance by C then, ic = dQ/dt Q = CV ic = d(CV) / dt =C. dV/dt + V. dC/dt as dC/dt = 0 ic = C.dV/dt\n- Therefore when the rate of change of voltage across the device becomes large, the device may turn ON, even if the voltage across the device is small.\n\n(e) Gate Triggering:-\n\n- This is most widely used SCR triggering method.\n- Applying a positive voltage between gate and cathode can Turn ON a forward biased thermistor.\n- When a positive voltage is applied at the gate terminal, charge carriers are injected in the inner P-layer, thereby reducing the depletion layer thickness.\n\nAs the applied voltage increases, the carrier injection increases, therefore the voltage at which forward break-over occurs decreases."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- We will perform Gate triggering of SCR using UJT.\n- Connect the circuit as per circuit diagram."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- When pot R1 is at minimum position, LED will remain ON.\n- As we increasing pot R1, OFF time of LED will increase and ON time of LED is for ½ second."
+              }
+            ],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Gate Triggering Method Using UJT"
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp13/fig_058.webp",
+                  "imageFiles": [
+                    "images/exp13/fig_058.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Waveform at point E of UJT (2N2646) at R1=13K waveform across LED."
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp13/fig_059.webp",
+                  "imageFiles": [
+                    "images/exp13/fig_059.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "A waveform at R1=50K."
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp13/fig_060.webp",
+                  "imageFiles": [
+                    "images/exp13/fig_060.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp14",
+          "experimentNumber": "Experiment 14",
+          "title": "SCR Firing circuits.",
+          "displayOrder": 14,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study SCR Firing circuits."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "(i) Resistance triggering:\nThe following circuit shows the resistance triggering."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp14/fig_061.webp",
+                "imageFiles": [
+                  "images/exp14/fig_061.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "In this method, the variable resistance R is used to control the gate current.\n- Depending upon the value of R, when the magnitude of the gate current reaches\n- the sufficient value (latching current of the device) the SCR starts to conduct. The diode D is called as blocking diode. It prevents the gate cathode junction from\n- getting damaged in the negative half cycle. By considering that the gate circuit is purely resistive, the gate current is in phase\n- with the applied voltage. By using this method we can achieve maximum firing angle up to 90°\n- (ii) RC Triggering The following circuit shows the resistance-capacitance triggering."
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp14/fig_062.webp",
+                "imageFiles": [
+                  "images/exp14/fig_062.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_005",
+                "type": "text",
+                "order": 5,
+                "text": "By using this method we can achieve firing angle more than 90°.\n- In the positive half cycle, the capacitor is charged through the variable resistance R up\n- to the peak value of the applied voltage. The variable resistor R controls the charging time of the capacitor.\n- Depends upon the voltage across the capacitor, when sufficient amount of gate\n- current will flow in the circuit, the SCR starts to conduct. In the negative half cycle, the capacitor C is charged up to the negative peak value\n- through the diode D2. Diode D1 is used to prevent the reverse break down of the gate cathode junction in\n- the negative half cycle."
+              },
+              {
+                "id": "theory_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp14/fig_063.webp",
+                "imageFiles": [
+                  "images/exp14/fig_063.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_007",
+                "type": "text",
+                "order": 7,
+                "text": "Power ON the kit.\n\n- Slowly increase the resistance of POT. Observe the o/p."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Observe the waveform at 20T.\n- Observe the waveform across LED.\n- Observe the waveform across different terminals of SCR at a different position of\n- potentiometer."
+              },
+              {
+                "id": "observation_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp14/fig_064.webp",
+                "imageFiles": [
+                  "images/exp14/fig_064.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp14/fig_065.webp",
+                "imageFiles": [
+                  "images/exp14/fig_065.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp14/fig_066.webp",
+                "imageFiles": [
+                  "images/exp14/fig_066.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp14/fig_067.webp",
+                "imageFiles": [
+                  "images/exp14/fig_067.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp15",
+          "experimentNumber": "Experiment 15",
+          "title": "Time delay Circuit.",
+          "displayOrder": 15,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study Time delay Circuit."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "In many electronic circuit applications a delay of a few seconds or minutes becomes a crucial requirement for ensuring correct operation of the circuit. Without the specified delay the circuit could malfunction or even get damaged. The first circuit diagram shows how transistors and a few other passive components may be connected for acquiring the intended delay timing outputs. The transistor has been provided with the usual base resistor for the current limiting functions. A LED which is used here just indication purposes behaves like the collector load of the circuit. A capacitor, which is the crucial part of the circuit gets the specific position in the circuit, we can see that it's been placed at the other end of the base resistor and not directly to the base of the transistor.\n\nA push button is used to initiate the circuit. On depressing the button momentarily, a positive voltage from the supply line enters the base resistor and switches ON the transistor and subsequently the LED. However in the course of the above action, the capacitor also gets charged fully. On releasing the push button, though the power to the base gets disconnected, the transistor continues to conduct with the aid of the stored energy in the capacitor which now starts discharging its stored charge via the transistor. The LED also stays switched ON until the capacitor gets fully discharged.\n\nThe value of the capacitor determines the time delay or for how long the transistor stays in the conducting mode. Along with the capacitor, the value of the base resistor also plays an important role in determining the timing for which the transistor remains switched ON after the push button is released. However the circuit using just one transistor will be able to produce time delays which may range only for a few seconds. By adding one more transistor stage (next figure) the above time delay range can be increased significantly. The addition of another transistor stage increases the sensitivity of the circuit, which enables the use of larger values of the timing resistor thereby enhancing the time delay range of the circuit."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "Connect the circuit as per circuit diagram.\n- Then close the switch, LED will glow immediately.\n- Open the switch, LED will remain in ON condition for particular time period & then\n- OFF the LED slowly."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Observe the LED when switched ON & OFF position.\n- Observe the delay time required to OFF the LED.\n- Calculate the delay Time."
+              }
+            ],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp15/fig_068.webp",
+                  "imageFiles": [
+                    "images/exp15/fig_068.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp15/fig_069.webp",
+                  "imageFiles": [
+                    "images/exp15/fig_069.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp16",
+          "experimentNumber": "Experiment 16",
+          "title": "AC Voltage Controller",
+          "displayOrder": 16,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study AC Voltage Controller by using TRAIC."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "A voltage controller, also called an AC voltage controller or AC regulator is an electronic module based on either thyristors, TRIACs ,SCRs or IGBTs, which converts a fixed voltage, fixed frequency alternating current (AC) electrical input supply to obtain variable voltage in output delivered to a resistive load. This varied voltage output is used for dimming street lights, varying heating temperatures in homes or industry, speed control of fans and winding machines and many other applications, in a similar fashion to an autotransformer. Voltage controller modules come under the purview of power electronics. Because they are low-maintenance and very efficient, voltage controllers have largely replaced such modules as magnetic amplifiers and saturable reactors in industrial use.\n\nModes of Operation\nVoltage controllers work in two different ways; either through \"on-and-off control\" or through \"phase control\".\n\nON-and-OFF control\nIn an on-and-off controller, thyristors are used to switch on the circuits for a few cycles of voltage and off for certain cycles, thus altering the total RMS voltage value of the output and acting as a high speed AC switch. The rapid switching results in high frequency distortion artifacts which can cause a rise in temperature, and may lead to interference in nearby electronics. Such designs are not practical except in low power applications.\n\nPhase angle control\nIn phase angle control, thyristors are used to halve the voltage cycle during input. By controlling the phase angle or trigger angle, the output RMS voltage of the load can be varied. The thyristor is turned on for every half-cycle and switched off for each remaining half-cycle. The phase angle is the position at which the thyristor is switched on. TRIACs are often used instead of thyristors to perform the same function for better efficiency. If the load is a combination of resistance and inductance, the current cycle lags the voltage cycle, decreasing overall power output."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "Connect the circuit as per circuit diagram.\n- Keep PWM knob at minimum position so observed sine wave at 20T.\n- Initially keep POT Resistance at maximum position. Switch ON the kit.\n- LED will not glow, then decrease resistance of POT.\n- At particular point LED start glowing."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Observe the LED when POT Resistance at maximum & minimum position.\n- Observe the waveform across LED.\n- Observed the waveforms across different terminals of TRAIC."
+              }
+            ],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "6\n\n2\n\n- Characteristics study of different types of power\n- AC supply, ranging from0~30VAC/50Hz, DC supply of +12V\n- electronics Devices i.e. Thyristors ( SCR, TRIAC, DIAC ), UJT,\n- MOSFET, etc.\n- Application study of different types of power electronics\n- Devices i.e. thyristors (SCR, TRIAC, DIAC ) and MOSFET\n- Different gate-pulsing circuits (turn-on methods)\n- Different commutation circuits (turn-off methods)\n- Different IC's for gate triggering circuits\n- Provision of freewheeling diodes\n- Resistor bank\n- Capacitor bank\n- Inductor bank\n- Potentiometer bank\n- Interconnection points\n- Interconnection cords\n- Accessories\n\nQuantity BEL-PET"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "PET Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Single Strand Wire 02m",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp16/fig_070.webp",
+                  "imageFiles": [
+                    "images/exp16/fig_070.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp16/fig_071.webp",
+                  "imageFiles": [
+                    "images/exp16/fig_071.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

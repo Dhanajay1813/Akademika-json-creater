@@ -1,0 +1,351 @@
+{
+  "manuals": {
+    "pcb-b": {
+      "manualId": "pcb-b",
+      "productId": "pcb-b",
+      "categoryId": "controls-instrumentation",
+      "productName": "PCB-B: Basic PCB Manufacturing Lab Setup",
+      "categoryName": "Controls and Instrumentation",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/OTHER/PCB-B_VER-26.0/PCB-B.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "PCB EXPOSURE",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "SURE PROCESS\nTO STUDY FOR PCB EXPOS"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "maximum exposure area 230 x 380mm a\nand can be The UV exposure box has a\nused for single sided PCB’s.\n\nuum table.\nIt includes digital timer & vacu\n\nensure high intensity ultra-violet radiation n for rapid Three tubes top and bottom\nexposure time."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp1/fig_002.webp",
+                "imageFiles": [
+                  "images/exp1/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "pull small\n\n____________________________________________________\n____________ ____________________________________\n\nEnsure the Turn off all switches on the f\nfront panel (fig 1.2) & plug power cable. E\nvoltage supply is correct and p\nplug into electricity socket.\n\necond preset buttons.\nAdjust exposure time using se\n\n-90 seconds for photo plot and 70-120 se\neconds for Typical exposure time is 60artwork base when used with\nthe supplied PCB.\n\npushing the metal latches outward with yo\nur thumbs, Unlock the vacuum clamp by\nand lift clamp."
+              },
+              {
+                "id": "procedure_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp1/fig_003.webp",
+                "imageFiles": [
+                  "images/exp1/fig_003.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp1/fig_004.webp",
+                "imageFiles": [
+                  "images/exp1/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "s a positive (black tracks) reversed image\ne. Lay the Artwork should be printed as printed side against the PCB, so the result will be correct.\n\nleaving a Place the assembled PCB\nand artwork inside the vacuum clamp,\nminimum 1cm distance from t\nthe air pipe.\n\n____________________________________________________\n____________ ____________________________________"
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp1/fig_005.webp",
+                "imageFiles": [
+                  "images/exp1/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "um clamp. Start the vacuum pump and\nd wait for Close and latch the vacuu\nuntil the air under vacuum clamp has\nbeen fully approximately 30 seconds\nremoved.\n\ned. Display ght source upper/lower or both as require\nClose box and turn on UV li\nand at the end of exposure time, a buzzer\nwill give a panel counts down seconds a\n2-3 seconds signal.\n\nn the box and wait a few seconds, then\nunlock the Turn off vacuum pump, open\nowly. Remove and process the PCB. PCB i\ns a printed vacuum clamp and open it slo\ncircuit board"
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "CAUTION:\n\neconds. If at a short distance for more than 5 s\n1. Avoid UV exposure a rotective glasses. necessary, wear UV pr preset during exposure may interrupt the tim er.\n2. Adjusting the second p le before replacing the fuse, 3 Amp for 10 00-120V, 2\n3. Unplug the power cab Amp for 220-240V. cloth with on transparent plastic surface, use soft\n4. Do not use solvents % water/alcohol. water/detergent or 50% light will not harm presensitised surface if exposed\n5. Normal artificial room less than 5 minutes.\n6. Breaks and flaws in art twork may be touched up with a black text p pen."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "1) UV Exposure Box\n2) PCB Laminate Film\n3) PCB Artwork Positive F"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "PCB-B: BASIC PCB LAB\n\nUV Exposure Box :\nSupply Voltage.-: 240V, 50Hz\n\nPower (Max.) -: 200W\n\nUV Source-: 6X15W Fluorescent Lamp\n\nMask Area -: 22 X 37 cm\n\nEtching tank with pump & heater\n:\n300W / 230Vac\n\nSpare heater\n\nTank Capacity -: 2L\n\nDimension -: 360x280x40mm\n\nDrilling Machine\n:\n230Vac\n\nBASIC PCB LAB EXPT& SER\n\nManual : 01 No.\n\nPower Supply : 01 No\n\nPCB Manufacturing Process Flow Chart"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "PCB DEVELOPING",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "TO STUDY FOR PCB DEVELOPING PROCESS"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "A bag of DP-50 developer is mixed with 1 Litre of 25°C water. The exposed PCB is gently agitated in solution. The exposed areas of resist will dissolve into the solution, leaving the green resist in areas that were not exposed to UV light."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "A. Prepare the solution:\n1. For one litre (1000 cc) of water into a small, flat plastic tray.\n2. Put the whole pack of DP-50 powder (50g) into the water and slightly shake the tray until the powder is completely dissolved. B. Development :\n1. Place the exposed presensitized PCB in the solution and slightly shake the tray until the tracks area is clear and there is no more blue smoke like resin coming off the exposed area on the board.\n2. Rinse the board under running water to remove the developer and to stop the developing process.\n- The correct ratio between developer and water is important but not critical, a maximum tolerance of -10% to +30% is allowed.\n- The normal developing time is between 30 seconds and 2 minutes. If the developing time is less than 30 seconds. The unexposed parts of the board will be easily damaged due to too concentrated solution.\n- The developing process should take place at room temperature. Higher temperature will shorten the developing time.\n- The usable time of solution is one day after the first time it is used.\n- The developing ability of each pack of DP-50 is about 20 PCBs (10 x 15 cm)."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "1.\nExposure PCB Laminate\n3.\nChemical for Delivering 2.\nPlastic Tray\n4.\nWater 1 Litre"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "PCB-B: BASIC PCB LAB\n\nUV Exposure Box :\nSupply Voltage.-: 240V, 50Hz\n\nPower (Max.) -: 200W\n\nUV Source-: 6X15W Fluorescent Lamp\n\nMask Area -: 22 X 37 cm\n\nEtching tank with pump & heater\n:\n300W / 230Vac\n\nSpare heater\n\nTank Capacity -: 2L\n\nDimension -: 360x280x40mm\n\nDrilling Machine\n:\n230Vac\n\nBASIC PCB LAB EXPT& SER\n\nManual : 01 No.\n\nPower Supply : 01 No\n\nPCB Manufacturing Process Flow Chart"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "PCB ETCHING",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "TO STUDY FOR PCB ETCHING PROCESS"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "A. Preparing the etching solution:\n1. Use etching tank\n2. With etching tank add 3 packs of etching solution into the tank, add clear water to make up to 2250 c.c. (the 30 cm marking).\n3. Stir with a glass, a wooden, or a plastic, till fully dissolved.\n\nB. Etching:\n\n1. Place the fully developed sensitizing board into the etching tank till it is completely etched, remove and wash clean with clear water (the whole processing entirely open to visual observation)\n\nC. Important notes: guard against to high concentration of the etching solution:\n\n1. Where the concentration of the etching solution goes too high, say prolonged disposition, evaporation, untoward proportioning, etc., blue crystal may develop on the bottom, and that might give an instance of dotted etching, therefore it is recommended that inspection may prior to each operation, should crystallization already takes place on the bottom, all that needs to be done is to supplement water to original level, and let the crystal remains on the bottom.\n\nD. Additional notes:\n\n1. Once pack of etching solution is good for etching 10-20 pcs of 10 x 15 single sided sensitizing board..\n2. Solution gone for etching processing will turn blue.\n3. The etching solution may produce bubble, but that is normal.\n4. A higher etching temp. Will bring about a faster etching process, but in no case should the etching temp. Exceed 60⁰C. (The cooper foil while being etched will by itself release heat, thereby contributing to a rise in temp. At the same time)\n5. As a rule it will take approx. 6 Mims to etch through using newly unpacked solution, with the temp. Of 50⁰C, where the etching is still incomplete beyond 45 minutes, it is necessary to replace a new pack.\n6. The refuse etching solution must be disposed of with the blue refuse treatment agent offered separately, as to which a descriptive brochure is available and that deserves a referential reading."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "3.\nWater 1 Litre\n1.\nDeveloped PCB Laminate\n4.\nTemperature Meter\n2.\nEtching Tank with Pump and\nHeater"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "PCB-B: BASIC PCB LAB\n\nUV Exposure Box :\nSupply Voltage.-: 240V, 50Hz\n\nPower (Max.) -: 200W\n\nUV Source-: 6X15W Fluorescent Lamp\n\nMask Area -: 22 X 37 cm\n\nEtching tank with pump & heater\n:\n300W / 230Vac\n\nSpare heater\n\nTank Capacity -: 2L\n\nDimension -: 360x280x40mm\n\nDrilling Machine\n:\n230Vac\n\nBASIC PCB LAB EXPT& SER\n\nManual : 01 No.\n\nPower Supply : 01 No\n\nPCB Manufacturing Process Flow Chart"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "PCB DRILLING",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "TO STUDY FOR PCB DRILLING PROCESS"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Always wear safety glasses when operating a drill press, especially if you are drilling with carbide PCB drill bits.\nIf available, always use a vacuum cleaner to remove debris and collect airborne dust during the drilling operation. The dust generated during PCB drilling can pose a very serious health hazard and should not be inhaled or ingested under any circumstances.\nWhen using a conventional drill press, hole placement accuracy can be improved and drill breakage minimized through the use of a \"sensitive drilling\" or \"finger\" chuck. Small format, precision high-speed drill presses, ideal for PCB fabrication, are also available from a number of sources.\nRegardless of the type of drill press being used, a pressure foot should be employed if available.\nIf available, position a work lamp on a flexible mount as close to the work surface as possible.\nAlthough more brittle than conventional high speed steel (HSS) drills, tungsten carbide bits designed specifically for PCB drilling will yield far superior hole wall quality. Minimize burr formation, and outlast HSS bits almost 10 to 1. The downside is that, with smaller diameters [0.018\"(0.46mm) and less], the carbide drills are easier to break and must be handled carefully.\nAlways use drill bits that have been fitted with depth setting rings. This will allow you to set the plunge depth stop on your drill press to a single value that will work for all bit diameters.\nPrepare a chart that links the various diameter bits with the symbols used in the drillmaster."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_006.webp",
+                "imageFiles": [
+                  "images/exp4/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp4/fig_007.webp",
+                "imageFiles": [
+                  "images/exp4/fig_007.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "1.\nEtching PCB laminate\n2.\nDrilling machine\n3.\nCarbide drill bits"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "PCB-B: BASIC PCB LAB\n\nUV Exposure Box :\nSupply Voltage.-: 240V, 50Hz\n\nPower (Max.) -: 200W\n\nUV Source-: 6X15W Fluorescent Lamp\n\nMask Area -: 22 X 37 cm\n\nEtching tank with pump & heater\n:\n300W / 230Vac\n\nSpare heater\n\nTank Capacity -: 2L\n\nDimension -: 360x280x40mm\n\nDrilling Machine\n:\n230Vac\n\nBASIC PCB LAB EXPT& SER\n\nManual : 01 No.\n\nPower Supply : 01 No\n\nPCB Manufacturing Process Flow Chart"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3416 @@
+{
+  "manuals": {
+    "bel-ada": {
+      "manualId": "bel-ada",
+      "productId": "bel-ada",
+      "categoryId": "basic-electronics",
+      "productName": "BEL-ADA: Analog To Digital And Digital To Analog Converter Trainer",
+      "categoryName": "Basic Electronics",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/BASIC ELECTRONICS/BEL-ADA_VER-26.0/BEL-ADA_VER 26.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "Study of D/A Conversion Using Binary Weighted Resistor And Measurement Of Its Resolution",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study 8 bit Digital to Analog Conversion using Binary Weighted Resistors Method and measures its resolution."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Digital to Analog Conversion involve conversion of Digital signal to Analog signal. It is an integral part of any A/D converter. This can be easily accomplished by designing a resistive network that will change each digital level into an equivalent binary weighted voltage.There are two methods by which we can do this process.\nFirst method is using binary weighted resistor method.\nIn this method the binary coded decimal code is used for the representation of the decimal number. The LSB which is at right most location is expressed as (1 or 0)*2^0, the next bit is 1 or 0*2¹ and so on, where 0 indicates 0V and 1 indicates 5V). Thus the weight of each column from right to left in n bit converter are 1,2,4,8………2ⁿ⁻¹.\n\nFollowing criteria can be applied to this divider.\n\n- There must be one input resistor for each digital bit.\n- Beginning with the LSB, each following resistor value is one half of the size of the previous resistor.\n- The full scale output voltage is equal to the positive voltage of the digital I/P signal.\n- The LSB has a weight of 1/ (2ⁿ-1),where n is the number of input bits.\n- The change in output voltage due change in LSB is equal to the V/ (2ⁿ-1), where V is the digital input voltage level.\n- The output voltage can be found for any digital input signal by using the following modified form of Mill man’s theorem.\n\nVOUT = (V0 2°+V1 2¹+V2 2²+…………..+VN-1 2ᴺ⁻¹)/(2ᴺ-1)\n\nWhere V0, V1, V2…..VN-1 are the digital input voltage level (0V or 5V) and n is the number of input bits.\n\nRESOLUTION:-\n\nResolution indicates the smallest increment of the output corresponding to a 1 LSB input code change. For example for 8 bit DAC, 2⁸= 256 codes, so the resolution is 1/256 of the output range."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Connect the trainer kit with its power supply.\n- Give the desired logic input to the 8 BIT BINARY WEIGHTED DAC from on board slider switches as shown below in FIGURE-1.1\n- Measure the equivalent output voltage at VOUT of 8 BIT BINARY WEIGHTED DAC for different digital input voltage level with the help of DMM.\n- Observed the calculated and observed readings for different input levels."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_007.webp",
+                "imageFiles": [
+                  "images/exp1/fig_007.webp"
+                ],
+                "caption": "FIGURE-1.1"
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "table",
+                "order": 1,
+                "columns": [
+                  "2⁷",
+                  "2⁶",
+                  "2⁵",
+                  "2⁴",
+                  "2³",
+                  "2²",
+                  "2¹",
+                  "2⁰",
+                  "Calculated O/P Voltage (in V)",
+                  "Observed O/P Voltage (in V)"
+                ],
+                "rows": [
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "00.00",
+                    "0.000"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0.019",
+                    "0.021"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0.039",
+                    "0.042"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0.058",
+                    "0.064"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0.078",
+                    "0.083"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0.098",
+                    "0.104"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0.117",
+                    "0.126"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0.137",
+                    "0.147"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0.156",
+                    "0.166"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "0.176",
+                    "0.187"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "0.196",
+                    "0.209"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "0.215",
+                    "0.230"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0.235",
+                    "0.249"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "0.254",
+                    "0.271"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0.274",
+                    "0.292"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0.294",
+                    "0.313"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.313",
+                    "0.328"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0.333",
+                    "0.347"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0.352",
+                    "0.369"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0.372",
+                    "0.390"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0.392",
+                    "0.409"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0.411",
+                    "0.430"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0.431",
+                    "0.451"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0.450",
+                    "0.472"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0.470",
+                    "0.492"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "0.490",
+                    "0.512"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "0.509",
+                    "0.534"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "0.529",
+                    "0.555"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0.549",
+                    "0.574"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "0.568",
+                    "0.596"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0.588",
+                    "0.618"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0.607",
+                    "0.639"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.627",
+                    "0.659"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0.647",
+                    "0.680"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0.666",
+                    "0.701"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0.686",
+                    "0.722"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0.705",
+                    "0.742"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0.725",
+                    "0.763"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0.745",
+                    "0.784"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0.764",
+                    "0.806"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0.784",
+                    "0.823"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "0.803",
+                    "0.841"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "0.823",
+                    "0.862"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "0.843",
+                    "0.883"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0.862",
+                    "0.902"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "0.882",
+                    "0.923"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0.901",
+                    "0.945"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0.921",
+                    "0.966"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0.941",
+                    "0.982"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0.960",
+                    "1.004"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "0",
+                    "0.980",
+                    "1.026"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1.00",
+                    "1.047"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "1.019",
+                    "1.062"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "1",
+                    "1.039",
+                    "1.087"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "1.058",
+                    "1.110"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1.078",
+                    "1.129"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "1.098",
+                    "1.148"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "1",
+                    "1.117",
+                    "1.170"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "0",
+                    "1.137",
+                    "1.190"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "1",
+                    "1.156",
+                    "1.212"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "1.176",
+                    "1.229"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "1",
+                    "1.196",
+                    "1.253"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "1.215",
+                    "1.273"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1.235",
+                    "1.298"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1.254",
+                    "1.386"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1.274",
+                    "1.408"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "5.00",
+                    "5.09"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_002",
+                "type": "text",
+                "order": 2,
+                "text": "VOUT=(V 0 2°+V1 2¹+V2 2²+…………..+VN-1 2ᴺ⁻¹)/(2⁸-1)\n\nTake any combinations e.g.00011000\nVOUT=0×2⁰+0×2¹ + 0×2² + 1×2³ + 1×2⁴ + 0×2⁵ + 0×2⁶ + 0×2⁷⁼(24×5)/(2⁸-1)=0.470V Take another one i.e. 00111111\nVOUT=1×2⁰+ 1×2¹ + 1×2² + 1×2³ + 1×2⁴ + 1×2⁵ + 0×2⁶ + 0×2⁷=(63×5)/(2⁸-1)=1.235V\n\nRESOLUTION:-\n\nResolution of 8 bit converter can be calculated by using formula\n= (1/2ᴺ) ×Vref=0.019V\nCalculated Value of Resolution= (1/2⁸) ×5=0.019V\nFor observed value subtract any consecutive observed reading like 0.042-0.021=0.021V, this will give observed Value of Resolution."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-ADA Board\n- Power supply\n- DMM"
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "The analog output voltage can be found for any digital input signal by using the binary weighted resister network and its resolution for 8 bits is 0.019V(LSB)"
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Sine Wave Generator:\n- Amplitude : 0 to 5V.\n- Frequency : 1 KHz\n\nVariable DC Generator:\n- Voltage Range : -12V to +12V\n\nClock Generator:\n- Frequency Range : 0.5Hz, 1Hz, 2Hz, 4Hz\n\nDigital To Analog Converter:\n\n- 8 bit Binary Weighted Resistors DAC\n- 8 bit Ladder type D to A Converter.\n- 8 bit D to A Converter using monolithic IC.\n\nAnalog To Digital Converter:\n\n- 8 bit discrete ADC\n- 12 bit successive approximation monolithic ADC IC.\n\nInterconnections:\n- This is done with the help of supplied connecting patch chords (2 mm banana socket).\n\nBinary Counter:\n- 8 bit binary counter with external clock frequency.\n\nTest Points:\n- 5 onboard test points avails the user to observe various signals on Oscilloscope\n\nPower Supply:\n- -12V, +12V, +5V, GND\n\nAccessories:\nBEL-ADA\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "BEL-ADA EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "Study of D/A conversion using R/2R ladder type method and measurement of its resolution",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study 8 bit Digital to Analog Conversion using R/2R Ladder type Method and measure its resolution."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Binary R/2R Ladder is a resistive network whose output voltage is properly weighted sum of the Digital input.\nIt is constructed of resistors that have only two values. We can see from the FIGURE-2.1 that total resistance looking from any node back towards the terminating resistor or out towards the digital input is 2R. We can use the resistance characteristics of the ladder to determine the output voltage for the various digital inputs. Ladder is composed of linear resistors, it is a linear network and the principle of superposition can be used. This means that the output voltage due to combination of input digital level can be found by simply taking the sum of the output levels caused by each digital input individually. To keep the ladder in perfect balance and to maintain symmetry, the output of ladder should be terminated in a resistance of 2R.This will result in lowering of output voltage, but if the 2R load is maintained constant, the output voltage will still be a properly weighted sum of binary input bits. If load is varied, the output voltage will not be a properly weighted sum hence load should be kept constant.\n\nVA= V/2 + V/4 + V/8+………………+ V/2ᴺ\n\nWhere N is the total number of input bits\n\nVA =(V02⁰+V12¹+V22²+…………..+VN-12ᴺ⁻¹)/2ᴺ\n\nWhere V0, V1, V2………….VN-! are the digital input voltage levels(0V or 5V)."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1)Connect the trainer kit with its power supply.\n\n2) Give the desired logic input to the converter from on board slider switches of 8 BIT R/2R LADDER DAC SECTION as shown below in FIGURE-2.1\n3) Measure the equivalent output voltage for different digital input voltage level with the help of DMM at VOUT of 8 BIT R/2R LADDER DAC.\n4) Observed the calculated and observed readings for different input levels."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_008.webp",
+                "imageFiles": [
+                  "images/exp2/fig_008.webp"
+                ],
+                "caption": "FIGURE-2.1"
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "table",
+                "order": 1,
+                "columns": [
+                  "2⁷",
+                  "",
+                  "2⁶",
+                  "2⁵",
+                  "",
+                  "2⁴",
+                  "2³",
+                  "",
+                  "2²",
+                  "",
+                  "2¹",
+                  "2⁰",
+                  "",
+                  "Calculated O/P Voltage(in V)",
+                  "",
+                  "Observed O/P Voltage(in V)"
+                ],
+                "rows": [
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "00.00",
+                    "",
+                    "0.001"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "0.019",
+                    "",
+                    "0.0186"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0.039",
+                    "",
+                    "0.0388"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0.058",
+                    "",
+                    "0.0590"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0.078",
+                    "",
+                    "0.0788"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "0.097",
+                    "",
+                    "0.0989"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0.117",
+                    "",
+                    "0.119"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0.136",
+                    "",
+                    "0.139"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0.156",
+                    "",
+                    "0.158"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "0.175",
+                    "",
+                    "0.177"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0.195",
+                    "",
+                    "0.196"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "0",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0.214",
+                    "",
+                    "0.218"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "1",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0.234",
+                    "",
+                    "0.238"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "1",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "0.253",
+                    "",
+                    "0.258"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "1",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0.273",
+                    "",
+                    "0.278"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "1",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0.292",
+                    "",
+                    "0.298"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0.312",
+                    "",
+                    "0.318"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "0.332",
+                    "",
+                    "0.338"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0.351",
+                    "",
+                    "0.358"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0.371",
+                    "",
+                    "0.378"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "1",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0.390",
+                    "",
+                    "0.396"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "1",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "0.410",
+                    "",
+                    "0.417"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "1",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0.429",
+                    "",
+                    "0.437"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "1",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0.449",
+                    "",
+                    "0.457"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0.468",
+                    "",
+                    "0.476"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "0.488",
+                    "",
+                    "0.497"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0.507",
+                    "",
+                    "0.517"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0.527",
+                    "",
+                    "0.536"
+                  ],
+                  [
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "1",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0.546",
+                    "",
+                    "0.557"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "1",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0",
+                    "",
+                    "1",
+                    "0.566",
+                    "",
+                    "0.576",
+                    ""
+                  ],
+                  [
+                    "1",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "2.499",
+                    "",
+                    "2.558",
+                    ""
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "3.749",
+                    "",
+                    "3.83",
+                    ""
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "4.374",
+                    "",
+                    "4.47",
+                    ""
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "4.687",
+                    "",
+                    "4.79",
+                    ""
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "1",
+                    "0",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "4.843",
+                    "",
+                    "4.95",
+                    ""
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "1",
+                    "1",
+                    "",
+                    "0",
+                    "",
+                    "0",
+                    "4.921",
+                    "",
+                    "5.03",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "observation_002",
+                "type": "table",
+                "order": 2,
+                "columns": [],
+                "rows": [
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "4.960",
+                    "5.07"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "5.000",
+                    "5.08"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_003",
+                "type": "text",
+                "order": 3,
+                "text": "VA =(V02⁰+V12¹+V22²+…………..+VN-12ᴺ⁻¹)/2ᴺ\nTake any combination for e.g. 1111 1100\nVA=(0×2⁰+ 0×2¹ + 5×2² + 5×2³ + 5×2⁴+ 5×2⁵ + 5×2⁶ + 5×2⁷)/2⁸=4.921V Take 1111 0000\nVA=(0×2⁰+ 0×2¹ + 0×2² + 0×2³ + 5×2⁴+ 5×2⁵ + 5×2⁶ + 5×2⁷)/2⁸=4.687V\n\nRESOLUTION\nResolution of 8 bit converter can be calculated by\nFormula = (1/2^(N) ×)Vref=0.019V\nCalculated Value of Resolution= (1/2^(8) ×)5=0.019V.\nFor observed value subtract any consecutive observed reading like 0.0388- 0.0186=0.020V.This will give observed Value of Resolution."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-ADA Board\n- Power supply and\n- DMM"
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "The resistance characteristics of the ladder is used to determine the analog output voltage for the various digital inputs and for 8 bits D/A converter, resolution measured is 0.019V."
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Sine Wave Generator:\n- Amplitude : 0 to 5V.\n- Frequency : 1 KHz\n\nVariable DC Generator:\n- Voltage Range : -12V to +12V\n\nClock Generator:\n- Frequency Range : 0.5Hz, 1Hz, 2Hz, 4Hz\n\nDigital To Analog Converter:\n\n- 8 bit Binary Weighted Resistors DAC\n- 8 bit Ladder type D to A Converter.\n- 8 bit D to A Converter using monolithic IC.\n\nAnalog To Digital Converter:\n\n- 8 bit discrete ADC\n- 12 bit successive approximation monolithic ADC IC.\n\nInterconnections:\n- This is done with the help of supplied connecting patch chords (2 mm banana socket).\n\nBinary Counter:\n- 8 bit binary counter with external clock frequency.\n\nTest Points:\n- 5 onboard test points avails the user to observe various signals on Oscilloscope\n\nPower Supply:\n- -12V, +12V, +5V, GND\n\nAccessories:\nBEL-ADA\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "BEL-ADA EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "D/A conversion using monolithic IC DAC0800 &to measure its settling time & effect of settling time.",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study 8 bit Digital to Analog Conversion using Monolithic IC DAC0800 for various digital data pattern and to measure\na) Ramp in unipolar and bipolar configuration\nb) Settling time\nc) Effect of settling time on DAC0800."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The DAC0800 series are monolithic 8-bit high-speed current–output digital-to-analog converters (DAC) featuring typical settling time of 100ns.when used as a multiplying DAC monotonic performance over a 40 to 1 reference current range is possible. The DAC0800 are also features high compliance complementary current output to allow differential output voltage of 20V p-p with simple resistor load. The noise immune inputs of the DAC0800 series will accept TTL level with the logic threshold pin, VLC, grounded. Changing the VLC potential will allow direct interface to other logic families. The performance and characteristics of the device are essentially unchanged over the full ±4.5 to ±18 V power supply range; power dissipation is only 33Mw with ±5V supplies and is independent of the logic input states.\n\nFEATURES OF DAC0800\n\n- Full scale error: ±1LSB\n- Nonlinearity over temperature: ±0.1% Full scale current drift: ±10 ppm/⁰c\n- High output compliance: -10 V to 18V\n- Complementary current output\n- Interface directly with TTL, CMOS, PMOS and others\n- 2 quadrant wide range multiplying capability\n\n- Wide power supply range:±4.5V to ±18V\n- Low power consumption: 33mW at ±5V\n- Low cost\n- Fast Settling output Current: 100ns\n\nSETTLING TIME\n\nThe settling time of a DAC is the time from a change of digital code to when the output comes within and remains within some error band as shown in Figure below with the error band will almost invariably be ± 1 or ± 1/2 LSB.\n\nThe settling time of a DAC is made up of four different periods: the switching time or dead time (during which the digital switching, but not the output, is changing), the slewing time (during which the rate of change of output is limited by the slew rate of the DAC output), the recovery time (when the DAC is recovering from its fast slew and may overshoot), and the linear settling time (when the DAC output approaches its final value in an exponential or near-exponential manner). If the slew time is short compared to the other three (as is usually the case with current output DACs), the settling time will be largely independent of the output step size. On the other hand, if the slew time is a significant part of the total, the larger the step, the longer the settling time."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_009.webp",
+                "imageFiles": [
+                  "images/exp3/fig_009.webp"
+                ],
+                "caption": "FIGURE-3.1"
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "EFFECT OF SETTLING TIME\n\nThe importance of settling time in a data conversion system is that certain analog operations must be performed in sequence, and one operation may be accurately settled before the next operation can be initiated. In DACs this parameter gives information about the time required by the converter to meet the right output value after a change in the input code.\nLess settling time results in fast conversion and consumes less time than more settling time.\n\nPIN DESCRIPTION\n\nPin 1: Threshold control\nPin 2: IOUT\nPin3: V⁻\nPin4: IOUT\nPin5 to Pin 12-Digital Input (MSB to LSB)\nPin13:V⁺\nPin14: VREF(+)\nPin 15: VREF (-)\nPin 16: Compensation"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "UNIPOLAR OPERATION\n\n1. Make the connection as shown below in FIGURE-3.2.\n2. Apply the digital input signals from the onboard Input Switches (SW1-SW8)to the 8 BIT MONOLITHIC DAC and connect the jumper J3 in unipolar mode.\n3. Observe the output at VOUT of 8 BIT MONOLITHIC DAC using DSO for various digital input data pattern."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_010.webp",
+                "imageFiles": [
+                  "images/exp3/fig_010.webp"
+                ],
+                "caption": "FIGURE-3.2"
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1) For Observing Ramp output, connect the inputs(B1-B8) of DAC0800 8 BIT MONOLITHIC DAC section with the onboard BINARY COUNTER(Q0-Q7) respectively having clock frequency nearby 100KHz (CLK IN) as shown below in FIGURE-3.3.\n2) Connect the jumper J3 in unipolar mode and observe the ramp signal at VOUT of 8 BIT MONOLITHIC DAC in DSO."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp3/fig_011.webp",
+                "imageFiles": [
+                  "images/exp3/fig_011.webp"
+                ],
+                "caption": "FIGURE-3.3"
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "3) If waveform shown in FIGURE-3.4 is not coming then adjust the POT PR5 (offset adjust) until you will get a ramp of nearly 9.5V.\n\n1) Connect the inputs(B1-B8) of 8 BIT MONOLTHIC DAC with the onboard input switches(SW1-SW8) and connect jumper J3 in bipolar mode as shown in FIGURE- 3.5\n2) Connect the jumper J3 in bipolar mode and observe the ramp signal at VOUT of 8 BIT MONOLITHIC DAC in DSO."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp3/fig_013.webp",
+                "imageFiles": [
+                  "images/exp3/fig_013.webp"
+                ],
+                "caption": "FIGURE-3.5"
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "1) For Observing Ramp output, connect the inputs(B1-B8) of DAC0800 8 BIT MONOLITHIC DAC section with the onboard BINARY COUNTER (Q0-Q7) respectively having clock frequency nearby 100KHz (CLK IN) as shown below in FIGURE-3.6.\n2) Connect the jumper J3 in bipolar mode and observe the ramp signal at VOUT of 8 BIT MONOLITHIC DAC in DSO."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp3/fig_014.webp",
+                "imageFiles": [
+                  "images/exp3/fig_014.webp"
+                ],
+                "caption": "FIGURE-3.6"
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "3) If the waveform shown in FIGURE-3.7is not coming then adjust the POT PR5 (offset adjust) until you will get a ramp of nearly ±9.5Vpp.\n\n1. To measure the settling time, give TTL square wave of 1 KHz from Function generator to all the input (B1-B8) of the 8 BIT MONOLITHIC DAC by shorting all the input together as shown in FIGURE-3.8\n2. Observe the transition at VOUT of the 8 BIT MONOLITHIC DAC and measure the time required to change from output high to output low state. This will give the fall time of DAC0800 shown in FIGURE-3.11\n3. The time required to change from O/P low to O/P high will give the Rise time of DAC 0800. Measure the Rise time as shown in FIGURE-3.10 4.These two readings will give the settling time of whole system i.e. DAC 0800 and LM741."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp3/fig_016.webp",
+                "imageFiles": [
+                  "images/exp3/fig_016.webp"
+                ],
+                "caption": "FIGURE-3.8"
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "UNIPOLAR MODE"
+              },
+              {
+                "id": "observation_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "2⁷",
+                  "2⁶",
+                  "2⁵",
+                  "2⁴",
+                  "2³",
+                  "2²",
+                  "2¹",
+                  "2⁰",
+                  "Observed O/P Voltage(V)"
+                ],
+                "rows": [
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "00.004"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "0.040"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "0.114"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "0.262"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0.545"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1.13"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "2.32"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "4.01"
+                  ],
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "4.59"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "6.96"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "8.14"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "9.05"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "9.21"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "9.29"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "9.33"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_003",
+                "type": "text",
+                "order": 3,
+                "text": "RAMP IN UNIPOLAR MODE\n\nBIPOLAR MODE"
+              },
+              {
+                "id": "observation_004",
+                "type": "table",
+                "order": 4,
+                "columns": [
+                  "2⁷",
+                  "2⁶",
+                  "2⁵",
+                  "2⁴",
+                  "2³",
+                  "2²",
+                  "2¹",
+                  "2⁰",
+                  "Observed O/P Voltage"
+                ],
+                "rows": [
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "-8.93V"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "-8.92V"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "-8.90V"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "-8.84V"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "-8.25V"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "-7.08V"
+                  ],
+                  [
+                    "0",
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "-4.73V"
+                  ],
+                  [
+                    "0",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "-40.8mV"
+                  ],
+                  [
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "47mV"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "4.61V"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "7.09V"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "0",
+                    "8.26V"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "0",
+                    "8.85V"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "0",
+                    "9.14V"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "0",
+                    "9.29V"
+                  ],
+                  [
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "1",
+                    "9.36V"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_005",
+                "type": "text",
+                "order": 5,
+                "text": "RAMP IN BIPOLAR MODE"
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-ADA Board\n- Power supply\n- Function generator\n- DSO."
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "DAC0800 is used for digital to analog conversion in unipolar as well as bipolar mode and output voltage depends on the applied digital input voltage and should not exceed the applied reference voltage. Settling time can be observed from the DSO at different input frequency."
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Sine Wave Generator:\n- Amplitude : 0 to 5V.\n- Frequency : 1 KHz\n\nVariable DC Generator:\n- Voltage Range : -12V to +12V\n\nClock Generator:\n- Frequency Range : 0.5Hz, 1Hz, 2Hz, 4Hz\n\nDigital To Analog Converter:\n\n- 8 bit Binary Weighted Resistors DAC\n- 8 bit Ladder type D to A Converter.\n- 8 bit D to A Converter using monolithic IC.\n\nAnalog To Digital Converter:\n\n- 8 bit discrete ADC\n- 12 bit successive approximation monolithic ADC IC.\n\nInterconnections:\n- This is done with the help of supplied connecting patch chords (2 mm banana socket).\n\nBinary Counter:\n- 8 bit binary counter with external clock frequency.\n\nTest Points:\n- 5 onboard test points avails the user to observe various signals on Oscilloscope\n\nPower Supply:\n- -12V, +12V, +5V, GND\n\nAccessories:\nBEL-ADA\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "BEL-ADA EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp3/fig_012.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_012.webp"
+                  ],
+                  "caption": "FIGURE-3.4"
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "text",
+                  "order": 2,
+                  "text": "BIPOLAR OPERTION"
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/exp3/fig_015.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_015.webp"
+                  ],
+                  "caption": "FIGURE-3.7"
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "text",
+                  "order": 4,
+                  "text": "SETTLING TIME MEASUREMENT\n\nINPUT AND OUTPUT WAVEFORMS OF DAC0800"
+                },
+                {
+                  "id": "referenceSignal_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/exp3/fig_017.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_017.webp"
+                  ],
+                  "caption": "FIGURE-3.9"
+                },
+                {
+                  "id": "referenceSignal_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/exp3/fig_018.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_018.webp"
+                  ],
+                  "caption": "FIGURE-3.10"
+                },
+                {
+                  "id": "referenceSignal_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/exp3/fig_019.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_019.webp"
+                  ],
+                  "caption": "FIGURE-3.11"
+                },
+                {
+                  "id": "referenceSignal_008",
+                  "type": "text",
+                  "order": 8,
+                  "text": "Readings from DSO"
+                },
+                {
+                  "id": "referenceSignal_009",
+                  "type": "table",
+                  "order": 9,
+                  "columns": [
+                    "Rise Time (Micro Sec.)",
+                    "Fall Time (Micro Sec.)"
+                  ],
+                  "rows": [
+                    [
+                      "19.20",
+                      "21.60"
+                    ]
+                  ]
+                },
+                {
+                  "id": "referenceSignal_010",
+                  "type": "text",
+                  "order": 10,
+                  "text": "Effects of Settling Time\n\nMore settling time results in deformations in waveforms that is transitions are less sloppy. We can see this by increasing the frequency to 10 K Hz as shown in FIGURE-3.12"
+                },
+                {
+                  "id": "referenceSignal_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/exp3/fig_020.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_020.webp"
+                  ],
+                  "caption": "FIGURE-3.12"
+                },
+                {
+                  "id": "referenceSignal_012",
+                  "type": "text",
+                  "order": 12,
+                  "text": "Frequency -54K Hz.\n\nAt this frequency ON-TIME of input signal is equal to the RISE-TIME of output waveform. Hence we are getting a triangular waveform. Since fall time of output is less than off time of input we are getting some flatness in lower edge of output signal as shown in FIGURE- 3.13"
+                },
+                {
+                  "id": "referenceSignal_013",
+                  "type": "image",
+                  "order": 13,
+                  "imageFile": "images/exp3/fig_021.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_021.webp"
+                  ],
+                  "caption": "FIGURE-3.13"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "Working of A/D conversion using counter ramp method",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study 8 bit Analog to Digital Conversion using counter ramp method for various digital data pattern."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The process of changing an analog signal to an equivalent digital signal is accomplished by the use of an A/D converter. It is also referred to as an encoding device since it is used to encode signals for entry into a digital system.\nIt is of following types.\n\n- Counter ramp converter\n- Successive approximation converter\n- Dual slope converter\n- Parallel converter\n\nNow in this experiment we will see the working of counter ramp type converter in details\n\nIt is also known as the stair step-ramp, or simply counter A/D converter. The basic idea is to connect the output of a free-running binary counter to the input of a DAC, then compare the analog output of the DAC with the analog input signal to be digitized..\n\nThe counter is continuously clocked, and the up/down control line is driven by the output of the comparator. So, when the analog input signal exceeds the DAC output, the counter goes into the “count up” mode. When the DAC output exceeds the analog input, the counter switches into the “ countdown” mode. Either way, the DAC output always counts in the proper direction to track the input signal."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_022.webp",
+                "imageFiles": [
+                  "images/exp4/fig_022.webp"
+                ],
+                "caption": "FIGURE-4.1"
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "An advantage of this converter circuit is speed, since the counter never has to reset. Note the behavior of this circuit:"
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp4/fig_023.webp",
+                "imageFiles": [
+                  "images/exp4/fig_023.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_005",
+                "type": "text",
+                "order": 5,
+                "text": "It has much faster update time than any of the other “counting” ADC circuits. Perhaps the greatest drawback to this ADC design is the fact that the binary output is never stable: it always switches between counts with every clock pulse, even with a perfectly stable analog input signal. This phenomenon is informally known as bit bobble, and it can be problematic in some digital systems.\n\nThis tendency can be overcome, though, through the creative use of a shift register. For example, the counter’s output may be latched through a parallel-in/parallel-out shift register only when the output changes by two or more steps. Building a circuit to detect two or more successive counts in the same direction takes a little ingenuity, but is worth the effort"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1. Make the connections as shown in the FIGURE-4.2\n2. Give the TTL level clock signal of frequency near about 100KHz to the CLK IN of COUNTER RAMP ADC\n3. Give the onboard VARIABLE DC input (0V-12V) signal to the ANALOG IN of comparator that you want to be digitized. Note that this section should be used only in unipolar configuration i.e. only 0V-12V input signal should be applied at ANALOG IN.\n4. Now connect the output of the COUNTER RAMP ADC to the OUTPUT LEDs provided on the board and observe the analog equivalent digital output.\n5. At 0V input, 2 LSB will continue glowing due to the offset error of the whole circuit. Near 10.56V all LEDs will glow.\n6. Till 11V DAC OUT will continuously tracks the Variable DC input voltage and after that it goes in oscillations.\n7. Apply onboard 1KHz sine wave and see the DAC output on DSO, it will appear to be triangular because it will continuously track the analog input and counter will count up and down as the input voltage increases or decreases with respect to reference voltage i.e. DAC OUT.\n8. Load switchSW25 is used to reset the system."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_024.webp",
+                "imageFiles": [
+                  "images/exp4/fig_024.webp"
+                ],
+                "caption": "FIGURE-4.2"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-ADA Board\n- Power supply,\n- Function generator\n- DSO."
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "Counter ramp ADC is used to track the analog input voltage to the corresponding digital output voltage ."
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Sine Wave Generator:\n- Amplitude : 0 to 5V.\n- Frequency : 1 KHz\n\nVariable DC Generator:\n- Voltage Range : -12V to +12V\n\nClock Generator:\n- Frequency Range : 0.5Hz, 1Hz, 2Hz, 4Hz\n\nDigital To Analog Converter:\n\n- 8 bit Binary Weighted Resistors DAC\n- 8 bit Ladder type D to A Converter.\n- 8 bit D to A Converter using monolithic IC.\n\nAnalog To Digital Converter:\n\n- 8 bit discrete ADC\n- 12 bit successive approximation monolithic ADC IC.\n\nInterconnections:\n- This is done with the help of supplied connecting patch chords (2 mm banana socket).\n\nBinary Counter:\n- 8 bit binary counter with external clock frequency.\n\nTest Points:\n- 5 onboard test points avails the user to observe various signals on Oscilloscope\n\nPower Supply:\n- -12V, +12V, +5V, GND\n\nAccessories:\nBEL-ADA\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "BEL-ADA EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "A/D conversion using monolithic IC LTC1278 to do full scale adjustment for unipolar and bipolar signals.",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study working of 12 bit Analog to Digital Conversion using monolithic IC LTC1278 and do full scale adjustment for unipolar and bipolar signals."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "LTC 1278 is a 1.6uS, 500ksps, sampling 12-bit A/D converter that draws only 75mW from a single 5V or ±5V supplies. Unipolar and Bipolar conversion modes add to the flexibility of the ADC .It converts 0V-5V unipolar inputs from a single 5V supply and ±2.5V bipolar inputs from ±5V supplies. The internal clock is trimmed for 1.6uS conversion time .The clock automatically synchronizes to each sample command, eliminating problems with asynchronous clock noise found in other devices. A separate convert start input and a data ready signal(/busy) ease connections to FIFOs, DSPs and microprocessors."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "FULL SCALE ADJUSTMENT FOR UNIPOLAR SIGNAL\n\n1. For zero full-scale error apply an analog input of 4.99817V (i.e., FS – 1 1/2LSB or last code transition) at the input and adjust PR4 until the LTC1278 output code flickers between 11111111 1110 and 1111 1111 1111.\n\nUNIPOLAR CONFIGURATION\n\n1. Make the connection as shown inFIGURE-5.1. Press the slider switch SW26 in Unipolar mode and remove the jumper J4.\n2. Apply onboard variable DC input voltage (0V-5V) to the 12 BIT ADC and measure the equivalent digital output voltage by connecting the output pins (D0-D11) to the onboard output LEDs.\n3. Apply 0V to the Input and you will observe that no LED will glow and in 5V all LEDs will glow."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_025.webp",
+                "imageFiles": [
+                  "images/exp5/fig_025.webp"
+                ],
+                "caption": "FIGURE-5.1"
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "FULL SCALE ADJUSTMENT FOR BIPOLAR SIGNAL\n1. Bipolar offset error adjustment is achieved by trimming PR4.This is done by applying an input voltage of 2.49817V(FS – 1.5LSBs) and PR4 is adjusted until the output code flickers between 0111 1111 1110and 0111 1111 1111.\n\n1. Make the connection as shown in FIGURE-5.1\n2. Make the 12 BIT ADC in Bipolar configuration by moving the slider switch SW26 and connect the jumper J4.\n3. Give onboard variable DC input voltage (±2.5V) to the IC and measure the equivalent digital output voltage by connecting the output pins to the onboard OUTPUT LEDs.\n4. Apply 0V to the ANALOG IN of 12 BIT ADC, output code will flicker between 0000 0000 0000 and 1111 1111 1111.\n5. Now increase the voltage up to +2.5V, output code will flicker between 0111 1111 1110 and 0111 1111 1111.\n6. Now decrease the voltage up to -2.5V, output code will be 1000 0000 0000.\n7. Verify the results on output leds."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp5/fig_026.webp",
+                "imageFiles": [
+                  "images/exp5/fig_026.webp"
+                ],
+                "caption": "FIGURE-5.2"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-ADA Board\n- Power supply\n- DSO"
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "LTC1278 is a 12 bit Analog to Digital Convertor IC which converts 0V-5V unipolar inputs from a single 5V supply and ±2.5V bipolar inputs from ±5V supply."
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Sine Wave Generator:\n- Amplitude : 0 to 5V.\n- Frequency : 1 KHz\n\nVariable DC Generator:\n- Voltage Range : -12V to +12V\n\nClock Generator:\n- Frequency Range : 0.5Hz, 1Hz, 2Hz, 4Hz\n\nDigital To Analog Converter:\n\n- 8 bit Binary Weighted Resistors DAC\n- 8 bit Ladder type D to A Converter.\n- 8 bit D to A Converter using monolithic IC.\n\nAnalog To Digital Converter:\n\n- 8 bit discrete ADC\n- 12 bit successive approximation monolithic ADC IC.\n\nInterconnections:\n- This is done with the help of supplied connecting patch chords (2 mm banana socket).\n\nBinary Counter:\n- 8 bit binary counter with external clock frequency.\n\nTest Points:\n- 5 onboard test points avails the user to observe various signals on Oscilloscope\n\nPower Supply:\n- -12V, +12V, +5V, GND\n\nAccessories:\nBEL-ADA\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "BEL-ADA EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp6",
+          "experimentNumber": "Experiment 6",
+          "title": "To measure the conversion time of ADC",
+          "displayOrder": 6,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study to measure the conversion time of ADC"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "CONVERSION TIME\n\nThe time between the start and end of the conversion is known as the conversion time. The positive pulse on CONVST pin starts the conversion and when BUSY pin is high, it indicates that conversion is completed. We can measure the time between the two using DSO. Given conversion time of ADC: 1.6uS"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1. Make the connection as shown in FIGURE-6.1.\n2. Give onboard analog input signal of 1 KHz to the ANALOG IN of 12 BIT ADC and then connect the probes of DSO to the IC pins where we have the SOC and BUSY test points.\n3. Now observe the waveform on DSO, we can measure the conversion time using cursor of DSO.\n4. Bring one cursor at the falling edge of SOC and other cursor at the rising edge of BUSY pulse as shown in FIGURE-6.2\n5. The time between these two is the total conversion time."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp6/fig_027.webp",
+                "imageFiles": [
+                  "images/exp6/fig_027.webp"
+                ],
+                "caption": "FIGURE-6.1"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "BEL-ADA board, its power supply and DSO"
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "LTC1278 is 500ksps, sampling 12-bit A/D converter which has conversion time of 1.6uS.By observing the values of give conversion time of IC and measured conversion time of IC we can conclude that both are nearly same."
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Sine Wave Generator:\n- Amplitude : 0 to 5V.\n- Frequency : 1 KHz\n\nVariable DC Generator:\n- Voltage Range : -12V to +12V\n\nClock Generator:\n- Frequency Range : 0.5Hz, 1Hz, 2Hz, 4Hz\n\nDigital To Analog Converter:\n\n- 8 bit Binary Weighted Resistors DAC\n- 8 bit Ladder type D to A Converter.\n- 8 bit D to A Converter using monolithic IC.\n\nAnalog To Digital Converter:\n\n- 8 bit discrete ADC\n- 12 bit successive approximation monolithic ADC IC.\n\nInterconnections:\n- This is done with the help of supplied connecting patch chords (2 mm banana socket).\n\nBinary Counter:\n- 8 bit binary counter with external clock frequency.\n\nTest Points:\n- 5 onboard test points avails the user to observe various signals on Oscilloscope\n\nPower Supply:\n- -12V, +12V, +5V, GND\n\nAccessories:\nBEL-ADA\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "BEL-ADA EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp6/fig_028.webp",
+                  "imageFiles": [
+                    "images/exp6/fig_028.webp"
+                  ],
+                  "caption": "FIGURE-6.2"
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "text",
+                  "order": 2,
+                  "text": "CONVERSION TIME OBSERVED: 1.520us"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp7",
+          "experimentNumber": "Experiment 7",
+          "title": "To measure the resolution of ADC",
+          "displayOrder": 7,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study to measure the resolution of ADC"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The resolution of a n-bit analog-to-digital Converter (ADC) is a function of how many parts the maximum signal can be divided into. The formula to calculate resolution is 2ⁿ. For example, a 12 bit ADC has a resolution of 2¹² = 4,096. Therefore, our best resolution is 1 part out of 4,096, or 0.012% of the full scale.\n\nAn ADC takes an analog signal and turns it into a binary number. Thus, each binary number from the ADC represents a certain voltage level. Resolution is the smallest input voltage change a digitizer can capture. Resolution can be expressed in bits (LSB), in proportions, or in percent of full scale.\n\nResolution limits the precision of a measurement. The higher the resolution (number of bits), the more precise the measurement. An 8-bit ADC divides the vertical range of the input amplifier into 256 discrete levels. With a vertical range of 5 V, the 8-bit ADC cannot ideally resolve voltage differences smaller than 19 mV. In comparison, a 12-bit ADC with 4096 discrete levels can ideally resolve voltage differences as small as 1.2mV\n\nRESOLUTION OF UNIPOLAR ADC\n\nFor calculating resolution of 12 bits unipolar input analog voltage we have following formula:\n\nResolution = 1/2¹² ×Vref\n\nWhere Vref is the applied unipolar input voltage range and 12 is the no. of bits of ADC."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "1. Make the connection as shown in FIGURE-7.1 in 12 BIT ADC Section, move the slider switch SW26 in unipolar mode, remove the jumper J4.\n\n2. Give on board variable DC input voltage to the ANALOG IN of 12 BIT ADC and observe the equivalent digital output voltage by connecting the output pins to the onboard OUTPUT LEDs.\n3. Take the difference of applied voltage when all LEDs are glowing (Vmax) and when all LEDs are off (Vmin).\n4. This will give the voltage range of ADC. Vref= (Vmax-Vmin) Vmin(observed)=0V Vmax(observed)=4.99V Vref=4.99V Resolution = 1/2¹² ×Vref=4.99/4096=0.0012V"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp7/fig_029.webp",
+                "imageFiles": [
+                  "images/exp7/fig_029.webp"
+                ],
+                "caption": "FIGURE 7.1"
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "RESOLUTION OF BIPOLAR ADC\n\nFor calculating the resolution of 12 bits bipolar input ADC we have following formula\n\nResolution = 1/2¹²⁻¹× V(ref)\n\nWhere V(ref) is the difference between applied maximum and minimum bipolar input voltage to the ADC and 12-1 i.e. 11 is the number of bits of ADC and the 12^(th) bit (MSB) indicates the sign of input voltage.0 indicates the positive input voltage and 1 indicates the negative input voltage.\n\n1. Make the connection as shown in FIGURE-7.2, move the slider switch SW26 in bipolar mode, connect the jumper J4.\n2. Give on board variable DC input voltage to the ANALOG IN of 12 BIT ADC and observe the equivalent digital output voltage by connecting the output pins to the onboard OUTPUT LEDs.\n3. Observe the glowing of LEDs representing the bipolar analog equivalent digital output. Take the difference of applied voltage when all LEDs are glowing (Vmax) except MSB and when only MSB is glowing (Vmin).This is V(ref). Vmin observed= -2.49V Vmax observed=+2.49V V(ref)=(Vmax-Vmin)=4.98\n\nResolution = 1/2¹²⁻¹× V(ref)=4.98/4096=0.0012V"
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp7/fig_030.webp",
+                "imageFiles": [
+                  "images/exp7/fig_030.webp"
+                ],
+                "caption": "FIGURE-7.2"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-ADA Board\n- Power supply\n- DSO"
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "LTC1278 is a 12-bit ADC with 4096 discrete levels that can ideally resolve voltage differences as small as 1.2mV.12 bit ADC has more resolution that 8 bit ADC with the same reference voltage."
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Sine Wave Generator:\n- Amplitude : 0 to 5V.\n- Frequency : 1 KHz\n\nVariable DC Generator:\n- Voltage Range : -12V to +12V\n\nClock Generator:\n- Frequency Range : 0.5Hz, 1Hz, 2Hz, 4Hz\n\nDigital To Analog Converter:\n\n- 8 bit Binary Weighted Resistors DAC\n- 8 bit Ladder type D to A Converter.\n- 8 bit D to A Converter using monolithic IC.\n\nAnalog To Digital Converter:\n\n- 8 bit discrete ADC\n- 12 bit successive approximation monolithic ADC IC.\n\nInterconnections:\n- This is done with the help of supplied connecting patch chords (2 mm banana socket).\n\nBinary Counter:\n- 8 bit binary counter with external clock frequency.\n\nTest Points:\n- 5 onboard test points avails the user to observe various signals on Oscilloscope\n\nPower Supply:\n- -12V, +12V, +5V, GND\n\nAccessories:\nBEL-ADA\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "BEL-ADA EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -193,3 +193,85 @@ def manual_from_pack(manual: Dict, payload: Dict, images: Dict[str, bytes]) -> D
                 block['imageFile'] = new_items[0] if new_items else ''
     manual['experiments'].sort(key=lambda exp: int(exp.get('displayOrder') or 0))
     return remapped
+
+
+# --- Fix an existing experiment ---------------------------------------------------------------------------
+# app_manuals/<productId>/ is a copy of the app's current manuals (tools/sync_app_manuals.py).
+from pathlib import Path as _Path
+
+APP_MANUALS = _Path(__file__).resolve().parent / 'app_manuals'
+
+
+def _cell(value) -> str:
+    return str(value if value is not None else '').replace('\n', ' ').replace('|', '\\|').strip()
+
+
+def table_to_text(columns, rows) -> str:
+    width = max([len(columns)] + [len(row) for row in rows] + [1])
+    columns = list(columns) if columns else [f'Column {i + 1}' for i in range(width)]
+    columns += [''] * (width - len(columns))
+    lines = ['| ' + ' | '.join(_cell(c) for c in columns) + ' |', '| ' + ' | '.join(['---'] * width) + ' |']
+    for row in rows:
+        row = list(row) + [''] * (width - len(row))
+        lines.append('| ' + ' | '.join(_cell(c) for c in row) + ' |')
+    return '\n'.join(lines)
+
+
+def app_experiments(product_id: str) -> List[Dict]:
+    """[{id, experimentNumber, title}] of the experiments the app has for this product."""
+    path = APP_MANUALS / product_id / 'manualContent.json'
+    if not path.exists():
+        return []
+    manual = json.loads(path.read_text(encoding='utf-8'))['manuals'].get(product_id, {})
+    return [{'id': e['id'], 'experimentNumber': e.get('experimentNumber', ''), 'title': e.get('title', ''),
+             'displayOrder': e.get('displayOrder')} for e in manual.get('experiments', [])]
+
+
+def app_experiment_for_editing(product_id: str, experiment_id: str) -> Tuple[Dict, Dict[str, bytes]]:
+    """The app's experiment in the filler's own format, plus its pictures under filler paths."""
+    folder = APP_MANUALS / product_id
+    manual = json.loads((folder / 'manualContent.json').read_text(encoding='utf-8'))['manuals'][product_id]
+    source = next(e for e in manual['experiments'] if e['id'] == experiment_id)
+    number = int(re.search(r'\d+', experiment_id).group(0))
+    sections = {key: [] for key in APP_SECTION_ORDER}
+    sections['technicalData'] = {key: [] for key in TECHNICAL_KEYS}
+    images: Dict[str, bytes] = {}
+    groups = [(key, source['sections'].get(key), sections[key], False) for key in APP_SECTION_ORDER]
+    groups += [(key, (source['sections'].get('technicalData') or {}).get(key), sections['technicalData'][key], True) for key in TECHNICAL_KEYS]
+    for key, blocks, out, technical in groups:
+        for block in _blocks(blocks):
+            kind = block.get('type')
+            order = len(out) + 1
+            new = {'id': f'{key}_{order:03d}', 'type': kind, 'order': order}
+            if kind in ('text', 'note'):
+                new['text'] = block.get('text') or block.get('note') or ''
+            elif kind == 'table':
+                if block.get('columns') or block.get('rows'):
+                    new['tableData'] = table_to_text(block.get('columns') or [], block.get('rows') or [])
+                else:
+                    new['tableData'] = block.get('tableData') or ''
+            elif kind == 'image':
+                files = []
+                for path in _image_list(block):
+                    file_path = folder / path
+                    if not file_path.exists():
+                        continue
+                    sub = f'technicalData/{key}' if technical else key
+                    filler_path = f'images/{product_id}/{experiment_id}/{sub}/{_Path(path).name}'
+                    images[filler_path] = file_path.read_bytes()
+                    files.append(filler_path)
+                new['imageFiles'] = files
+                new['imageFile'] = files[0] if files else ''
+                new['caption'] = block.get('caption', '')
+            else:
+                continue
+            out.append(new)
+    experiment = {
+        'id': f'exp{number}',
+        'experimentNumber': f'Experiment {number}',
+        'title': source.get('title', ''),
+        'displayOrder': number,
+        'sections': sections,
+        'fixOfAppVersion': True,
+    }
+    return experiment, images

@@ -1,0 +1,1300 @@
+{
+  "manuals": {
+    "sa3600tg": {
+      "manualId": "sa3600tg",
+      "productId": "sa3600tg",
+      "categoryId": "rf-microwave-antenna",
+      "productName": "SA3600TG: 3GHz Spectrum Analyser with Tracking Generator",
+      "categoryName": "RF / Microwave / Antenna / Radar",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/OTHER/SA3600TG Series Spectrum Analyzer User Manual.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "User Manual",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp1/fig_040.webp",
+                "imageFiles": [
+                  "images/exp1/fig_040.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_041.webp",
+                "imageFiles": [
+                  "images/exp1/fig_041.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp1/fig_042.webp",
+                "imageFiles": [
+                  "images/exp1/fig_042.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp1/fig_043.webp",
+                "imageFiles": [
+                  "images/exp1/fig_043.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp1/fig_044.webp",
+                "imageFiles": [
+                  "images/exp1/fig_044.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp1/fig_001.webp",
+                "imageFiles": [
+                  "images/exp1/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_007",
+                "type": "text",
+                "order": 7,
+                "text": "SA3600TG Series Spectrum Analyzer User Manual\n\nNotice: -TG models are with tracking generator\n\nwww.akademika.in\n\nApr. 2019 edition V1.1.2\nCopyright © AKADEMIKA Company. All rights reserved.\nThe AKADEMIKA's products are under the protection of the patent rights, including ones whichhavealreadyobtainedthepatentrightsandthosewhichareappliedfor.The information in this manual will replace all materials published.\n\nTheinformationinthismanualwascorrectatthetimeofprinting.However, AKADEMIKAwillcontinuetoimproveproductsandreservestherightstochange specification at any time without notice.\n\nis the registered trademark of the AKADEMIKA Company.\n\nAKADEMIKA LAB SOLUTIONS\nSR. No. 15/8/1, Kruti Industrial Estate,\nOff Karve Road, Kothrud, Pune, Maharashtra, India - 411038\nTel: + 91 7447438443\nWeb:www.akademika.in\nE-mail: info@akademika.in\n\nGeneral Warranty\nAKADEMIKA warrants that the product will be free from defects in materials and workmanship for a period of 3 years from the date of purchase of the product by the original purchaser from the AKADEMIKA Company. The warranty period for accessories is 12 months. This warranty only applies to the original purchaser and is not transferable to a third party.\nIf the product proves defective during the warranty period, AKADEMIKA will either repair the defective product without charge for parts and labour, or will provide a replacement in exchange for the defective product. Parts, modules and replacement products used by AKADEMIKA for warranty work may be new or reconditioned like new. All replaced parts, modules and products become the property of AKADEMIKA.\nTo obtain service under this warranty, the customer must notify AKADEMIKA of the defect before the expiration of the warranty period. Customer shall be responsible for packaging and shipping the defective product to\nAKADEMIKA's designated service centre, a copy of the customer's proof of purchase is also required.\nThis warranty shall not apply to any defect, failure or damage caused by improper use or improper or inadequate maintenance and care. AKADEMIKA shall not be obligated to furnish service under this warranty a) to repair damage resulting from attempts by personnel other than AKADEMIKA representatives to install, repair or service the product; b) to repair damage resulting from improper use or connection to incompatible equipment; c) to repair any damage or malfunction caused by the use of non-AKADEMIKA supplies; or d) to service a product that has been modified or integrated with other products when the effect of such modification or integration increases the time or difficulty of servicing the product.\nPleasecontactthenearestAKADEMIKA'sSalesandServiceOfficesfor servicesoracompletecopyofthewarrantystatement.Forbetterafter-sales service,pleasevisitwww.akademika.inandregisterthepurchasedproduct online.Exceptingtheafter-salesservicesprovidedinthissummaryor theapplicablewarrantystatements,AKADEMIKAwillnotofferany guaranteeformaintenancedefinitelydeclaredorhinted,includingbut not\nlimited\nto\nthe\nimplied\nguarantee\nfor\nmarketability and special-purpose\nacceptability.\nAKADEMIKA\nshould\nnot\ntake any responsibilities for any indirect, special or consequent damages.\n\nTable of contents\nList of figures................................................................................ iii List of tables..................................................................................iii\n1. General Safety Requirements............................................... 1\n2. Safety Terms and Symbols.................................................... 4\n3. Document Overview.................................................................5\n4. Quick Start..................................................................................6 4.1 General Inspection............................................................6 4.2 Safety Precaution before Operation.............................. 6 4.3 First Time to Power on.....................................................8 4.4 Front Panel.........................................................................9 4.5 Rear Panel....................................................................... 15 4.6 User Interface..................................................................17 4.7 Build-in Help.....................................................................18 4.8 Basic Measurement........................................................19\n5. Menu Interpretation................................................................23 5.1【FREQ】Frequency.................................................... 23 5.2【SPAN】........................................................................26 5.3【AMPTD】Amplitude.................................................. 27 5.4【Auto】Auto Tune........................................................30 5.5【BW】Bandwidth......................................................... 31 5.6【Trace】........................................................................ 32 5.7【Detector】................................................................... 34 5.8【Display】..................................................................... 36 5.9【Sweep】...................................................................... 37 5.10【Trig】......................................................................... 38 5.11【Source】....................................................................39 5.12【Demod】Demodulation.......................................... 41 5.13【Peak】.......................................................................42 5.14【Marker】....................................................................43 5.15【Marker→】................................................................46 5.16【Marker Fctn】Marker Function..............................48 5.17【Meas】Measurement..............................................49 5.18【Meas Setup】...........................................................53 5.19【System】...................................................................53\n\n5.20【File】..........................................................................59 5.21【Print】........................................................................59 5.22【Save】.......................................................................60\n6. Specification............................................................................ 62\n7. Warranty....................................................................................70 7.1 Troubleshooting...............................................................70 7.2 Spectrum Analyzer Repair.............................................71\n8. Appendix...................................................................................72 Appendix A: Enclosure..........................................................72 Appendix B: General Care and Cleaning.......................... 72 Appendix C: USB Disk Requirements................................73 Appendix D: PC Software Requirements.......................... 73"
+              },
+              {
+                "id": "theory_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp1/fig_002.webp",
+                "imageFiles": [
+                  "images/exp1/fig_002.webp"
+                ],
+                "caption": "Figure 4- 2"
+              },
+              {
+                "id": "theory_009",
+                "type": "text",
+                "order": 9,
+                "text": "Function Keys..........................................................10 Figure 4- 3\nNumeric Keypad..................................................... 13 Figure 4- 4\nThe knob.................................................................. 14 Figure 4- 5\nDirection keys..........................................................14 Figure 4- 6\nRear Panel...............................................................16 Figure 4- 7\nUser interface..........................................................17 Figure 4- 8\nFull Span..................................................................20 Figure 4- 9\nSet frequency span................................................ 21 Figure 4- 10 Set reference level.................................................. 22\n\nList of tables\nTable 4- 1\nWorking Power Variation Range..............................7 Table 4- 2\nFront Panel Description.............................................9 Table 4- 3\nFunction Key Description........................................10 Table 4- 4\nRear Panel Description........................................... 16 Table 4- 5\nUser interface Description.......................................17 Table 5- 1\nDetector type comparison.......................................34 Table 5- 2\n[Factory] Settings......................................................55\n\n1.General Safety Requirements\nBeforeuse,pleasereadthefollowingsafetyprecautionsto avoid any possible bodily injury and to prevent this product or anyotherconnectedproductsfromdamage.Toavoidany contingent danger, ensure thisproduct is onlyused within the ranges specified.\nUseProperPowerCord.Useonlythepowercordsupplied with theproduct and certified to use in your country.\nProductGrounded.Thisinstrumentisgroundedthroughthe powercordgroundingconductor.Toavoidelectricshock,the groundingconductormustbegrounded.Theproductmustbe groundedproperlybeforeanyconnectionwithitsinputor output terminals.\nCheckallTerminalRatings.Toavoidfireorshockhazard, checkallratingsandmarkingsonthisproduct.Refertothe user\nmanual\nfor\nmore\ninformation\nabout\nratings before connecting to the instrument.\nUseProperOvervoltageProtection.Makesurethatno overvoltage(suchasthatcausedbyathunderstorm)can reach the product, or else the operator might expose to danger of electrical shock.\nDo\nnot\noperate\nwithout\ncovers.\nDo\nnot\noperate the instrument with covers or panels removed.\nAvoidexposedcircuit.Becarefulwhenworkingonexposed circuitry to avoid risk of electric shock or other injury.\nDonotoperateifanydamage.Ifyoususpectdamageto the\ninstrument,\nhave\nit\ninspected\nby\nqualified service personnelbeforefurtheruse. Anymaintenance,adjustmentor replacementespeciallytocircuitsoraccessoriesmustbe performed by qualified service personnel.\nUseyourOscilloscopeina well-ventilatedarea.Makesure the instrument installed with proper ventilation.\nDonotoperateindampconditions.Inordertoavoidshort\n\ncircuitingtotheinteriorofthedeviceorelectricshock,please do not operate in a humid environment.\nDonotoperateinanexplosiveatmosphere.Inorderto avoiddamagestothedeviceorpersonalinjuries,itis importanttooperatethedeviceawayfromanexplosive atmosphere.\nKeep product surfaces clean and dry. To avoid the influence ofdustormoistureinair,pleasekeepthesurfaceofdevice clean and dry.\nElectrostaticPrevention.Operatetheinstrumentinan electrostatic\ndischarge\nprotective\nenvironment\nto avoid damageinducedbystaticdischarges. Alwaysgroundboththe internalandexternalconductorsofcablestoreleasestatic before making connections.\nProtecttheInputTerminalsofInstrument.Donotbendor hittheinputterminalsandtheconnecteddevices,(suchas filter,attenuator,etc.)assuchstressmaycausedamagesto devicesandtheinstrument.Donotmixtheuseof50Ωand 75Ω connectors and/or cables.\nDo\nNot\nOverload\nthe\nInput.\nTo\navoid\ndamaging the instrument, the signalsat input terminal must be less than50V DC\nvoltagecomponents\nand\n30\ndBm\n(1W)AC (RF) components.\nAppropriateUseofPowerMeter.Ifyouarenotsureofthe characteristics\nof\nsignal\nunder\nmeasure,\nfollow these recommendationstoensuresafeoperations:ifaRFpower meterisavailable,useittomeasurethepowerlevelofthis signalfirst;oraddaratedexternalattenuatorbetweensignal cable\nand\ninput\nterminal\nof\nthe\ninstrument.\nMaximum attenuation,referencelevelandmaximumspanfrequency shouldbeselected,so asto makethesignalsdisplayedwithin the screen.\nKnow\nAbout\nthe"
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [],
+            "observation": [],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Conditions\nof the Instrument. For maximum performance of theinstrument, use the analyzer under specified conditions.\n\nHandling\nSafety.\nPlease\nhandle\nwith\ncare during transportationtoavoiddamagestobuttons,knob,interfaces and other parts on the panels.\n\n2.Safety Terms and Symbols\nSafety Terms\nTermsinthismanual(Thefollowingtermsmayappearinthis manual):"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp1/fig_003.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Warningindicatesconditionsorpracticesthatcouldresult in injury or loss of life."
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp1/fig_004.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "Cautionindicatestheconditionsorpracticesthatcould result in damage to this product or other property.\n\nTermsontheproduct(Thefollowingtermsmayappearonthis product):\nDANGER\nIndicates an immediate hazard or injury possibility. Indicates a possible hazard or injury.\nWARNING\nIndicates potential damage to theinstrument or other CAUTION\nproperty.\n\nSafety Symbols\nSymbolsontheproduct(Thefollowingsymbolsmayappearon the product):"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/exp1/fig_005.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/exp1/fig_006.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_008",
+                  "type": "text",
+                  "order": 8,
+                  "text": "Chassis\nGround\n\n3.Document Overview\n\nλQuick Start\nThis chapter states the matters need to attention before first power on, how to power on at first time, introduces spectrum analyzer’s front/rear panel and user interface, explains how to use the instrument with a measurement example\ndemonstration.\nλMenu interpretation\nThis chapter offers spectrum analyzer’s front panel menu and button interpretation.\nλSpecification Parameter\nThis chapter lists spectrum analyzer’s specification parameter. λTrouble Shooting\nThis chapter helps to implement thetroubleshooting and deal with after sale repair.\nλAppendix\nThis chapter introduces accessories of spectrum analyzer and how to maintain device.\n\nConvention on button and menu key format:\nButton: Button character + bold bracket, e.g.【FREQ】stands for FREQ button.\nMenu key words+bracket, e.g.[Center frequency] stands for 【FREQ】function’s center frequency item, that is common called softkey menu item.\n\nRelated document:\nRelated documents including: Quick guide, User manual, programme guide and etc.\n\n4.Quick Start\nThis chapter states the matters need to attention before first power on, and howto power on at first time,introduces spectrum analyzer’s front/rear panel and user interface, explains how to use the instrument with a measurement example demonstration. 4.1General Inspection\nWhenyoureceiveyournewinstrument,itisrecommended that you check the instrument following these steps:\n1.Check for transportation damage.\nIfitisfoundthatthepackagingcartonorthefoamedplastic protectioncushionhassufferedseriousdamage,donotthrow itawayuntilthecompletedeviceanditsaccessorieshave been electrically and mechanically checked.\n2.Check the Accessories\nThesuppliedaccessoriesaredescribedinthe\"AppendixA: Enclosure\"ofthisManual.Pleaseensurethatallthelisted accessoriesarepresentandundamaged,ifanyproblemsare foundpleasecontactyourdistributororAKADEMIKA’slocal office.\n3.Check the Complete Instrument\nIf\nthere\nis\nany\nphysical\ndamage,\noperational\nfault, or performance\nissue\nplease\ncontact\nyour\ndistributor or AKADEMIKA’slocaloffice.Ifthereisanydamagetothe instrumentpleaseensureyoukeeptheoriginalpackaging. Ideallyyoushouldalwayskeeptheoriginalpackagingifthe instrument must be returned for repair.\n4.2Safety Precaution before Operation\n4.2.1Check Power Supply\nTheanalyzer\nisequippedwithathree-wirepower\ncordin accordancewithinternationalsafetystandards.Theproductmust begroundedproperlybeforebeingpoweredon,asfloatingor impropergroundmaycausedamagetotheinstrumentorpersonal injury.\nMakesurethegroundingconductorofthespectrumanalyzeris\n\ngroundedbeforeturningontheinstrument.AfterwhichtheAC powercordcanbeconnected.Donotuseanon-groundpower cord.\n4.2.2Allowed Variation Range of Supply Power Parameters\nThespectrumanalyzeriscompatiblewith100V~240V,50Hz-60Hz ACpower,Table4- 1liststhepowerrequirementtorunthe spectrum analyzer.\nTable 4- 1\nWorking Power Variation Range"
+                },
+                {
+                  "id": "datasheet_009",
+                  "type": "table",
+                  "order": 9,
+                  "columns": [
+                    "Power Supply Parameter",
+                    "Compatible Range"
+                  ],
+                  "rows": [
+                    [
+                      "Voltage",
+                      "100 - 240 VAC"
+                    ],
+                    [
+                      "Frequency",
+                      "50 - 60 Hz ±10％"
+                    ],
+                    [
+                      "Power",
+                      "22 W"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_010",
+                  "type": "text",
+                  "order": 10,
+                  "text": "Topreventorlowertheriskofdamagetothespectrumanalyzer frompowerinterferencebetweeninstruments,especiallyfrom peakpulsesproducedbylargepowerconsumptioninstruments,a 220V/110V AC regulated power supply is recommended.\n4.2.3Power Cord Selection\nTheanalyzer\nisequippedwithathree-wirepower\ncordin accordancewithinternational safetystandards. Thiscablegrounds theanalyzercabinetwhenconnectedtoanappropriatepowerline outlet. The cable must be rated greater than 250Vac and 2A."
+                },
+                {
+                  "id": "datasheet_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/exp1/fig_007.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_012",
+                  "type": "text",
+                  "order": 12,
+                  "text": "Impropergroundingmaycausedamagetotheinstrument, orresultinpersonalinjury.Makesurethegrounding conductorofthespectrumanalyzerisgroundedbefore turning on the instrument.\nAlwaysuseawell-groundedpowersource.Donotusean externalpowercable,powercordoranautotransformer without grounded protection. If this product is to be powered viaanexternalautotransformerforvoltagereduction, ensurethatitscommonterminalisconnectedtoaneutral (earthed pole) of the power supply."
+                },
+                {
+                  "id": "datasheet_013",
+                  "type": "image",
+                  "order": 13,
+                  "imageFile": "images/exp1/fig_008.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_014",
+                  "type": "text",
+                  "order": 14,
+                  "text": "Makesurethesupplypowerisstablebeforeturningonthe analyzertoprotectitfromdamage.Referto“FirstTimeto Power on\" section 3.\n4.2.4Electro-static Discharge (ESD) Protection ESDisanissueoftenignoredbyusers.DamagefromESDonthe instrumentisunlikelytooccurimmediatelybutwillsignificantly reducethereliabilityofit.Therefore,ESDprecautionsshouldbe implemented in the work environment, and applied daily.\nGenerally, there are twosteps to manage ESD protection:\n1) Conductive table mats to connect hands via wrist bands\n2) Conductive ground mat to connect feet via ankle straps Implementbothprotectionmethodswillprovideagoodlevelof anti-staticprotection.Ifusedalone,theprotectionwillnotbeas reliable.Toensureuser’ssafety,anti-staticcomponentsshould offer at least 1MΩ isolation resistance."
+                },
+                {
+                  "id": "datasheet_015",
+                  "type": "image",
+                  "order": 15,
+                  "imageFile": "images/exp1/fig_009.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_016",
+                  "type": "text",
+                  "order": 16,
+                  "text": "TheaboveESDprotectionsmeasurescannotbeused when working with over 500V!\nMakegooduseofanti-statictechnologytoprotectcomponents from damage:\n1) Quickly ground the internal and external conductor of the coaxial cable before it is connected with the spectrum analyzer. 2)Staffmustwearanti-staticglovesbeforetouchingtheconnector cord or doing any assemble work. 3)Assurealltheinstrumentsaregroundedproperlytoavoidstatic storage. 4.3First Time to Power on Connect the three-pin AC power cord into the instrument. Insert the plug into a power socket provided with a protective ground."
+                },
+                {
+                  "id": "datasheet_017",
+                  "type": "image",
+                  "order": 17,
+                  "imageFile": "images/exp1/fig_010.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_018",
+                  "type": "text",
+                  "order": 18,
+                  "text": "Checkthepowersourcebeforeturningonthespectrum analyzer, to protect the device from damage.\n\n1)Pressthepowerswitch\nonthebottomleftofthefront panel.\n2)Self-initializationtakesabout30seconds,afterthebootscreen the spectrum analyzer will default to the scanning curve. 3)Afterpoweron,letthespectrumanalyzerwarmupfor30 minutes for stabilization to obtain the most accurate results."
+                },
+                {
+                  "id": "datasheet_019",
+                  "type": "image",
+                  "order": 19,
+                  "imageFile": "images/exp1/fig_011.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_011.webp"
+                  ],
+                  "caption": "Figure 4- 1"
+                },
+                {
+                  "id": "datasheet_020",
+                  "type": "text",
+                  "order": 20,
+                  "text": "Front panel\nTable 4- 2\nFront Panel Description\n\nNO.\nDescription\nNO.\nDescription"
+                },
+                {
+                  "id": "datasheet_021",
+                  "type": "table",
+                  "order": 21,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "①",
+                      "LCD",
+                      "⑧",
+                      "Numeric keypad"
+                    ],
+                    [
+                      "②",
+                      "Menu softkeys",
+                      "⑨",
+                      "TG or CW source output connector"
+                    ],
+                    [
+                      "③",
+                      "Function keys",
+                      "⑩",
+                      "Source output On/Off button"
+                    ],
+                    [
+                      "④",
+                      "Knob",
+                      "⑪",
+                      "Earphone interface"
+                    ],
+                    [
+                      "⑤",
+                      "Arrow keys",
+                      "⑫",
+                      "USB Host port"
+                    ],
+                    [
+                      "⑥",
+                      "RF Input connector",
+                      "⑬",
+                      "Power key (Push to turn on, long push to turn off)"
+                    ],
+                    [
+                      "⑦",
+                      "Unit keys",
+                      "",
+                      ""
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_022",
+                  "type": "image",
+                  "order": 22,
+                  "imageFile": "images/exp1/fig_012.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_023",
+                  "type": "image",
+                  "order": 23,
+                  "imageFile": "images/exp1/fig_013.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_013.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_024",
+                  "type": "text",
+                  "order": 24,
+                  "text": "Basic keys"
+                },
+                {
+                  "id": "datasheet_025",
+                  "type": "table",
+                  "order": 25,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "FREQ",
+                      "Activates the center-frequency function, and accesses the frequency function menu."
+                    ],
+                    [
+                      "SPAN",
+                      "Activates the frequency sweep span function,andsetFullSpan\\ZeroSpan\\Last Span."
+                    ],
+                    [
+                      "AMPTD",
+                      "Activatesthereferencelevelfunction,and accesses the amplitude softkeys, with whichyousetfunctionsthataffectdataon the vertical axis."
+                    ],
+                    [
+                      "AUTO",
+                      "Searchesthesignalautomaticallywithinthe full frequency range."
+                    ],
+                    [
+                      "Control keys",
+                      ""
+                    ],
+                    [
+                      "BW",
+                      "ActivatestheRBW(resolutionbandwidth) function,andaccessesthesoftkeysthat control the bandwidth functions and averaging."
+                    ],
+                    [
+                      "Trace",
+                      "Accessesthesoftkeysthatallowyouto store and manipulate trace information."
+                    ],
+                    [
+                      "Detector",
+                      "Accessesthesoftkeysthatallowyouto configure detector functions."
+                    ],
+                    [
+                      "Display",
+                      "Accessesthesoftkeysthatallowyouto controlwhatisdisplayedontheanalyzer, includingthedisplayline,graticuleand label."
+                    ],
+                    [
+                      "Sweep",
+                      "Accessesthesoftkeysthatallowyoutoset thesweeptime,selectthesweepmodeof the analyzer."
+                    ],
+                    [
+                      "Trig",
+                      "Accessesthesoftkeysthatallowyouto select the trigger mode of theanalyzer."
+                    ],
+                    [
+                      "Source",
+                      "Accessesthesoftkeysthatallowyoutoset the CW or TG source."
+                    ],
+                    [
+                      "Demod",
+                      "Accessesthesoftkeysthatallowyoutoset the demodulation."
+                    ],
+                    [
+                      "Marker measure keys",
+                      ""
+                    ],
+                    [
+                      "Peak",
+                      "Placesamarkeronthehighestpeak,and accesses the Peak functions menu."
+                    ],
+                    [
+                      "Marker",
+                      "Accesses the marker control keys that selectthetypeandnumberofmarkersand turns them on and off."
+                    ],
+                    [
+                      "Marker",
+                      "Accessesthemarkerfunctionsoftkeysthat allowyoutosetothersystemparameters based on the current marker value."
+                    ],
+                    [
+                      "Marker Fctn",
+                      "Accessesthemenuofspecialfunctions, suchasmarkernoise,NdBbandwidth measure and frequency counting."
+                    ],
+                    [
+                      "Advanced measure keys",
+                      ""
+                    ],
+                    [
+                      "Meas",
+                      "Accessesthesoftkeysthatletyoumake transmitterpowermeasurementssuchas ACPR(adjacentchannelpower),channel power, and OBW(occupied bandwidth), etc."
+                    ],
+                    [
+                      "Meas Setup",
+                      "Sets the parameters for the selected measurement function."
+                    ],
+                    [
+                      "Utility keys",
+                      ""
+                    ],
+                    [
+                      "System",
+                      "Setsthesystemparameters,andaccesses the calibration menu."
+                    ],
+                    [
+                      "File",
+                      "Accessesthesoftkeysthatallowyouto configure the file system of the analyzer."
+                    ],
+                    [
+                      "Preset",
+                      "Resetstheanalyzertothefactorysettings oruserstate.Thisstatecanbespecifiedin 【System】→[PowerOn/Preset►]→ [Preset►]."
+                    ],
+                    [
+                      "Print",
+                      "Accessesthesoftkeysthatallowyoutoset the print parameters."
+                    ],
+                    [
+                      "Save",
+                      "Accessesthesoftkeysthatallowyouto savescreenpixmap,tracedata,oruser state."
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_026",
+                  "type": "image",
+                  "order": 26,
+                  "imageFile": "images/exp1/fig_014.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_014.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_027",
+                  "type": "text",
+                  "order": 27,
+                  "text": "Specific parameter values are able to be entered using the numeric keypad, knob, and directional keys."
+                },
+                {
+                  "id": "datasheet_028",
+                  "type": "image",
+                  "order": 28,
+                  "imageFile": "images/exp1/fig_015.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_015.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_029",
+                  "type": "image",
+                  "order": 29,
+                  "imageFile": "images/exp1/fig_016.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_016.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_030",
+                  "type": "text",
+                  "order": 30,
+                  "text": "Adecimalpoint\".\"willbeinsertedatthecursorposition when this key is pressed.\n3.\nSign key\nSignkey\"+/-\"istotogglethesignofaparameter.When pressedthefirsttime,a\"-\"willbeinsertedandchangedinto \"+\" following the second press.\n4.\nUnit keys\nUnitkeysincludeGHz/dBm/s,MHz/dB/ms,kHz/dBmV/μs andHz/mV/ns.Afterenteringthedesirednumbers,choose anappropriateunittocompletetheinput.Thespecific meaningofunitisdecidedbythetypeofinputparameter (\"frequency\", \"amplitude\" or \"time\").\n5.\nCancel Key\n(1)Duringtheeditingprocessthiskeywillcleartheinputsin the active area and exit editing mode at the same time. (2) Turn off the display in the active area.\n(3) Exit current test mode while in keyboard test.\n6.\nBack Key\n\n(1)Duringtheprocessofparameterediting,thiskeywill delete the characters on the left side of the cursor. (2)Whileintheprocessoffilenameediting,pressingthis key will delete characters that have been entered. 7.\nEnter\nWhenpressed,thesystemwillcompletetheinputprocess andinsertadefaultmeasurementunitfortheparameter automatically."
+                },
+                {
+                  "id": "datasheet_031",
+                  "type": "image",
+                  "order": 31,
+                  "imageFile": "images/exp1/fig_017.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_017.webp"
+                  ],
+                  "caption": "Figure 4- 4"
+                },
+                {
+                  "id": "datasheet_032",
+                  "type": "text",
+                  "order": 32,
+                  "text": "The knob\nThe knob function:\nDuring parameter editing, turn the knob clockwise to increase, or counterclockwise to decrease the parameter values at specified steps."
+                },
+                {
+                  "id": "datasheet_033",
+                  "type": "image",
+                  "order": 33,
+                  "imageFile": "images/exp1/fig_018.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_018.webp"
+                  ],
+                  "caption": "Figure 4- 5"
+                },
+                {
+                  "id": "datasheet_034",
+                  "type": "text",
+                  "order": 34,
+                  "text": "Direction keys\nThe directional keyshave following functions:\n1)Increaseordecreasetheparametervalueatspecificsteps while editing a parameter.\n2)Move the cursor though the directory tree in the【File】function. 4.4.3Front Panel Connector\n1. USB Host"
+                },
+                {
+                  "id": "datasheet_035",
+                  "type": "image",
+                  "order": 35,
+                  "imageFile": "images/exp1/fig_019.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_019.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_036",
+                  "type": "text",
+                  "order": 36,
+                  "text": "Theanalyzermayserveasa\"host\"devicetoconnecttoexternal USB devices. This interface is available for USB storage devices.\n\n2. GEN Output 50Ω (tracking generator output 50Ω)"
+                },
+                {
+                  "id": "datasheet_037",
+                  "type": "image",
+                  "order": 37,
+                  "imageFile": "images/exp1/fig_020.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_020.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_038",
+                  "type": "text",
+                  "order": 38,
+                  "text": "Theoutputofthetrackinggeneratorcanbeconnectedtoa receiverthroughanNtypemaleconnector,userscanpurchase this option if required."
+                },
+                {
+                  "id": "datasheet_039",
+                  "type": "image",
+                  "order": 39,
+                  "imageFile": "images/exp1/fig_021.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_021.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_040",
+                  "type": "text",
+                  "order": 40,
+                  "text": "InputvoltageatRFinputportmustnotbehigherthan50V DCtoavoiddamagetotheattenuatorandinputmixer tracking generator.\n3. RF Input50Ω The RF input may be connected to a device via a N type connector"
+                },
+                {
+                  "id": "datasheet_041",
+                  "type": "image",
+                  "order": 41,
+                  "imageFile": "images/exp1/fig_022.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_022.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_042",
+                  "type": "text",
+                  "order": 42,
+                  "text": "Wheninputattenuatorishigherthan10dB,theRFport input signal must be less than +30 dBm."
+                },
+                {
+                  "id": "datasheet_043",
+                  "type": "image",
+                  "order": 43,
+                  "imageFile": "images/exp1/fig_023.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_023.webp"
+                  ],
+                  "caption": "Figure 4- 6"
+                },
+                {
+                  "id": "datasheet_044",
+                  "type": "text",
+                  "order": 44,
+                  "text": "Rear Panel Table 4- 4\nRear Panel Description"
+                },
+                {
+                  "id": "datasheet_045",
+                  "type": "table",
+                  "order": 45,
+                  "columns": [
+                    "NO.",
+                    "Name",
+                    "Description"
+                  ],
+                  "rows": [
+                    [
+                      "①",
+                      "Handle",
+                      "Stow the handle for mobile use."
+                    ],
+                    [
+                      "②",
+                      "AC power connector",
+                      "AC: frequency 50Hz±10％, single-phase alternative 220V±15％or 110V±15％"
+                    ],
+                    [
+                      "③",
+                      "Stool",
+                      "To adjust the angle of the device"
+                    ],
+                    [
+                      "④",
+                      "VGA port",
+                      "provides a VGA signal output which is used through a VGA cable or with a projector"
+                    ],
+                    [
+                      "⑤",
+                      "LAN interface",
+                      "Through this interface, theanalyzer can be connected to your local network for remote control."
+                    ],
+                    [
+                      "⑥",
+                      "USB Device interface",
+                      "This configurable USB port permits external USB devices. It supports PictBridge printer and remote-control connection."
+                    ],
+                    [
+                      "⑦",
+                      "10MHz IN/OUT",
+                      "The BNC input or output of the 10 MHz reference clock"
+                    ],
+                    [
+                      "⑧",
+                      "Lock hole",
+                      "You can lock the spectrum analyzer to a fixed location using the security lock (please buy it yourself) to securethe spectrum analyzer."
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_046",
+                  "type": "image",
+                  "order": 46,
+                  "imageFile": "images/exp1/fig_024.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_024.webp"
+                  ],
+                  "caption": "Figure 4- 7"
+                },
+                {
+                  "id": "datasheet_047",
+                  "type": "text",
+                  "order": 47,
+                  "text": "User interface Table 4- 5\nUser interface Description"
+                },
+                {
+                  "id": "datasheet_048",
+                  "type": "table",
+                  "order": 48,
+                  "columns": [
+                    "NO.",
+                    "Name",
+                    "Description",
+                    "Related Key"
+                  ],
+                  "rows": [
+                    [
+                      "①",
+                      "Amplitude Division Type",
+                      "Can choose logarithmic or linear",
+                      "【AMPTD】→ [Scale Type]"
+                    ],
+                    [
+                      "②",
+                      "Amplitude Division",
+                      "Display division scale",
+                      "【AMPTD】→ [Scale/Div]"
+                    ],
+                    [
+                      "③",
+                      "Reference level",
+                      "Reference level",
+                      "【AMPTD】→ [Ref Level]"
+                    ],
+                    [
+                      "④",
+                      "Detection type",
+                      "Display detection type",
+                      "【Detector】"
+                    ],
+                    [
+                      "⑤",
+                      "Attenuation",
+                      "Display input attenuation setting",
+                      "【AMPTD】→ [Attenuation]"
+                    ],
+                    [
+                      "⑥",
+                      "Marker",
+                      "Display current activated marker",
+                      "【Marker】"
+                    ],
+                    [
+                      "⑦",
+                      "Date/time",
+                      "Display system date and time",
+                      "【System】→ [Date/Time]"
+                    ],
+                    [
+                      "⑧⑨",
+                      "Marker readout",
+                      "Display frequency and amplitude of current marker",
+                      "【Marker】"
+                    ],
+                    [
+                      "⑩",
+                      "Menu item",
+                      "Menu item of current function",
+                      ""
+                    ],
+                    [
+                      "⑪",
+                      "Menu title",
+                      "Function of current menu belongs to.",
+                      ""
+                    ],
+                    [
+                      "⑫",
+                      "LAN access sign",
+                      "LAN access sign",
+                      ""
+                    ],
+                    [
+                      "⑬",
+                      "USB storage device",
+                      "Show if USB storage device is inserted;",
+                      ""
+                    ],
+                    [
+                      "⑭",
+                      "Temperature sign",
+                      "Display device internal temperature",
+                      ""
+                    ],
+                    [
+                      "⑮",
+                      "Sweep Time",
+                      "System sweep time",
+                      "【Sweep】→ [Sweep Time]"
+                    ],
+                    [
+                      "⑯",
+                      "Span",
+                      "Display span width",
+                      "【SPAN】→ [Span]"
+                    ],
+                    [
+                      "⑰",
+                      "Video bandwidth",
+                      "Display video bandwidth",
+                      "【BW】→ [VBW]"
+                    ],
+                    [
+                      "⑱",
+                      "Center frequency",
+                      "Display center frequency",
+                      "【FREQ】→ [Center Freq]"
+                    ],
+                    [
+                      "⑲",
+                      "Resolution bandwidth",
+                      "Display resolution bandwidth",
+                      "【BW】→ [RBW]"
+                    ],
+                    [
+                      "⑳",
+                      "System status",
+                      "Display spectrum analyzer status",
+                      ""
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_049",
+                  "type": "text",
+                  "order": 49,
+                  "text": "4.7Build-in Help\nThe built-in help provides information that refers to every function key and menu key on the front panel. Users can view this help information if required.\n\n1.How to acquire built-in help\nPress Help; a prompt about how to obtain help information will be shown\n2.Page up and down\nIf there is more than one page of information, you can read the\n\ncomplete information by using the directional keys.\n3.Close the current help information\nPress \"Help\" again to close help.\n4.Acquire the menu help\nA message about how to obtain help information will be shown, press the menu keys to get the corresponding help.\n5.Acquire the help information of any function key\nA message about how to obtain help information will be shown, press any function key to get the corresponding help.\n4.8Basic Measurement\nBasic measurements include, input signal frequency and amplitude display, marked by a frequency marker. Follow these four simple steps below to implement input signal measurement.\nBasic:\n1.Setting center frequency；\n2.Setting span and resolution bandwidth；\n3.Activate marker；\n4.Setting amplitude；\nFor example, to measure a 100MHz-20dBM signal, you must turn on the spectrum analyzer and ensure it is warmed up for 30 minutes to ensure measurement accuracy.\n1.Equipment connection:\nConnect the output terminal of signal generator to the RF Input 50Ω terminal of spectrum analyzer. Set the parameters as follows: Frequency\n100 MHz\nAmplitude\n-20 dBm\n2.Setting parameters:\n1)Press【Preset】torestoretheanalyzertoitsfactory-defined state.TheSpectrumanalyzerwilldisplaythespectrumfrom 9kHztothemaximumspanwidth.Thesignalgeneratedwill display as a vertical line at 100MHz.Refer to Figure 4- 8."
+                },
+                {
+                  "id": "datasheet_050",
+                  "type": "image",
+                  "order": 50,
+                  "imageFile": "images/exp1/fig_025.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_025.webp"
+                  ],
+                  "caption": "Figure 4- 8"
+                },
+                {
+                  "id": "datasheet_051",
+                  "type": "text",
+                  "order": 51,
+                  "text": "Full Span\nTo clearly observe the signal, reduce the frequency span to 1 MHz and set the center frequency to 100MHz.\n2)Setting Center Frequency\nPress \"FREQ\", select [Center frequency] on corresponding pop up menu. Input \"100\" and select theunit as MHz on the numeric keypad. The keyscan be used to set the exact value but the knob and directional keys can also be used to set the center frequency. 3)Setting Frequency Span\nPress【SPAN】, input \"1\" and select MHz as its unit using the numeric keypad; or press【↓】to decrease to 1MHz. Press【BW】, set [resolution bandwidth] to manual, and input \"30\" and select kHz as its unit using the numeric keypad; or press【↓】to decrease to 30kHz.\nPress【Detector】, set the detection type to positive peak. Figure 4- 9 showsthe signal at a higher resolution.\nPlease note that resolution bandwidth, video bandwidth and frequency span are self-adapted. They adjust to certain values according to frequency span. Sweep time can be self-adapted too."
+                },
+                {
+                  "id": "datasheet_052",
+                  "type": "image",
+                  "order": 52,
+                  "imageFile": "images/exp1/fig_026.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_026.webp"
+                  ],
+                  "caption": "Figure 4- 9"
+                },
+                {
+                  "id": "datasheet_053",
+                  "type": "text",
+                  "order": 53,
+                  "text": "Set frequency span\n4)Activate Marker\n—Press【Marker】button in the function area. Press the softkey to select [Marker 1 2 3 4 5 ], select Marker 1, the marker is located at horizontal center by default, that is thesignal peak point or its neighbor.\n—Press Peak, and enter the next level menu, select [Max Search]. Frequency and amplitude values are read by the marker and shown on thetop right of the display area. 5)Setting amplitude\nThe reference level will be shownat the top of the display grid. To get a better dynamic range, the real signal peak point should be located at or near the top of display grid (reference level). The reference level is also the maximum value on Y axis. Herewe reduce to 20dB reference level to increase the dynamic range.\n\nPress【AMPTD】, the amplitude setting menu will pop up, and the [reference level] soft key will be activated. The reference level can be input at the top left of the display grid. Input \"-20\" using the numeric keypad and set the unit to dBm. You can also use the【↓】 key or the knob for adjustment.\nThe reference level is set at -20dBM, which is the signal peak value near the top of the grid. The balance between the signal"
+                },
+                {
+                  "id": "datasheet_054",
+                  "type": "image",
+                  "order": 54,
+                  "imageFile": "images/exp1/fig_027.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_027.webp"
+                  ],
+                  "caption": "Figure 4- 10 Set reference level"
+                },
+                {
+                  "id": "datasheet_055",
+                  "type": "text",
+                  "order": 55,
+                  "text": "5.Menu Interpretation\n\nThis section provides you with the information on using the front panel of the spectrum analyzer.\n5.1【FREQ】Frequency\nThe frequency range of a channel can be expressed by either of two groups of parameters: Start Frequency and Stop Frequency; or Center Frequency and Span. If any such parameter is changed, the others would be adjusted automatically in order to ensure the coupling relationship among them\nfcenter( f stop f start) / 2\n(5-1) f span f stopf start\n(5-2) fcenter, f^(stop), f^(star)tand f^(span) denotes the center frequency, the stop frequency, the start frequency and the span respectively.\n\n5.1.1[Center Freq]\nSets the center frequency of the sweep. When pressed, the frequency mode is switched to Center Freq and Span in order to enter the desired parameter data.\nKey Points:\nThe start and stop frequencies vary with the center frequency λ\nwhen the span is constant.\nChanging the center frequency horizontally shifts the current λ\nsweep channel and the adjustment is limited by the specified frequency range.\nIn Zero Span mode, the start frequency, stop frequency and λ\ncenter frequency are alwaysequal. If one is changed the others are updated to match.\nYou can modify this parameter using the numeric keys, knob, λ\nor direction keys.\n\n5.1.2[Start Freq]\nSets the start frequency of the sweep. When pressed, the frequency mode is switched to Start Freq and Stop Freq in order to enter the desired parameter data.\nKey Points:\nThe span and center frequency are changed automatically λ\naccording to the start frequency. The change of the span would have influence on other system parameters. For more details, please refer to \"Span\".\nIn Zero Span mode, the start frequency, stop frequency and λ\ncenter frequency are alwaysequal. If one is changed the others are updated to match.\nYou can modify this parameter using thenumeric keys, knob, λ\nor direction keys.\nIf start freq is larger than stop freq when setting, then stop freq λ\nwill increase automatically to the same value of start freq.\n\n5.1.3[Stop Freq]\nSets the stop frequency of the sweep. When pressed, the frequency mode is switched to Start Freq and Stop Freq in order to enter the desired parameter data.\nKey Points:\nModifying the stop frequency changes the span and center λ\nfrequency, and the change of span influences other system parameters, see \"Span\".\nYou can modify this parameter using thenumeric keys, knob, λ\nor direction keys.\nIf stop freq is larger than start freq when setting, then start freq λ\nwill decrease automatically to the same value of stop freq.\n\n5.1.4[CF Step Auto Manual]\nSets the step of center frequency. Changing the center\nfrequency in a fixed step continuously switches the channel to be measured.\nKey Points:\nThe frequency step type could be \"Manual\" or \"Auto\". In Auto λ\nmode, theCF step is 1/10 of span if it is in Non-zero span mode\n\nor equals 25% of RBW while in Zero span mode; in Manual mode, you can set the step using the numeric, step keysor knob. Then activate【Center Frequency】, press step, center frequency will change as setting step.\nAfter you set an appropriate frequency step and select center λ\nfrequency, you can use using up and downdirection keys to switch betweenmeasurement channels in a specified step in order to sweep the adjacent channels manually.\nYou can modify this parameter using thenumeric keys, knob, λ\nor direction keys."
+                },
+                {
+                  "id": "datasheet_056",
+                  "type": "image",
+                  "order": 56,
+                  "imageFile": "images/exp1/fig_028.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_028.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_057",
+                  "type": "text",
+                  "order": 57,
+                  "text": "5.1.5[Freq Offset]\nYou can set a frequency offset to displayedfrequency value, including freq marker value. This movement won’t influence sweep frequency range.\nWhile this function activated (frequency offset isn’t 0), you can modify this parameter using thenumeric keys, knob or direction keys. `\n\n5.1.6[Freq Ref Int Ext]\nSet the reference frequency asinternal or external input, this is regarded as whole device reference.\n\n5.2【SPAN】\n\nSet the spectrum analyzer to span mode. When press【SPAN】, [Span],[Full Span],[Zero Span] and [Last Span] will be available to configure. You can modify span using the numeric keys, knob or direction keys. Use numeric key or [Zero Span] to clear span.\n\n5.2.1[Span]\nSetsthefrequencyrangeofthesweep.Whenpressed,the frequency mode is switched to Center Freq/Span.\nKey points:\nThe start and stop frequencies are changed with the span λ\nautomatically.\nIn manual span mode, the span can be set downto 0 Hz, that λ\nis zero span mode. And up to thefull span described in \"Specification\". When it is set to the maximum span, it enters full span mode.\nModifying the span in non-zero span mode may cause an λ\nautomatic change in both CF step and RBW if they were in Auto mode, and the change of RBW may influence VBW (in Auto VBW mode).\nIn non-zero span mode, variation in the span, RBW or VBW λ\nwould cause a change in sweep time.\nYou can modify this parameter using thenumeric keys, knob, λ\nor direction keys.\n\n5.2.2[Full Span]\nSets the spectrum analyzer to center frequency/sweep mode, and span of the analyzer to the maximum.\n\n5.2.3[Zero Span]\nSets the span of the analyzer to 0 Hz. Both the start and stop frequencies will equal the center frequency and the horizontal axis will denote time. The analyzer here is measuring the time domain\n\ncharacteristics of amplitude, located at the corresponding frequency point. This will help to observe thesignal (especially for modulated signal) at time domain.\n5.2.4[Last Span]\nChanges the span to the previous span setting.\n\n5.3【AMPTD】Amplitude\n\nSets the amplitude parametersof the analyzer. Through these parameters, signals under measurement can be displayed at an optimal view with minimum error. The pop out amplitude menu includes [Ref Level], [Attenuation Auto Manual], [Scale/Div], [Scale Type Lin Log], [Ref Offset], [Ref Unit], and [Preamplifier On Off].\n\n5.3.1[Ref Level]\nActivate reference level function and sets the maximum power or voltage for display window.\n\nKey points:\nThis value is affected by a combination of maximum mixing λ\nlevel, input attenuation, and preamplifier. When youadjust it, the input attenuation is adjusted under a constant max mixing level, meeting:\nLRef aRFaPA\n≤Lmix\n(5-3) LRef ,aRF ,aPAandLmixdenotes the reference level, the input attenuation, the preamplifier, and the max mixing level, respectively.\nYou can modify this parameter using thenumeric keys, knob, λ\nor direction keys."
+                },
+                {
+                  "id": "datasheet_058",
+                  "type": "image",
+                  "order": 58,
+                  "imageFile": "images/exp1/fig_029.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_029.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_059",
+                  "type": "text",
+                  "order": 59,
+                  "text": "Sets the front attenuator of the RF input in order to permit big signals (or small signals) to pass from the mixer with low distortion (or low noise). It only works under internal mixer mode to adjust input attenuator insider analyzer. In Auto mode, input attenuator is related with reference level.\nKey points:\nWhen the preamplifier is On, the input attenuation could be set λ\nup to 40 dB. You can adjust the reference level to ensure that the specified parameters meet the requirement.\nModifying the reference level may cause an automatic change λ\nin attenuation value; But the change of attenuation value won’t influence reference level.\nYou can modify this parameter using thenumeric keys, knob, λ\nor direction keys."
+                },
+                {
+                  "id": "datasheet_060",
+                  "type": "image",
+                  "order": 60,
+                  "imageFile": "images/exp1/fig_030.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_030.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_061",
+                  "type": "text",
+                  "order": 61,
+                  "text": "Note: Maximum input signal amplitude of input attenuator (10dB input attenuation at least) is +27dBm, higher power signal will damage input attenuator or mixer.\n\n5.3.3[Scale/Div]\nSets the logarithmic units per vertical grid division on thedisplay. Select 1,2,4 or 10dB log amplitude scale. It’s 10dB/div by default. Every activated marker is with dB as unit, difference betweentwo markers is treated as marker difference under dB unit.\nKey points:\nBy changing the scale, the displayed amplitude range is λ\nadjusted.\nThe amplitude that can be displayed is from reference level λ\nminus 10 times the current scale value to the reference level. You can modify this parameter using thenumeric keys, knob, λ\nor direction keys.\n\n5.3.4[Scale Type Lin Log]\nSets the Scale Type of Y-axis to Lin or Log, the default is Log. It only works under internal mixer mode. In general, select mV as Lin amplitude scale unit. Of course there would be other units for select.\nKey points:\nIn Log scale type: the Y-axis denotes the logarithmic λ\ncoordinates, the value shownat top of the grid is the reference level and thegrid size is equal to the scale value. The unit of Y-axis will be automatically switched into the default \"dBm\" when the scale type is changed from Lin to Log.\nIn Lin scale type: the Y-axis denotes the linear coordinates, the λ\nvalue shownat the top of the grid is the reference level and the bottom of the grid shows0 V. The grid size is 10% of the Reference level and the Scale/Div is invalid. The unit of Y-axis will be automatically switched into the default \"mV\" when the scale type is changed from Log to Lin.\nOther than as mentioned above, the unit of Y-axis is λ\nindependent of the Scale Type.\n\n5.3.5[Ref Offset]\nAssigns an offset to the reference level to attempt to compensate for gains or losses generated between the device under\n\nmeasurement and the analyzer.\nKey points:\nThe changing of this value changes both the readout of the λ\nreference level and the amplitude readout of the marker, but will not impact the position of the curve on the screen. You can modify this parameter using thenumeric keys. λ\nThis offset use dB as absolute unit, will not change with λ\nselected scale and unit.\n\n5.3.6[Ref Unit►]\nSets the unit of the Y-axis to[dBm], [dBmV], [dBuV], [V] or [W] Key points:\n1)\n[dBm]\nChoose decibel equals to 1mW as amplitude unit. 2)\n[dBμW]\nChoose decibel equals to 1μW as amplitude unit. 3)\n[dBpW]\nChoose decibel equals to 1pW as amplitude unit. 4)\n[dBmV]\nChoose decibel equals to 1mV as amplitude unit. 5)\n[dBμV]\nChoose decibel equals to 1μW as amplitude unit. 6)\n[W]\nChoose Watts as amplitude unit.\n7)\n[V]\nChoose Voltage as amplitude unit.\n\n5.3.7[Preamplifier On Off]\nSets the status of preamplifier located at the front of the RF signal path. Turning on the preamplifier reduces the displayed average noise level in order to distinguish small signals from the noise when working with small signals.\n\n5.4【Auto】Auto Tune\nSearches for signals automatically throughout the full frequency range, adjusts the frequency and amplitude to their optimum and\n\nrealizes one-key signal search and auto setting of parameters. Key points: some parameters such as reference level, scale, and input attenuation may be changed during the auto tune.\n\n5.5【BW】Bandwidth\n\nSets the RBW (Resolution Bandwidth) andVBW (Video Bandwidth) parameters of theanalyzer. Pop out the setting menu includes [RBW Auto Man], [RBW Mode Def Con],[VBW Auto Man], [Average On Off], [EMI Filter►].\n\n5.5.1[RBW Auto Man]\nAdjust the resolution bandwidth ranging from 10Hz-3MHz. Use numeric key, step key or knob to switch resolution bandwidth. The underline under Auto or Manual means Auto mode or Manual mode. Press [Resolution Bandwidth Auto Manual] and hold it until underline under Auto has been highlighted. Then the resolution bandwidth is under auto coupling mode.\nKey points:\nReducing the value of RBW will increase the frequency λ\nresolution, but may also cause sweeps to take longer (Sweep Time is effected by a combination of RBW and VBW when it is in Auto mode).\nRBW decreases with the span (non-zero span) in Auto RBW λ\nmode.\n\n5.5.2[RBW Mode Def Cont]\nAdjust resolution step mode, resolution mode can be set to 1-3-5, Default or Continuous mode.\n5.5.3[VBW Auto Man]\nSets the desired video bandwidth in order to remove the band noise. Set the video resolution displays in function area, ranging from 10Hz to 30MHz by sequence step. You can modify this parameter by numeric key,step key or knob. The underline under\n\nAuto or Manual means Auto mode or Manual mode. Press [VBW Auto Manual] and hold it in manual until the underline highlighted under Auto to return auto mode.\nKey points:\nReducing the VBW to smooth the spectrum line and λ\ndifferentiate small signals from the noise. However, this may cause a longer sweep time. (Sweep Time is effected by a combination of RBW and VBW when it is in Auto mode). VBW varies with RBW when it is set to Auto.\nλ\n\n5.5.4[Average On Off]\nTrace average function. It doesn’t need narrow VBW to implement smooth trace. This function set the wave detector to acquisition mode, continuously get average of thetrace to smooth it.\n\n5.5.5[EMI Filter►]\nPop out the menu for EMI measurement bandwidth.\n\n1)\n[EMI Filter On Off]\nTurn on or off EMI measurement resolution bandwidth.\n2)\n[1MHz]\nSet EMI measurement resolution to 1MHz.\n3)\n[120kHz]\nSet EMI measurement resolution to 120kHz.\n4)\n[9kHz]\nSet EMI measurement resolution to 9kHz.\n5)\n[200Hz]\nSet EMI measurement resolution to 200Hz.\n\n5.6【Trace】\n\nAs the sweep signal is displayed as a trace on the screen, you can set parameters about the trace using this key. The analyzer allows for up to five traces to be displayed at one time, and press this key to check the menu for trace. It includes [Trace 1 2 3 4 5], [Clear Write], [Max Hold], [Min Hold], [Blank], [View],\n\n[Operations►] ,[ 1 ↔2], [ 2 - DL →2], [ 2 ↔3], [ 1 →3] and [ 2 →3].\n\n5.6.1[Trace 1\n2\n3\n4\n5 ]\nSelect trace, the analyzer offers 1,2,3,4,5 trace. The selected trace and corresponding status menu will be underlined.\n5.6.2[Clear Write]\nRefresh current curve and display the analyzer trace.\n5.6.3[Max Hold]\nMaintains the maximum for each point of the trace. It continuously receive scan data and select positive peak value detect mode. 5.6.4[Min Hold]\nMaintains the minimum for each point of the trace. It continuously receive scan data and select negative peak value detect mode. 5.6.5[Blank]\nClear the trace on screen. But the trace stock will keep still without refreshing.\n5.6.6[View]\nStops updating trace data and display current trace for\nobservation..\n5.6.7[Operations►]\nEnter trace math related sub menu.\n1)[1 ↔2]\nExchange the trace stock 1 data with trace stock 2 and place them in display mode.\n\n2)[2-DL →2]\nDeduct display line value in trace stock 2. This function execute once when activated. Press [2 - DL →2] again to execute it the second time. When this function activated, display line will also be activated.\n\n3)[2 ↔3]\nExchange the trace stock 2 data with trace stock 3 and place them in display mode.\n\n4)[1→3]\nExchange the trace stock 1 data with trace stock 3 and place them in display mode.\n\n5)[2→3]\nExchange the trace stock 2 data with trace stock 3 and place them in display mode.\n\n5.7【Detector】\n\nWhile displaying a wider span, each pixel contains spectrum information associated with a larger subrange. That is, several samples may fall on one pixel. Which of the samples will be represented by the pixel depends on theselected detector type. Press this key to pop out the relevant menu includes [Pos Peak], [Neg Peak], [Normal], [Sample], [RMS Avg], [Voltage Avg], [Quasi-Peak].\nKey points:\nSelects an appropriate type according to the application in λ\norder to ensure the accuracy of the measurement for your application.\nWhen【BW/AVG】→[EMI Filter►]→[EMI Filter] is On, λ\n[Quasi-Peak] is available.\n\nTable 5- 1\nDetector type comparison"
+                },
+                {
+                  "id": "datasheet_062",
+                  "type": "table",
+                  "order": 62,
+                  "columns": [
+                    "Detector Type",
+                    "Measurement"
+                  ],
+                  "rows": [
+                    [
+                      "Pos Peak",
+                      "Positive peak detector ensures that no peak signal is missed, which is useful for measuring signals that are very close to the base noise."
+                    ],
+                    [
+                      "Neg Peak",
+                      "Negative peak detector is used in most cases with the self-test of the spectrum analyzer and is rarely used in the measurement. It is able to restore the modulation envelope of theAM signal well."
+                    ],
+                    [
+                      "Normal",
+                      "Display pos peak and neg peak alternately when noise is detected, or it only display pos peak."
+                    ],
+                    [
+                      "Sample",
+                      "Sampling detector is conducive to measurement noise signal. Compared with the standard detection method, it can measure noise better."
+                    ],
+                    [
+                      "RMS Avg",
+                      "RMS Average detector averages rms levels to calculate the true average power. It is best for measuring the power of complex signals."
+                    ],
+                    [
+                      "Voltage Avg",
+                      "Voltage Average detector averages the linear voltage data of the envelope signal measured during the bucket interval. It is useful for observing rise and fall behavior of AM or pulse-modulated signals."
+                    ],
+                    [
+                      "Quasi-Peak",
+                      "Quasi-peak detector is a weighted form of peak detection. The measured value drops as the repetition rate of the measured signal decreases. It is used in EMI testing."
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_063",
+                  "type": "text",
+                  "order": 63,
+                  "text": "5.7.1[Pos Peak]\nSearches the maximum from the sampling data segment and displays it at the corresponding pixel. Positive peak detector will be selected when [Max Hold] pressed.\n5.7.2[Neg Peak]\nSearches the minimum from the sampling data segment and displays it at the corresponding pixel.\n5.7.3[Normal]\nWhen noise is detected, the positive and negative peaks are alternately displayed, otherwise only positive peaks are displayed. 5.7.4[Sample]\n\nSet the detector to the sampling detector mode. This mode is usually used for video averaging and noise frequency Maker. 5.7.5[RMS Avg]\nSet the detector to the RMS Average detector mode. This mode calculates the RMS average power of all the samples in the sample bucket.\n5.7.6[Voltage Avg]\nSet the detector to the Voltage Average detector mode. This mode calculates the average voltage of all the samples in the sample bucket.\n5.7.7[Quasi-Peak]\nSet the detector to the Quasi-Peak detector mode. This mode is available when EMI filter is turned on. The quasi-peak detector is a peak detector that is weighted by the duration and repetition rate of the signal, as specified by the CISPR 16-1-1 standard. Quasi-peak detection is characterized by a fast charge time and slow decay time.\n\n5.8【Display】\n\nControls the screen display of theanalyzer, such as full screen, setting the on or off for window zoom, display line, amplitude scale, grid and label.\n\n5.8.1[Full Screen]\nSet to full-screen display graphical interface, press any key to exit.\n\n5.8.2[Zoom On Off]\nIn multi-window display mode, press this button to zoom in on the selected window. Press the key for the first time to enlarge the selected window to the entire graphic display area. Press this button again to exit the entire graphic display area and restore the\n\nmulti-window display mode.\n\n5.8.3[Display Line On Off]\nWhen this menu is on, an adjustable horizontal reference line is activated on the screen.\n\n5.8.4[Ampt Graticule On Off]\nTurn on or Off amplitude scale function.\n\n5.8.5[Grid On Off]\nIt’s the grid lines displaying and hiding menu. When the grid display line is on, pressing [Grid On Off] again will turn it off.\n\n5.8.6[Label On Off]\nDefines the content displayed or hidden in the comments that appear in the display grid area.\n\n5.9【Sweep】\n\nSets parameters about the Sweep time and mode including [Sweep Time Auto Manual]. [SweepSingle], [Sweep Cont]].\n\n5.9.1[Sweep Time Auto Man]\nSets the time interval for the analyzer to complete a sweep. In non-zero span, the analyzer uses the shortest sweep time λ\non thebasis of the current RBW and VBW settings if Auto is selected.\nYou can modify this parameter using thenumeric keys, knob, λ\nor direction keys.\n\n5.9.2[Sweep Single]\nPress [Single Sweep] to set the sweep mode to Single. Press [Single Scan] to restart the scan when the next trigger signal arrives. Allowsyou to set continuous scan mode.\n\n5.9.3[Sweep Cont]\nPress [Continuous Scan] to activate the sweep scan mode.\n\n5.9.4[Sweep Points]\nSets the desired points for every sweep. That is the number of points of the current trace.\nKey Points:\nChanging the points may influence the sweep time which is λ\nlimited by the sample rate of the ADC(Analog to Digital Converter). That is, the more points used, the longer thesweep will be.\nChanging the points would also influence other system λ\nparameters, thus the instrument restarts the sweep and measurement cycle.\nYou can modify this parameter using the numeric keys, knob or λ\ndirection keys.\n5.10【Trig】\n\nSets the trigger type and other associated parameters, menu includes [Auto Run] and [Video].\n5.10.1[Auto Run]\nSet the trigger mode to the free trigger mode so that the scan trigger is as fast as possible with the spectrum analyzer. It meets the trigger conditions at any time, that is, continue to generate a trigger signal.\n5.10.2[Video]\nThis indicates a trigger signal will be generated when the system detects a video signal in which the voltage exceeds the specified\n\nvideo trigger level.\n\n5.11【Source】\n\nWhen the Source is turned on, an independent signal or a signal with thesame frequency of thecurrent sweep signal will be output from the GEN OUTPUT 50Ω terminal on the front panel. Press the key will pop out related menu includes [Source Gen CW TG], [Output Level], [Output FREQ], [OF Step], [Network Meas►]. The source is turned off in the power-on and reset states.\n5.11.1[Source Gen CW TG]\nSelect source as CW (Continuous Wave) or TG (Tracking Generator).\nCW: Output independent continuous wave signal.\nTG: RF output and spectrumreception are fully synchronized on the frequency sweep, and the tracking source frequency can not be set individually.\n5.11.2[Output Level]\nSet the output power of CW or TG source.\n5.11.3[Output FREQ]\nWhen the source is “CW”, set theoutput frequency of CW source. 5.11.4[OF Step]\nWhen the source is “CW”, set theoutput frequency step of CW source.\n5.11.5[Network Meas►]\nWhen the source is “TG”, tracking source network measurement function is available, mainly for amplitude and frequency characteristics measurement; RF output and spectrum\nmeasurement is fully synchronized, can be used as a scalar\n\nnetworkanalyzer. When the network measurement functionis \"on\", the measurement results show relative values after \"normalized\", expressed in \"dB\". When the network measurement function is \"off\", the measurement showsthe spectrum measurement result, expressed in \"dBm\".\n1)[Network Meas On Off]\nTurn on or off the tracking source network measurement function. Tracking source network measurement function, mainly for amplitude and frequency characteristics measurement; RF output and spectrum measurement is fully synchronized, can be used as a scalar network analyzer. When the network measurement function is \"on\", the measurement results show relative values after \"normalized\", expressed in \"dB\". When the network measurement function is \"off\", the measurement shows the spectrum\nmeasurement result, expressed in \"dBm\".\n2)[Output Level]\nUsed to set the output power of the trace source.\n3)[Ref Level]\nThis soft menu is used to track the source network measurement of the user to adjust the measurement results display location. 4)[Sweep Points]\nUsed\nto\nset\nthe\nnumber\nof\nscanning\npoints\nfor network measurements.\n5)[Sweep Time]\nUsed to set the scan time for network measurements.\n6)[Normalize]\nThis soft menu is used to track the user's field calibration of the source network measurements. After connecting the instrument's RF output to the RF input, press the \"normalized\" soft menu and the display shows a straight line on the 0dB scale.\n\n5.12【Demod】Demodulation\n\nEnter the demodulation settings, the spectrum analyzer supports audio demodulation and AM, FM analog demodulation. 5.12.1[DEMOD►]\nEnter Audio Demod soft menu.\n5.12.2[Demod On Off]\nTurn audio demodulation on or off.\n5.12.3[Demod Mode►]\nEnter the demodulation mode soft menu. Including FMW, FM, AM, USB, LSB.\n5.12.4[Sound]\nWhen the audio demodulation is on, adjust the speaker output volume.\n5.12.5[RadioSet►]\nQuick access to the common broadcast band.\n5.12.6[Analog Demod►]\nEnter the digital demodulation soft menu.\n5.12.7[AM►]\nEnter AM demodulation soft menu.\n5.12.8[AM On Off]\nTurn AM demodulation On or Off.\n5.12.9[Carrier Freq]\nSet the carrier frequency of the AM modulation signal. 5.12.10[IF BW Auto Man]\nSet the demodulation bandwidth to auto or manual mode. 5.12.11[FM►]\n\nEnter FM demodulation soft menu.\n5.12.12[FM On Off]\nTurn FM demodulation On or Off.\n5.12.13[Carrier Freq]\nSet the carrier frequency of the FM modulation signal.\n5.12.14[IF BW Auto Man]\nSet the demodulation bandwidth to auto or manual mode.\n\n5.13【Peak】\n\nExecutes peak searching immediately and opens the Peak setting menu.\nKey Points:\nIf Max is selected from thePeak Search option, it will search λ\nand mark the maximum on the trace.\nThe peak search of Next Peak, Peak Right, Peak Left or peaks λ\nin thepeak table must meet the specified parameter condition. The spurious signal at the zero frequency caused by LO feed λ\nthrough is ignored.\n\n5.13.1[Max Search]\nPlace a frequency scale at the highest point of the trace and display the frequency and amplitude of the frequency scale in the upper right corner of the screen. [Max search] does not change the activated function.\n\n5.13.2[Next Peak]\nSearches the peak whose amplitude is the closest to that of the current peak. The peak is then identified with a marker. When this key is pressed repeatedly, youcan quickly find a lower peak.\n\n5.13.3[Left Peak]\nSearches the nearest peak located to the left side of the current peak and meets the current peak and peakthresholds condition. The peak is then identified with a marker.\n\n5.13.4[Right Peak]\nSearches the nearest peak located to the right side of the current peak and meets the current peak and peakthresholds condition. The peak is then identified with a marker.\n\n5.13.5[Min Search]\nSearches the peak with the minimum amplitude on the trace and identifies it with a marker.\n\n5.13.6[Mkr→CF]\nUsed to move thepeak point to the center frequency point.\n\n5.13.7[Cont Max On Off]\nSet the peak search form, off by default. On mode will\nautomatically search for the peak.\n\n5.14【Marker】\n\nThe marker appears as a rhombic sign (shown below) for identifying the point on thetrace. We can easilyreadout the parameters of the marked point on the trace, such as the amplitude, frequency and sweep time.\nKey points:\nThe analyzer allowsfor up to three groups of markers to be λ\ndisplayed at one time, but only one pair or one single marker is active every time.\nYou can use the numeric keys, knob or direction keys to enter λ\nthe desired frequency or time when any marker type menu is\n\nactive, so as to view the readouts of different points on the trace.\n\n5.14.1[Marker 1 2 3 4 5]\nSelects one marker, the default is Marker1. And place the frequency scale at the center of the trace. If the frequency difference is activated, this softkey changes to the menu under the [Difference] function.\nIf there is already a marker, this command will not produce any operation. If there are already two markers (e.g. in [Difference] mode), [Marker] changes the active frequency scale to a new single frequency scale. Amplitude and frequency information can be obtained from the frequency scale (time information when the sweep width is 0Hz), and these values are displayed in the upper right corner of the active function area and the screen. You can use the numeric keys, thestep key, or the knob to move the active frequency scale.\nThe marker reads data from the current active track (this track may be track A or track B). If both tracks are active or both tracks are in static display mode, the frequency scale will read data from track A.\n\n5.14.2[Trace 1 2 3 4 5]\nIn the trace measurement, the frequency scale used to activate the traces.\n\n5.14.3[Normal]\nOne of themarker types, which is used to measure the values of X (Frequency or Time) or Y (Amplitude) at certain point of the trace. When selected, a marker will appear with its owndigital ID such as\"1\" on the trace.\nKey points:\nIf no active marker exists currently, a one will be enabled λ\nautomatically at the center frequency of current trace.\n\nYou can use the knob, direction keys or numeric keys to move λ\nthe marker. The readouts of the marker will be displayed on the upper right of the screen.\nThe readout resolution of the X-axis corresponds to the span λ\nand sweep points. For higher resolution, add sweep points or reduce the span.\n\n5.14.4[Delta]\nOne of themarker types, which is used to measure the delta values of X (Frequency or Time) and Y (Amplitude) betweenthe Reference point and certain point on thetrace. When selected, a pair of markers appears on thetrace, which are the Reference Marker and the Delta Marker. Will be in the active area and the display area of the upper right corner, showing theamplitude delta value between the twomarkers and frequency difference. If a single marker already exists, [Delta] will place a static marker and an active marker to the original position and a single marker position. Use the knob, step key, or number keys to move the marker. If there are two markers, press [Delta] directly. However, if [Delta] has been activated, press [Delta] to place the still frequency scale to the active marker. The displayed amplitude difference is expressed in dB, or is the linear unit in terms of the corresponding scale.\nKey points:\nThe Reference Marker will be activated at the position of λ\ncurrent marker, or else both the reference marker and Delta Marker will be simultaneously activated at the center frequency location if no marker is active at the present.\nThe location of the Reference Marker is alwaysfixed (both in λ\nthe X-axis and the Y-axis), while the Delta Marker is active. You can use the numeric keys, knob or direction keys to change the location of Delta Marker.\nThe delta of both the Frequency/Time and the amplitude λ\nbetween the two markers are displayed at the upper right of the screen.\nTwo waysto enable a certain point as the reference:\nλ\na) Open a \"Normal\" marker and locate it onto a point and then switch themarker typeinto \"Delta\", creating a newreference, then you can modify the location of the delta point to achieve the\n\ndelta measurement.\nb) Open a Delta Marker and place it onto a point, then reselect the Delta menu to locate the marker you opened onto this points, then you can modify the location of the delta point to achieve the delta measurement.\n\n5.14.5[Off]\nThe marker information displayed on the screen and functions based on the marker will be turned off and won’t show up again.\n\n5.14.6[All Off]\nTurns off all the opened markers and the related functions. The marker won’t show again.\n\n5.14.7[Marker Table On Off]\nTurns on or off the display of all marker table.\n\n5.15【Marker→】\n\nA soft menu associated with the marker function is popped out for setting the other system parameters (such as Center frequency, Reference level) by current marker readings. These menus relate to the frequency of thespectrum analyzer, whether the sweep width and marker are in normal or delta marker mode.\n\n5.15.1[Mkr->CF]\nSets the center frequency of the analyzer based on the frequency of the current marker. This feature quickly moves the signal to the center of the screen.\nIf Normal is selected, the center frequency will be set to the λ\nfrequency of the current marker.\nIf Delta Marker is selected, the center frequency will be set to λ\n\nthe frequency at which the Delta Marker is located.\nThe function is invalid in Zero span mode.\nλ\n\n5.15.2[Mkr->CF Step]\nSets the center frequency step of the analyzer based on the frequency of the current marker.\nIf Normal is selected, the center frequency step will be set to λ\nthe frequency of current marker.\nIf Delta Marker is selected, the center frequency step will be λ\nset to the frequency at which the Delta Marker is located. The function is invalid in Zero span mode.\nλ\n\n5.15.3[Mkr->Start]\nSets the start frequency of the analyzer based on the frequency of the current marker.\nIf Normal is selected, the start frequency will be set to the λ\nfrequency of the current marker.\nIf Delta Marker is selected, the start frequency will be set to the λ\nfrequency at which the Delta Marker is located.\nThe function is invalid in Zero span mode.\nλ\n\n5.15.4[Mkr->Stop]\nSets the stop frequency of the analyzer based on the frequency of the current marker.\nIf Normal is selected, the stop frequency will be set to the λ\nfrequency of the current marker.\nIf Delta Marker is selected, the stop frequency will be set to the λ\nfrequency at which the Delta Marker is located.\nThe function is invalid in Zero span mode.\nλ\n\n5.15.5[Mkr->Ref Level]\nSets the reference level of the analyzer based on the amplitude of the current marker.\nIf Normal is selected, the reference level will be set to the λ\n\namplitude of the current marker.\nIf Delta Marker is selected, the reference level will be set to the λ\namplitude at which the Delta Marker is located.\n\n5.15.6[MkrΔ->Span]\nChanges the span of the analyzer to the frequency difference between the two markers.\n\n5.15.7[MkrΔ->CF]\nChanges the center frequency of the analyzer to the frequency difference between the twomarkers.\n\n5.16【Marker Fctn】Marker Function\n\nExecutes specific marker soft menu.\n\n5.16.1[Function Off]\nTurn off marker measurement function.\n\n5.16.2[NdB On Off]\nEnables the N dB BW measurement or sets the value of N. The N dB BW denotes the frequency difference between points that are located on both sides of the current marker while the amplitude falls off (N<0) or rises (N>0) N dB separately,\nKey points:\nWhen the measurement starts, the analyzer will search the λ\ntwo points which are located at both sides of the current point and are N dB amplitudes smaller or greater than the current point, and display the frequency difference between the two points.\nYou can use the numeric keys, knob or direction keysto λ\nmodify thevalue of N, 3 at default.\n\n5.16.3[Marker Noise On Off]\nTurn on or off the frequency noise function. The function of marking noise is applied to the selected cursor, and then the noise Power Spectral Density at the cursor is read. When turned on, the average noise level read at thefrequency scale is normalized to 1 Hz bandwidth for noise power.\n\n5.16.4[Freq Count►]\nActivate the frequency counter function and display the count results in the upper right corner of the screen. The counter counts only the signals that are displayed on thescreen. The frequency count also pops up anadditional counter function for the soft menu, including [Freq Count On Off ].\n\n1)\n[Freq On Off]\nTurn on or off the frequency counter mode. This function is invalid when the trace signal generator is activated. The count value is displayed in the upper right corner of the screen.\n\n2)\n[BW]\nCounter resolution is divided into 1 kHz, 100 Hz, 10 Hz, 1Hz. Changing the counter resolution can change the counter accuracy. The higher the resolution, the higher the counting accuracy. 5.17【Meas】Measurement\n\nProvide a varietyof advanced measurement functions, pop-up spectrum analyzerbuilt-in and user-defined measurement function soft menu, turn on or off the time spectrum, adjacent channel power measurement, channel power measurement, occupied bandwidth, Pass-Fail measurement menu.\n\n5.17.1[Measure off]\nYou can directly close the currently running measurement function,\n\nyou can also choose to close the measurement menu.\n\n5.17.2[Time Spec On Off]\nTurn on time spectrum measure mode.\n\n5.17.3[ACPR On Off]\nTurn on or off the adjacent channel power measurement. Press 【Meas Setup】to pop up the parameters of the adjacent channel power measurement soft menu. The adjacent channel power is used to measure the ratio of the adjacent channel power of the transmitter. The absolute value of the main channel power and the absolute value of the adjacent channel power are obtained by the linear power integration method, so that the adjacent channel power ratio is gained.\n\n5.17.4[Chanel Power On Off]\nTurn on or off channel power measurements. Press【Meas Setup】 topopupthechannelpowermeasurementparametersettingssoft menu.Thechannelpowerisusedtomeasurethetransmitter channelpower,accordingtotheusersetthechannelbandwidth, throughthelinearpowerintegrationmethodtoobtaintheabsolute value of the main channel power.\n5.17.5[OBW On Off]\nTurn on or off the occupied bandwidth measurement. Press 【Meas Setup】to pop up theparameter setting soft menu for occupying the bandwidth measurement. Occupied Bandwidth is a measure of thebandwidth occupied by the transmitter signal can be measured from the total power ratio within the in-band power span, with a default value of 99% (the user can set this value). 5.17.6[Pass-Fail►]\n\nEnter the pass / fail measurement function soft menu. Pass / fail measurement has twomodes of window measurement and area measurement.\n\n5.17.7[Window Meas►]\nEnter Window measurement soft menu.\n\n5.17.8[Window Meas On Off]\nTurn on or off window measurement mode.\n\n5.17.9[Limit Line On Off]\nTurns the amplitude line on or off, and the amplitude line turns on when the window measurement is on.\n\n5.17.10[Freq Line On Off]\nTurns the frequency line on or off, and the frequency line turns on when the window measurement is on.\n\n5.17.11[Limit Set Up Low]\nUsed to edit the upper and lower limit on the amplitude line.\n\n5.17.12[Freq Set Start Stop]\nStart and stop frequencies for scanning line for editing.\n\n5.17.13[Window Sweep On Off]\nTurns window sweep on or off. When the window sweep is on, only the window formed by the intersection of the amplitude line and the\n\nfrequency line is scanned. The peripheral stops scanning; the full frequency is scanned when it is closed.\n5.17.14[Limit Meas►]\nEnter the soft menu of the area measurement mode.\n5.17.15[Limit Meas On Off]\nTurn On or Off area measurement mode.\n\n5.17.16[Line Up On Off]\nWhen the upper limit line is turned on or off, the upper limit line is opened by default when the area measurement is on.\n\n5.17.17[Line Low On Off]\nWhen the lower limit line is turned on or off, the lower limit line is opened by default when the area measurement is on.\n\n5.17.18[Shift X/Y Freq Ampt]\nFrequency: For the actual measurement, the edited area as a whole superimposed on a frequency, so that it can implement left or right shift, easy to measure. Does not affect the frequency and marker of the spectrum analyzer settings.\nAmplitude: The region has been edited on the whole\nsuperimposed on a degree, so that it can move up or down, easy to measure. Does not affect the amplitude setting of the spectrum analyzer.\n\n5.17.19[UpLine Edit►]\nUpper line editing is used to edit the control line above the trace, depending on the trace.\n\n5.17.20[LowLine Edit►]\nLower line editing is used to edit the control line above the trace, depending on the trace.\n\n5.18【Meas Setup】\n\nMeasurement setting menu for the corresponding measurement parameter settings when adjacent channel power, channel power, occupied bandwidth measurement mode is turned on.\n\n5.18.1[Channel BW]\nSet the bandwidth of the channel power measurement, and set the total display power percentage of bandwidth.\n\n5.18.2[Channel Interval]\nSet the center frequency difference of the primary channel to the adjacent channel.\n\n5.18.3[Channel Nums]\nSet the number of upper and lower adjacent channels measured by adjacent channel power.\n5.18.4[Power Percent]\nSet the power ratio of occupied bandwidth.\n\n5.19【System】\n\nA soft menu for system parameter settings pops up. Including [System ►], [ Config I / O ►], [PowerOn / Preset ►], [Language\n\n►], [Date / Time ►], [ Calibration ►]. For first time you use the spectrum analyzer, set the date and time, the system will store the settings, restart the machine after power off won’t change the settings.\n\n5.19.1[System►]\nPop up system information and system log soft menu.\n1)\n[System Info]\n2)\n[Firmware Update]\n\n5.19.2[Firmware Update]\n1. Create a folder named “spectrum” (lowercase) on the root directory of the USB memory device, and copy the firmware file onto this folder.\n2. Insert the USB memory device into the front-panel USB connector on your instrument. Press【System】key on the front panel, press [System ►], and press [Firmware Update] to execute firmware update.\n3. The analyzer will perform the update process. The upgrade procedure will take approximately 30 seconds. During the update process, do not remove the USB memory device, do not power off the instrument or press any key.If the update process fails, please report the problem to your distributor or our technical support. 4.Once the upgrade is completed, the instrument will automatically restart 5.19.3[Config I/O►] A soft menu for setting theinterface address of the spectrum analyzer, including [Network ►]. The spectrumanalyzer supports VGA, LAN and USB interface communication.\n\n1.\n[LAN►]\nPop out the relative menu for network configuring.\n\n1.1[IP]\n\nUsed to set the IP address of the LAN port.\n\n1.2[Mask]\nSet the subnet mask parameter.\n\n1.3[Gate]\nSet default gateway address.\n\n1.4[DHCP On Off]\nOne of the setting methods of IP address. The DHCP server assigns anIPaddress,subnetmaskandgatewaytotheanalyzeronthe basisofthecurrentnetworkstatus.\n\n5.19.4[PowerOn/Preset►]\nUsed\nto\nset\nthe\nanalyzer\npower\non\nparameters\nor reset parameters.\n1. [Power Set►] Power-on parameter settings include [Factory] and [User].\n2. [Preset►] Power-on parameter settings include [Factory] and [User]. Note:Tosavethecurrentsystemconfigurationasauser-defined configuration,pressthe[Save]panelkeyandselectthe[User Status] menu item."
+                },
+                {
+                  "id": "datasheet_064",
+                  "type": "image",
+                  "order": 64,
+                  "imageFile": "images/exp1/fig_031.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_031.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_065",
+                  "type": "image",
+                  "order": 65,
+                  "imageFile": "images/exp1/fig_032.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_032.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_066",
+                  "type": "table",
+                  "order": 66,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "Trig",
+                      ""
+                    ],
+                    [
+                      "Trigger Type",
+                      "Auto"
+                    ],
+                    [
+                      "Demod",
+                      ""
+                    ],
+                    [
+                      "DEMOD",
+                      ""
+                    ],
+                    [
+                      "Analog Demod",
+                      ""
+                    ],
+                    [
+                      "Peak",
+                      ""
+                    ],
+                    [
+                      "Peak Search",
+                      "Off"
+                    ],
+                    [
+                      "MarkerFctn",
+                      ""
+                    ],
+                    [
+                      "NdB",
+                      "Off"
+                    ],
+                    [
+                      "Marker Noise",
+                      "Off"
+                    ],
+                    [
+                      "Frequency Count",
+                      "Off"
+                    ],
+                    [
+                      "Marker",
+                      ""
+                    ],
+                    [
+                      "Marker",
+                      "1"
+                    ],
+                    [
+                      "Trace",
+                      "1"
+                    ],
+                    [
+                      "Marker List",
+                      "Off"
+                    ],
+                    [
+                      "Meas",
+                      ""
+                    ],
+                    [
+                      "Time Spectrum",
+                      "Off"
+                    ],
+                    [
+                      "Adjacent Power",
+                      "Off"
+                    ],
+                    [
+                      "Channel Power",
+                      "Off"
+                    ],
+                    [
+                      "Occupied Bandwidth",
+                      "Off"
+                    ],
+                    [
+                      "pass-fail",
+                      "Off"
+                    ],
+                    [
+                      "Meas Setup",
+                      ""
+                    ],
+                    [
+                      "Channel Bandwidth",
+                      "1.000000MHz"
+                    ],
+                    [
+                      "Channel Gap",
+                      "2.000000MHz"
+                    ],
+                    [
+                      "Adjacent Number",
+                      "3"
+                    ],
+                    [
+                      "Occupied Bandwidth",
+                      "0.99"
+                    ],
+                    [
+                      "System",
+                      ""
+                    ],
+                    [
+                      "Interface",
+                      "LAN"
+                    ],
+                    [
+                      "IP",
+                      "192.168.1.13"
+                    ],
+                    [
+                      "Mask",
+                      "255.255.255.0"
+                    ],
+                    [
+                      "Gate",
+                      "192.168.1.1"
+                    ],
+                    [
+                      "DHCP",
+                      "Off"
+                    ],
+                    [
+                      "Language",
+                      "English"
+                    ],
+                    [
+                      "Date/Time",
+                      "On"
+                    ],
+                    [
+                      "Print",
+                      ""
+                    ],
+                    [
+                      "Paper Size",
+                      "A4"
+                    ],
+                    [
+                      "Print Language",
+                      "PCL"
+                    ],
+                    [
+                      "Print Type",
+                      "Black/White"
+                    ],
+                    [
+                      "Direction",
+                      "Horizontal"
+                    ],
+                    [
+                      "Copy",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_067",
+                  "type": "text",
+                  "order": 67,
+                  "text": "5.19.5[Language►]\nTo set the system language.\n\n5.19.6[Date/Time►]\nUsed to set the device date, time, and their format.\n[Date/Time On Off]\nλ\nTurn on or off Date/Time display.\n[Format►]\nλ\nTime format can be displayed as [YMD HMS] or [HMS YMD]. [Date Set]\nλ\nSet the display date for spectrumanalyzer. Format is\nYYYMMDD. E.g. June 22th,2012 should display as 20120622. [Time Set]\nλ\nSet the display time for spectrumanalyzer. Format is HHMMSS. E.g. 16:55:30 should display as 165530.\n\n5.19.7[Calibration►]\nPopupusercalibrationsoftmenuincluding[Calibration]and [Factory].\n[Calibration]:Setthesignalgeneratorfrequencyas440MHz, poweras-20dBm,accesstoRFinstrumentRFinput,pressthe [Calibration] softkey, start the implementation of user calibration. [Factory]:Ifyoudonotneedtheusercalibrationcompensation data,pressthe[Factory]keytoclearthedataandreturntothe factory status.\n\n5.20【File】\n\nPop up file management soft menu.\n\n5.20.1[Refresh]\nIn the directory state, view the latest stored files.\n\n5.20.2[Type ►]\nTocheckfiletypeunderdirectory,includesscreenimage,trace data and display all.\n5.20.3[First Page]\nDisplay first page of current directory. 5.20.4[Prev Page]\nDisplay Previous page.\n5.20.5[Next Page]\nDisplay next page.\n\n5.20.6[Last Page]\nDisplay last page of current directory. 5.20.7[Operations►]\nPopoutthesoftmenuforfileoperation,includessortingorder, delete, export and import.\n\n5.21【Print】\n\nPop out the relative soft menu for printing.\n\n5.21.1[Paper Size]\n\nUsed to select the size of the paper to be printed, including A4, A3, B5, C5, Letter.\n5.21.2[LanguagePcl Esc]\nUsed to select the printer language, optional for Pcl and Esc. 5.21.3[Printer Type Blak Color]\nUse to switch from Black/White print to Color print.\n5.21.4[Orientation Hor Ver]\nFor the horizontal and vertical placement switch.\n5.21.5[Number]\nTo set the print copies.\n5.21.6[Print Trace]\nPrints the current trace.\n5.21.7[Print Screen]\nPrint the full screen content.\n5.22【Save】\n\nIt’s available to save screenshot, trace data, or user state. 5.22.1[Screen Pixmap►]\nEnter screenshot save soft menu, youcan choose to save screenshots to local or flash memory,the image file format is bmp, the lower left corner of the screen status display bar will display the saved screenshots information.\n5.22.2[Trace Data►]\nEnter the trace data save soft menu, youcan choose to save the trace data to the local or flash memory, trace data file format is csv, the bottom left corner of the screen status display trace data saving\n\ninformation.\n5.22.3[User State]\nSave the current system configuration as a user self-defined configuration. Save it in local. The information on saving the user status will display in the status bar of the bottom left corner of the screen.\n\nThis chapter lists the technical specifications and general technical specifications of the spectrum analyzer. Unless otherwise stated, the technical specifications apply to the following conditions: λThe instrument has been preheated for 30 minutes before use. λThe instrument is in the calibration cycle and has been self-calibrated.\n\"Typical\" and \"nominal\" for this product are defined as follows λTypical: Refers to the performance of the product under certain conditions.\nλNominal: Refers to the approximate value under product application process."
+                },
+                {
+                  "id": "datasheet_068",
+                  "type": "table",
+                  "order": 68,
+                  "columns": [
+                    "Frequency",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "Frequency Range",
+                      "9 kHz to 3.6 GHz"
+                    ],
+                    [
+                      "Frequency Resolution",
+                      "1 Hz"
+                    ],
+                    [
+                      "Frequency Span",
+                      ""
+                    ],
+                    [
+                      "Span Range",
+                      "0 Hz, 100 Hz to max frequency of instrument"
+                    ],
+                    [
+                      "Span Uncertainty",
+                      "± span / (sweep points-1)"
+                    ],
+                    [
+                      "Internal Frequency Reference",
+                      ""
+                    ],
+                    [
+                      "Reference Frequency",
+                      "10.000000 MHz"
+                    ],
+                    [
+                      "Reference Frequency Accuracy",
+                      "y±[ (dayssince last calibrate × freq aging rate) + temperature stability + initial accuracy ]"
+                    ],
+                    [
+                      "Temperature stability",
+                      "<2.5ppm (15℃to 35℃)"
+                    ],
+                    [
+                      "Aging rate",
+                      "<1ppm/year"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_069",
+                  "type": "image",
+                  "order": 69,
+                  "imageFile": "images/exp1/fig_033.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_033.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_070",
+                  "type": "image",
+                  "order": 70,
+                  "imageFile": "images/exp1/fig_034.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_034.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_071",
+                  "type": "image",
+                  "order": 71,
+                  "imageFile": "images/exp1/fig_035.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_035.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_072",
+                  "type": "image",
+                  "order": 72,
+                  "imageFile": "images/exp1/fig_036.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_036.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_073",
+                  "type": "image",
+                  "order": 73,
+                  "imageFile": "images/exp1/fig_037.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_037.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_074",
+                  "type": "image",
+                  "order": 74,
+                  "imageFile": "images/exp1/fig_038.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_038.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_075",
+                  "type": "image",
+                  "order": 75,
+                  "imageFile": "images/exp1/fig_039.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_039.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

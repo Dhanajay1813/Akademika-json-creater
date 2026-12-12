@@ -1,0 +1,3710 @@
+{
+  "manuals": {
+    "rfl-mmtlt": {
+      "manualId": "rfl-mmtlt",
+      "productId": "rfl-mmtlt",
+      "categoryId": "rf-microwave-antenna",
+      "productName": "RFL-MMTLT: Motorised Transmission Line Training System",
+      "categoryName": "RF / Microwave / Antenna / Radar",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/RF.MICROWAVE.ANTENNA.RADAR/RFL-MMTLT_VER-24.0/RFL-MMTLT VER 24.0_EXPT Manual_Revised.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "To understand the purpose and operational principle of the standing wave using maxima & minima",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To understand the purpose and operational principle of the standing wave using maxima & minima.\n\nTo explore the properties of TRANSMISSION LINE\n(a) analysis of minima and maxima creation at various frequency\n(b) observation of standing wave pattern at various frequency"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_003",
+                "type": "table",
+                "order": 3,
+                "columns": [],
+                "rows": [
+                  [
+                    "1",
+                    "Transmission line JIG with motor",
+                    ""
+                  ],
+                  [
+                    "2",
+                    "RFL-MMTLT Control Unit",
+                    ""
+                  ],
+                  [
+                    "3",
+                    "PC based control using software",
+                    ""
+                  ],
+                  [
+                    "4",
+                    "Directional Coupler",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "functionalBlock_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/general/fig_004.webp",
+                "imageFiles": [
+                  "images/general/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/general/fig_005.webp",
+                "imageFiles": [
+                  "images/general/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/general/fig_006.webp",
+                "imageFiles": [
+                  "images/general/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_008",
+                "type": "text",
+                "order": 8,
+                "text": "RF BASICS\n\nThe technology involving the generation, the manipulation, the transmission and the reception of radio waves, and the use of these to transmit information (both in analog and digital way), is called RF technology or, nowadays, wireless technology. The literal meaning of RF is Radio Frequency, but this term is often use in the figurative sense of “anything related to electromagnetic signals”.\n\nAn electromagnetic or RF signal is a controlled variation of electrical energy over time. The simplest example of such a variation is when the intensity of the electric field grows to some maximum, then goes back to zero, becoming negative and reaching some minimum value, before returning back to zero and then starting the process again, following the shape of the trigonometric function called sine. The sine wave is the basic example of a signal that can be generated, transmitted and received with RF equipment. It may be characterized by its frequency and its amplitude:\n- the frequency is the number of times a signal goes through a complete “up and down” cycle in one second of time, and is measured in Hertz (being 1 Hz the frequency of a signal that makes a complete cycle every second);\n- the amplitude of a signal is the difference between its maximum and its minimum value during one cycle. It is measured with the same unit used for the intensity of the electric field, the Volt (V), and is related with the strength, or power, of the signal.\n\nThe units used to measure frequency and amplitude may become inadequate when the numeric values of such quantities become very small or very big, so that a different notation is needed, called the scientific notation, that use the powers of ten to multiply the values. It gives also standard names to the many prefixes associated with these multiplying factors.\n\nSome are listed here:\n\nmilli (m) 1/1000\n10 to the power of -3 ex.: 1 mV\nmicro (µ) 1/1000000 10 to the power of -6 ex.: 1 µV kilo\n(k)\n1000\n10 to the power of 3 ex.: 1 kHz\nMega (M) 1 million 10 to the power of 6 ex.: 1 MHz\nGiga (G) 1 billion 10 to the power of 9 ex.: 1 GHz\n\nFrequency, bands and bandwidth\nThe concept of frequency is the key to understanding RF, because almost everything in the RF world is frequency-dependent. Signals can be distinguished on the basis of their different frequencies, and RF devices are almost always characterized by the range of frequencies they can generate, measure or handle.\n\nThe range of frequencies used is also the most common way to distinguish one wireless application from another. This is achieved using the concept of frequency band that is a standard way to name a specific range of frequencies. A list of RF bands of common use is given here:\n\nHF\nHigh Frequency\n3 MHz - 30 MHz\nVHF\nVery High Frequency\n30 MHz - 300 MHz\nUHF\nUltra High Frequency\n300 MHz - 3 GHz\n\nSHF\nSuper High Frequency\n3 GHz - 30 GHz\nEHF\nExtra High Frequency\n30 GHz - 300 GHz\n\nWhile for the microwave range a more detailed band list is this one:\n\nL band 1GHz - 2 GHz\nS band 2GHz - 4GHz C\nband 4GHz - 8GHz X\nband 8GHz - 12GHz\nKu band 12GHz - 18GHz K\nband 18GHz - 27GHz Ka\nband 27GHz - 40GHz\n\nThe bands we are mostly interested in for this handbook are the ISM (Industrial, Scientific and Medical) radio bands that were originally reserved internationally for non- commercial use of RF electromagnetic fields for industrial, scientific and medical purposes. The ISM bands are defined by the ITU-T in S5.138 and S5.150 of the Radio Regulations and are used for license-free error-tolerant digital communications applications such as wireless LANs and Bluetooth:\n\n“900MHz” ISM band\n902MHz - 928MHz (Americas only)\n“2.4GHz” ISM band\n2400MHz - 2483.5MHz\n”5GHz” ISM band\n5725MHz - 5875MHz\n\nMany other RF bands and possible classifications and definitions exist, that we will not consider here.\n\nTogether with the concept of frequency, there is another useful one: the bandwidth. While in the telecommunications world the term bandwidth has a general meaning of how much information can be carried in a given period of time (usually a second) over a wired or wireless communications link, in the RF world the bandwidth is the width of the range of frequencies that an electronic signal occupies on a given transmission medium. Any RF signal has a bandwidth, expressed in terms of the difference between the highestfrequency signal component and the lowest-frequency signal component. A typical voice transmission like a phone call has a bandwidth of approximately 3 kHz; a stereo musical signal like a FM radio broadcast has a bandwidth of 200 KHz; an analog television (TV) broadcast video signal has a bandwidth of 6MHz.\n\nWavelength\n\nThe wavelength is the distance a radio wave will travel during one cycle. The formula which relates the wavelength to the frequency is the following:\n\nλ=\n\nWhere λ is the wavelength, expressed in meters, c is the speed of light, which is exactly 299793,07 meters/second, and f is the frequency.\n\nFollowing is a table with the wavelength for different ISM frequencies:\n\nFrequency\nWavelength\n900 MHz\n0.33 m\n2.4 GHz\n0.125 m\n5.0 GHz\n0.06 m\n\nThe speed of propagation at a certain frequency in a coaxial cable is slower than in air, so the wavelength is shorter. The velocity of propagation of electromagnetic waves in coaxial cables is usually given as a percentage of the free space velocity, and it is different for different types of coaxial cables, and is called Velocity Factor (VF).\n\nAmplitude and power\nThe amplitude of an RF signal, measured in Volts, is not of common use in the RF world, while the related concept of power of a signal is much more used and useful.\n\nThe power of a constant low-frequency signal is measured in Watts, symbolized by W, and is the product of the amplitude (or voltage, measured in Volts) and the current (measured in Amperes). One watt is also the power resulting from an energy dissipation, conversion, or storage process equivalent to one Joule per second. At high frequencies, in which energy is stored and released (as well as dissipated or converted), the relation between power, amplitude and current is more complex.\n\nIn a DC circuit, a source of E volts, delivering I Amperes, produces P Watts according to the formula:\nP = E I\n\nWhen a current of I Amperes (A) passes through a resistance of R Ohms (Ω), then the power in Watts dissipated or converted by that component is given by:\nP = I²R\n\nWhen a potential difference of E Volts appears across a component having a resistance of R Ohms, then the power in Watts dissipated or converted by that component is given by:\nP = E²/R\n\nIn a DC circuit, power is a scalar (one-dimensional) quantity. In the general RF case, the determination of power requires two dimensions, because RF power is a vector quantity. Assuming there is no reactance (opposition to RF but not to DC) in an RF circuit, the power can be calculated according to the above formulas for DC, using root- meansquare values for the alternating current and voltage. If reactance exists, some power is alternately stored and released by the system. This is called apparent power or reactive power. The resistance dissipates power as heat or converts it to some other tangible form; this is called true power. The vector combination of reactance and resistance is known as impedance.\n\nDecibels and dB math\nThe decibel (abbreviated as dB) is a logarithmic expression of the ratio between the power, voltage, or current of two signals. A decibel is one-tenth of a Bel, a seldom-used unit named for Alexander Graham Bell.\n\nSuppose a signal has a power of P1 watts, and a second signal has a power of P2 watts. Then the power ratio in decibels, symbolized PdB, is:\n\nPdB = 10 log10 (P2 / P1)\n\nDecibels can also be calculated in terms of the effective voltage if the load impedance remains constant. Suppose a signal has an RMS (root mean- square) voltage of V1 across a load, and a second signal has an RMS voltage of V2 across another load having the same impedance. Then the voltage amplitude difference in decibels, symbolized VdB, is:\n\nVdB = 20 log10 (V2 / V1)\n\nWhen a decibel figure is positive, then the second signal is stronger than the first signal and the power ratio is called gain. When a decibel figure is negative, then the second signal is weaker than the first signal and the power ratio is called loss. In amplifiers, the gain, also called the amplification factor, is often expressed in decibels.\n\nFor example, if a signal at the output of an amplifier is 100 times bigger then the signal at its input, the amplifier has a gain of 100 or, using the definition of decibel, of 20 dB. Some useful values to remember are:\n\n+3 dB\nmeans two times bigger\n+10 dB\nmeans ten times bigger\n- 3 dB means one half -10 dB means one tenth\n\nTo express power using decibels we need a specific power to be assumed as a reference. In the RF world the common standard is to refer powers to 1 mW (0.001 Watts). Such power ratio, expressed in decibels, is called dBm. Following the definition of dB, we have:\n\nPdBm = 10 log10 (PWatts / 1 mW)\n\nA table of correspondence between Watts and dBm is given here:\n\n1 µW\n= -30 dBm\n10 µW\n= -20 dBm\n100 µW\n= -10 dBm\n1 mW\n= 0 dBm\n10 mW\n= 10 dBm\n100 mW\n= 20 dBm\n1 W\n= 30 dBm\n10 W\n= 40 dBm\n100 W\n= 50 dBm\n\nThe advantage of using decibels instead of Watts to express the power of a signal along an RF chain (a chain composed by RF devices like transmitters, receivers, cables, amplifiers, attenuators, measurement instruments, loads, etc.) is that instead of dividing or multiplying powers to take care of amplifications and attenuations, we just add or subtract the gains and the losses expressed in decibels. An example follows:\n\nTransmitter Amplifier Receiver"
+              },
+              {
+                "id": "functionalBlock_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/general/fig_007.webp",
+                "imageFiles": [
+                  "images/general/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_010",
+                "type": "text",
+                "order": 10,
+                "text": "Using amplification and attenuation factors and expressing the powers in Watts, we obtain the value of the power at the receiver’s input in this way:\n\nPReceiver = PTransmitter\n(1/ AttenuationCable1)\nAmplification\n(1/AttenuationCable2)\n\nIf we use dB to express the gains and the losses and dBm to express the powers, the calculation becomes a simple addition:\n\nPReceiver = PTransmitter + LossCable1 + GainAmplifier + LossCable2\n\nThe procedure of adding gains and losses to obtain the resulting power for an RF chain is very common and is called Power Budget Calculation.\n\nTransmission Lines"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "Outcome of this Experiment:\n\nConcept of transmission\no Understanding the transmission line design topology\n\nPC BASED CONTROL\n\nHardware Connections:\n\n1. Use “9 Pin D Type Male to Female Cable” to connect the “stepper motor” located on Control Unit and 9 Pin D type Male Terminal Located on Transmission Line Jig.\n2. Use “ 9 Pin D Type Male to DIN ( female ) Connector Cable “ to connect between Limit Switch (9 Pin D type Female Connector ) on back side of the Control Unit and 9 Pin DIN ( Male ) Type Connector on Transmission Line Jig.\n\n3. Connect the RF output of the Motorized Microstrip Transmission Line Trainer (RF OUT) to the port 1 (Fig.1) of the transmission Line JIG using 1 meter SMA(m) to SMA (m) Cable (i.e. Signal generated by RFL-MMTLT RF Signal Generator is applied as input to the transmission line )"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_008.webp",
+                "imageFiles": [
+                  "images/exp1/fig_008.webp"
+                ],
+                "caption": "Fig.1"
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "4. Connect the RF DETECTOR ( RF IN ) on the Control Unit to Port 2 of the transmission line JIG as shown in (Fig.1) using 2 meter SMA (m ) to SMA (m) Cable .\n\n5. Connect Load at Port 3 of transmission line assembly (Fig.2)"
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp1/fig_009.webp",
+                "imageFiles": [
+                  "images/exp1/fig_009.webp"
+                ],
+                "caption": "Fig.2"
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "6. Turn ON the RFL-MMTLT System, Apply Power using Power Cable and switch ON the Trainer Kit using Power ON switch available on the rare side of the Control Unit\n\nDisplay will show following messages"
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp1/fig_010.webp",
+                "imageFiles": [
+                  "images/exp1/fig_010.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp1/fig_011.webp",
+                "imageFiles": [
+                  "images/exp1/fig_011.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_008",
+                "type": "text",
+                "order": 8,
+                "text": "7.Connect the USB cable from the Rare Side of the Control Unit to the USB Port of the Personal Computer\n\n8.Press MENU button on the Control unit\n\n9.To select the PC Control Mode, Press MENU key."
+              },
+              {
+                "id": "procedure_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp1/fig_012.webp",
+                "imageFiles": [
+                  "images/exp1/fig_012.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_010",
+                "type": "text",
+                "order": 10,
+                "text": "10.Make sure that Software is running and press ENTER."
+              },
+              {
+                "id": "procedure_011",
+                "type": "image",
+                "order": 11,
+                "imageFile": "images/exp1/fig_013.webp",
+                "imageFiles": [
+                  "images/exp1/fig_013.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_012",
+                "type": "text",
+                "order": 12,
+                "text": "11.Display will show Software Control Mode Selected throughout the experiment."
+              },
+              {
+                "id": "procedure_013",
+                "type": "image",
+                "order": 13,
+                "imageFile": "images/exp1/fig_014.webp",
+                "imageFiles": [
+                  "images/exp1/fig_014.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_014",
+                "type": "text",
+                "order": 14,
+                "text": "12.Double click the RFL- MMTLT icon to run the Software in PC"
+              },
+              {
+                "id": "procedure_015",
+                "type": "image",
+                "order": 15,
+                "imageFile": "images/exp1/fig_015.webp",
+                "imageFiles": [
+                  "images/exp1/fig_015.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_016",
+                "type": "text",
+                "order": 16,
+                "text": "Select File>Control Mode>PC to choose PC control Mode"
+              },
+              {
+                "id": "procedure_017",
+                "type": "image",
+                "order": 17,
+                "imageFile": "images/exp1/fig_016.webp",
+                "imageFiles": [
+                  "images/exp1/fig_016.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_018",
+                "type": "text",
+                "order": 18,
+                "text": "Select COM PORT: - Below picture shows the selection of com port. Click refresh button to update the COM port. ( Need to Install the Drivers for the FT232 given along with the software )"
+              },
+              {
+                "id": "procedure_019",
+                "type": "image",
+                "order": 19,
+                "imageFile": "images/exp1/fig_017.webp",
+                "imageFiles": [
+                  "images/exp1/fig_017.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_020",
+                "type": "text",
+                "order": 20,
+                "text": "Select transmission line parameter as shown below"
+              },
+              {
+                "id": "procedure_021",
+                "type": "image",
+                "order": 21,
+                "imageFile": "images/exp1/fig_018.webp",
+                "imageFiles": [
+                  "images/exp1/fig_018.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_022",
+                "type": "text",
+                "order": 22,
+                "text": "Select resolution and frequency 1mm & 900MHz respectively"
+              },
+              {
+                "id": "procedure_023",
+                "type": "image",
+                "order": 23,
+                "imageFile": "images/exp1/fig_019.webp",
+                "imageFiles": [
+                  "images/exp1/fig_019.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_024",
+                "type": "text",
+                "order": 24,
+                "text": "Click on RUN button to start experiment\n\n- When we press RUN button motor starts running and signal sensing probe at port2 starts moving from 0cm of transmission line towards 59cm (Total 600mm). After completion of this distance moving probe returns back to 0cm position.\n\nNote: During start of experiment, if moving probe position is not at 0cm, you can still RUN the experiment. It automatically comes to 0cm i.e. home position and then starts the experiment.\n\nThe sensor probe takes some minutes to complete its full rotation from generator to load the graph will display on screen. Save the graph on computer."
+              },
+              {
+                "id": "procedure_025",
+                "type": "image",
+                "order": 25,
+                "imageFile": "images/exp1/fig_020.webp",
+                "imageFiles": [
+                  "images/exp1/fig_020.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_026",
+                "type": "text",
+                "order": 26,
+                "text": "- To save the image of wave go to file>save as>Image File\n- To save the excel data of wave go to file>save as>CSV File\n- Now repeat the same procedure to take readings for frequency 800MHz and 1000MHz\n- Save multiple frequency waves in CSV for to particular location and the compare all the graphs\n- To compare the graphs, go to Settings>plot comparison\n- Browse the graphs you want to compare and observe the waves on software.\n\nOBSERVATION TABLE FOR PC MODE"
+              },
+              {
+                "id": "procedure_027",
+                "type": "image",
+                "order": 27,
+                "imageFile": "images/exp1/fig_021.webp",
+                "imageFiles": [
+                  "images/exp1/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_028",
+                "type": "image",
+                "order": 28,
+                "imageFile": "images/exp1/fig_022.webp",
+                "imageFiles": [
+                  "images/exp1/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_029",
+                "type": "image",
+                "order": 29,
+                "imageFile": "images/exp1/fig_023.webp",
+                "imageFiles": [
+                  "images/exp1/fig_023.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "List of equipment’s and accessories needed for performing the experiments"
+              },
+              {
+                "id": "equipments_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "DUT, Equipments and Accessories",
+                  "Model Name",
+                  "Quantity"
+                ],
+                "rows": [
+                  [
+                    "Micro strip transmission line",
+                    "Transmission Line JIG",
+                    "1"
+                  ],
+                  [
+                    "RFL-MMTLT Control Unit",
+                    "RFL-MMTLT Control Unit",
+                    "1"
+                  ],
+                  [
+                    "Cables",
+                    "SMA Cable – 1 meter SMA Cable -2meter 9 Pin D Type Male to Female Cable 9 Pin D Type Male to DIN Connector Cable",
+                    "1 1 1 1"
+                  ],
+                  [
+                    "Termination",
+                    "Load",
+                    "1"
+                  ],
+                  [
+                    "Software",
+                    "Transmission Line Software on PC",
+                    "1"
+                  ]
+                ]
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "1. Effect of frequency on number of minima and maxima………………………………\n2. Effect of frequency on two successive Minima or maxima……………………………\n3. Effect of frequency on magnitude of 2^(nd)minima & 2^(nd)maxima………………………"
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "1.Microstrip Transmission Line"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "250MHz TO 1500MHz"
+                    ],
+                    [
+                      "2.",
+                      "Type of device",
+                      "Passive"
+                    ],
+                    [
+                      "3.",
+                      "3nd and 7th Harmonic level",
+                      "negligible"
+                    ],
+                    [
+                      "4.",
+                      "Characteristics impedance",
+                      "50 ohms"
+                    ],
+                    [
+                      "5",
+                      "Source Type",
+                      "PLL Synthesized"
+                    ],
+                    [
+                      "6.",
+                      "Power",
+                      "+9dBm"
+                    ],
+                    [
+                      "7.",
+                      "Resolution",
+                      "150 KHz"
+                    ],
+                    [
+                      "8.",
+                      "Copper thickness",
+                      "1oz (35um)"
+                    ],
+                    [
+                      "9.",
+                      "Power handling capacity",
+                      "+30dBm"
+                    ],
+                    [
+                      "10.",
+                      "Detector Type",
+                      "Dual Log Type"
+                    ],
+                    [
+                      "11.",
+                      "Connector",
+                      "SMA female, (Jack)"
+                    ],
+                    [
+                      "12.",
+                      "Length of Transmission line",
+                      "590mm"
+                    ],
+                    [
+                      "13.",
+                      "Sensing Probe Resolution",
+                      "1mm"
+                    ],
+                    [
+                      "14.",
+                      "Probe Output",
+                      "dBm/ uW/ mV"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "2. Directional Coupler"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "20 to 3000 MHz"
+                    ],
+                    [
+                      "2.",
+                      "Number of port",
+                      "3"
+                    ],
+                    [
+                      "3.",
+                      "Result/graph plotting",
+                      "S11, Z, VSWR"
+                    ],
+                    [
+                      "4.",
+                      "Min VSWR detection",
+                      "1.18:1"
+                    ],
+                    [
+                      "5.",
+                      "Impedance",
+                      "50 Ω"
+                    ],
+                    [
+                      "6.",
+                      "Minimum return loss(S11)",
+                      "-30dB"
+                    ],
+                    [
+                      "7.",
+                      "Power handling",
+                      "1W"
+                    ],
+                    [
+                      "8.",
+                      "Temperature range",
+                      "0 to 55"
+                    ],
+                    [
+                      "9.",
+                      "Measurement error in terms of frequency",
+                      "±2.56 dB"
+                    ],
+                    [
+                      "10.",
+                      "Measurement error in terms of power",
+                      "±20 MHz"
+                    ],
+                    [
+                      "11.",
+                      "Directivity",
+                      "20dB"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "table",
+                  "order": 6,
+                  "columns": [
+                    "Sr. No.",
+                    "Description",
+                    "Quantity"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Transmission line - JIG",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Transmission line –Control Unit",
+                      "01"
+                    ],
+                    [
+                      "3",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable-2meter",
+                      "01"
+                    ],
+                    [
+                      "4",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable- 1 meter",
+                      "02"
+                    ],
+                    [
+                      "5",
+                      "Directional Coupler",
+                      "01"
+                    ],
+                    [
+                      "6",
+                      "USB A Male to USB B Male cable",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Power Cord",
+                      "01"
+                    ],
+                    [
+                      "8",
+                      "9 pin D type male to female cable",
+                      "01"
+                    ],
+                    [
+                      "9",
+                      "9 pin D Type Male to DIN ( Male ) Connector Cable",
+                      "01"
+                    ],
+                    [
+                      "10",
+                      "Standard Terminations (Open, Short , Load )",
+                      "01"
+                    ],
+                    [
+                      "11",
+                      "Software on Pen Drive",
+                      "01"
+                    ],
+                    [
+                      "12",
+                      "Experimental manual",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "Experimentation on OPEN, SHORT, LOAD characterization",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To comprehend the effect of the various load condition on microstrip transmission line\n\nTo explore the properties of the TRANSMISSION LINE module\n(a) Observation & characterization for given LOADS.\n(b) Measurement of minima & maxima."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_003",
+                "type": "table",
+                "order": 3,
+                "columns": [],
+                "rows": [
+                  [
+                    "1",
+                    "Transmission line JIG with motor",
+                    ""
+                  ],
+                  [
+                    "2",
+                    "RFL-MMTLT Control Unit",
+                    ""
+                  ],
+                  [
+                    "3",
+                    "PC based control using software",
+                    ""
+                  ],
+                  [
+                    "4",
+                    "Directional Coupler",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "functionalBlock_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/general/fig_004.webp",
+                "imageFiles": [
+                  "images/general/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/general/fig_005.webp",
+                "imageFiles": [
+                  "images/general/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/general/fig_006.webp",
+                "imageFiles": [
+                  "images/general/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_008",
+                "type": "text",
+                "order": 8,
+                "text": "RF BASICS\n\nThe technology involving the generation, the manipulation, the transmission and the reception of radio waves, and the use of these to transmit information (both in analog and digital way), is called RF technology or, nowadays, wireless technology. The literal meaning of RF is Radio Frequency, but this term is often use in the figurative sense of “anything related to electromagnetic signals”.\n\nAn electromagnetic or RF signal is a controlled variation of electrical energy over time. The simplest example of such a variation is when the intensity of the electric field grows to some maximum, then goes back to zero, becoming negative and reaching some minimum value, before returning back to zero and then starting the process again, following the shape of the trigonometric function called sine. The sine wave is the basic example of a signal that can be generated, transmitted and received with RF equipment. It may be characterized by its frequency and its amplitude:\n- the frequency is the number of times a signal goes through a complete “up and down” cycle in one second of time, and is measured in Hertz (being 1 Hz the frequency of a signal that makes a complete cycle every second);\n- the amplitude of a signal is the difference between its maximum and its minimum value during one cycle. It is measured with the same unit used for the intensity of the electric field, the Volt (V), and is related with the strength, or power, of the signal.\n\nThe units used to measure frequency and amplitude may become inadequate when the numeric values of such quantities become very small or very big, so that a different notation is needed, called the scientific notation, that use the powers of ten to multiply the values. It gives also standard names to the many prefixes associated with these multiplying factors.\n\nSome are listed here:\n\nmilli (m) 1/1000\n10 to the power of -3 ex.: 1 mV\nmicro (µ) 1/1000000 10 to the power of -6 ex.: 1 µV kilo\n(k)\n1000\n10 to the power of 3 ex.: 1 kHz\nMega (M) 1 million 10 to the power of 6 ex.: 1 MHz\nGiga (G) 1 billion 10 to the power of 9 ex.: 1 GHz\n\nFrequency, bands and bandwidth\nThe concept of frequency is the key to understanding RF, because almost everything in the RF world is frequency-dependent. Signals can be distinguished on the basis of their different frequencies, and RF devices are almost always characterized by the range of frequencies they can generate, measure or handle.\n\nThe range of frequencies used is also the most common way to distinguish one wireless application from another. This is achieved using the concept of frequency band that is a standard way to name a specific range of frequencies. A list of RF bands of common use is given here:\n\nHF\nHigh Frequency\n3 MHz - 30 MHz\nVHF\nVery High Frequency\n30 MHz - 300 MHz\nUHF\nUltra High Frequency\n300 MHz - 3 GHz\n\nSHF\nSuper High Frequency\n3 GHz - 30 GHz\nEHF\nExtra High Frequency\n30 GHz - 300 GHz\n\nWhile for the microwave range a more detailed band list is this one:\n\nL band 1GHz - 2 GHz\nS band 2GHz - 4GHz C\nband 4GHz - 8GHz X\nband 8GHz - 12GHz\nKu band 12GHz - 18GHz K\nband 18GHz - 27GHz Ka\nband 27GHz - 40GHz\n\nThe bands we are mostly interested in for this handbook are the ISM (Industrial, Scientific and Medical) radio bands that were originally reserved internationally for non- commercial use of RF electromagnetic fields for industrial, scientific and medical purposes. The ISM bands are defined by the ITU-T in S5.138 and S5.150 of the Radio Regulations and are used for license-free error-tolerant digital communications applications such as wireless LANs and Bluetooth:\n\n“900MHz” ISM band\n902MHz - 928MHz (Americas only)\n“2.4GHz” ISM band\n2400MHz - 2483.5MHz\n”5GHz” ISM band\n5725MHz - 5875MHz\n\nMany other RF bands and possible classifications and definitions exist, that we will not consider here.\n\nTogether with the concept of frequency, there is another useful one: the bandwidth. While in the telecommunications world the term bandwidth has a general meaning of how much information can be carried in a given period of time (usually a second) over a wired or wireless communications link, in the RF world the bandwidth is the width of the range of frequencies that an electronic signal occupies on a given transmission medium. Any RF signal has a bandwidth, expressed in terms of the difference between the highestfrequency signal component and the lowest-frequency signal component. A typical voice transmission like a phone call has a bandwidth of approximately 3 kHz; a stereo musical signal like a FM radio broadcast has a bandwidth of 200 KHz; an analog television (TV) broadcast video signal has a bandwidth of 6MHz.\n\nWavelength\n\nThe wavelength is the distance a radio wave will travel during one cycle. The formula which relates the wavelength to the frequency is the following:\n\nλ=\n\nWhere λ is the wavelength, expressed in meters, c is the speed of light, which is exactly 299793,07 meters/second, and f is the frequency.\n\nFollowing is a table with the wavelength for different ISM frequencies:\n\nFrequency\nWavelength\n900 MHz\n0.33 m\n2.4 GHz\n0.125 m\n5.0 GHz\n0.06 m\n\nThe speed of propagation at a certain frequency in a coaxial cable is slower than in air, so the wavelength is shorter. The velocity of propagation of electromagnetic waves in coaxial cables is usually given as a percentage of the free space velocity, and it is different for different types of coaxial cables, and is called Velocity Factor (VF).\n\nAmplitude and power\nThe amplitude of an RF signal, measured in Volts, is not of common use in the RF world, while the related concept of power of a signal is much more used and useful.\n\nThe power of a constant low-frequency signal is measured in Watts, symbolized by W, and is the product of the amplitude (or voltage, measured in Volts) and the current (measured in Amperes). One watt is also the power resulting from an energy dissipation, conversion, or storage process equivalent to one Joule per second. At high frequencies, in which energy is stored and released (as well as dissipated or converted), the relation between power, amplitude and current is more complex.\n\nIn a DC circuit, a source of E volts, delivering I Amperes, produces P Watts according to the formula:\nP = E I\n\nWhen a current of I Amperes (A) passes through a resistance of R Ohms (Ω), then the power in Watts dissipated or converted by that component is given by:\nP = I²R\n\nWhen a potential difference of E Volts appears across a component having a resistance of R Ohms, then the power in Watts dissipated or converted by that component is given by:\nP = E²/R\n\nIn a DC circuit, power is a scalar (one-dimensional) quantity. In the general RF case, the determination of power requires two dimensions, because RF power is a vector quantity. Assuming there is no reactance (opposition to RF but not to DC) in an RF circuit, the power can be calculated according to the above formulas for DC, using root- meansquare values for the alternating current and voltage. If reactance exists, some power is alternately stored and released by the system. This is called apparent power or reactive power. The resistance dissipates power as heat or converts it to some other tangible form; this is called true power. The vector combination of reactance and resistance is known as impedance.\n\nDecibels and dB math\nThe decibel (abbreviated as dB) is a logarithmic expression of the ratio between the power, voltage, or current of two signals. A decibel is one-tenth of a Bel, a seldom-used unit named for Alexander Graham Bell.\n\nSuppose a signal has a power of P1 watts, and a second signal has a power of P2 watts. Then the power ratio in decibels, symbolized PdB, is:\n\nPdB = 10 log10 (P2 / P1)\n\nDecibels can also be calculated in terms of the effective voltage if the load impedance remains constant. Suppose a signal has an RMS (root mean- square) voltage of V1 across a load, and a second signal has an RMS voltage of V2 across another load having the same impedance. Then the voltage amplitude difference in decibels, symbolized VdB, is:\n\nVdB = 20 log10 (V2 / V1)\n\nWhen a decibel figure is positive, then the second signal is stronger than the first signal and the power ratio is called gain. When a decibel figure is negative, then the second signal is weaker than the first signal and the power ratio is called loss. In amplifiers, the gain, also called the amplification factor, is often expressed in decibels.\n\nFor example, if a signal at the output of an amplifier is 100 times bigger then the signal at its input, the amplifier has a gain of 100 or, using the definition of decibel, of 20 dB. Some useful values to remember are:\n\n+3 dB\nmeans two times bigger\n+10 dB\nmeans ten times bigger\n- 3 dB means one half -10 dB means one tenth\n\nTo express power using decibels we need a specific power to be assumed as a reference. In the RF world the common standard is to refer powers to 1 mW (0.001 Watts). Such power ratio, expressed in decibels, is called dBm. Following the definition of dB, we have:\n\nPdBm = 10 log10 (PWatts / 1 mW)\n\nA table of correspondence between Watts and dBm is given here:\n\n1 µW\n= -30 dBm\n10 µW\n= -20 dBm\n100 µW\n= -10 dBm\n1 mW\n= 0 dBm\n10 mW\n= 10 dBm\n100 mW\n= 20 dBm\n1 W\n= 30 dBm\n10 W\n= 40 dBm\n100 W\n= 50 dBm\n\nThe advantage of using decibels instead of Watts to express the power of a signal along an RF chain (a chain composed by RF devices like transmitters, receivers, cables, amplifiers, attenuators, measurement instruments, loads, etc.) is that instead of dividing or multiplying powers to take care of amplifications and attenuations, we just add or subtract the gains and the losses expressed in decibels. An example follows:\n\nTransmitter Amplifier Receiver"
+              },
+              {
+                "id": "functionalBlock_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/general/fig_007.webp",
+                "imageFiles": [
+                  "images/general/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_010",
+                "type": "text",
+                "order": 10,
+                "text": "Using amplification and attenuation factors and expressing the powers in Watts, we obtain the value of the power at the receiver’s input in this way:\n\nPReceiver = PTransmitter\n(1/ AttenuationCable1)\nAmplification\n(1/AttenuationCable2)\n\nIf we use dB to express the gains and the losses and dBm to express the powers, the calculation becomes a simple addition:\n\nPReceiver = PTransmitter + LossCable1 + GainAmplifier + LossCable2\n\nThe procedure of adding gains and losses to obtain the resulting power for an RF chain is very common and is called Power Budget Calculation.\n\nTransmission Lines"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "LOAD Condition :-\n\nHardware Connections:\n\n1. Use “9 Pin D Type Male to Female Cable” to connect the “stepper motor” located on Control Unit and 9 Pin D type Male Terminal Located on Transmission Line Jig.\n2. Use “ 9 Pin D Type Male to DIN ( female ) Connector Cable “ to connect between Limit Switch (9 Pin D type Female Connector ) on back side of the Control Unit and 9 Pin DIN ( Male ) Type Connector on Transmission Line Jig.\n\n3. Connect the RF output of the Motorized Microstrip Transmission Line Trainer (RF OUT) to the port 1 (Fig.1) of the transmission Line JIG using 1 meter SMA(m) to SMA (m) Cable (i.e. Signal generated by RFL-MMTLT RF Signal Generator is applied as input to the transmission line )\n4. Connect the RF DETECTOR ( RF IN ) on the Control Unit to Port 2 of the transmission line JIG using 2 meter SMA (m ) to SMA (m) Cable .\n5. Connect LOAD at Port 3 of transmission Line JIG.\n6. Turn ON the RFL-MMTLT System, Apply Power using Power Cable and switch ON the Trainer Kit using Power ON switch available on the rare side of the Control Unit"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_024.webp",
+                "imageFiles": [
+                  "images/exp2/fig_024.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "7. Connect the USB cable from the Rare Side of the Control Unit to the USB Port of the Personal Computer\n8. Press MENU button on the Control unit.\n9. Select PC Control Mode. Press MENU key for PC control mode.\n10. Make sure that Software is running and press ENTER.\n11. Display will show Software Control Mode Selected throughout the experiment.."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp2/fig_025.webp",
+                "imageFiles": [
+                  "images/exp2/fig_025.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "12. Double click the RFL- MMTLT icon to run the Transmission Line Software in PC\n13. Select the COM PORT: Click refresh button to update the COM port. ( Need to Install the Drivers for the FT232 given along with the software )\n14. Select transmission line parameter on the software as done in the previous experiment.\n15. Select resolution and frequency 1mm & 900MHz respectively\n\nClick on RUN button to start experiment\n\n- When we press RUN button motor starts running and signal sensing probe at port2 starts moving from 0cm of transmission line towards 59cm (Total 600mm). After completion of this distance moving probe returns back to 0cm position.\n\nNote: During start of experiment if moving probe position is not at 0cm, you can still RUN the experiment. It automatically comes to 0cm i.e. home position and then starts the experiment.\n\nThe sensor probe takes some minutes to complete its full rotation from generator to load The graph will display on screen. Save the graph on computer.\n\nGo to Settings>Plot settings to initiate the markers"
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp2/fig_026.webp",
+                "imageFiles": [
+                  "images/exp2/fig_026.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "Now on graph you can move the markers to find the Distance and Magnitude of particular Minima and maxima.\nKeep Markers on two successive minima’s and Insert Zo parameter is set to 28 .\nRefer Annexure 1\n(Note: This is impedance (Z0=28) of transmission line with LOAD termination which is measured on VNA at 900MHz frequency)\n\nPress Summary to get all the transmission Line Parameters for your selected Load Condition."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp2/fig_027.webp",
+                "imageFiles": [
+                  "images/exp2/fig_027.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- To save the image of wave go to file>save as>Image File\n- To save the excel data of wave go to file>save as>CSV File\n\nOBSERVATION TABLE FOR LOAD Condition"
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp2/fig_028.webp",
+                "imageFiles": [
+                  "images/exp2/fig_028.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "STEP1\n\nConsider any adjacent minima and maxima\n\no Pmax= 2^(nd)maxima (dbm)\no Pmin= 2^(nd)minima (dbm)\n\n(Consider any adjacent combination of minima and maxima.eg; - 2minima & 2maxima or 3^(rd)minima & 3^(rd)maxima)\n\nStep2\n\nConvert to dbm to mW conversion\n\nPout (mW) = 1000 x 10 ^((dBm)/¹⁰⁾\n\no Pmax (mW)=1000 x 10 ^((2nd)^(maxima)/¹⁰⁾\no Pmin (mW)=1000 x 10 ^((2nd)^(minima)/¹⁰⁾\n\nSTEP3\n- Calculation of Vmax o Vmax=\n- Calculation of Vmin\n\no Vmin=\n\n- Calculation of VSWR\n\no VSWR=\n\nSHORT Condition:\n\nFollow the same procedure and replace the Port 3 of the Transmission Line JIG with SHORT termination condition and get the results\n\nFor Short Category Insert Zo parameter as 3 ( Refer Annexure 1 ) (Note: This is impedance (Zo=3) of transmission line with SHORT termination which is measured on VNA at 900MHz frequency)"
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp2/fig_029.webp",
+                "imageFiles": [
+                  "images/exp2/fig_029.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "Press Summary to get all the transmission Line Parameters for your selected SHORT termination condition"
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp2/fig_030.webp",
+                "imageFiles": [
+                  "images/exp2/fig_030.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "OBSERVATION TABLE FOR SHORT Condition"
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp2/fig_031.webp",
+                "imageFiles": [
+                  "images/exp2/fig_031.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "STEP1\n\nConsider any two adjacent minima and maxima\n\no Pmax= 2^(nd)maxima (dbm)\no Pmin= 2^(nd)minima (dbm)\n\n(Consider any adjacent combination of minima and maxima.eg; - 2minima & 2maxima or 3^(rd)minima & 3^(rd)maxima)\n\nStep2\n\nConvert to dbm to mW conversion\n\nPout (mW) = 1000 x 10 ^((dBm)/¹⁰⁾\n\no Pmax (mW)=1000 x 10 ^((2nd)^(maxima)/¹⁰⁾ o Pmin (mW)=1000 x 10 (2nd minima / 10)\n\nSTEP3\n- Calculation of Vmax o Vmax=\n- Calculation of Vmin\n\no Vmin=\n\n- Calculation of VSWR\n\no VSWR=\n\nOPEN Condition\n\nFollow the same procedure and replace the Port 3 of the Transmission Line JIG with OPEN termination condition and get the results\n\nFor OPEN Category Insert Zo parameter as 46 ( Refer Annexure 1 )\n(Note: This is impedance (Zo=46 of transmission line with OPEN termination which is measured on VNA at 900MHz frequency)"
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp2/fig_032.webp",
+                "imageFiles": [
+                  "images/exp2/fig_032.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "Press Summary to get all the transmission Line Parameters for your selected Load Condition OPEN termination"
+              },
+              {
+                "id": "procedure_020",
+                "type": "image",
+                "order": 20,
+                "imageFile": "images/exp2/fig_033.webp",
+                "imageFiles": [
+                  "images/exp2/fig_033.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_021",
+                "type": "text",
+                "order": 21,
+                "text": "OBSERVATION TABLE FOR OPEN Condition"
+              },
+              {
+                "id": "procedure_022",
+                "type": "image",
+                "order": 22,
+                "imageFile": "images/exp2/fig_034.webp",
+                "imageFiles": [
+                  "images/exp2/fig_034.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_023",
+                "type": "text",
+                "order": 23,
+                "text": "Consider any two adjacent minima and maxima\n\no Pmax= 2^(nd)maxima (dbm)\no Pmin= 2^(nd)minima (dbm)\n\n(Consider any adjacent combination of minima and maximma.eg; - 2minima & 2maxima or 3^(rd)minima & 3^(rd)maxima)\n\nSTEP2\n\nConvert to dbm to mW conversion\n\nPout (mW) = 1000 x 10 ^((dBm)/¹⁰⁾\n\no Pmax (mW)=1000 x 10 ^((2nd)^(maxima)/¹⁰⁾ o Pmin (mW)=1000 x 10 ^((2nd)^(minima)/¹⁰⁾\n\nSTEP3\n- Calculation of Vmax o Vmax=\n- Calculation of Vmin\n\no Vmin=\n\n- Calculation of VSWR\n\no VSWR="
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp2/fig_035.webp",
+                "imageFiles": [
+                  "images/exp2/fig_035.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "List of equipment’s needed for performing the experiments"
+              },
+              {
+                "id": "equipments_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "DUT, Equipment’s and Accessories",
+                  "Model Name",
+                  "Quantity"
+                ],
+                "rows": [
+                  [
+                    "Micro strip transmission line",
+                    "Transmission line JIG",
+                    "1"
+                  ],
+                  [
+                    "RFL-MMTLT Control Unit",
+                    "RFL-MMTL Control Unit",
+                    "1"
+                  ],
+                  [
+                    "Cables",
+                    "SMA Cable – 1 meter SMA Cable -2meter 9 Pin D Type Male to Female Cable 9 Pin D Type Male to DIN Connector Cable",
+                    "1 1 1 1"
+                  ],
+                  [
+                    "Termination",
+                    "Open (O) Short (S) Load (L)",
+                    "1 1 1"
+                  ],
+                  [
+                    "Software",
+                    "Transmission Line Software on PC",
+                    "1"
+                  ]
+                ]
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "1.Microstrip Transmission Line"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "250MHz TO 1500MHz"
+                    ],
+                    [
+                      "2.",
+                      "Type of device",
+                      "Passive"
+                    ],
+                    [
+                      "3.",
+                      "3nd and 7th Harmonic level",
+                      "negligible"
+                    ],
+                    [
+                      "4.",
+                      "Characteristics impedance",
+                      "50 ohms"
+                    ],
+                    [
+                      "5",
+                      "Source Type",
+                      "PLL Synthesized"
+                    ],
+                    [
+                      "6.",
+                      "Power",
+                      "+9dBm"
+                    ],
+                    [
+                      "7.",
+                      "Resolution",
+                      "150 KHz"
+                    ],
+                    [
+                      "8.",
+                      "Copper thickness",
+                      "1oz (35um)"
+                    ],
+                    [
+                      "9.",
+                      "Power handling capacity",
+                      "+30dBm"
+                    ],
+                    [
+                      "10.",
+                      "Detector Type",
+                      "Dual Log Type"
+                    ],
+                    [
+                      "11.",
+                      "Connector",
+                      "SMA female, (Jack)"
+                    ],
+                    [
+                      "12.",
+                      "Length of Transmission line",
+                      "590mm"
+                    ],
+                    [
+                      "13.",
+                      "Sensing Probe Resolution",
+                      "1mm"
+                    ],
+                    [
+                      "14.",
+                      "Probe Output",
+                      "dBm/ uW/ mV"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "2. Directional Coupler"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "20 to 3000 MHz"
+                    ],
+                    [
+                      "2.",
+                      "Number of port",
+                      "3"
+                    ],
+                    [
+                      "3.",
+                      "Result/graph plotting",
+                      "S11, Z, VSWR"
+                    ],
+                    [
+                      "4.",
+                      "Min VSWR detection",
+                      "1.18:1"
+                    ],
+                    [
+                      "5.",
+                      "Impedance",
+                      "50 Ω"
+                    ],
+                    [
+                      "6.",
+                      "Minimum return loss(S11)",
+                      "-30dB"
+                    ],
+                    [
+                      "7.",
+                      "Power handling",
+                      "1W"
+                    ],
+                    [
+                      "8.",
+                      "Temperature range",
+                      "0 to 55"
+                    ],
+                    [
+                      "9.",
+                      "Measurement error in terms of frequency",
+                      "±2.56 dB"
+                    ],
+                    [
+                      "10.",
+                      "Measurement error in terms of power",
+                      "±20 MHz"
+                    ],
+                    [
+                      "11.",
+                      "Directivity",
+                      "20dB"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "table",
+                  "order": 6,
+                  "columns": [
+                    "Sr. No.",
+                    "Description",
+                    "Quantity"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Transmission line - JIG",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Transmission line –Control Unit",
+                      "01"
+                    ],
+                    [
+                      "3",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable-2meter",
+                      "01"
+                    ],
+                    [
+                      "4",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable- 1 meter",
+                      "02"
+                    ],
+                    [
+                      "5",
+                      "Directional Coupler",
+                      "01"
+                    ],
+                    [
+                      "6",
+                      "USB A Male to USB B Male cable",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Power Cord",
+                      "01"
+                    ],
+                    [
+                      "8",
+                      "9 pin D type male to female cable",
+                      "01"
+                    ],
+                    [
+                      "9",
+                      "9 pin D Type Male to DIN ( Male ) Connector Cable",
+                      "01"
+                    ],
+                    [
+                      "10",
+                      "Standard Terminations (Open, Short , Load )",
+                      "01"
+                    ],
+                    [
+                      "11",
+                      "Software on Pen Drive",
+                      "01"
+                    ],
+                    [
+                      "12",
+                      "Experimental manual",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "Measurement of Incident and Reflected Wave in a Transmission Line",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Concept of transmission and Plotting the Distance V/s Power Graph"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_003",
+                "type": "table",
+                "order": 3,
+                "columns": [],
+                "rows": [
+                  [
+                    "1",
+                    "Transmission line JIG with motor",
+                    ""
+                  ],
+                  [
+                    "2",
+                    "RFL-MMTLT Control Unit",
+                    ""
+                  ],
+                  [
+                    "3",
+                    "PC based control using software",
+                    ""
+                  ],
+                  [
+                    "4",
+                    "Directional Coupler",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "functionalBlock_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/general/fig_004.webp",
+                "imageFiles": [
+                  "images/general/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/general/fig_005.webp",
+                "imageFiles": [
+                  "images/general/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/general/fig_006.webp",
+                "imageFiles": [
+                  "images/general/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_008",
+                "type": "text",
+                "order": 8,
+                "text": "RF BASICS\n\nThe technology involving the generation, the manipulation, the transmission and the reception of radio waves, and the use of these to transmit information (both in analog and digital way), is called RF technology or, nowadays, wireless technology. The literal meaning of RF is Radio Frequency, but this term is often use in the figurative sense of “anything related to electromagnetic signals”.\n\nAn electromagnetic or RF signal is a controlled variation of electrical energy over time. The simplest example of such a variation is when the intensity of the electric field grows to some maximum, then goes back to zero, becoming negative and reaching some minimum value, before returning back to zero and then starting the process again, following the shape of the trigonometric function called sine. The sine wave is the basic example of a signal that can be generated, transmitted and received with RF equipment. It may be characterized by its frequency and its amplitude:\n- the frequency is the number of times a signal goes through a complete “up and down” cycle in one second of time, and is measured in Hertz (being 1 Hz the frequency of a signal that makes a complete cycle every second);\n- the amplitude of a signal is the difference between its maximum and its minimum value during one cycle. It is measured with the same unit used for the intensity of the electric field, the Volt (V), and is related with the strength, or power, of the signal.\n\nThe units used to measure frequency and amplitude may become inadequate when the numeric values of such quantities become very small or very big, so that a different notation is needed, called the scientific notation, that use the powers of ten to multiply the values. It gives also standard names to the many prefixes associated with these multiplying factors.\n\nSome are listed here:\n\nmilli (m) 1/1000\n10 to the power of -3 ex.: 1 mV\nmicro (µ) 1/1000000 10 to the power of -6 ex.: 1 µV kilo\n(k)\n1000\n10 to the power of 3 ex.: 1 kHz\nMega (M) 1 million 10 to the power of 6 ex.: 1 MHz\nGiga (G) 1 billion 10 to the power of 9 ex.: 1 GHz\n\nFrequency, bands and bandwidth\nThe concept of frequency is the key to understanding RF, because almost everything in the RF world is frequency-dependent. Signals can be distinguished on the basis of their different frequencies, and RF devices are almost always characterized by the range of frequencies they can generate, measure or handle.\n\nThe range of frequencies used is also the most common way to distinguish one wireless application from another. This is achieved using the concept of frequency band that is a standard way to name a specific range of frequencies. A list of RF bands of common use is given here:\n\nHF\nHigh Frequency\n3 MHz - 30 MHz\nVHF\nVery High Frequency\n30 MHz - 300 MHz\nUHF\nUltra High Frequency\n300 MHz - 3 GHz\n\nSHF\nSuper High Frequency\n3 GHz - 30 GHz\nEHF\nExtra High Frequency\n30 GHz - 300 GHz\n\nWhile for the microwave range a more detailed band list is this one:\n\nL band 1GHz - 2 GHz\nS band 2GHz - 4GHz C\nband 4GHz - 8GHz X\nband 8GHz - 12GHz\nKu band 12GHz - 18GHz K\nband 18GHz - 27GHz Ka\nband 27GHz - 40GHz\n\nThe bands we are mostly interested in for this handbook are the ISM (Industrial, Scientific and Medical) radio bands that were originally reserved internationally for non- commercial use of RF electromagnetic fields for industrial, scientific and medical purposes. The ISM bands are defined by the ITU-T in S5.138 and S5.150 of the Radio Regulations and are used for license-free error-tolerant digital communications applications such as wireless LANs and Bluetooth:\n\n“900MHz” ISM band\n902MHz - 928MHz (Americas only)\n“2.4GHz” ISM band\n2400MHz - 2483.5MHz\n”5GHz” ISM band\n5725MHz - 5875MHz\n\nMany other RF bands and possible classifications and definitions exist, that we will not consider here.\n\nTogether with the concept of frequency, there is another useful one: the bandwidth. While in the telecommunications world the term bandwidth has a general meaning of how much information can be carried in a given period of time (usually a second) over a wired or wireless communications link, in the RF world the bandwidth is the width of the range of frequencies that an electronic signal occupies on a given transmission medium. Any RF signal has a bandwidth, expressed in terms of the difference between the highestfrequency signal component and the lowest-frequency signal component. A typical voice transmission like a phone call has a bandwidth of approximately 3 kHz; a stereo musical signal like a FM radio broadcast has a bandwidth of 200 KHz; an analog television (TV) broadcast video signal has a bandwidth of 6MHz.\n\nWavelength\n\nThe wavelength is the distance a radio wave will travel during one cycle. The formula which relates the wavelength to the frequency is the following:\n\nλ=\n\nWhere λ is the wavelength, expressed in meters, c is the speed of light, which is exactly 299793,07 meters/second, and f is the frequency.\n\nFollowing is a table with the wavelength for different ISM frequencies:\n\nFrequency\nWavelength\n900 MHz\n0.33 m\n2.4 GHz\n0.125 m\n5.0 GHz\n0.06 m\n\nThe speed of propagation at a certain frequency in a coaxial cable is slower than in air, so the wavelength is shorter. The velocity of propagation of electromagnetic waves in coaxial cables is usually given as a percentage of the free space velocity, and it is different for different types of coaxial cables, and is called Velocity Factor (VF).\n\nAmplitude and power\nThe amplitude of an RF signal, measured in Volts, is not of common use in the RF world, while the related concept of power of a signal is much more used and useful.\n\nThe power of a constant low-frequency signal is measured in Watts, symbolized by W, and is the product of the amplitude (or voltage, measured in Volts) and the current (measured in Amperes). One watt is also the power resulting from an energy dissipation, conversion, or storage process equivalent to one Joule per second. At high frequencies, in which energy is stored and released (as well as dissipated or converted), the relation between power, amplitude and current is more complex.\n\nIn a DC circuit, a source of E volts, delivering I Amperes, produces P Watts according to the formula:\nP = E I\n\nWhen a current of I Amperes (A) passes through a resistance of R Ohms (Ω), then the power in Watts dissipated or converted by that component is given by:\nP = I²R\n\nWhen a potential difference of E Volts appears across a component having a resistance of R Ohms, then the power in Watts dissipated or converted by that component is given by:\nP = E²/R\n\nIn a DC circuit, power is a scalar (one-dimensional) quantity. In the general RF case, the determination of power requires two dimensions, because RF power is a vector quantity. Assuming there is no reactance (opposition to RF but not to DC) in an RF circuit, the power can be calculated according to the above formulas for DC, using root- meansquare values for the alternating current and voltage. If reactance exists, some power is alternately stored and released by the system. This is called apparent power or reactive power. The resistance dissipates power as heat or converts it to some other tangible form; this is called true power. The vector combination of reactance and resistance is known as impedance.\n\nDecibels and dB math\nThe decibel (abbreviated as dB) is a logarithmic expression of the ratio between the power, voltage, or current of two signals. A decibel is one-tenth of a Bel, a seldom-used unit named for Alexander Graham Bell.\n\nSuppose a signal has a power of P1 watts, and a second signal has a power of P2 watts. Then the power ratio in decibels, symbolized PdB, is:\n\nPdB = 10 log10 (P2 / P1)\n\nDecibels can also be calculated in terms of the effective voltage if the load impedance remains constant. Suppose a signal has an RMS (root mean- square) voltage of V1 across a load, and a second signal has an RMS voltage of V2 across another load having the same impedance. Then the voltage amplitude difference in decibels, symbolized VdB, is:\n\nVdB = 20 log10 (V2 / V1)\n\nWhen a decibel figure is positive, then the second signal is stronger than the first signal and the power ratio is called gain. When a decibel figure is negative, then the second signal is weaker than the first signal and the power ratio is called loss. In amplifiers, the gain, also called the amplification factor, is often expressed in decibels.\n\nFor example, if a signal at the output of an amplifier is 100 times bigger then the signal at its input, the amplifier has a gain of 100 or, using the definition of decibel, of 20 dB. Some useful values to remember are:\n\n+3 dB\nmeans two times bigger\n+10 dB\nmeans ten times bigger\n- 3 dB means one half -10 dB means one tenth\n\nTo express power using decibels we need a specific power to be assumed as a reference. In the RF world the common standard is to refer powers to 1 mW (0.001 Watts). Such power ratio, expressed in decibels, is called dBm. Following the definition of dB, we have:\n\nPdBm = 10 log10 (PWatts / 1 mW)\n\nA table of correspondence between Watts and dBm is given here:\n\n1 µW\n= -30 dBm\n10 µW\n= -20 dBm\n100 µW\n= -10 dBm\n1 mW\n= 0 dBm\n10 mW\n= 10 dBm\n100 mW\n= 20 dBm\n1 W\n= 30 dBm\n10 W\n= 40 dBm\n100 W\n= 50 dBm\n\nThe advantage of using decibels instead of Watts to express the power of a signal along an RF chain (a chain composed by RF devices like transmitters, receivers, cables, amplifiers, attenuators, measurement instruments, loads, etc.) is that instead of dividing or multiplying powers to take care of amplifications and attenuations, we just add or subtract the gains and the losses expressed in decibels. An example follows:\n\nTransmitter Amplifier Receiver"
+              },
+              {
+                "id": "functionalBlock_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/general/fig_007.webp",
+                "imageFiles": [
+                  "images/general/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_010",
+                "type": "text",
+                "order": 10,
+                "text": "Using amplification and attenuation factors and expressing the powers in Watts, we obtain the value of the power at the receiver’s input in this way:\n\nPReceiver = PTransmitter\n(1/ AttenuationCable1)\nAmplification\n(1/AttenuationCable2)\n\nIf we use dB to express the gains and the losses and dBm to express the powers, the calculation becomes a simple addition:\n\nPReceiver = PTransmitter + LossCable1 + GainAmplifier + LossCable2\n\nThe procedure of adding gains and losses to obtain the resulting power for an RF chain is very common and is called Power Budget Calculation.\n\nTransmission Lines"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "PC BASED CONTROL\n\n1. The Initial Connections for this experiment remains the same.\n2. Terminate the Transmission Line with OPEN Termination at Port 3 of the Transmission Line JIG\n3. Open the Software:\n4. GO to Operating Mode - > Transmission Line - > Standing Wave - > Incident (Vi) & Reflected (Vr) Waves"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_036.webp",
+                "imageFiles": [
+                  "images/exp3/fig_036.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "5. Select Resolution : 5 mm and Frequency 275 MHz\n6. Click the RUN Button on the Software\n7. The Sensor probe will start moving along the Transmission line and after completion of the Travers it will display the Distance V/s Power graph."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp3/fig_037.webp",
+                "imageFiles": [
+                  "images/exp3/fig_037.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp3/fig_038.webp",
+                "imageFiles": [
+                  "images/exp3/fig_038.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp3/fig_039.webp",
+                "imageFiles": [
+                  "images/exp3/fig_039.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "8. The Yellow plot represents the Incident wave and Red plot represents the Reflected wave of the TL. You see that more Power approx (6 dBm) is reflected back to the source as the Line is OPEN. Also you see that Power of the incident wave is reduced as the distance increases. In this case we see a power of (16dbm) at a distance of 50 mm and (5dbm) Power at 550mm"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "List of equipment’s needed for performing the experiments"
+              },
+              {
+                "id": "equipments_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "DUT, Equipment’s and Accessories",
+                  "Model Name",
+                  "Quantity"
+                ],
+                "rows": [
+                  [
+                    "Micro strip transmission line",
+                    "Transmission Line JIG",
+                    "1"
+                  ],
+                  [
+                    "RFL-MMTLT Control Unit",
+                    "Control Unit",
+                    "1"
+                  ],
+                  [
+                    "cables",
+                    "SMA Cable -2meter SMA Cable – 1 meter",
+                    "1 2"
+                  ],
+                  [
+                    "Termination",
+                    "OPEN",
+                    "1"
+                  ],
+                  [
+                    "Software",
+                    "Transmission Line Software on PC",
+                    "1"
+                  ]
+                ]
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "1.Microstrip Transmission Line"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "250MHz TO 1500MHz"
+                    ],
+                    [
+                      "2.",
+                      "Type of device",
+                      "Passive"
+                    ],
+                    [
+                      "3.",
+                      "3nd and 7th Harmonic level",
+                      "negligible"
+                    ],
+                    [
+                      "4.",
+                      "Characteristics impedance",
+                      "50 ohms"
+                    ],
+                    [
+                      "5",
+                      "Source Type",
+                      "PLL Synthesized"
+                    ],
+                    [
+                      "6.",
+                      "Power",
+                      "+9dBm"
+                    ],
+                    [
+                      "7.",
+                      "Resolution",
+                      "150 KHz"
+                    ],
+                    [
+                      "8.",
+                      "Copper thickness",
+                      "1oz (35um)"
+                    ],
+                    [
+                      "9.",
+                      "Power handling capacity",
+                      "+30dBm"
+                    ],
+                    [
+                      "10.",
+                      "Detector Type",
+                      "Dual Log Type"
+                    ],
+                    [
+                      "11.",
+                      "Connector",
+                      "SMA female, (Jack)"
+                    ],
+                    [
+                      "12.",
+                      "Length of Transmission line",
+                      "590mm"
+                    ],
+                    [
+                      "13.",
+                      "Sensing Probe Resolution",
+                      "1mm"
+                    ],
+                    [
+                      "14.",
+                      "Probe Output",
+                      "dBm/ uW/ mV"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "2. Directional Coupler"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "20 to 3000 MHz"
+                    ],
+                    [
+                      "2.",
+                      "Number of port",
+                      "3"
+                    ],
+                    [
+                      "3.",
+                      "Result/graph plotting",
+                      "S11, Z, VSWR"
+                    ],
+                    [
+                      "4.",
+                      "Min VSWR detection",
+                      "1.18:1"
+                    ],
+                    [
+                      "5.",
+                      "Impedance",
+                      "50 Ω"
+                    ],
+                    [
+                      "6.",
+                      "Minimum return loss(S11)",
+                      "-30dB"
+                    ],
+                    [
+                      "7.",
+                      "Power handling",
+                      "1W"
+                    ],
+                    [
+                      "8.",
+                      "Temperature range",
+                      "0 to 55"
+                    ],
+                    [
+                      "9.",
+                      "Measurement error in terms of frequency",
+                      "±2.56 dB"
+                    ],
+                    [
+                      "10.",
+                      "Measurement error in terms of power",
+                      "±20 MHz"
+                    ],
+                    [
+                      "11.",
+                      "Directivity",
+                      "20dB"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "table",
+                  "order": 6,
+                  "columns": [
+                    "Sr. No.",
+                    "Description",
+                    "Quantity"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Transmission line - JIG",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Transmission line –Control Unit",
+                      "01"
+                    ],
+                    [
+                      "3",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable-2meter",
+                      "01"
+                    ],
+                    [
+                      "4",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable- 1 meter",
+                      "02"
+                    ],
+                    [
+                      "5",
+                      "Directional Coupler",
+                      "01"
+                    ],
+                    [
+                      "6",
+                      "USB A Male to USB B Male cable",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Power Cord",
+                      "01"
+                    ],
+                    [
+                      "8",
+                      "9 pin D type male to female cable",
+                      "01"
+                    ],
+                    [
+                      "9",
+                      "9 pin D Type Male to DIN ( Male ) Connector Cable",
+                      "01"
+                    ],
+                    [
+                      "10",
+                      "Standard Terminations (Open, Short , Load )",
+                      "01"
+                    ],
+                    [
+                      "11",
+                      "Software on Pen Drive",
+                      "01"
+                    ],
+                    [
+                      "12",
+                      "Experimental manual",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "Experimentation for S-Parameters of Microstrip Transmission Line",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Determination of S-Parameters of Microstrip Transmission line.\n\nConcept of transmission\no Calculation of 2 port S Parameters (S11,S21, S12, S22)"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_003",
+                "type": "table",
+                "order": 3,
+                "columns": [],
+                "rows": [
+                  [
+                    "1",
+                    "Transmission line JIG with motor",
+                    ""
+                  ],
+                  [
+                    "2",
+                    "RFL-MMTLT Control Unit",
+                    ""
+                  ],
+                  [
+                    "3",
+                    "PC based control using software",
+                    ""
+                  ],
+                  [
+                    "4",
+                    "Directional Coupler",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "functionalBlock_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/general/fig_004.webp",
+                "imageFiles": [
+                  "images/general/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/general/fig_005.webp",
+                "imageFiles": [
+                  "images/general/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/general/fig_006.webp",
+                "imageFiles": [
+                  "images/general/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_008",
+                "type": "text",
+                "order": 8,
+                "text": "RF BASICS\n\nThe technology involving the generation, the manipulation, the transmission and the reception of radio waves, and the use of these to transmit information (both in analog and digital way), is called RF technology or, nowadays, wireless technology. The literal meaning of RF is Radio Frequency, but this term is often use in the figurative sense of “anything related to electromagnetic signals”.\n\nAn electromagnetic or RF signal is a controlled variation of electrical energy over time. The simplest example of such a variation is when the intensity of the electric field grows to some maximum, then goes back to zero, becoming negative and reaching some minimum value, before returning back to zero and then starting the process again, following the shape of the trigonometric function called sine. The sine wave is the basic example of a signal that can be generated, transmitted and received with RF equipment. It may be characterized by its frequency and its amplitude:\n- the frequency is the number of times a signal goes through a complete “up and down” cycle in one second of time, and is measured in Hertz (being 1 Hz the frequency of a signal that makes a complete cycle every second);\n- the amplitude of a signal is the difference between its maximum and its minimum value during one cycle. It is measured with the same unit used for the intensity of the electric field, the Volt (V), and is related with the strength, or power, of the signal.\n\nThe units used to measure frequency and amplitude may become inadequate when the numeric values of such quantities become very small or very big, so that a different notation is needed, called the scientific notation, that use the powers of ten to multiply the values. It gives also standard names to the many prefixes associated with these multiplying factors.\n\nSome are listed here:\n\nmilli (m) 1/1000\n10 to the power of -3 ex.: 1 mV\nmicro (µ) 1/1000000 10 to the power of -6 ex.: 1 µV kilo\n(k)\n1000\n10 to the power of 3 ex.: 1 kHz\nMega (M) 1 million 10 to the power of 6 ex.: 1 MHz\nGiga (G) 1 billion 10 to the power of 9 ex.: 1 GHz\n\nFrequency, bands and bandwidth\nThe concept of frequency is the key to understanding RF, because almost everything in the RF world is frequency-dependent. Signals can be distinguished on the basis of their different frequencies, and RF devices are almost always characterized by the range of frequencies they can generate, measure or handle.\n\nThe range of frequencies used is also the most common way to distinguish one wireless application from another. This is achieved using the concept of frequency band that is a standard way to name a specific range of frequencies. A list of RF bands of common use is given here:\n\nHF\nHigh Frequency\n3 MHz - 30 MHz\nVHF\nVery High Frequency\n30 MHz - 300 MHz\nUHF\nUltra High Frequency\n300 MHz - 3 GHz\n\nSHF\nSuper High Frequency\n3 GHz - 30 GHz\nEHF\nExtra High Frequency\n30 GHz - 300 GHz\n\nWhile for the microwave range a more detailed band list is this one:\n\nL band 1GHz - 2 GHz\nS band 2GHz - 4GHz C\nband 4GHz - 8GHz X\nband 8GHz - 12GHz\nKu band 12GHz - 18GHz K\nband 18GHz - 27GHz Ka\nband 27GHz - 40GHz\n\nThe bands we are mostly interested in for this handbook are the ISM (Industrial, Scientific and Medical) radio bands that were originally reserved internationally for non- commercial use of RF electromagnetic fields for industrial, scientific and medical purposes. The ISM bands are defined by the ITU-T in S5.138 and S5.150 of the Radio Regulations and are used for license-free error-tolerant digital communications applications such as wireless LANs and Bluetooth:\n\n“900MHz” ISM band\n902MHz - 928MHz (Americas only)\n“2.4GHz” ISM band\n2400MHz - 2483.5MHz\n”5GHz” ISM band\n5725MHz - 5875MHz\n\nMany other RF bands and possible classifications and definitions exist, that we will not consider here.\n\nTogether with the concept of frequency, there is another useful one: the bandwidth. While in the telecommunications world the term bandwidth has a general meaning of how much information can be carried in a given period of time (usually a second) over a wired or wireless communications link, in the RF world the bandwidth is the width of the range of frequencies that an electronic signal occupies on a given transmission medium. Any RF signal has a bandwidth, expressed in terms of the difference between the highestfrequency signal component and the lowest-frequency signal component. A typical voice transmission like a phone call has a bandwidth of approximately 3 kHz; a stereo musical signal like a FM radio broadcast has a bandwidth of 200 KHz; an analog television (TV) broadcast video signal has a bandwidth of 6MHz.\n\nWavelength\n\nThe wavelength is the distance a radio wave will travel during one cycle. The formula which relates the wavelength to the frequency is the following:\n\nλ=\n\nWhere λ is the wavelength, expressed in meters, c is the speed of light, which is exactly 299793,07 meters/second, and f is the frequency.\n\nFollowing is a table with the wavelength for different ISM frequencies:\n\nFrequency\nWavelength\n900 MHz\n0.33 m\n2.4 GHz\n0.125 m\n5.0 GHz\n0.06 m\n\nThe speed of propagation at a certain frequency in a coaxial cable is slower than in air, so the wavelength is shorter. The velocity of propagation of electromagnetic waves in coaxial cables is usually given as a percentage of the free space velocity, and it is different for different types of coaxial cables, and is called Velocity Factor (VF).\n\nAmplitude and power\nThe amplitude of an RF signal, measured in Volts, is not of common use in the RF world, while the related concept of power of a signal is much more used and useful.\n\nThe power of a constant low-frequency signal is measured in Watts, symbolized by W, and is the product of the amplitude (or voltage, measured in Volts) and the current (measured in Amperes). One watt is also the power resulting from an energy dissipation, conversion, or storage process equivalent to one Joule per second. At high frequencies, in which energy is stored and released (as well as dissipated or converted), the relation between power, amplitude and current is more complex.\n\nIn a DC circuit, a source of E volts, delivering I Amperes, produces P Watts according to the formula:\nP = E I\n\nWhen a current of I Amperes (A) passes through a resistance of R Ohms (Ω), then the power in Watts dissipated or converted by that component is given by:\nP = I²R\n\nWhen a potential difference of E Volts appears across a component having a resistance of R Ohms, then the power in Watts dissipated or converted by that component is given by:\nP = E²/R\n\nIn a DC circuit, power is a scalar (one-dimensional) quantity. In the general RF case, the determination of power requires two dimensions, because RF power is a vector quantity. Assuming there is no reactance (opposition to RF but not to DC) in an RF circuit, the power can be calculated according to the above formulas for DC, using root- meansquare values for the alternating current and voltage. If reactance exists, some power is alternately stored and released by the system. This is called apparent power or reactive power. The resistance dissipates power as heat or converts it to some other tangible form; this is called true power. The vector combination of reactance and resistance is known as impedance.\n\nDecibels and dB math\nThe decibel (abbreviated as dB) is a logarithmic expression of the ratio between the power, voltage, or current of two signals. A decibel is one-tenth of a Bel, a seldom-used unit named for Alexander Graham Bell.\n\nSuppose a signal has a power of P1 watts, and a second signal has a power of P2 watts. Then the power ratio in decibels, symbolized PdB, is:\n\nPdB = 10 log10 (P2 / P1)\n\nDecibels can also be calculated in terms of the effective voltage if the load impedance remains constant. Suppose a signal has an RMS (root mean- square) voltage of V1 across a load, and a second signal has an RMS voltage of V2 across another load having the same impedance. Then the voltage amplitude difference in decibels, symbolized VdB, is:\n\nVdB = 20 log10 (V2 / V1)\n\nWhen a decibel figure is positive, then the second signal is stronger than the first signal and the power ratio is called gain. When a decibel figure is negative, then the second signal is weaker than the first signal and the power ratio is called loss. In amplifiers, the gain, also called the amplification factor, is often expressed in decibels.\n\nFor example, if a signal at the output of an amplifier is 100 times bigger then the signal at its input, the amplifier has a gain of 100 or, using the definition of decibel, of 20 dB. Some useful values to remember are:\n\n+3 dB\nmeans two times bigger\n+10 dB\nmeans ten times bigger\n- 3 dB means one half -10 dB means one tenth\n\nTo express power using decibels we need a specific power to be assumed as a reference. In the RF world the common standard is to refer powers to 1 mW (0.001 Watts). Such power ratio, expressed in decibels, is called dBm. Following the definition of dB, we have:\n\nPdBm = 10 log10 (PWatts / 1 mW)\n\nA table of correspondence between Watts and dBm is given here:\n\n1 µW\n= -30 dBm\n10 µW\n= -20 dBm\n100 µW\n= -10 dBm\n1 mW\n= 0 dBm\n10 mW\n= 10 dBm\n100 mW\n= 20 dBm\n1 W\n= 30 dBm\n10 W\n= 40 dBm\n100 W\n= 50 dBm\n\nThe advantage of using decibels instead of Watts to express the power of a signal along an RF chain (a chain composed by RF devices like transmitters, receivers, cables, amplifiers, attenuators, measurement instruments, loads, etc.) is that instead of dividing or multiplying powers to take care of amplifications and attenuations, we just add or subtract the gains and the losses expressed in decibels. An example follows:\n\nTransmitter Amplifier Receiver"
+              },
+              {
+                "id": "functionalBlock_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/general/fig_007.webp",
+                "imageFiles": [
+                  "images/general/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_010",
+                "type": "text",
+                "order": 10,
+                "text": "Using amplification and attenuation factors and expressing the powers in Watts, we obtain the value of the power at the receiver’s input in this way:\n\nPReceiver = PTransmitter\n(1/ AttenuationCable1)\nAmplification\n(1/AttenuationCable2)\n\nIf we use dB to express the gains and the losses and dBm to express the powers, the calculation becomes a simple addition:\n\nPReceiver = PTransmitter + LossCable1 + GainAmplifier + LossCable2\n\nThe procedure of adding gains and losses to obtain the resulting power for an RF chain is very common and is called Power Budget Calculation.\n\nTransmission Lines"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "PC BASED CONTROL\n\nHardware Connections for Insertion Loss (S21) Measurement:\n\n1. Connect the RF Source of Panel (RF OUT) to the port 1 of the transmission line module using SMA 50 ohm 50cm Cable (i.e. signal generated by RFL-MMTLT RF Signal Generator is applied as input to the transmission line)\n2. Connect the RF detector of Panel (RF IN) to the RFL-MMTLT port 3 of transmission line assembly using SMA 50 ohm 2meter Cable"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_040.webp",
+                "imageFiles": [
+                  "images/exp4/fig_040.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "4. Do not connect anything at Port 2 (moving Probe).\n5. Do not connect anything at motor terminal Located on transmission line Jig.\n5. Turn on the RFL-MMTLT System, Apply Power using Power Cable and switch ON the Trainer Kit using Power ON switch present backside the trainer kit. Display will show following messages"
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp4/fig_041.webp",
+                "imageFiles": [
+                  "images/exp4/fig_041.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "6. Press MENU button on Front Control unit.\n7. Select Control Mode. Press MENU key for PC control mode.\n8. Connect the USB Cable between the Control Unit and PC."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp4/fig_042.webp",
+                "imageFiles": [
+                  "images/exp4/fig_042.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "9.\nMake sure that Software is running and press ENTER."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp4/fig_043.webp",
+                "imageFiles": [
+                  "images/exp4/fig_043.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "10. Display will show Software Control Mode Selected throughout the experiment.."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp4/fig_044.webp",
+                "imageFiles": [
+                  "images/exp4/fig_044.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "Double click the RFL- MMTLT icon to Run the Software in PC"
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp4/fig_045.webp",
+                "imageFiles": [
+                  "images/exp4/fig_045.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "image",
+                "order": 13,
+                "imageFile": "images/exp4/fig_046.webp",
+                "imageFiles": [
+                  "images/exp4/fig_046.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_014",
+                "type": "text",
+                "order": 14,
+                "text": "Select COM PORT: - Below picture shows the selection of com port. Click refresh button to update the COM port."
+              },
+              {
+                "id": "procedure_015",
+                "type": "image",
+                "order": 15,
+                "imageFile": "images/exp4/fig_047.webp",
+                "imageFiles": [
+                  "images/exp4/fig_047.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_016",
+                "type": "text",
+                "order": 16,
+                "text": "Set the RFL-MMTLT to below settings\n1. Turn on the system\n2. Select the PC mode\n\nPC→OPEN GUI→SELECTS COM PORT →MENU BAR→OPERATING MODE→TRANSMISSION LINE →S-PARAMETERS (S21)\n\nS21 Measurement\n- Enter the start 250MHz and stop 1000MHz frequency for the Microstrip Transmission line.\n- Run the system\n- After completion of sweep of frequency, the graph appears on screen insert Markers and note down reading."
+              },
+              {
+                "id": "procedure_017",
+                "type": "image",
+                "order": 17,
+                "imageFile": "images/exp4/fig_048.webp",
+                "imageFiles": [
+                  "images/exp4/fig_048.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_018",
+                "type": "text",
+                "order": 18,
+                "text": "Hardware Connections for Insertion loss (S12) Measurement:\n\n1. Connect the RF Source of Panel (RF OUT) to the port 3 of the transmission line module using SMA 50 ohm 1 meter Cable (i.e. signal generated by RFL-MMTLT RF Signal Generator is applied as input to the transmission line)\n2. Connect the RF detector of Panel (RF IN) to the RFL-MMTLT port 1 of transmission line assembly using SMA 50 ohm 2 meter Cable"
+              },
+              {
+                "id": "procedure_019",
+                "type": "image",
+                "order": 19,
+                "imageFile": "images/exp4/fig_049.webp",
+                "imageFiles": [
+                  "images/exp4/fig_049.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_020",
+                "type": "text",
+                "order": 20,
+                "text": "4. Do not connect anything at Port 2 (moving Probe).\n5. Do not connect anything at motor terminal Located on transmission line Jig.\n\nSet the RFL-MMTLT to below settings\n- Turn on the system\n- Select the PC mode\n\nPC→OPEN GUI→SELECTS COM PORT →MENU BAR→OPERATING MODE→TRANSMISSION LINE →S-PARAMETERS (S12)\n\nS12 Measurement\n\n- Enter the start 250MHz and stop 1000MHz frequency for the Microstrip Transmission line.\n- Run the system\n- After completion of sweep of frequency, the graph appears on screen Insert Markers and note down reading."
+              },
+              {
+                "id": "procedure_021",
+                "type": "image",
+                "order": 21,
+                "imageFile": "images/exp4/fig_050.webp",
+                "imageFiles": [
+                  "images/exp4/fig_050.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_022",
+                "type": "text",
+                "order": 22,
+                "text": "Hardware Connections for Scattering Parameters S11 and S22 Measurement:\n\nSET-UP Required:"
+              },
+              {
+                "id": "procedure_023",
+                "type": "table",
+                "order": 23,
+                "columns": [
+                  "Item",
+                  "RFL- MMTLT",
+                  "SMA TO SMA Coaxial cable",
+                  "PC with GUI",
+                  "Three-port Directional coupler",
+                  "Termination 50-Ohm"
+                ],
+                "rows": [
+                  [
+                    "Ref Pic.",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ""
+                  ],
+                  [
+                    "Qty",
+                    "1",
+                    "3",
+                    "",
+                    "1",
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp4/fig_051.webp",
+                "imageFiles": [
+                  "images/exp4/fig_051.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_025",
+                "type": "image",
+                "order": 25,
+                "imageFile": "images/exp4/fig_052.webp",
+                "imageFiles": [
+                  "images/exp4/fig_052.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_026",
+                "type": "text",
+                "order": 26,
+                "text": "FLOW Chart:-"
+              },
+              {
+                "id": "procedure_027",
+                "type": "image",
+                "order": 27,
+                "imageFile": "images/exp4/fig_053.webp",
+                "imageFiles": [
+                  "images/exp4/fig_053.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_028",
+                "type": "text",
+                "order": 28,
+                "text": "Reflection (S11) Measurement:\n\nStep 1. Forward power Measurement\n\n1. “RF OUT PORT” of MMTLT panel is connected to IN of directional coupler using SMA 50cm coaxial cable.\n2. “RF IN PORT” of MMTLT panel is connected to CPL of directional coupler using SMA 2meter coaxial cable.\n3. The transmission line Port1 is connect to OUT of directional coupler using SMA 50cm coaxial cable\n4. Connect 50 Ohm termination to transmission line Port3."
+              },
+              {
+                "id": "procedure_029",
+                "type": "image",
+                "order": 29,
+                "imageFile": "images/exp4/fig_054.webp",
+                "imageFiles": [
+                  "images/exp4/fig_054.webp"
+                ],
+                "caption": "Fig.Measurement Connection Setup for Forward Power Measurement (S11)"
+              },
+              {
+                "id": "procedure_030",
+                "type": "text",
+                "order": 30,
+                "text": "Set the RFL-MMTLT to below settings\n- Turn on the system\n- Select the PC mode\n\nPC→OPEN GUI→SELECTS COM PORT →MENU BAR→OPERATING MODE→TRANSMISSION LINE →S-PARAMETERS (S11)\n\n1. Enter the start 250MHz & stop frequency 1500MHz for DUT Microstrip Transmission line.\n2. Run the system.\n3. After completion of sweep of frequency, the forward power will be stored in processor.\n4. The next step software will show pop-up screen for reflected power measurement.\n\nStep 2. Reflected power Measurement\n\n5. “RF OUT PORT” of MMTLT panel is connected to OUT of directional coupler using SMA 50cm coaxial cable\n6. The transmission line Port1 connect to IN of directional coupler using SMA 50cm coaxial cable.\n7. “RF IN PORT” of MMTLT panel is already connected to CPL OUT of coupler using SMA cable. (don’t change it)\n8. Click ok to RUN the system (do not change frequency settings!!)\n9. After completion of sweep of frequency, the reflected power will be stored in processor and then software will show pop up screen the return loss graph."
+              },
+              {
+                "id": "procedure_031",
+                "type": "image",
+                "order": 31,
+                "imageFile": "images/exp4/fig_055.webp",
+                "imageFiles": [
+                  "images/exp4/fig_055.webp"
+                ],
+                "caption": "Fig. Measurement Connection Setup for Reflected Power Measurement"
+              },
+              {
+                "id": "procedure_032",
+                "type": "text",
+                "order": 32,
+                "text": "Step3. RETURN LOSS (S11) Measurement\n\nAfter successful completion of step 8, the software will show the return loss (S11) graph.\n10. Return Loss graph calculated using Forward & Reflected power measurement ratio.\n11. The graph appeared on the screen is frequency Vs power (s11).\n12. To Plot VSWR and Impedance Graph Click on VSWR and Impedance option.\n- After completion of sweep of frequency, the graph appears on screen Insert Markers and note down reading."
+              },
+              {
+                "id": "procedure_033",
+                "type": "image",
+                "order": 33,
+                "imageFile": "images/exp4/fig_056.webp",
+                "imageFiles": [
+                  "images/exp4/fig_056.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_034",
+                "type": "text",
+                "order": 34,
+                "text": "13. To Plot Impedance Graph, Click on Impedance option. Below impedance graph display"
+              },
+              {
+                "id": "procedure_035",
+                "type": "image",
+                "order": 35,
+                "imageFile": "images/exp4/fig_057.webp",
+                "imageFiles": [
+                  "images/exp4/fig_057.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_036",
+                "type": "text",
+                "order": 36,
+                "text": "Reflection (S22) Measurement:\n\nStep 1. Forward power Measurement\n\n1. “RF OUT PORT” of MMTLT Panel is connected to IN of directional coupler using SMA 50cm coaxial cable\n2. The transmission line Port3 is connect to OUT of directional coupler using SMA 50cm coaxial cable.\n3. “RF IN PORT” of MMTLT panel is connected to CPL of directional coupler using SMA 2m cable.\n4. Connect 50 Ohm termination to transmission line Port1."
+              },
+              {
+                "id": "procedure_037",
+                "type": "image",
+                "order": 37,
+                "imageFile": "images/exp4/fig_058.webp",
+                "imageFiles": [
+                  "images/exp4/fig_058.webp"
+                ],
+                "caption": "Fig.Measurement Connection Setup for Forward Power Measurement (S22)"
+              },
+              {
+                "id": "procedure_038",
+                "type": "text",
+                "order": 38,
+                "text": "Set the RFL-MMTLT to below settings\n- Turn on the system\n- Select the PC mode\n\nPC→OPEN GUI→SELECTS COM PORT →MENU BAR→OPERATING MODE→TRANSMISSION LINE →S-PARAMETERS (S22)\n\n1. Enter the start 250MHz & stop frequency 1500MHz for DUT Microstrip Transmission line.\n2. Run the system.\n3. After completion of sweep of frequency, the forward power will be stored in processor and then software will show pop-up screen for reflected power measurement (Step 2).\n\nStep 2. Reflected power Measurement\n\n4. “RF OUT PORT” of MMTLT panel is connected to OUT of directional coupler using SMA 50cm coaxial cable.\n5. The transmission line Port3 is connect to IN of directional coupler using SMA 50cm cable.\n6. “RF IN PORT” of MMTLT panel is already connected to CPL OUT of coupler using SMA cable. (don’t change it)\n7. Click ok to RUN the system (do not change frequency settings!!)\n8. After completion of sweep of frequency, the reflected power will be stored in processor and then software will show pop up return loss graph."
+              },
+              {
+                "id": "procedure_039",
+                "type": "image",
+                "order": 39,
+                "imageFile": "images/exp4/fig_059.webp",
+                "imageFiles": [
+                  "images/exp4/fig_059.webp"
+                ],
+                "caption": "Fig.Measurement Connection Setup for Reflected Power Measurement (S22)"
+              },
+              {
+                "id": "procedure_040",
+                "type": "text",
+                "order": 40,
+                "text": "Step3. RETURN LOSS (S11) Measurement\nAfter successful completion of step 8, the software will show the return loss (S11) graph.\n\n9. Return Loss graph calculated using Forward & Reflected power measurement ratio.\n10. The graph appeared on the screen is frequency Vs power (s11).\n11. To Plot VSWR and Impedance Graph Click on VSWR and Impedance option.\n- After completion of sweep of frequency, the graph appears on screen Insert Markers and note down reading."
+              },
+              {
+                "id": "procedure_041",
+                "type": "image",
+                "order": 41,
+                "imageFile": "images/exp4/fig_060.webp",
+                "imageFiles": [
+                  "images/exp4/fig_060.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_042",
+                "type": "text",
+                "order": 42,
+                "text": "12. To Plot Impedance Graph, Click on Impedance option. Below impedance graph display"
+              },
+              {
+                "id": "procedure_043",
+                "type": "image",
+                "order": 43,
+                "imageFile": "images/exp4/fig_061.webp",
+                "imageFiles": [
+                  "images/exp4/fig_061.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "List of equipment’s needed for performing the experiments"
+              },
+              {
+                "id": "equipments_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "DUT, Equipment’s and Accessories",
+                  "Model Name",
+                  "Quantity"
+                ],
+                "rows": [
+                  [
+                    "Micro strip transmission line",
+                    "Transmission Line JIG",
+                    "1"
+                  ],
+                  [
+                    "RFL-MMTLT Control Unit",
+                    "Control Unit",
+                    "1"
+                  ],
+                  [
+                    "cables",
+                    "SMA Cable -2meter SMA Cable – 1 meter",
+                    "1 2"
+                  ],
+                  [
+                    "Directional Coupler",
+                    "Directional Coupler",
+                    "1"
+                  ],
+                  [
+                    "Software",
+                    "Transmission Line Software on PC",
+                    "1"
+                  ]
+                ]
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "1.Microstrip Transmission Line"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "250MHz TO 1500MHz"
+                    ],
+                    [
+                      "2.",
+                      "Type of device",
+                      "Passive"
+                    ],
+                    [
+                      "3.",
+                      "3nd and 7th Harmonic level",
+                      "negligible"
+                    ],
+                    [
+                      "4.",
+                      "Characteristics impedance",
+                      "50 ohms"
+                    ],
+                    [
+                      "5",
+                      "Source Type",
+                      "PLL Synthesized"
+                    ],
+                    [
+                      "6.",
+                      "Power",
+                      "+9dBm"
+                    ],
+                    [
+                      "7.",
+                      "Resolution",
+                      "150 KHz"
+                    ],
+                    [
+                      "8.",
+                      "Copper thickness",
+                      "1oz (35um)"
+                    ],
+                    [
+                      "9.",
+                      "Power handling capacity",
+                      "+30dBm"
+                    ],
+                    [
+                      "10.",
+                      "Detector Type",
+                      "Dual Log Type"
+                    ],
+                    [
+                      "11.",
+                      "Connector",
+                      "SMA female, (Jack)"
+                    ],
+                    [
+                      "12.",
+                      "Length of Transmission line",
+                      "590mm"
+                    ],
+                    [
+                      "13.",
+                      "Sensing Probe Resolution",
+                      "1mm"
+                    ],
+                    [
+                      "14.",
+                      "Probe Output",
+                      "dBm/ uW/ mV"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "2. Directional Coupler"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "20 to 3000 MHz"
+                    ],
+                    [
+                      "2.",
+                      "Number of port",
+                      "3"
+                    ],
+                    [
+                      "3.",
+                      "Result/graph plotting",
+                      "S11, Z, VSWR"
+                    ],
+                    [
+                      "4.",
+                      "Min VSWR detection",
+                      "1.18:1"
+                    ],
+                    [
+                      "5.",
+                      "Impedance",
+                      "50 Ω"
+                    ],
+                    [
+                      "6.",
+                      "Minimum return loss(S11)",
+                      "-30dB"
+                    ],
+                    [
+                      "7.",
+                      "Power handling",
+                      "1W"
+                    ],
+                    [
+                      "8.",
+                      "Temperature range",
+                      "0 to 55"
+                    ],
+                    [
+                      "9.",
+                      "Measurement error in terms of frequency",
+                      "±2.56 dB"
+                    ],
+                    [
+                      "10.",
+                      "Measurement error in terms of power",
+                      "±20 MHz"
+                    ],
+                    [
+                      "11.",
+                      "Directivity",
+                      "20dB"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "table",
+                  "order": 6,
+                  "columns": [
+                    "Sr. No.",
+                    "Description",
+                    "Quantity"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Transmission line - JIG",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Transmission line –Control Unit",
+                      "01"
+                    ],
+                    [
+                      "3",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable-2meter",
+                      "01"
+                    ],
+                    [
+                      "4",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable- 1 meter",
+                      "02"
+                    ],
+                    [
+                      "5",
+                      "Directional Coupler",
+                      "01"
+                    ],
+                    [
+                      "6",
+                      "USB A Male to USB B Male cable",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Power Cord",
+                      "01"
+                    ],
+                    [
+                      "8",
+                      "9 pin D type male to female cable",
+                      "01"
+                    ],
+                    [
+                      "9",
+                      "9 pin D Type Male to DIN ( Male ) Connector Cable",
+                      "01"
+                    ],
+                    [
+                      "10",
+                      "Standard Terminations (Open, Short , Load )",
+                      "01"
+                    ],
+                    [
+                      "11",
+                      "Software on Pen Drive",
+                      "01"
+                    ],
+                    [
+                      "12",
+                      "Experimental manual",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "Determination of unknown frequency using transmission line",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Determination of the unknown frequency\n\nDetermination of guided wavelength.\nDetermination of frequency using minima method."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_003",
+                "type": "table",
+                "order": 3,
+                "columns": [],
+                "rows": [
+                  [
+                    "1",
+                    "Transmission line JIG with motor",
+                    ""
+                  ],
+                  [
+                    "2",
+                    "RFL-MMTLT Control Unit",
+                    ""
+                  ],
+                  [
+                    "3",
+                    "PC based control using software",
+                    ""
+                  ],
+                  [
+                    "4",
+                    "Directional Coupler",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "functionalBlock_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/general/fig_004.webp",
+                "imageFiles": [
+                  "images/general/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/general/fig_005.webp",
+                "imageFiles": [
+                  "images/general/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/general/fig_006.webp",
+                "imageFiles": [
+                  "images/general/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_008",
+                "type": "text",
+                "order": 8,
+                "text": "RF BASICS\n\nThe technology involving the generation, the manipulation, the transmission and the reception of radio waves, and the use of these to transmit information (both in analog and digital way), is called RF technology or, nowadays, wireless technology. The literal meaning of RF is Radio Frequency, but this term is often use in the figurative sense of “anything related to electromagnetic signals”.\n\nAn electromagnetic or RF signal is a controlled variation of electrical energy over time. The simplest example of such a variation is when the intensity of the electric field grows to some maximum, then goes back to zero, becoming negative and reaching some minimum value, before returning back to zero and then starting the process again, following the shape of the trigonometric function called sine. The sine wave is the basic example of a signal that can be generated, transmitted and received with RF equipment. It may be characterized by its frequency and its amplitude:\n- the frequency is the number of times a signal goes through a complete “up and down” cycle in one second of time, and is measured in Hertz (being 1 Hz the frequency of a signal that makes a complete cycle every second);\n- the amplitude of a signal is the difference between its maximum and its minimum value during one cycle. It is measured with the same unit used for the intensity of the electric field, the Volt (V), and is related with the strength, or power, of the signal.\n\nThe units used to measure frequency and amplitude may become inadequate when the numeric values of such quantities become very small or very big, so that a different notation is needed, called the scientific notation, that use the powers of ten to multiply the values. It gives also standard names to the many prefixes associated with these multiplying factors.\n\nSome are listed here:\n\nmilli (m) 1/1000\n10 to the power of -3 ex.: 1 mV\nmicro (µ) 1/1000000 10 to the power of -6 ex.: 1 µV kilo\n(k)\n1000\n10 to the power of 3 ex.: 1 kHz\nMega (M) 1 million 10 to the power of 6 ex.: 1 MHz\nGiga (G) 1 billion 10 to the power of 9 ex.: 1 GHz\n\nFrequency, bands and bandwidth\nThe concept of frequency is the key to understanding RF, because almost everything in the RF world is frequency-dependent. Signals can be distinguished on the basis of their different frequencies, and RF devices are almost always characterized by the range of frequencies they can generate, measure or handle.\n\nThe range of frequencies used is also the most common way to distinguish one wireless application from another. This is achieved using the concept of frequency band that is a standard way to name a specific range of frequencies. A list of RF bands of common use is given here:\n\nHF\nHigh Frequency\n3 MHz - 30 MHz\nVHF\nVery High Frequency\n30 MHz - 300 MHz\nUHF\nUltra High Frequency\n300 MHz - 3 GHz\n\nSHF\nSuper High Frequency\n3 GHz - 30 GHz\nEHF\nExtra High Frequency\n30 GHz - 300 GHz\n\nWhile for the microwave range a more detailed band list is this one:\n\nL band 1GHz - 2 GHz\nS band 2GHz - 4GHz C\nband 4GHz - 8GHz X\nband 8GHz - 12GHz\nKu band 12GHz - 18GHz K\nband 18GHz - 27GHz Ka\nband 27GHz - 40GHz\n\nThe bands we are mostly interested in for this handbook are the ISM (Industrial, Scientific and Medical) radio bands that were originally reserved internationally for non- commercial use of RF electromagnetic fields for industrial, scientific and medical purposes. The ISM bands are defined by the ITU-T in S5.138 and S5.150 of the Radio Regulations and are used for license-free error-tolerant digital communications applications such as wireless LANs and Bluetooth:\n\n“900MHz” ISM band\n902MHz - 928MHz (Americas only)\n“2.4GHz” ISM band\n2400MHz - 2483.5MHz\n”5GHz” ISM band\n5725MHz - 5875MHz\n\nMany other RF bands and possible classifications and definitions exist, that we will not consider here.\n\nTogether with the concept of frequency, there is another useful one: the bandwidth. While in the telecommunications world the term bandwidth has a general meaning of how much information can be carried in a given period of time (usually a second) over a wired or wireless communications link, in the RF world the bandwidth is the width of the range of frequencies that an electronic signal occupies on a given transmission medium. Any RF signal has a bandwidth, expressed in terms of the difference between the highestfrequency signal component and the lowest-frequency signal component. A typical voice transmission like a phone call has a bandwidth of approximately 3 kHz; a stereo musical signal like a FM radio broadcast has a bandwidth of 200 KHz; an analog television (TV) broadcast video signal has a bandwidth of 6MHz.\n\nWavelength\n\nThe wavelength is the distance a radio wave will travel during one cycle. The formula which relates the wavelength to the frequency is the following:\n\nλ=\n\nWhere λ is the wavelength, expressed in meters, c is the speed of light, which is exactly 299793,07 meters/second, and f is the frequency.\n\nFollowing is a table with the wavelength for different ISM frequencies:\n\nFrequency\nWavelength\n900 MHz\n0.33 m\n2.4 GHz\n0.125 m\n5.0 GHz\n0.06 m\n\nThe speed of propagation at a certain frequency in a coaxial cable is slower than in air, so the wavelength is shorter. The velocity of propagation of electromagnetic waves in coaxial cables is usually given as a percentage of the free space velocity, and it is different for different types of coaxial cables, and is called Velocity Factor (VF).\n\nAmplitude and power\nThe amplitude of an RF signal, measured in Volts, is not of common use in the RF world, while the related concept of power of a signal is much more used and useful.\n\nThe power of a constant low-frequency signal is measured in Watts, symbolized by W, and is the product of the amplitude (or voltage, measured in Volts) and the current (measured in Amperes). One watt is also the power resulting from an energy dissipation, conversion, or storage process equivalent to one Joule per second. At high frequencies, in which energy is stored and released (as well as dissipated or converted), the relation between power, amplitude and current is more complex.\n\nIn a DC circuit, a source of E volts, delivering I Amperes, produces P Watts according to the formula:\nP = E I\n\nWhen a current of I Amperes (A) passes through a resistance of R Ohms (Ω), then the power in Watts dissipated or converted by that component is given by:\nP = I²R\n\nWhen a potential difference of E Volts appears across a component having a resistance of R Ohms, then the power in Watts dissipated or converted by that component is given by:\nP = E²/R\n\nIn a DC circuit, power is a scalar (one-dimensional) quantity. In the general RF case, the determination of power requires two dimensions, because RF power is a vector quantity. Assuming there is no reactance (opposition to RF but not to DC) in an RF circuit, the power can be calculated according to the above formulas for DC, using root- meansquare values for the alternating current and voltage. If reactance exists, some power is alternately stored and released by the system. This is called apparent power or reactive power. The resistance dissipates power as heat or converts it to some other tangible form; this is called true power. The vector combination of reactance and resistance is known as impedance.\n\nDecibels and dB math\nThe decibel (abbreviated as dB) is a logarithmic expression of the ratio between the power, voltage, or current of two signals. A decibel is one-tenth of a Bel, a seldom-used unit named for Alexander Graham Bell.\n\nSuppose a signal has a power of P1 watts, and a second signal has a power of P2 watts. Then the power ratio in decibels, symbolized PdB, is:\n\nPdB = 10 log10 (P2 / P1)\n\nDecibels can also be calculated in terms of the effective voltage if the load impedance remains constant. Suppose a signal has an RMS (root mean- square) voltage of V1 across a load, and a second signal has an RMS voltage of V2 across another load having the same impedance. Then the voltage amplitude difference in decibels, symbolized VdB, is:\n\nVdB = 20 log10 (V2 / V1)\n\nWhen a decibel figure is positive, then the second signal is stronger than the first signal and the power ratio is called gain. When a decibel figure is negative, then the second signal is weaker than the first signal and the power ratio is called loss. In amplifiers, the gain, also called the amplification factor, is often expressed in decibels.\n\nFor example, if a signal at the output of an amplifier is 100 times bigger then the signal at its input, the amplifier has a gain of 100 or, using the definition of decibel, of 20 dB. Some useful values to remember are:\n\n+3 dB\nmeans two times bigger\n+10 dB\nmeans ten times bigger\n- 3 dB means one half -10 dB means one tenth\n\nTo express power using decibels we need a specific power to be assumed as a reference. In the RF world the common standard is to refer powers to 1 mW (0.001 Watts). Such power ratio, expressed in decibels, is called dBm. Following the definition of dB, we have:\n\nPdBm = 10 log10 (PWatts / 1 mW)\n\nA table of correspondence between Watts and dBm is given here:\n\n1 µW\n= -30 dBm\n10 µW\n= -20 dBm\n100 µW\n= -10 dBm\n1 mW\n= 0 dBm\n10 mW\n= 10 dBm\n100 mW\n= 20 dBm\n1 W\n= 30 dBm\n10 W\n= 40 dBm\n100 W\n= 50 dBm\n\nThe advantage of using decibels instead of Watts to express the power of a signal along an RF chain (a chain composed by RF devices like transmitters, receivers, cables, amplifiers, attenuators, measurement instruments, loads, etc.) is that instead of dividing or multiplying powers to take care of amplifications and attenuations, we just add or subtract the gains and the losses expressed in decibels. An example follows:\n\nTransmitter Amplifier Receiver"
+              },
+              {
+                "id": "functionalBlock_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/general/fig_007.webp",
+                "imageFiles": [
+                  "images/general/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_010",
+                "type": "text",
+                "order": 10,
+                "text": "Using amplification and attenuation factors and expressing the powers in Watts, we obtain the value of the power at the receiver’s input in this way:\n\nPReceiver = PTransmitter\n(1/ AttenuationCable1)\nAmplification\n(1/AttenuationCable2)\n\nIf we use dB to express the gains and the losses and dBm to express the powers, the calculation becomes a simple addition:\n\nPReceiver = PTransmitter + LossCable1 + GainAmplifier + LossCable2\n\nThe procedure of adding gains and losses to obtain the resulting power for an RF chain is very common and is called Power Budget Calculation.\n\nTransmission Lines"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "PC BASED CONTROL: -\n\nHardware Connections: -\nMake the Hardware Connections as per the Instructions given in Experiment No 1.\n\nDouble click the RFL- MMTLT icon to Run the Software in PC"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_062.webp",
+                "imageFiles": [
+                  "images/exp5/fig_062.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp5/fig_063.webp",
+                "imageFiles": [
+                  "images/exp5/fig_063.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_004",
+                "type": "text",
+                "order": 4,
+                "text": "Select transmission line parameter as shown below"
+              },
+              {
+                "id": "procedure_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp5/fig_064.webp",
+                "imageFiles": [
+                  "images/exp5/fig_064.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_006",
+                "type": "text",
+                "order": 6,
+                "text": "Select resolution and frequency 1mm & 900MHz respectively"
+              },
+              {
+                "id": "procedure_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp5/fig_065.webp",
+                "imageFiles": [
+                  "images/exp5/fig_065.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_008",
+                "type": "text",
+                "order": 8,
+                "text": "Click on RUN button to start experiment\n\n- When we press RUN button motor starts running and signal sensing probe at port2 starts moving from 0cm of transmission line towards 59cm (Total 600mm). After completion of this distance moving probe returns back to 0cm position.\n\nNote: During start of experiment, if moving probe position is not at 0cm, you can still RUN the experiment. It automatically comes to 0cm i.e. home position and then starts the experiment.\n\nThe sensor probe takes some minutes to complete its full rotation from generator to load The graph will display on screen. Save the graph on computer."
+              },
+              {
+                "id": "procedure_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp5/fig_066.webp",
+                "imageFiles": [
+                  "images/exp5/fig_066.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_010",
+                "type": "text",
+                "order": 10,
+                "text": "- To save the image of wave go to file>save as>Image File\n- To save the excel data of wave go to file>save as>CSV File\n- Now repeat the same procedure to take readings for frequency 800MHz and 1000MHz\n- Save multiple frequency waves in CSV for to particular location and the compare all the graphs\n- To compare the graphs, go to Settings>plot comparison\n- Browse the graphs you want to compare and observe the waves on software."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp5/fig_067.webp",
+                "imageFiles": [
+                  "images/exp5/fig_067.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_002",
+                "type": "text",
+                "order": 2,
+                "text": "STEP1\n\nConsider any two adjacent minima and maxima\n\noLocation of movable port = 2^(nd) minima (cm) oLocation of movable port= 3^(rd) minima (cm)\n\n(Consider any adjacent combination of minima or maxima.eg; - 2minima & 3^(rd) minima or 2^(d) maxima & 3^(rd) maxima)\n\nStep2\n\nCalculation of guided wavelength\n\nλg =2*(2^(nd) minima-3^(rd) minima) ------- cm\n\nSTEP3\n\nCalculation of unknown frequency"
+              },
+              {
+                "id": "observation_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp5/fig_068.webp",
+                "imageFiles": [
+                  "images/exp5/fig_068.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_004",
+                "type": "text",
+                "order": 4,
+                "text": "Set the following specification & repeat the procedure"
+              },
+              {
+                "id": "observation_005",
+                "type": "table",
+                "order": 5,
+                "columns": [
+                  "Given frequency (MHz)",
+                  "900 MHz",
+                  "800 MHz",
+                  "1000 MHz"
+                ],
+                "rows": [
+                  [
+                    "Calculated Frequency from transmission Line (MHz)",
+                    "",
+                    "",
+                    ""
+                  ]
+                ]
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "List of equipment’s needed for performing the experiments"
+              },
+              {
+                "id": "equipments_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "DUT, Equipment’s and Accessories",
+                  "Model Name",
+                  "Quantity"
+                ],
+                "rows": [
+                  [
+                    "Micro strip transmission line",
+                    "Transmission line JIG",
+                    "1"
+                  ],
+                  [
+                    "RFL-MMTLT Control Unit",
+                    "RFL-MMTL Control Unit",
+                    "1"
+                  ],
+                  [
+                    "Cables",
+                    "SMA Cable – 1 meter SMA Cable -2meter 9 Pin D Type Male to Female Cable 9 Pin D Type Male to DIN Connector Cable",
+                    "1 1 1 1"
+                  ],
+                  [
+                    "Termination",
+                    "Load",
+                    "1"
+                  ],
+                  [
+                    "Software",
+                    "Transmission Line Software on PC",
+                    "1"
+                  ]
+                ]
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "1.Microstrip Transmission Line"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "250MHz TO 1500MHz"
+                    ],
+                    [
+                      "2.",
+                      "Type of device",
+                      "Passive"
+                    ],
+                    [
+                      "3.",
+                      "3nd and 7th Harmonic level",
+                      "negligible"
+                    ],
+                    [
+                      "4.",
+                      "Characteristics impedance",
+                      "50 ohms"
+                    ],
+                    [
+                      "5",
+                      "Source Type",
+                      "PLL Synthesized"
+                    ],
+                    [
+                      "6.",
+                      "Power",
+                      "+9dBm"
+                    ],
+                    [
+                      "7.",
+                      "Resolution",
+                      "150 KHz"
+                    ],
+                    [
+                      "8.",
+                      "Copper thickness",
+                      "1oz (35um)"
+                    ],
+                    [
+                      "9.",
+                      "Power handling capacity",
+                      "+30dBm"
+                    ],
+                    [
+                      "10.",
+                      "Detector Type",
+                      "Dual Log Type"
+                    ],
+                    [
+                      "11.",
+                      "Connector",
+                      "SMA female, (Jack)"
+                    ],
+                    [
+                      "12.",
+                      "Length of Transmission line",
+                      "590mm"
+                    ],
+                    [
+                      "13.",
+                      "Sensing Probe Resolution",
+                      "1mm"
+                    ],
+                    [
+                      "14.",
+                      "Probe Output",
+                      "dBm/ uW/ mV"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "2. Directional Coupler"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "20 to 3000 MHz"
+                    ],
+                    [
+                      "2.",
+                      "Number of port",
+                      "3"
+                    ],
+                    [
+                      "3.",
+                      "Result/graph plotting",
+                      "S11, Z, VSWR"
+                    ],
+                    [
+                      "4.",
+                      "Min VSWR detection",
+                      "1.18:1"
+                    ],
+                    [
+                      "5.",
+                      "Impedance",
+                      "50 Ω"
+                    ],
+                    [
+                      "6.",
+                      "Minimum return loss(S11)",
+                      "-30dB"
+                    ],
+                    [
+                      "7.",
+                      "Power handling",
+                      "1W"
+                    ],
+                    [
+                      "8.",
+                      "Temperature range",
+                      "0 to 55"
+                    ],
+                    [
+                      "9.",
+                      "Measurement error in terms of frequency",
+                      "±2.56 dB"
+                    ],
+                    [
+                      "10.",
+                      "Measurement error in terms of power",
+                      "±20 MHz"
+                    ],
+                    [
+                      "11.",
+                      "Directivity",
+                      "20dB"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "table",
+                  "order": 6,
+                  "columns": [
+                    "Sr. No.",
+                    "Description",
+                    "Quantity"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Transmission line - JIG",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Transmission line –Control Unit",
+                      "01"
+                    ],
+                    [
+                      "3",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable-2meter",
+                      "01"
+                    ],
+                    [
+                      "4",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable- 1 meter",
+                      "02"
+                    ],
+                    [
+                      "5",
+                      "Directional Coupler",
+                      "01"
+                    ],
+                    [
+                      "6",
+                      "USB A Male to USB B Male cable",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Power Cord",
+                      "01"
+                    ],
+                    [
+                      "8",
+                      "9 pin D type male to female cable",
+                      "01"
+                    ],
+                    [
+                      "9",
+                      "9 pin D Type Male to DIN ( Male ) Connector Cable",
+                      "01"
+                    ],
+                    [
+                      "10",
+                      "Standard Terminations (Open, Short , Load )",
+                      "01"
+                    ],
+                    [
+                      "11",
+                      "Software on Pen Drive",
+                      "01"
+                    ],
+                    [
+                      "12",
+                      "Experimental manual",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp6",
+          "experimentNumber": "Experiment 6",
+          "title": "Plotting a Normalized Impedance on the Smith Chart",
+          "displayOrder": 6,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Plotting a Normalized Impedance on the Smith Chart\n\nDetermination of Normalized Impedance.\nPlotting Normalized Impedance of LOAD termination on Smith chart. Plotting Normalized Impedance of OPEN termination on Smith chart."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/general/fig_002.webp",
+                "imageFiles": [
+                  "images/general/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_003",
+                "type": "table",
+                "order": 3,
+                "columns": [],
+                "rows": [
+                  [
+                    "1",
+                    "Transmission line JIG with motor",
+                    ""
+                  ],
+                  [
+                    "2",
+                    "RFL-MMTLT Control Unit",
+                    ""
+                  ],
+                  [
+                    "3",
+                    "PC based control using software",
+                    ""
+                  ],
+                  [
+                    "4",
+                    "Directional Coupler",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "functionalBlock_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/general/fig_004.webp",
+                "imageFiles": [
+                  "images/general/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/general/fig_005.webp",
+                "imageFiles": [
+                  "images/general/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/general/fig_006.webp",
+                "imageFiles": [
+                  "images/general/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_008",
+                "type": "text",
+                "order": 8,
+                "text": "RF BASICS\n\nThe technology involving the generation, the manipulation, the transmission and the reception of radio waves, and the use of these to transmit information (both in analog and digital way), is called RF technology or, nowadays, wireless technology. The literal meaning of RF is Radio Frequency, but this term is often use in the figurative sense of “anything related to electromagnetic signals”.\n\nAn electromagnetic or RF signal is a controlled variation of electrical energy over time. The simplest example of such a variation is when the intensity of the electric field grows to some maximum, then goes back to zero, becoming negative and reaching some minimum value, before returning back to zero and then starting the process again, following the shape of the trigonometric function called sine. The sine wave is the basic example of a signal that can be generated, transmitted and received with RF equipment. It may be characterized by its frequency and its amplitude:\n- the frequency is the number of times a signal goes through a complete “up and down” cycle in one second of time, and is measured in Hertz (being 1 Hz the frequency of a signal that makes a complete cycle every second);\n- the amplitude of a signal is the difference between its maximum and its minimum value during one cycle. It is measured with the same unit used for the intensity of the electric field, the Volt (V), and is related with the strength, or power, of the signal.\n\nThe units used to measure frequency and amplitude may become inadequate when the numeric values of such quantities become very small or very big, so that a different notation is needed, called the scientific notation, that use the powers of ten to multiply the values. It gives also standard names to the many prefixes associated with these multiplying factors.\n\nSome are listed here:\n\nmilli (m) 1/1000\n10 to the power of -3 ex.: 1 mV\nmicro (µ) 1/1000000 10 to the power of -6 ex.: 1 µV kilo\n(k)\n1000\n10 to the power of 3 ex.: 1 kHz\nMega (M) 1 million 10 to the power of 6 ex.: 1 MHz\nGiga (G) 1 billion 10 to the power of 9 ex.: 1 GHz\n\nFrequency, bands and bandwidth\nThe concept of frequency is the key to understanding RF, because almost everything in the RF world is frequency-dependent. Signals can be distinguished on the basis of their different frequencies, and RF devices are almost always characterized by the range of frequencies they can generate, measure or handle.\n\nThe range of frequencies used is also the most common way to distinguish one wireless application from another. This is achieved using the concept of frequency band that is a standard way to name a specific range of frequencies. A list of RF bands of common use is given here:\n\nHF\nHigh Frequency\n3 MHz - 30 MHz\nVHF\nVery High Frequency\n30 MHz - 300 MHz\nUHF\nUltra High Frequency\n300 MHz - 3 GHz\n\nSHF\nSuper High Frequency\n3 GHz - 30 GHz\nEHF\nExtra High Frequency\n30 GHz - 300 GHz\n\nWhile for the microwave range a more detailed band list is this one:\n\nL band 1GHz - 2 GHz\nS band 2GHz - 4GHz C\nband 4GHz - 8GHz X\nband 8GHz - 12GHz\nKu band 12GHz - 18GHz K\nband 18GHz - 27GHz Ka\nband 27GHz - 40GHz\n\nThe bands we are mostly interested in for this handbook are the ISM (Industrial, Scientific and Medical) radio bands that were originally reserved internationally for non- commercial use of RF electromagnetic fields for industrial, scientific and medical purposes. The ISM bands are defined by the ITU-T in S5.138 and S5.150 of the Radio Regulations and are used for license-free error-tolerant digital communications applications such as wireless LANs and Bluetooth:\n\n“900MHz” ISM band\n902MHz - 928MHz (Americas only)\n“2.4GHz” ISM band\n2400MHz - 2483.5MHz\n”5GHz” ISM band\n5725MHz - 5875MHz\n\nMany other RF bands and possible classifications and definitions exist, that we will not consider here.\n\nTogether with the concept of frequency, there is another useful one: the bandwidth. While in the telecommunications world the term bandwidth has a general meaning of how much information can be carried in a given period of time (usually a second) over a wired or wireless communications link, in the RF world the bandwidth is the width of the range of frequencies that an electronic signal occupies on a given transmission medium. Any RF signal has a bandwidth, expressed in terms of the difference between the highestfrequency signal component and the lowest-frequency signal component. A typical voice transmission like a phone call has a bandwidth of approximately 3 kHz; a stereo musical signal like a FM radio broadcast has a bandwidth of 200 KHz; an analog television (TV) broadcast video signal has a bandwidth of 6MHz.\n\nWavelength\n\nThe wavelength is the distance a radio wave will travel during one cycle. The formula which relates the wavelength to the frequency is the following:\n\nλ=\n\nWhere λ is the wavelength, expressed in meters, c is the speed of light, which is exactly 299793,07 meters/second, and f is the frequency.\n\nFollowing is a table with the wavelength for different ISM frequencies:\n\nFrequency\nWavelength\n900 MHz\n0.33 m\n2.4 GHz\n0.125 m\n5.0 GHz\n0.06 m\n\nThe speed of propagation at a certain frequency in a coaxial cable is slower than in air, so the wavelength is shorter. The velocity of propagation of electromagnetic waves in coaxial cables is usually given as a percentage of the free space velocity, and it is different for different types of coaxial cables, and is called Velocity Factor (VF).\n\nAmplitude and power\nThe amplitude of an RF signal, measured in Volts, is not of common use in the RF world, while the related concept of power of a signal is much more used and useful.\n\nThe power of a constant low-frequency signal is measured in Watts, symbolized by W, and is the product of the amplitude (or voltage, measured in Volts) and the current (measured in Amperes). One watt is also the power resulting from an energy dissipation, conversion, or storage process equivalent to one Joule per second. At high frequencies, in which energy is stored and released (as well as dissipated or converted), the relation between power, amplitude and current is more complex.\n\nIn a DC circuit, a source of E volts, delivering I Amperes, produces P Watts according to the formula:\nP = E I\n\nWhen a current of I Amperes (A) passes through a resistance of R Ohms (Ω), then the power in Watts dissipated or converted by that component is given by:\nP = I²R\n\nWhen a potential difference of E Volts appears across a component having a resistance of R Ohms, then the power in Watts dissipated or converted by that component is given by:\nP = E²/R\n\nIn a DC circuit, power is a scalar (one-dimensional) quantity. In the general RF case, the determination of power requires two dimensions, because RF power is a vector quantity. Assuming there is no reactance (opposition to RF but not to DC) in an RF circuit, the power can be calculated according to the above formulas for DC, using root- meansquare values for the alternating current and voltage. If reactance exists, some power is alternately stored and released by the system. This is called apparent power or reactive power. The resistance dissipates power as heat or converts it to some other tangible form; this is called true power. The vector combination of reactance and resistance is known as impedance.\n\nDecibels and dB math\nThe decibel (abbreviated as dB) is a logarithmic expression of the ratio between the power, voltage, or current of two signals. A decibel is one-tenth of a Bel, a seldom-used unit named for Alexander Graham Bell.\n\nSuppose a signal has a power of P1 watts, and a second signal has a power of P2 watts. Then the power ratio in decibels, symbolized PdB, is:\n\nPdB = 10 log10 (P2 / P1)\n\nDecibels can also be calculated in terms of the effective voltage if the load impedance remains constant. Suppose a signal has an RMS (root mean- square) voltage of V1 across a load, and a second signal has an RMS voltage of V2 across another load having the same impedance. Then the voltage amplitude difference in decibels, symbolized VdB, is:\n\nVdB = 20 log10 (V2 / V1)\n\nWhen a decibel figure is positive, then the second signal is stronger than the first signal and the power ratio is called gain. When a decibel figure is negative, then the second signal is weaker than the first signal and the power ratio is called loss. In amplifiers, the gain, also called the amplification factor, is often expressed in decibels.\n\nFor example, if a signal at the output of an amplifier is 100 times bigger then the signal at its input, the amplifier has a gain of 100 or, using the definition of decibel, of 20 dB. Some useful values to remember are:\n\n+3 dB\nmeans two times bigger\n+10 dB\nmeans ten times bigger\n- 3 dB means one half -10 dB means one tenth\n\nTo express power using decibels we need a specific power to be assumed as a reference. In the RF world the common standard is to refer powers to 1 mW (0.001 Watts). Such power ratio, expressed in decibels, is called dBm. Following the definition of dB, we have:\n\nPdBm = 10 log10 (PWatts / 1 mW)\n\nA table of correspondence between Watts and dBm is given here:\n\n1 µW\n= -30 dBm\n10 µW\n= -20 dBm\n100 µW\n= -10 dBm\n1 mW\n= 0 dBm\n10 mW\n= 10 dBm\n100 mW\n= 20 dBm\n1 W\n= 30 dBm\n10 W\n= 40 dBm\n100 W\n= 50 dBm\n\nThe advantage of using decibels instead of Watts to express the power of a signal along an RF chain (a chain composed by RF devices like transmitters, receivers, cables, amplifiers, attenuators, measurement instruments, loads, etc.) is that instead of dividing or multiplying powers to take care of amplifications and attenuations, we just add or subtract the gains and the losses expressed in decibels. An example follows:\n\nTransmitter Amplifier Receiver"
+              },
+              {
+                "id": "functionalBlock_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/general/fig_007.webp",
+                "imageFiles": [
+                  "images/general/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_010",
+                "type": "text",
+                "order": 10,
+                "text": "Using amplification and attenuation factors and expressing the powers in Watts, we obtain the value of the power at the receiver’s input in this way:\n\nPReceiver = PTransmitter\n(1/ AttenuationCable1)\nAmplification\n(1/AttenuationCable2)\n\nIf we use dB to express the gains and the losses and dBm to express the powers, the calculation becomes a simple addition:\n\nPReceiver = PTransmitter + LossCable1 + GainAmplifier + LossCable2\n\nThe procedure of adding gains and losses to obtain the resulting power for an RF chain is very common and is called Power Budget Calculation.\n\nTransmission Lines"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "PC BASED CONTROL\n\nHardware Connections:-\n\n1. Set up the Hardware Connection as per Experiment No 1\n2. Connect LOAD at Port 3 of transmission line assembly.\n3. Turn on the RFL-MMTLT System, Apply Power using Power Cable and switch ON the Trainer Kit using Power ON switch present backside the trainer kit.\n\nSet the RFL-MMTLT to below settings\n- Connect USB cable between MMTLT System and PC.\n- Select the PC mode\n\nPC→OPEN GUI→SELECTS COM PORT →MENU BAR→OPERATING MODE→TRANSMISSION LINE → TRANSMISSION LINE PARAMETERS\n\nLoad Impedance (ZL) Measurement\n- Enter the frequency 900MHz and Resolution 1mm\n- Run the system\n- After completion of sweep of frequency, the graph appears on screen set two minima Markers on graph and Click on Summary\n\nNote down reading of ZL at 900MHz.\n\n- Similarly measured ZL at 800MHz and 1000MHz by changing frequency and run software\n- Run system again."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "table",
+                "order": 1,
+                "columns": [
+                  "Sr. No",
+                  "Frequency (MHz)",
+                  "Load Impedance (ZL in ohms)",
+                  "Normalized Impedance (Znorm) (ohms)"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "800MHz",
+                    "",
+                    ""
+                  ],
+                  [
+                    "2.",
+                    "900MHz",
+                    "",
+                    ""
+                  ],
+                  [
+                    "3.",
+                    "1000MHz",
+                    "",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "observation_002",
+                "type": "text",
+                "order": 2,
+                "text": "Calculation of Normalized Impedance\n\nZL/ Zo = Znorm\n\nPlotting\nPlotting a Normalized Impedance on the SMITH CHART\n\n1. First, normalize the impedance as follows:\n\nFor Example, at 900MHz freq ZL=54 ohm and Zo=50 ohm\n\nZL/Z0 = Znorm\n\nZnorm=54/50=1.08 at 900MHz\n\nSimilarly, you can calculate at 800MHz and 1000MHz\n\nPutting this Z norm values in first row in software which is called Real Part (R)\n\nThen putting R values at 800MHz, 900MHz, 1000MHz in 1, 2 and 3 row of R column receptively.\n\n2. Imaginary Part (jx) of Transmission Line as measured on VNA at 800MHz, 900MHz and 1000MHz.\n\nThen putting jx values at 800MHz, 900MHz, 1000MHz in 1, 2 and 3 row of jx column receptively.\nWhich shown in table for LOAD condition.\n\nSELECT MENU →OPERATING MODE →SMITHCHART"
+              },
+              {
+                "id": "observation_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp6/fig_069.webp",
+                "imageFiles": [
+                  "images/exp6/fig_069.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_004",
+                "type": "text",
+                "order": 4,
+                "text": "Now putting Normalize Impedance(R) values in first row and Imaginary values(jx) is second row as follow and click on run to plot smith chart graph"
+              },
+              {
+                "id": "observation_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp6/fig_070.webp",
+                "imageFiles": [
+                  "images/exp6/fig_070.webp"
+                ],
+                "caption": "Fig.1.Ploting Normalized Impedance for load termination"
+              },
+              {
+                "id": "observation_006",
+                "type": "text",
+                "order": 6,
+                "text": "OPEN Category Normalized Impedance Plotting\n\nFollow the same procedure as per Open category except step number 4. Here at Port 3 Connect OPEN termination condition with different frequency and get the results for ZL"
+              },
+              {
+                "id": "observation_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp6/fig_071.webp",
+                "imageFiles": [
+                  "images/exp6/fig_071.webp"
+                ],
+                "caption": "Fig.2.Plotting Normalized Impedance for open termination"
+              },
+              {
+                "id": "observation_008",
+                "type": "text",
+                "order": 8,
+                "text": "Annexure 1\n\n1) For LOAD Termination Z0"
+              },
+              {
+                "id": "observation_009",
+                "type": "table",
+                "order": 9,
+                "columns": [
+                  "Sr. No",
+                  "Freq (MHz)",
+                  "Impedance(Z0) (ohms)"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "800",
+                    "35"
+                  ],
+                  [
+                    "2.",
+                    "900",
+                    "28"
+                  ],
+                  [
+                    "3.",
+                    "1000",
+                    "29"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_010",
+                "type": "text",
+                "order": 10,
+                "text": "2) For SHORT Termination Z0"
+              },
+              {
+                "id": "observation_011",
+                "type": "table",
+                "order": 11,
+                "columns": [
+                  "Sr. No",
+                  "Freq (MHz)",
+                  "Impedance(Z0) (ohms)"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "800",
+                    "4"
+                  ],
+                  [
+                    "2.",
+                    "900",
+                    "3"
+                  ],
+                  [
+                    "3.",
+                    "1000",
+                    "9"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_012",
+                "type": "text",
+                "order": 12,
+                "text": "3) For OPEN Termination Z0"
+              },
+              {
+                "id": "observation_013",
+                "type": "table",
+                "order": 13,
+                "columns": [
+                  "Sr. No",
+                  "Freq (MHz)",
+                  "Impedance(Z0) (ohms)"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "800",
+                    "86"
+                  ],
+                  [
+                    "2.",
+                    "900",
+                    "46"
+                  ],
+                  [
+                    "3.",
+                    "1000",
+                    "38"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_014",
+                "type": "text",
+                "order": 14,
+                "text": "Note: This is impedance values (Z0) of transmission line with LOAD, SHORT and OPEN termination which is measured on VNA at different frequencies."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "List of equipment’s needed for performing the experiments"
+              },
+              {
+                "id": "equipments_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "DUT, Equipment’s and Accessories",
+                  "Model Name",
+                  "Quantity"
+                ],
+                "rows": [
+                  [
+                    "Micro strip transmission line",
+                    "Transmission Line JIG",
+                    "1"
+                  ],
+                  [
+                    "RFL-MMTLT Control Unit",
+                    "RFL-MMTL Control Unit",
+                    "1"
+                  ],
+                  [
+                    "cables",
+                    "SMA Cable – 1 meter SMA Cable -2meter 9 Pin D Type Male to Female Cable 9 Pin D Type Male to DIN Connector Cable",
+                    "1 1 1 1"
+                  ],
+                  [
+                    "Termination Load",
+                    "LOAD OPEN",
+                    "1 1"
+                  ],
+                  [
+                    "Software",
+                    "Transmission Line Software on PC",
+                    "1"
+                  ]
+                ]
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "1.Microstrip Transmission Line"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "250MHz TO 1500MHz"
+                    ],
+                    [
+                      "2.",
+                      "Type of device",
+                      "Passive"
+                    ],
+                    [
+                      "3.",
+                      "3nd and 7th Harmonic level",
+                      "negligible"
+                    ],
+                    [
+                      "4.",
+                      "Characteristics impedance",
+                      "50 ohms"
+                    ],
+                    [
+                      "5",
+                      "Source Type",
+                      "PLL Synthesized"
+                    ],
+                    [
+                      "6.",
+                      "Power",
+                      "+9dBm"
+                    ],
+                    [
+                      "7.",
+                      "Resolution",
+                      "150 KHz"
+                    ],
+                    [
+                      "8.",
+                      "Copper thickness",
+                      "1oz (35um)"
+                    ],
+                    [
+                      "9.",
+                      "Power handling capacity",
+                      "+30dBm"
+                    ],
+                    [
+                      "10.",
+                      "Detector Type",
+                      "Dual Log Type"
+                    ],
+                    [
+                      "11.",
+                      "Connector",
+                      "SMA female, (Jack)"
+                    ],
+                    [
+                      "12.",
+                      "Length of Transmission line",
+                      "590mm"
+                    ],
+                    [
+                      "13.",
+                      "Sensing Probe Resolution",
+                      "1mm"
+                    ],
+                    [
+                      "14.",
+                      "Probe Output",
+                      "dBm/ uW/ mV"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "2. Directional Coupler"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "table",
+                  "order": 4,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1.",
+                      "Frequency",
+                      "20 to 3000 MHz"
+                    ],
+                    [
+                      "2.",
+                      "Number of port",
+                      "3"
+                    ],
+                    [
+                      "3.",
+                      "Result/graph plotting",
+                      "S11, Z, VSWR"
+                    ],
+                    [
+                      "4.",
+                      "Min VSWR detection",
+                      "1.18:1"
+                    ],
+                    [
+                      "5.",
+                      "Impedance",
+                      "50 Ω"
+                    ],
+                    [
+                      "6.",
+                      "Minimum return loss(S11)",
+                      "-30dB"
+                    ],
+                    [
+                      "7.",
+                      "Power handling",
+                      "1W"
+                    ],
+                    [
+                      "8.",
+                      "Temperature range",
+                      "0 to 55"
+                    ],
+                    [
+                      "9.",
+                      "Measurement error in terms of frequency",
+                      "±2.56 dB"
+                    ],
+                    [
+                      "10.",
+                      "Measurement error in terms of power",
+                      "±20 MHz"
+                    ],
+                    [
+                      "11.",
+                      "Directivity",
+                      "20dB"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_006",
+                  "type": "table",
+                  "order": 6,
+                  "columns": [
+                    "Sr. No.",
+                    "Description",
+                    "Quantity"
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Transmission line - JIG",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Transmission line –Control Unit",
+                      "01"
+                    ],
+                    [
+                      "3",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable-2meter",
+                      "01"
+                    ],
+                    [
+                      "4",
+                      "SMA (M) to SMA (M) 50-ohm Coaxial Cable- 1 meter",
+                      "02"
+                    ],
+                    [
+                      "5",
+                      "Directional Coupler",
+                      "01"
+                    ],
+                    [
+                      "6",
+                      "USB A Male to USB B Male cable",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Power Cord",
+                      "01"
+                    ],
+                    [
+                      "8",
+                      "9 pin D type male to female cable",
+                      "01"
+                    ],
+                    [
+                      "9",
+                      "9 pin D Type Male to DIN ( Male ) Connector Cable",
+                      "01"
+                    ],
+                    [
+                      "10",
+                      "Standard Terminations (Open, Short , Load )",
+                      "01"
+                    ],
+                    [
+                      "11",
+                      "Software on Pen Drive",
+                      "01"
+                    ],
+                    [
+                      "12",
+                      "Experimental manual",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "manuals": {
+    "acl-np": {
+      "manualId": "acl-np",
+      "productId": "acl-np",
+      "categoryId": "analog-communication",
+      "productName": "ACL-NP: Noise Power Spectral Density Measurement Kit",
+      "categoryName": "Analog Communication",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/ANALOG COMMUNICATION/ACL-NP_VER-19.0/ACL-NP_VER 23.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "To Study Effect of Noise on Various Analog Systems.",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "A)\nTo examine the operation of a noise generator.\nB)\nTo examine the operation of a signal attenuation network."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "We are all familiar with the Noise and its ill effects not only on human health but also on electronic equipment. Apparently, `Noise’ is an undesirable electrical disturbance in a useful frequency band.\nThere are several sources of noise encountered in electronics and in everyday life. Some of the noise sources are: Howls, hum, ambient noise, back-ground noise, contact noise, circuit noise, component noise, carrier-wave noise, cosmic noise, flicker noise, line noise, modulation noise, random noise, radio receiver noise, shot noise, valve noise, transistor noise, thermal noise, diode noise, diode noise, pink noise, and white noise.\nIn electronic circuits (AF or RF) noise in the first and second stage must be kept extremely low otherwise the signal to noise ratio will become high and the incoming signal will be embedded in the pool of noise. We try to reduce noise by various means but the residual noise can’t be removed fully.\nNoise source has become a very useful item in electronics. Noise source is used for adjusting VHF & UHF radio receivers. It is also essential for the synthesis of many sounds. These range from musical instruments such as pipe organ and percussive devices. We can now synthesize natural sounds like wind, rain and surf. In the field of man-made sounds such as steam engines, explosions and gunfire can be easily synthesized by noise.\n\nWhat is Noise?\nNoise is caused by highly complicated physical and thermodynamic processes. Briefly, it is the random movement of electrical charge carriers. Noise increases with rise in temperature. At absolute zero (-273°C=0K°) noise is zero because at this temperature all movements of charge carriers are frozen, and there is no trace of noise.\n\nGeneration of Noise\nThe noise generator is a PN sequence generator. PN sequence stands for pseudo-random noise binary sequence. PN sequence generator consists of shift register network. D flip-flops are used as shift register. D flip-flops are arranged in such a way that data input except first flip-flop input is the output of preceding flip-\n\nflop. The input of first flip-flop is the output of a parity generator, generally constructed using an array of Ex-OR logic gates. A parity generator generates an output which is at logic 0 when an even number of inputs are at logic 1 and generates an output which is at logic 1 when an odd number of inputs are at logic\n1. The parity generator inputs are outputs of selective flip-flops. The character of PN sequence generated depends on the number N of flip-flops used and on the selection of which flip-flop outputs are connected to the parity generator. The outputs of Shift Registers are tapped through Register network to generate amplitude noise signal, which is about 1 Vrms."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Connect the power supply with proper polarity to the kit ACL-NP and switch it ON.\n- Ref to the fig. 1.1 & carry out the following connections and settings.\n- Connect the CLK OUT post to CLK IN post of noise generator.\n- Connect OUT post of noise generator to NOISE IN post of adder.\n- Keep the LEVEL pot P1 of noise generator to minimum position.\n- Connect OUT post of function generator to SIGNAL IN post of adder.\n- Keep the attenuation pot P4 to minimum position.\n- Keep freq. pot P2 to minimum position i.e. at 1 KHz.\n- Using pot P3 Keep signal amplitude at 1Vpp.\n- Observe the signal at OUT post of adder.\n- Increase the level of noise by varying the LEVEL pot P1 of noise generator.\n- Observe the signal at OUT post of adder. You will observe that the noise get superimposed on the original signal.\n\nB)\nExamine the Operation of a Signal Attenuation Network\n\n- Repeat the procedure from step no. 1 to step no.10 above.\n- Now keep the attenuation at maximum position by varying pot P4.\n- Observe the signal at OUT post of adder and check that the output varies from a maximum, which is about the input amplitude to a minimum of 0 Volt.\n- Vary the input signal frequency and check that the channel presents an almost flat response.\n\nSWITCH FAULTS:-\n\nNOTE: Keep the connections as per the procedure. Now switch ON corresponding fault switch button to ON position & observe the different effects on the output. The faults are normally used one at a time.\n\n- Put switch 1 of SF1 in Switch Fault section to ON position. This will open connection between U4 (pin 12) & U5A (pin 1) of noise generator section, this will reduce the amplitude of generated noise. This will also reduce the power of noise signal."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_001.webp",
+                "imageFiles": [
+                  "images/exp1/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp1/fig_002.webp",
+                "imageFiles": [
+                  "images/exp1/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_004",
+                "type": "text",
+                "order": 4,
+                "text": "EXPERIMENT NO.2"
+              },
+              {
+                "id": "procedure_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp1/fig_003.webp",
+                "imageFiles": [
+                  "images/exp1/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-NP.\n- Power supply.\n- 20MHz Dual trace oscilloscope.\n\nNOTE: Keep all switch faults in OFF position.\n\nA)\nExamine the Operation of A Noise Generator."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "To StudyCalculation of the Signal to Noise Ratio.",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Measurement of signal to noise ratio."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Signal- To- Noise Ratio\nThe calculation of the equivalent noise resistance of an amplifier, receiver or device may have one of two purposes or sometimes both. The first purpose is comparison of two kinds of equipment in evaluating their performance. The second is comparison of noise and signal at the same point. Therefore same point to ensure that the noise is not excessive. In the second instance, and also when equivalent noise resistance is difficult to obtain, the signal-to-noise ratio S/N is very often used. It is defined as the ratio of signal power to noise power. Signal to noise ratio is calculated using diff procedures for diff modulation techniques.\n\nSNR = signal power / noise power"
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Connect the power supply with proper polarity to the kit ACL-NP and switch it ON.\n- Ref to the fig. 2.1 & carry out the following connections and settings.\n- Connect the CLK OUT post to CLK IN post of noise generator.\n- Connect OUT post of noise generator to NOISE IN post of adder.\n- Keep the LEVEL pot P1 of noise generator to minimum position.\n- Connect OUT post of function generator to SIGNAL IN post of adder.\n\n- Keep freq. pot P2 to minimum position i.e. at 1 KHz.\n- Using pot P3 Keep signal amplitude at 2Vpp.\n- Connect OUT post of adder to IN post of power meter.\n- Keep Timer pot P5 to maximum position.\n- Keep the signal attenuation at minimum using pot P4.\n- Vary the calibration pot P6 in such a way that you should get power output approximates to the theoretical value of the power of the signal (i.e. Keep between 4 & 5).\n- Increase the noise level by using LEVEL pot P1.\n- Keep the attenuation pot P4 to minimum position.\n- Measure noise power Pn on power meter.\n- Repeat the procedure by increasing the noise level in steps.\n- Calculate signal to noise ratio by using formula\n\nSNR = (Ps / Pn)\n- Similar observations and calculations can also be performed by using AM signal as input signal.\n- Vary the calibration pot P6 in such a way that you should get power output, which approximates to the theoretical value of the power of the signal. (i.e. Keep between 7 & 8)"
+              },
+              {
+                "id": "procedure_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "Sr. No.",
+                  "Psn",
+                  "Pn",
+                  "Ps = (Psn – Pn)",
+                  "SNR"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "2.1",
+                    "0.1",
+                    "2.0",
+                    "20"
+                  ],
+                  [
+                    "2.",
+                    "2.2",
+                    "0.2",
+                    "2.0",
+                    "10"
+                  ],
+                  [
+                    "3.",
+                    "2.4",
+                    "0.3",
+                    "2.1",
+                    "7"
+                  ],
+                  [
+                    "4.",
+                    "2.5",
+                    "0.4",
+                    "2.1",
+                    "5.25"
+                  ],
+                  [
+                    "5.",
+                    "2.6",
+                    "0.5",
+                    "2.1",
+                    "4.2"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "(Table given for reference only actual values may differ from above)\n\nTheoretical Power Calculations\nA. Sine Wave\nSignal Power = E²/2\n= (Vm Sinwt)²/2\n= Vm² Sin²wt/2\n= Vm²/2 x (1-Cos2wt)/2\n= Vm²/2\n= 2²/2\n= 2 Watt.\nB. AM Signal\nLet Vc (Carrier Amplitude) = 1.8Vpp\nLet Vm (Modulating Signal Amplitude) = 0.5Vpp\nTherefore Pc (Power of Carrier signal) = Vc²/2 = 1.62\nm = Vm / Vc\n= 0.5 / 1.8\n= 0.28\n= Pc (1 + m²/2)\nTotal Power (Pt)\n= 1.62 x (1 + (0.27)²/2)\n= 1.68W\n\nNOTE: Power meter counts for first 15 seconds then shows stable output for 15 seconds, this cycle repeats continuously. All measurements should be done when display is stable.\n\nNOTE: Make Sure PRBS is generate.\n\nSWITCH FAULTS: -\n\nNOTE: Keep the connections as per the procedure. Now switch ON corresponding fault switch button to ON position & observe the different effects on the output. The faults are normally used one at a time.\n\n- Put switch 1 of SF1 in Switch Fault section to ON position. This will open connection between U4 (pin 12) & U5A (pin 1) of noise generator section, this will reduce the amplitude of generated noise. This will also reduce the power of noise signal.\n- Put switch 2 of SF1 in Switch Fault section to ON position. This will open diode D1 across R58 & R59. This will increase ON time of astable multivibrator to about 52 seconds. Thus, time between successive readings get increases.\n- Put switch 3 of SF1 in Switch Fault section to ON position. This will open latch enable signal to U17 (pin11) from U11 (pin 8) the value controlled by counter won’t get latched.\n- Put switch 4 of SF1 in Switch Fault section to ON position. This will open connection between transistor Q1 base & R55. So ramp generation will be lost. This will disable the counter and ADC operation will be affected.\n\nEXPERIMENT NO.3"
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp2/fig_004.webp",
+                "imageFiles": [
+                  "images/exp2/fig_004.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-NP.\n- Power supply.\n- 20MHz Dual trace oscilloscope.\n- Amplitude Modulator circuit.\n\nNOTE: Keep all switch faults in OFF position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "To Study Measurement of Noise Figure.",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Measurement of noise figure of Amplitude Modulator & Demodulator circuit."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Noise Figure\nThe noise figure F is defined as the ratio of the signal-to-noise power at the input to the signal-to-noise power at the output of the circuit stage.\n\nF=(SNR) i/p / (SNR) o/p."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "A.\nInput Signal: Sine Wave\n- Connect the power supply with proper polarity to the kit ACL-NP and switch it ON.\n- Ref to the fig. 3.1 & carry out the following connections and settings.\n- Connect the CLK OUT post to CLK IN post of noise generator.\n- Connect OUT post of noise generator to NOISE IN post of adder.\n- Keep the LEVEL pot P1 of noise generator to minimum position.\n- Connect OUT post of function generator to SIGNAL IN post of adder.\n- Keep freq. pot P2 to minimum position i.e. at 1KHz.\n- Using pot P3 Keep signal amplitude at 2Vpp.\n- Connect OUT post of adder to IN post of Analog Buffer.\n- Connect OUT post of Analog Buffer to IN post of power meter.\n- Keep Timer pot P5 to maximum position.\n\n- Vary the calibration pot P6 in such a way that you should get power output approximates to the theoretical value of the power of the signal. (i.e. Keep between 4 & 5)\n- Keep the signal attenuation at minimum using pot P4.\n- Measure the signal power Psni on power meter.\n- Increase the noise level by using LEVEL pot P1.\n- Keep the attenuation pot P4 to minimum position.\n- Measure noise power Pni on power meter.\n- Repeat the procedure by increasing the noise level in steps.\n- Calculate signal to noise ratio at input of analog buffer by using formula\n\nSNRi = (Psi / Pni)\n- Keep the signal attenuation at minimum using pot P4.\n- Measure the signal power Psno on power meter.\n- Increase the noise level by using LEVEL pot P1.\n- Keep the attenuation pot P4 to minimum position.\n- Measure noise power Pno on power meter.\n- Repeat the procedure by increasing the noise level in steps.\n- Calculate signal to noise ratio at input of analog buffer by using formula\n\nSNRo = (Pso / Pno)\n- Noise figure can be calculated by using following formula\n\nNOISE FIGURE = (SNR) i/p / (SNR) o/p"
+              },
+              {
+                "id": "procedure_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "Signal Power (Psni)",
+                  "Noise Power (Pni)",
+                  "Psi = (Psni- Pni)",
+                  "(Snr) I/P"
+                ],
+                "rows": [
+                  [
+                    "2.1",
+                    "0.1",
+                    "2.0",
+                    "20"
+                  ],
+                  [
+                    "2.2",
+                    "0.2",
+                    "2.0",
+                    "10"
+                  ],
+                  [
+                    "2.4",
+                    "0.3",
+                    "2.1",
+                    "7"
+                  ],
+                  [
+                    "2.5",
+                    "0.4",
+                    "2.1",
+                    "5.25"
+                  ],
+                  [
+                    "2.6",
+                    "0.5",
+                    "2.1",
+                    "4.2"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "(Table given for reference only actual values may differ from above)"
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp3/fig_005.webp",
+                "imageFiles": [
+                  "images/exp3/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "table",
+                "order": 5,
+                "columns": [
+                  "SIGNAL POWER (Psno)",
+                  "NOISE POWER (Pno)",
+                  "Pso = (Psno-Pno)",
+                  "(SNR) o/p",
+                  "Noise Figure"
+                ],
+                "rows": [
+                  [
+                    "2.1",
+                    "0.1",
+                    "2.0",
+                    "20",
+                    "1"
+                  ],
+                  [
+                    "2.2",
+                    "0.2",
+                    "2.0",
+                    "10",
+                    "1"
+                  ],
+                  [
+                    "2.4",
+                    "0.3",
+                    "2.1",
+                    "7",
+                    "1"
+                  ],
+                  [
+                    "2.5",
+                    "0.4",
+                    "2.1",
+                    "5.25",
+                    "1"
+                  ],
+                  [
+                    "2.6",
+                    "0.5",
+                    "2.1",
+                    "4.2",
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_006",
+                "type": "text",
+                "order": 6,
+                "text": "(Table given for reference only actual values may differ from above)\n\nB.\nInput Signal: AM Signal\nSimilar observations and calculations can also be performed with AM signal as input signal using following formula\nNoise power: just give the noise signal as input to multiplier and choose appropriate integrating time.\nSignal power: same as above.\nTo calculate PSD: measure noise power by keeping the integrating time at max of 15s.\nBandwidth of the source is 2 MHz.\nSingle sided PSD = (noise power)/bandwidth\nNo = usually double sided PSD = single sided PSD/2\nSignal to noise ratio is calculated using diff procedures for diff modulation techniques.\n\nSNRi = modulated signal power / noise power in message bandwidth Modulated signal power: same procedure as signal power\nNoise power in message bandwidth: Nox 2x Receiver bandpass filter bandwidth\n\nSNRo = demodulated signal power (without noise)/ noise power in\ndemodulated signal\nFirst measure demodulated signal power with noise\nThen turn off noise. Measure signal power at output\nDifference between the two gives noise power.\nNOISE FIGURE = SNRi / SNRo.\n\nNOTE: Power meter counts for first 15 seconds then shows stable output for 15 seconds, this cycle repeats continuously. All measurements should be done when display is stable.\n\nNOTE: Make Sure PRBS is generate.\n\nSWITCH FAULTS: -\n\nNOTE: Keep the connections as per the procedure. Now switch ON corresponding fault switch button to ON position & observe the different effects on the output. The faults are normally used one at a time.\n\n- Put switch 1 of SF1 in Switch Fault section to ON position. This will open connection between U4 (pin 12) & U5A (pin 1) of noise generator section, this will reduce the amplitude of generated noise. This will also reduce the power of noise signal.\n- Put switch 2 of SF1 in Switch Fault section to ON position. This will open diode D1 across R58 & R59; this will increase ON time of astable multivibrator to about 52 seconds. Thus, time between successive readings get increases.\n- Put switch 3 of SF1 in Switch Fault section to ON position. This will open latch enable signal to U17 (pin11) from U11 (pin 8) the value controlled by counter won’t get latched.\n- Put switch 4 of SF1 in Switch Fault section to ON position. This will open connection between transistor Q1 base & R55. So ramp generation will be lost. This will disable the counter and ADC operation will be affected.\n\nEXPERIMENT NO.4"
+              },
+              {
+                "id": "procedure_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp3/fig_006.webp",
+                "imageFiles": [
+                  "images/exp3/fig_006.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-AM,ACL-AD, ACL-NP\n- Power supply.\n- 20MHz Dual trace oscilloscope.\n- Amplitude Modulator & Demodulator circuit.\n\nNOTE: Keep all switch faults in OFF position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "To Study Measurement of Noise Power and Noise Power Spectral Density.",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To measure the power spectral density of PN sequence noise signal."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Noise power: just give the noise signal as input to multiplier and choose appropriate integrating time.\nSignal power: same as above.\nTo calculate PSD: measure noise power by keeping the integrating time at max of 15 seconds.\nBandwidth of the source is 2 MHz.\nSingle sided PSD = (noise power) / bandwidth\nNo = usually double sided PSD = single sided PSD/2\nSignal to noise ratio is calculated using diff procedures for diff modulation techniques."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Connect the power supply with proper polarity to the kit ACL-NP and switch it ON.\n- Ref to the fig. 4.1 & carry out the following connections and settings.\n- Connect the CLK OUT post to CLK IN post of noise generator.\n- Connect OUT post of noise generator to NOISE IN post of adder\n- Keep the LEVEL pot P1 of noise generator to maximum position.\n- Keep the attenuation pot P4 to minimum position.\n- Connect OUT post of adder to IN post of power meter.\n- Keep Timer pot P5 to maximum position.\n\n- Measure noise power Pni on power meter.\n- Single sided PSD = (noise power) / bandwidth. No = single sided PSD / 2."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Let Noise Voltage be 1Vpp\nWe will get Noise power on display as 0.5 Watt\nSingle sided PSD = Noise power / bandwidth\n= 0.5 / 2 MHz\n= 0.25 x 10⁻⁶ Watt/Hz\nNoise Power Spectral Density\n= Single sided PSD / 2\n= 0.25 x 10⁻⁶/ 2\n= 0.125 x 10⁻⁶ Watt/Hz\n\nNOTE: Power Meter Counts for First 15 Seconds Then Shows Stable Output For 15 Seconds, This Cycle Repeats Continuously. All Measurements Should Be Done When Display Is Stable.\n\nNOTE: Make Sure PRBS is generate\n\nSWITCH FAULTS: -\n\nNOTE: Keep the connections as per the procedure. Now switch ON corresponding fault switch button to ON position & observe the different effects on the output. The faults are normally used one at a time.\n- Put switch 1 of SF1 in Switch Fault section to ON position. This will open connection between U4 (pin 12) & U5A (pin 1) of noise generator section, this will reduce the amplitude of generated noise. This will also reduce the power of noise signal.\n- Put switch 2 of SF1 in Switch Fault section to ON position. This will open diode D1 across R58 & R59; this will increase ON time of astable multivibrator to about 52 seconds. Thus, time between successive readings get increases.\n- Put switch 3 of SF1 in Switch Fault section to ON position. This will open latch enable signal to U17 (pin11) from U11 (pin 8) the value controlled by counter won’t get latched.\n- Put switch 4 of SF1 in Switch Fault section to ON position. This will open connection between transistor Q1 base & R55. So ramp generation will be lost. This will disable the counter and ADC operation will be affected.\n\nEXPERIMENT NO.5"
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-NP.\n- Power supply.\n- 20MHz Dual trace oscilloscope.\n\nNOTE: Keep all switch faults in OFF position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "To Study Effect of Low Pass Filter on Noisy Signal.",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Observe the effect of low pass filter on noisy signal."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Characteristics of low pass filter states that any signal with frequency component higher than its pass band frequency is rejected at the output of filter. Only frequency components lower or equal to the cut off frequency are passed through filter. In this kit we have low pass filter cut off frequency of 10KHz and maximum signal frequency onboard is also 10KHz, Generated noise signal may contain any frequency higher than 10KHz. Thus when we apply noise signal to the input of Low Pass Filter, only the signal frequency components are passed through the filter."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Connect the power supply with proper polarity to the kit ACL-NP and switch it ON.\n- Ref to the fig. 5.1 & carry out the following connections and settings.\n- Connect the CLK OUT post to CLK IN post of noise generator.\n- Connect OUT post of noise generator to NOISE IN post of adder.\n- Keep the LEVEL pot P1 of noise generator to minimum position.\n- Connect OUT post of function generator to SIGNAL IN post of adder.\n- Keep the attenuation pot P4 to minimum position.\n- Keep freq. pot P2 to minimum position i.e. at 1KHz.\n- Using pot P3 Keep signal amplitude at 1Vpp.\n- Connect OUT post of adder to IN post of power meter.\n\n- Keep Timer pot P5 to maximum position.\n- Measure signal power Ps on power meter.\n- Increase the level of noise by varying the LEVEL pot P1 of noise generator.\n- Keep the attenuation pot P4 to maximum position.\n- Measure noise power Pn on power meter.\n- Connect OUT post of adder to IN post of low pass filter.\n- Connect OUT post of low pass filter to IN post of power meter.\n- Measure signal power Psf on power meter.\n\nNOTE: Power meter counts for first 15 seconds then shows stable output for 15 seconds, this cycle repeats continuously. All measurements should be done when display is stable.\n\nNOTE: Make Sure PRBS is generate.\n\nSWITCH FAULTS: -\n\nNOTE: Keep the connections as per the procedure. Now switch ON corresponding fault switch button to ON position & observe the different effects on the output. The faults are normally used one at a time.\n\n- Put switch 1 of SF1 in Switch Fault section to ON position. This will open connection between U4 (pin 12) & U5A (pin 1) of noise generator section, this will reduce the amplitude of generated noise. This will also reduce the power of noise signal.\n- Put switch 2 of SF1 in Switch Fault section to ON position. This will open diode D1 across R58 & R59; this will increase ON time of astable multivibrator to about 52 seconds. Thus, time between successive readings get increases.\n- Put switch 3 of SF1 in Switch Fault section to ON position. This will open latch enable signal to U17 (pin11) from U11 (pin 8) the value controlled by counter won’t get latched.\n- Put switch 4 of SF1 in Switch Fault section to ON position. This will open connection between transistor Q1 base & R55. So ramp generation will be lost. This will disable the counter and ADC operation will be affected."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_007.webp",
+                "imageFiles": [
+                  "images/exp5/fig_007.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-NP.\n- Power supply.\n- 20MHz Dual trace oscilloscope.\n\nNOTE: Keep all switch faults in OFF position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}
