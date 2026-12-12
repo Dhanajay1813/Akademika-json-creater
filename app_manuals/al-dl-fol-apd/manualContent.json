@@ -1,0 +1,588 @@
+{
+  "manuals": {
+    "al-dl-fol-apd": {
+      "manualId": "al-dl-fol-apd",
+      "productId": "al-dl-fol-apd",
+      "categoryId": "fiber-optics",
+      "productName": "AL-DL / FOL-APD: Analog/Digital Link for Plastic Fiber and Avalanche Photodiode Detector Module",
+      "categoryName": "Fiber Optics",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/FIBER OPTIC/APD_VER-19.0/APD expt.manual_VER 19.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "To study the characteristics of APD",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To measure a number of important characteristics of an Avalanch photo Diode (APD).\n\n1. Responsivity (Ro) of an APD.\n2. Gain Versus Reverse bias voltage characteristics of an APD."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "1-1 Dark Current VS. Reverse Voltage\nThe APD dark current is categorized into surface leakage current Ids flowing through the interface between the PN junction and InGa oxide layer and internal current Idg generated inside the InGa substrate. (See Figure 1-2.)"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_005.webp",
+                "imageFiles": [
+                  "images/exp1/fig_005.webp"
+                ],
+                "caption": "Figure 1-2 APD dark current"
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "The surface leak current is not multiplied because it does not flow in the avalanche region, but the internally generated current flows in the avalanche region so it is multiplied. The total dark current ID produced from an APD becomes as follows.\nID = Ids + M· Idg ...................................................... (1-4)\nWhere M is the multiplication ratio or gain Figure 1-3 graphically shows how the dark current changes with the reverse voltage. It is clear that Idg increases as the reverse voltage rises.\n\n1-2 Gain Vs. Reverse Voltage\nThe APD multiplication ratio (gain) depends on the electric field applied across the avalanche layer. Normally, the higher the reverse voltage, the higher the gain will be. However, if the reverse voltage is increased further, a voltage drop occurs due to the current flowing through the device series resistance and load resistance, causing the voltage applied to the avalanche layer to decrease. This means that the APD has a maximum gain whose value is dependent on the photocurrent. When the APD is operated near this maximum gain, the voltage drop tends to increase due to the series resistance component, resulting in an unwanted phenomenon in which the output photocurrent is not proportional to the amount of incident light. The APD gain also has temperature-dependent characteristics. The gain at a certain reverse voltage becomes small as the temperature rises. This is because the crystal lattice vibrates more heavily with an increasing temperature, and the accelerated carriers are apt to collide with the lattice before reaching an energy level sufficient to trigger ionization. To obtain a constant output, it is necessary to adjust the reverse voltage according to the changes in temperature or to keep the APD temperature constant. The temperature coefficient of gain is commonly expressed in V/°C or %/°C. When an APD is operated at a gain of 100, the temperature coefficient of the Reverse voltage will be almost equal to that of the breakdown voltage.\n\n1-3 Spectral Response\nSpectral response characteristics of APDs are almost the same as those of normal photodiodes if a reverse voltage is not applied. When a reverse voltage is applied, the spectral response curve will change slightly. This is because the multiplication efficiency of carriers injected into the avalanche region depends on the wavelength. This means that the gain changes depending on the incident light wavelength. It is therefore important to select an APD with spectral response Characteristics that match your application\n\n1-4 Terminal Capacitances\nAPDs have the same terminal capacitance characteristics as those of normal photodiodes. To ensure high-speed response, it is necessary to apply a reverse voltage which makes the depletion layer thicker than the penetration depth of the light into the light absorption layer. If carriers are generated outside the depletion layer, they cause problems such as slow signal decay time. Since the terminal capacitance depends on the depletion layer thickness, it can be used as a guide to find to what extent the semiconductor substrate is depleted. Unlike the gain characteristics, the terminal capacitance is not temperature-dependent. However, it does vary depending on the reverse voltage, as shown in region (1) of Figure 1-4. So use the APD at a reverse voltage that ensures a constant terminal capacitance as in region (2)"
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp1/fig_006.webp",
+                "imageFiles": [
+                  "images/exp1/fig_006.webp"
+                ],
+                "caption": "Figure 1-4 Terminal capacitances vs. reverse voltage"
+              },
+              {
+                "id": "theory_005",
+                "type": "text",
+                "order": 5,
+                "text": "Background Information On PIN and APD Photodiode characteristics\n\nOptical Detectors:\n\nBy definition photo detector converts light signals to electrical signals which can then be processed further. For fiber optic applications photo detectors works at standard wavelength at 850, 1310 and 1550 nm. Suitable photodiodes may be either PIN diodes or avalanche photo diode (APD). In either case the operating wavelength determines the material used, for example Si being employed at 800- 900nm and GE or alloys of In, GA, As and P at 1310nm.\n\nPin diodes and APD’s are variations on a basic depletion layer photodiode in which reverse current is altered by absorption of light at correct wavelength. APD’s differ from pin diode in that APD’s have high gain so that with the correct circuitry better sensitivity can be achieved with APD’s.\n\nDefinitions for photo diode:\n\nQuantum Efficiency: It is defined for photo diodes as the fraction of incident photons having sufficient energy to liberate electrons. The symbol used is R and by definition it is dependent on both wavelength and photodiode material.\n\nResponsivity: Responsivity of photo diode is a practical measure of output current for a given optical power input. It is defined as average output current divided by average incident optical power so its unit is A/W.\n\nGain: It is the multiplication of primaryphoton current. Gain exists in APDs only and is defined as ratio of the output current at an operating voltage to the current at low voltage where the gain is unity that is no multiplication occurs. In effect the primary photon current is multiplied by collision ionisation in a high field area. A typical gain characteristic is shown below."
+              },
+              {
+                "id": "theory_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp1/fig_007.webp",
+                "imageFiles": [
+                  "images/exp1/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_007",
+                "type": "text",
+                "order": 7,
+                "text": "Dark Current: Inabsence of light a small dark current flows in a photo diode which is caused by leakage in the reverse biased photodiode. It has a very small effect in the performance of a receiver in terms of sensitivity and is ignored in any further analysis. It has been shown that dark current less than 0.1nA have very little effect. Finally photodiodes normally exhibits rise and fall times less than 1nSec.In APD’s depletion capacitance increases rapidly below a certain reverse bias voltage, so to maintain fast rise and fall times a minimum bias voltage is maintained."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp1/fig_004.webp",
+                "imageFiles": [
+                  "images/exp1/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "General settings for characteristic measurements\n\n1. To perform this experiment a stable reference source of light at about 1310nm is required.\n2. The 1310 nm laser current can be set by a potentiometer on the front panel of the unit. A pair of DPM is also provided to measure the current through and voltage across the laser.\n3. Connect power supply to the Laser source and switch it ON.\n4. Connect Laser to the optical power meter using the fiber patch chord provided and adjust the optical power to 10µW. while adjusting this make sure that laser must be in lasing mode.( if you are using FOM-DUAL 1310 laser source then use 10dB attenuator to reduce the power to 10µW.)\n5. Note down the exact optical power for reference. Ensure that fiber optic power meter is set for operation of 1310nm, by pressing the λ key.\n6. The optical power level set is now the reference power for rest of the exercise and should not be altered again. Make sure also that the fiber is not under stress or tightly wound when taking the reference reading as this could make the reference setting invalid.\na. Responsivity (Ro) of an APD.\n7. Connect power supply with proper polarity to APD and switch it ON.\n8. Connect laser source which is set at 10µW to APD using patch chord provided.(use attenuators if required)\n9. Set APD biasing voltage to 10V using pot P1 and P2. Measure the bias voltage at Bias voltage test point with respect to ground. Note: To adjust low APD bias voltages rotate pot P1 fully clockwise position and then adjust Pot P2 to get the desired voltage To adjust high APD bias voltages rotate pot P1 fully anticlockwise position and then adjust Pot P2 to get the desired voltage\n10. For an APD the Responsivity characteristics are carried out at low voltages to ensure that no gain is present.\n11. Short the jumper J1 to 1-2 position\n\n12. APD is contained in metal case and in series with 100K resistor.\n13. The current in the APD can be measured by connecting an ammeter in series with the load resistor RL using the connecting point provided.\n14. Note down the ammeter reading (which is generally in µA range). Verify the Responsivity of the APD with datasheet.\nb. Gain Versus Reverse bias voltage characteristics of an APD.\n15. Keep the same experiment setting as per Responsivity measurement, and note down the APD current and Bias voltage. Recording this value as “NO GAIN ” current\n16. Now go on increasing the APD bias voltage in step of 2V and note down the APD current.\n17. Note that at some stage the output current will increase rapidly for small change in applied bias voltage. This means that the bias voltage is close to the breakdown voltage for the device. In our case do not exceed the 54V to 55V. Do not exceed this operating point as damage to the APD could result.\n18. When the measurements are completed, find the gain at each bias voltage by dividing the APD output current at that bias voltage by the NO GAIN value recorded above. Hence plot the gain versus voltage characteristics for the APD on graph paper."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Note: The observations given below are the sample readings. Readings may differ from kit to kit.\n\nAPD Characteristics\na. Responsivity (Ro) of an APD.\n\nTest conditions:\n1. 1310 Laser output power = 10 µW. use 10dB attenuator.\n2. APD bias voltage = 10V.\n3. Measured current through load resistor = 7.8µA Responsivity (practical) = 0.78 µA / µW. in other words it is 0.78 A / W. Responsivity (given) = 0.75 µA / µW. in other words it is 0.75 A / W.\nb. Gain Versus Reverse bias voltage characteristics of an APD. Test conditions:\n1. 1310 Laser output power = 10µW. use 10dB attenuator."
+              },
+              {
+                "id": "observation_002",
+                "type": "table",
+                "order": 2,
+                "columns": [],
+                "rows": [
+                  [
+                    "SR NO",
+                    "APD Biasing Voltage. (V)",
+                    "APD current (µA)",
+                    "Voltage VS current gain"
+                  ],
+                  [
+                    "1.",
+                    "10",
+                    "7.8",
+                    "1"
+                  ],
+                  [
+                    "2.",
+                    "12",
+                    "7.70",
+                    "0.98"
+                  ],
+                  [
+                    "3.",
+                    "14",
+                    "7.70",
+                    "0.98"
+                  ],
+                  [
+                    "4.",
+                    "16",
+                    "7.58",
+                    "0.97"
+                  ],
+                  [
+                    "5.",
+                    "18",
+                    "7.60",
+                    "0.97"
+                  ],
+                  [
+                    "6.",
+                    "20",
+                    "7.79",
+                    "0.99"
+                  ],
+                  [
+                    "7.",
+                    "22",
+                    "8.01",
+                    "1.02"
+                  ],
+                  [
+                    "8.",
+                    "24",
+                    "8.37",
+                    "1.07"
+                  ],
+                  [
+                    "9.",
+                    "26",
+                    "8.28",
+                    "1.06"
+                  ],
+                  [
+                    "10.",
+                    "28",
+                    "8.50",
+                    "1.08"
+                  ],
+                  [
+                    "11.",
+                    "30",
+                    "8.57",
+                    "1.09"
+                  ],
+                  [
+                    "12.",
+                    "32",
+                    "8.75",
+                    "1.12"
+                  ],
+                  [
+                    "13.",
+                    "34",
+                    "9.07",
+                    "1.16"
+                  ],
+                  [
+                    "14.",
+                    "36",
+                    "9.44",
+                    "1.21"
+                  ],
+                  [
+                    "15.",
+                    "38",
+                    "10.01",
+                    "1.28"
+                  ],
+                  [
+                    "16",
+                    "40",
+                    "10.82",
+                    "1.38"
+                  ],
+                  [
+                    "17",
+                    "42",
+                    "15.92",
+                    "2.04"
+                  ],
+                  [
+                    "18",
+                    "42.5",
+                    "20.07",
+                    "2.57"
+                  ],
+                  [
+                    "19",
+                    "43",
+                    "24.67",
+                    "3.16"
+                  ],
+                  [
+                    "20",
+                    "43.5",
+                    "29.58",
+                    "3.79"
+                  ],
+                  [
+                    "21",
+                    "44",
+                    "34.40",
+                    "4.41"
+                  ],
+                  [
+                    "22",
+                    "44.5",
+                    "39.65",
+                    "5.08"
+                  ],
+                  [
+                    "23",
+                    "45",
+                    "44.50",
+                    "5.70"
+                  ],
+                  [
+                    "24",
+                    "45.5",
+                    "48.75",
+                    "6.25"
+                  ],
+                  [
+                    "25",
+                    "46",
+                    "53.52",
+                    "6.86"
+                  ],
+                  [
+                    "26",
+                    "46.5",
+                    "58.38",
+                    "7.48"
+                  ],
+                  [
+                    "27",
+                    "47",
+                    "62.75",
+                    "8.04"
+                  ],
+                  [
+                    "28",
+                    "47.5",
+                    "67.99",
+                    "8.71"
+                  ],
+                  [
+                    "29",
+                    "48",
+                    "72.44",
+                    "9.40"
+                  ],
+                  [
+                    "30",
+                    "48.5",
+                    "78.55",
+                    "10.07"
+                  ],
+                  [
+                    "31",
+                    "49",
+                    "82.93",
+                    "10.63"
+                  ],
+                  [
+                    "32",
+                    "49.5",
+                    "87.61",
+                    "11.23"
+                  ],
+                  [
+                    "33",
+                    "50",
+                    "92.61",
+                    "11.87"
+                  ],
+                  [
+                    "34",
+                    "50.5",
+                    "97.51",
+                    "12.50"
+                  ],
+                  [
+                    "35",
+                    "51",
+                    "102.07",
+                    "13.08"
+                  ],
+                  [
+                    "36",
+                    "51.5",
+                    "106.73",
+                    "13.68"
+                  ],
+                  [
+                    "37",
+                    "52",
+                    "111.50",
+                    "14.29"
+                  ],
+                  [
+                    "38",
+                    "52.5",
+                    "116.55",
+                    "14.94"
+                  ],
+                  [
+                    "39",
+                    "53",
+                    "121.06",
+                    "15.52"
+                  ],
+                  [
+                    "40",
+                    "53.5",
+                    "126.11",
+                    "16.16"
+                  ],
+                  [
+                    "41",
+                    "54",
+                    "130.66",
+                    "16.75"
+                  ],
+                  [
+                    "42",
+                    "54.3",
+                    "133.97",
+                    "17.17"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp1/fig_008.webp",
+                "imageFiles": [
+                  "images/exp1/fig_008.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- APD trainer kit\n- Power Supply\n- 9/125 µm SC To ST Fiber Optical Patch chords. (1 mtr)_02 nos.\n- Digital / Analog ammeter having µA range\n- DMM\n- Optical Power Meter\n- 10dB optical attenuator\n- SC TO SC Adaptor"
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "Note down all the readings as mentioned in above procedure. Compare the Responsivity values with the APD datasheet provided. Also verify the biasing voltage versus gain characteristics."
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "05\n\nAPD : 2.5 Gbps InGaAs APD module\n\nSpecifications (T=25°C, -5V)"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "ABSOLUTE MAXIMUM RATINGS:"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "08\n\n5. About APD 09\n6. Experiment No. 1 11\na. Responsivity of an APD\nb. Biasing voltage versus Gain of an APD.\n7. Experiment No. 2 23 Setup TTL link"
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "To set up TTL link using APD",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To received TTL signal (APD)."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp2/fig_009.webp",
+                "imageFiles": [
+                  "images/exp2/fig_009.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "Set up TTL link using APD\n\n1. To perform this experiment 1310nm source with TTL transmitter required.\n2. Connect power supply to the Laser source and switch it ON.\n3. Connect Laser to the optical power meter using the fiber patch chord provided and adjust the optical power to 10µW.\n4. Note down the exact optical power for reference. Ensure that fiber optic power meter is set for operation of 1310nm, by pressing the λ key.\n5. Apply the TTL input to the 1310nm lezer source.\n6. Connect power supply with proper polarity to APD and switch it ON.\n7. Set the at minimum biasing voltage.\n8. Connect laser source which is transmit TTL input to APD using patch chord provided.(use10dB attenuators)\n9. Set the jumper J1 at 1-2 position.\n10. Connect link between pcs2 as shown in fig.\n11. Check TTL o/p at output test point."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Note: The observe TTL output."
+              },
+              {
+                "id": "observation_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_010.webp",
+                "imageFiles": [
+                  "images/exp2/fig_010.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- APD trainer kit\n- Power Supply\n- 9/125 µm SC TO ST Fiber Optical Patch chord. (1 mtr)- 02 nos.\n- Digital / Analog ammeter having µA range\n- DMM\n- Optical Power Meter\n- 10dB optical attenuator\n- SC TO SC adaptor\n- 1310 Lezer source with TTL transmitter ."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "05\n\nAPD : 2.5 Gbps InGaAs APD module\n\nSpecifications (T=25°C, -5V)"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "ABSOLUTE MAXIMUM RATINGS:"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "08\n\n5. About APD 09\n6. Experiment No. 1 11\na. Responsivity of an APD\nb. Biasing voltage versus Gain of an APD.\n7. Experiment No. 2 23 Setup TTL link"
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

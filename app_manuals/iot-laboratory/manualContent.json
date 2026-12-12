@@ -1,0 +1,3301 @@
+{
+  "manuals": {
+    "iot-laboratory": {
+      "manualId": "iot-laboratory",
+      "productId": "iot-laboratory",
+      "categoryId": "iot-laboratory",
+      "productName": "WL-WSN: Wireless Sensor and IoT Network Laboratory",
+      "categoryName": "Internet of Things",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/WIRELESS COMMUNICATION/WL-WSN-IOT_VER-25.0/WL-WSN_VER-25.0 USER MANUAL.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "Wireless Network Setup and Analysis.",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "- WSN main menu.\n- WSN Radio Parameter.\n- WSN Experiment Parameter.\n- WSN Experiment Control Command."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Open folder WSN-IOT_swifiappv1_2Release_VER 25.0."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_001.webp",
+                "imageFiles": [
+                  "images/exp1/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Click on the application executable GennyQtv1.1.exe from the installation folder."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp1/fig_002.webp",
+                "imageFiles": [
+                  "images/exp1/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp1/fig_003.webp",
+                "imageFiles": [
+                  "images/exp1/fig_003.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_006",
+                "type": "text",
+                "order": 6,
+                "text": "CloseApp\n- Exit Exit the WSN GUI software User shall always exit the application using this command. OpenCom\n- OpenWiFiCom Open the serial communication port to which master device is connected.\n- CloseWiFiCom Close the open serial communication port.\n- OpenSerCom Open serial communication port which master device is connected.\n- CloseSerCom Close the open serial communication port.\n\nWSN-MAIN (Network operation Commands)"
+              },
+              {
+                "id": "procedure_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp1/fig_004.webp",
+                "imageFiles": [
+                  "images/exp1/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_008",
+                "type": "text",
+                "order": 8,
+                "text": "- Reset Pressing this will reset all the network devices. The Master and network devices will reset themselves. The network will enter into self-organizing mode. The devices will form network with Master as network COORDINATOR.\n- GetDevList This button queries master about the list of network devices connected in the network. The list is populated in NW Devices list Box. User can check the list and select from the list for another device operation. Default list is ‘FFFF’ and ‘8000’. ‘FFFF’ indicates broadcast address. ‘8000’ is master address.\n- PingDev User can select device form NW Devices list to ping the device. A packet with 50 bytes load is forwarded to the selected device. The device returns the packet to Master. The packet route time is shown in the Time box in milliseconds.\n- GetWsnID By pressing this key, you will get device ID.\n- WSN RADIO PARAMETER."
+              },
+              {
+                "id": "procedure_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp1/fig_005.webp",
+                "imageFiles": [
+                  "images/exp1/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_010",
+                "type": "text",
+                "order": 10,
+                "text": "- PWR db: 0 to -32dB. (Only available for high power modules). 1-250 LQI Threshold.\n- LQITh (1-255):\n\nUsed by device to join the parent device. If the LQI seen By the device for the parent requesting join-me command is than LQITh value then device accepts the join-me invitation.\n- Retires: Retries 0 to 3 Transmission. If the AckType is set to ‘H’ or ‘A’ then device will try to resend the packet if packet send failure occurs.\n\n‘SetRadioPara’ These parameters will be configured / set to the selected device from the NW device list by pressing this button.\n\n- WSN EXPERIMENTAL PARAMETER"
+              },
+              {
+                "id": "procedure_011",
+                "type": "image",
+                "order": 11,
+                "imageFile": "images/exp1/fig_006.webp",
+                "imageFiles": [
+                  "images/exp1/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_012",
+                "type": "text",
+                "order": 12,
+                "text": "- PImS (1-999999): 1 to 999999 mS Packet Interval. Packet interval between data packets transmitted by the node.\n- DUSec (1-9999): 1 to 9999 Seconds Experiment Duration. Duration for which node will generate data packets.\n- PSBytes (1-90): 1 to 99 bytes Data size in Packet. Sets the number of data bytes in the data packet.\n- AckType: N= No ack. H = Hardware ack. A = Software ack from receiving device. R = Node to Node Ack. The device can transmit packet with this request to the destination device.\n- Packet Type: S = Sequential. R = Random. The packet generation at the node will be sequential with set Packet interval time or it can be random within Packet interval time. Useful for testing random generated data packets.\n- Packet Transmission Start: L = after start Command. I = Immediate.\n\nThe data packets generation can be started with Start experiment command or they can be immediately started after the device is reset. Useful to study network congestion. ‘SetExptPara’ these parameters will be configured / set to the selected device from the NW device list by pressing this button.\n\nExpt Control and Communication."
+              },
+              {
+                "id": "procedure_013",
+                "type": "image",
+                "order": 13,
+                "imageFile": "images/exp1/fig_007.webp",
+                "imageFiles": [
+                  "images/exp1/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_014",
+                "type": "text",
+                "order": 14,
+                "text": "- StartExpt User can start the Data packets generation from each of the network devices. The experimental parameters are as explained above. This is effective if the Packet Transmission Type is configured as ‘L’.Selecting ‘FFFF’ will select broadcast address so that all the devices can generate data packets. Selecting specific device address will allow only selected device to start generating Data Packets. Selecting ‘8000’ will have no effect as Master cannot generate the data packets.\n- StopExpt User can stop the Data packets generation from each of the network devices before the experiment duration is over. This is also aborting the data packet generation. Selecting ‘FFFF’ will select broadcast address so that all the devices can stop generate data packets. Selecting specific device address will allow only selected device to stop generating Data Packets. Selecting ‘8000’ will have no effect as Master cannot generate the data packets.\n- GetAllPara User can read the radio and experimental configuration from the selected device from the NW device list. In this case user cannot select ‘FFFF’ address is selected it will select ‘8000’ address by default. The experiment parameters are not applicable to Master device. The data collected using this command will be used for generating tabulated data.\n- GetExpData User can read Total Transmitted/Received packets,\n\nTransmitted/Received control packets, Total data packets, failed data packets, LQI (Avg, Max, Min) Transmission time (Avg, Max, Min) etc. from each of the device from the selected device from the NW device list. In this case user cannot select ‘FFFF’ address is selected command will be sent to ‘8000’ address by default. The data collected using this command will be used for generating tabulated data.\n\nWSN Network Parameter and Processing"
+              },
+              {
+                "id": "procedure_015",
+                "type": "image",
+                "order": 15,
+                "imageFile": "images/exp1/fig_008.webp",
+                "imageFiles": [
+                  "images/exp1/fig_008.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_016",
+                "type": "text",
+                "order": 16,
+                "text": "ShowDevList\nPressing this button will show the network connectivity map in the Experiment Process Result Parameter window. User should have collected the device list from the master device by pressing ‘GetDevList’ button. The device will always try to join a parent device meeting LQITh value and minimum hop from the master.\n\nDev: Device Address of the device joined in the network.\n\n- Parents: Number of parents’ device received joined requests. Device can have at the most two parents.\n- Hops: Number of hops the device is away from the Master device. It is hop+1 away from primary (first) parent.\n- DevLQI: LQI value seen by the device towards first parent.\n- Parent1: Address of the primary parent to which device has joined. In normal case all the communication towards master will pass through this device.\n\n- P1Hop: Parent1 hops from the master.\n- P1LQI: LQI value seen by the parent1 towards joined device.\n- Parent2: Address of the secondary parent to which device has joined. In case primary device does not respond the device use this address as alternate path towards master device.\n- P2Hop: Parent1 hops from the master.\n- P2LQI: LQI value seen by the parent1 towards joined device.\n\nShowDevPara\nPressing this button will show the configured/set radio and experiment parameters in the Experiment Process Result Parameter window. User should have collected these parameters by pressing ‘GetAllPara’ button for each device in the NW device list."
+              },
+              {
+                "id": "procedure_017",
+                "type": "image",
+                "order": 17,
+                "imageFile": "images/exp1/fig_009.webp",
+                "imageFiles": [
+                  "images/exp1/fig_009.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_018",
+                "type": "text",
+                "order": 18,
+                "text": "Dev: device address of the device joined in the network\n\n- PktIntvl: Packet interval as explained in radio and experiment parameter section in this document.\n- Dur: Experiment duration in seconds.\n- ExpDPackets: Expected data packets generated by the node device. It is Duration in seconds/ PI in mS.\n- PktSize: As explained in radio and experiment parameter section.\n- Retry: As explained in radio and experiment parameter section.\n- AckType: As explained in radio and experiment parameter section.\n- Seq/Ran: As explained in radio and experiment parameter section.\n\n- StartExp: As explained in radio and experiment parameter section.\n- LQITh: As explained in radio and experiment parameter section.\n- Power: As explained in radio and experiment parameter section. ShowResData Pressing this button will show the parameters obtained from each device in the Experiment Process Result Parameter window. User should have collected these parameters by pressing ‘GetExpData’ button for each device in the NW device list."
+              },
+              {
+                "id": "procedure_019",
+                "type": "image",
+                "order": 19,
+                "imageFile": "images/exp1/fig_010.webp",
+                "imageFiles": [
+                  "images/exp1/fig_010.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_020",
+                "type": "text",
+                "order": 20,
+                "text": "Dev: device address of the device joined in the network.\n\n- TxPkt: Total transmitted packets.\n- RxPkt: Total received packets.\n- RxTxDPkt: Total received or transmitted Data packets.\n- TxFPkt: Failed transmitted packets.\n- TxFDpkt: Failed transmitted data packets.\n- TxCNPkt: Total transmitted control packets.\n- RxCNPkt: Received Control packets.\n- NWStTm: Network set up time for the device (Time taken by the Device to join the network).\n- TxATm: Average Packet transmission time in mS.\n- TxMnTm: Minimum Packet transmission time in mS.\n- TxMxTm: Maximum Packet transmission time in mS.\n- LQIA: Average LQI of the transmitting device seen by this device.\n- LQIMx: Maximum LQI of the transmitting device seen by this\n\ndevice.\n- LQIMn: Minimum LQI of the transmitting device seen by this device. Process Pressing this button will show analysis of the data obtained in previous windows in the Experiment Process Result Parameter window. User should have collected these parameters by pressing ‘GetAllPara’ and ‘GetExpData’ button for each device in the NW device list."
+              },
+              {
+                "id": "procedure_021",
+                "type": "image",
+                "order": 21,
+                "imageFile": "images/exp1/fig_011.webp",
+                "imageFiles": [
+                  "images/exp1/fig_011.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_022",
+                "type": "text",
+                "order": 22,
+                "text": "Dev: device address of the device joined in the network.\n\n- RxTxDPkt: Total received or transmitted packets.\n- TDPkt: Expected Data packets to be transmitted. It is Duration in seconds/ PI in mS.\n- CommLoad%: It is (RxCNPkt + TxCNPkt)/ RxTxDpkt.\n- Dev Effi%: It is (ExpDPackets by the device)/ RxTxDPkt.\n- NwExpEffi%: It is (sum of ExpDPkts by all the devices)/ (RxTxDPkts by The Master).\n- NwEffi%: It is (sum of RxTxDPkts by all the devices) / (RxTxDPkts by the Master). Note: This can be more than 100% as the master can receive more packets due to retransmission of the data packets due to failure at transmitting device side.\n\nWSN SENSOR CONTROL COMMAND"
+              },
+              {
+                "id": "procedure_023",
+                "type": "image",
+                "order": 23,
+                "imageFile": "images/exp1/fig_012.webp",
+                "imageFiles": [
+                  "images/exp1/fig_012.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_024",
+                "type": "text",
+                "order": 24,
+                "text": "The Sensor GUI screen can be selected as discussed in Main GUI command set.\n\n- ReadIO: Read sensor data from the selected device from NW Devices list. This can be one time read or continuous read depending on Read Mode. The data will be populated in WSN Read Sensing I/O window.\n- Temperature: Shows data in raw format from ambient temperature sensor.\n- Humidity Shows data in raw format from ambient Humidity sensor.\n- Pressure Shows data in raw format from ambient Pressure sensor.\n- LEDPWM Value User can select PWM setting from 0 to 99 from this box.\n- Set PWM The set value in the LEDPWM value will be sent to the selected device from the NW devices list.\n- RELAY User can switch ON / OFF the relay.\n- DAC User can very the potentiometer value and check the respective voltage at DAC connector.\n- Select dio User can configure the external DIO on Sensor Interface Connector."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- WSN-IOT Master / Gateway Trainer 01 no\n- WSN-IOT NPD 10 no’s\n- PC or Laptop with GNU Application exe software."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "General Specifications\n\n1. Trainer should be a bench top model with an open PCB architecture.\n2. Trainer should be implemented with a Wi-Fi and PAN module.\n3. It should include on board peripherals which can be used for designing various small-scale applications.\n\nTechnical Specifications - System\n\n1. The Trainer should be based on module ESP32-WROOM, which is a powerful, generic Wi-Fi+BT+BLE MCU module and Compatible with IEEE 802.11b/g/n networks, Frequency range 2.4 GHz ~ 2.5 GHz, Data rate: up to 150 Mbps.\n2. System should operate battery.\n3. Trainer should be based on following components: ESP32-WROOM Wi-Fi module: Frequency range 2.4 GHz ~ 2.5 GHz Compatible with IEEE 802.11b/g/n networks Data rate: up to 150 Mbps 20 dBm Output Power at the antenna Capacitive-sensing GPIOs Supply Voltage: 2.7~3.6 VDC Two 12-bit SAR ADCs, Two 8-bit DACs\n\nOn Board Peripheral:\n\n- RELAY: It is an actuator,5V Good SKY SPDT Mechanical Relay Operate Time: 10 mSec. Max.\n- PWM: We should use LED Indication.\n- DAC: User can vary the potentiometer value and check the respective voltage at DAC connector.\n- ADC: Potentiometer: Potentiometer value 1K. For generation of an analog signals.\n- BME Module: Temperature: -40 to 85°C. Humidity: 0 to 100%. Pressure: 300 to 1100 hPa. Altitude: 0 to 30,000 ft.\n\nI2C and SPI Interface. 3.3V operation.\n\n- Select dio User can configure the external DIO on Sensor Interface Connector.\n\nACCESSORIES:"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Master & Gateway Trainer Kit",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Node’s",
+                      "10"
+                    ],
+                    [
+                      "3",
+                      "USB cable",
+                      "06"
+                    ],
+                    [
+                      "4",
+                      "Helix Antenna",
+                      "12"
+                    ],
+                    [
+                      "5",
+                      "Jumper wire Male to Female",
+                      "10"
+                    ],
+                    [
+                      "6",
+                      "Battery Charger",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Router",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "Measurement of Packet Delivery Ratio & Routing Overhead.",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Packet Delivery Ratio\nPacket delivery ratio is the ratio of number of packets received at the destination to the number of packets sent from the source.\nPacket delivery ratio is a very important factor to measure the performance of routing protocol in any network. The performance of the protocol depends on various parameters chosen for the simulation. The major parameters are packet size, no of nodes, transmission range and the structure of the network. The packet delivery ratio can be obtained from the total number of data packets arrived at destinations divided by the total data packets sent from sources. In other words, Packet delivery ratio is the ratio of number of packets received at the destination to the number of packets sent from the source. The performance is better when packet delivery ratio is high.\n\nRouting Overhead\nIt may be considered as the quantity of routing packets sent for maintenance and also for route discovery. Throughput: It may be considered as the ratio of data packets received by the target receiver and the number of sent packet."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- First switch on the Master / Gateway Trainer kit.\n- Open folder WSN-IOT_swifiappv1_2Release_VER 25.0."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_013.webp",
+                "imageFiles": [
+                  "images/exp2/fig_013.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Click on the application executable GennyQtv1.1.exe from the installation folder."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp2/fig_014.webp",
+                "imageFiles": [
+                  "images/exp2/fig_014.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Now click on Opencom."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp2/fig_015.webp",
+                "imageFiles": [
+                  "images/exp2/fig_015.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Search for a gateway Name as SWIFI_GATEWAY-B2-B1."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp2/fig_016.webp",
+                "imageFiles": [
+                  "images/exp2/fig_016.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Click on ScanAP."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp2/fig_017.webp",
+                "imageFiles": [
+                  "images/exp2/fig_017.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- If gateway SWIFI_GATEWAY-B2-B1 not found in the list then click on Network and Internet setting of your comuter."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp2/fig_018.webp",
+                "imageFiles": [
+                  "images/exp2/fig_018.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "- SWIFI_GATEWAY-B2-B1 appear in the list. Click on Connect to SWIFI_GATEWAY-B2-B1."
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp2/fig_019.webp",
+                "imageFiles": [
+                  "images/exp2/fig_019.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "- Then connect SWIFI_GATEWAY-B2-B1. Type a password as 12345678.\n- Now again click on ScanAP."
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp2/fig_020.webp",
+                "imageFiles": [
+                  "images/exp2/fig_020.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "- Now Click on Connect."
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp2/fig_021.webp",
+                "imageFiles": [
+                  "images/exp2/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "- Now wait till Ready tab Get green.\n- Now We get the comport and Master device address on Expt control and Communication window.\n- Now switch on the nodes one by one and then click on GetDevList."
+              },
+              {
+                "id": "procedure_020",
+                "type": "image",
+                "order": 20,
+                "imageFile": "images/exp2/fig_022.webp",
+                "imageFiles": [
+                  "images/exp2/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_021",
+                "type": "text",
+                "order": 21,
+                "text": "- Now switch on the all the nodes.\n\n- Now click on Get Device List ( WSN-Main ) and wait for a while and then click Show Device List (WSN Network Parameter and Processing). Now we will get the list of nodes connected to the network."
+              },
+              {
+                "id": "procedure_022",
+                "type": "table",
+                "order": 22,
+                "columns": [
+                  "Dev",
+                  "Parents",
+                  "Hops",
+                  "Dev LQI",
+                  "Parent1",
+                  "P1 Hop",
+                  "P1 LQI",
+                  "P2 Hop",
+                  "P2LQI"
+                ],
+                "rows": [
+                  [
+                    "1008",
+                    "1",
+                    "1",
+                    "122",
+                    "8000",
+                    "0",
+                    "110",
+                    "--",
+                    "---"
+                  ],
+                  [
+                    "1006",
+                    "2",
+                    "1",
+                    "147",
+                    "8000",
+                    "0",
+                    "130",
+                    "1",
+                    "137"
+                  ],
+                  [
+                    "1010",
+                    "2",
+                    "1",
+                    "132",
+                    "8000",
+                    "0",
+                    "107",
+                    "1",
+                    "137"
+                  ],
+                  [
+                    "1007",
+                    "2",
+                    "1",
+                    "150",
+                    "8000",
+                    "0",
+                    "137",
+                    "1",
+                    "162"
+                  ],
+                  [
+                    "1001",
+                    "2",
+                    "1",
+                    "165",
+                    "8000",
+                    "0",
+                    "145",
+                    "1",
+                    "155"
+                  ],
+                  [
+                    "1009",
+                    "2",
+                    "1",
+                    "115",
+                    "8000",
+                    "0",
+                    "102",
+                    "1",
+                    "160"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_023",
+                "type": "image",
+                "order": 23,
+                "imageFile": "images/exp2/fig_023.webp",
+                "imageFiles": [
+                  "images/exp2/fig_023.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp2/fig_024.webp",
+                "imageFiles": [
+                  "images/exp2/fig_024.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_025",
+                "type": "text",
+                "order": 25,
+                "text": "Set the experimental Parameter as required each Experimentation.\n\nNumber of Nodes_02"
+              },
+              {
+                "id": "procedure_026",
+                "type": "table",
+                "order": 26,
+                "columns": [
+                  "Sr.No.",
+                  "Packet Interval (ms)",
+                  "Duration (sec)",
+                  "Data Packet (Byte)",
+                  "Packet Type",
+                  "ACT Type",
+                  "Packet Transmission"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "100 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "N",
+                    "L"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_027",
+                "type": "text",
+                "order": 27,
+                "text": "- Now click on SetExt.\n- Then click on the GetDevPara on the (WSN-Expt Parameter)\n- Now Click on the ShowDevPara (WSN-Network Parameter and processing). Here we can now see the display of all the device parameters that we have set up for experimentation.\n- Then click on the StartExpt. (Expt control and Communication)\n- Now the packet communication from the nodes will start and end after the specified time. (in this case 20 sec.)\n- Wait for until Ready tab get Green.Then, click on GetResData. (Expt control and Communication)\n- Then click on the ShowResData.(WSN-Network Parameter and processing). Here we can now see the display as shown:"
+              },
+              {
+                "id": "procedure_028",
+                "type": "table",
+                "order": 28,
+                "columns": [],
+                "rows": [
+                  [
+                    "Dev",
+                    "TxP kt",
+                    "Rx Pkt",
+                    "RxTx DPkt",
+                    "TxF Pkt",
+                    "TxFD Pkt",
+                    "TxCN Pkt",
+                    "RxCN Pkt",
+                    "NwSt Tm",
+                    "TxA Tm",
+                    "TxMx Tm",
+                    "TxMn Tm",
+                    "LQ IA",
+                    "LQI Mx",
+                    "LQI Mn"
+                  ],
+                  [
+                    "8000",
+                    "12 21",
+                    "340 8",
+                    "2108",
+                    "7",
+                    "0",
+                    "1221",
+                    "1300",
+                    "0",
+                    "0",
+                    "0",
+                    "4095",
+                    "12 1",
+                    "157",
+                    "90"
+                  ],
+                  [
+                    "1008",
+                    "25 74",
+                    "234",
+                    "2403",
+                    "27",
+                    "0",
+                    "171",
+                    "234",
+                    "2233",
+                    "4",
+                    "550",
+                    "2",
+                    "12 8",
+                    "160",
+                    "120"
+                  ],
+                  [
+                    "1006",
+                    "61 1",
+                    "63",
+                    "588",
+                    "0",
+                    "0",
+                    "23",
+                    "63",
+                    "2344",
+                    "4",
+                    "534",
+                    "3",
+                    "14 2",
+                    "155",
+                    "132"
+                  ],
+                  [
+                    "1010",
+                    "25 77",
+                    "236",
+                    "2411",
+                    "18",
+                    "0",
+                    "166",
+                    "236",
+                    "2327",
+                    "6",
+                    "651",
+                    "2",
+                    "14 1",
+                    "160",
+                    "110"
+                  ],
+                  [
+                    "1007",
+                    "15 65",
+                    "162",
+                    "1445",
+                    "18",
+                    "0",
+                    "120",
+                    "162",
+                    "2395",
+                    "105",
+                    "597",
+                    "2",
+                    "14 6",
+                    "160",
+                    "137"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_029",
+                "type": "text",
+                "order": 29,
+                "text": "- Then click on the Process for final data. All these can be saved on a Notepad as txt files and then import it to excel for further processing and plotting\n\nResult Table:"
+              },
+              {
+                "id": "procedure_030",
+                "type": "table",
+                "order": 30,
+                "columns": [
+                  "Dev",
+                  "RxTxDPkt",
+                  "TDPkt",
+                  "CommLoad%",
+                  "Dev Effi%",
+                  "NwExpEffi%",
+                  "NwEffi%"
+                ],
+                "rows": [
+                  [
+                    "8000",
+                    "3184",
+                    "0",
+                    "53.989",
+                    "0",
+                    "796",
+                    "26"
+                  ],
+                  [
+                    "1008",
+                    "1220",
+                    "40",
+                    "21.066",
+                    "3050",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "1006",
+                    "1228",
+                    "40",
+                    "19.3",
+                    "3070",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "1010",
+                    "1226",
+                    "40",
+                    "20.881",
+                    "3065",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "1007",
+                    "1258",
+                    "40",
+                    "19.714",
+                    "3145",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "1001",
+                    "1277",
+                    "40",
+                    "19.734",
+                    "3193",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "1009",
+                    "1194",
+                    "40",
+                    "21.106",
+                    "2985",
+                    "0",
+                    "0"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_031",
+                "type": "text",
+                "order": 31,
+                "text": "- Repeat the same for: Number of Nodes_04"
+              },
+              {
+                "id": "procedure_032",
+                "type": "table",
+                "order": 32,
+                "columns": [
+                  "Sr.No.",
+                  "Packet Interval (ms)",
+                  "Duration (sec)",
+                  "Data Packet (Byte)",
+                  "Packet Type",
+                  "ACT Type",
+                  "Packet Transmission"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "100 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "N",
+                    "L"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_033",
+                "type": "text",
+                "order": 33,
+                "text": "Number of Nodes_06"
+              },
+              {
+                "id": "procedure_034",
+                "type": "table",
+                "order": 34,
+                "columns": [
+                  "Sr.No.",
+                  "Packet Interval (ms)",
+                  "Duration (sec)",
+                  "Data Packet (Byte)",
+                  "Packet Type",
+                  "ACT Type",
+                  "Packet Transmission"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "100 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "N",
+                    "L"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_035",
+                "type": "text",
+                "order": 35,
+                "text": "Number of Nodes_8"
+              },
+              {
+                "id": "procedure_036",
+                "type": "table",
+                "order": 36,
+                "columns": [
+                  "Sr.No.",
+                  "Packet Interval (ms)",
+                  "Duration (sec)",
+                  "Data Packet (Byte)",
+                  "Packet Type",
+                  "ACT Type",
+                  "Packet Transmission"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "100 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "N",
+                    "L"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_037",
+                "type": "text",
+                "order": 37,
+                "text": "Number of Nodes_10"
+              },
+              {
+                "id": "procedure_038",
+                "type": "table",
+                "order": 38,
+                "columns": [
+                  "Sr.No.",
+                  "Packet Interval (ms)",
+                  "Duration (sec)",
+                  "Data Packet (Byte)",
+                  "Packet Type",
+                  "ACT Type",
+                  "Packet Transmission"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "100 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "N",
+                    "L"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_039",
+                "type": "text",
+                "order": 39,
+                "text": "Packet Delivery Ratio:\nFormula:\nPacket Delivery Ratio=Number Packet Received by master / Number Packet Send by Nodes\nPDR=RxTxDPkt (Master) / (Sum of all nodes RxTxDPkt)\n\nNow calculate average packet delivery ratio for each set of experiment i.e. Nodes 2,4,6,8,10.\nNow Plot the Graph of PDR v/s No of Nodes.\n\nRouting Overhead\n\nFormula:\nCommLoad%: It is (RxCNPkt (Master) + TxCNPkt (Master) /\nRxTxDpkt (Master)\nCommLoad% for each node is calculated by the software and is available in the Process (Result Window).\nNow calculate average CommLoad% for each set of experiment i.e Nodes 2,4,6,8,10.\nNow Plot the Graph of CommLoad% v/s No of Nodes.\n\nNote: You can do the same set of experiment by varying Packet Interval, Duration, Data Packet, Packet Type, ACT Type.\nAfter every experiment reset the network for proper reading."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- WL-WSN NPD 10 no.\n- Master / Gateway Trainer Kit 01 no\n- PC or Laptop with WSN Application exe software."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "General Specifications\n\n1. Trainer should be a bench top model with an open PCB architecture.\n2. Trainer should be implemented with a Wi-Fi and PAN module.\n3. It should include on board peripherals which can be used for designing various small-scale applications.\n\nTechnical Specifications - System\n\n1. The Trainer should be based on module ESP32-WROOM, which is a powerful, generic Wi-Fi+BT+BLE MCU module and Compatible with IEEE 802.11b/g/n networks, Frequency range 2.4 GHz ~ 2.5 GHz, Data rate: up to 150 Mbps.\n2. System should operate battery.\n3. Trainer should be based on following components: ESP32-WROOM Wi-Fi module: Frequency range 2.4 GHz ~ 2.5 GHz Compatible with IEEE 802.11b/g/n networks Data rate: up to 150 Mbps 20 dBm Output Power at the antenna Capacitive-sensing GPIOs Supply Voltage: 2.7~3.6 VDC Two 12-bit SAR ADCs, Two 8-bit DACs\n\nOn Board Peripheral:\n\n- RELAY: It is an actuator,5V Good SKY SPDT Mechanical Relay Operate Time: 10 mSec. Max.\n- PWM: We should use LED Indication.\n- DAC: User can vary the potentiometer value and check the respective voltage at DAC connector.\n- ADC: Potentiometer: Potentiometer value 1K. For generation of an analog signals.\n- BME Module: Temperature: -40 to 85°C. Humidity: 0 to 100%. Pressure: 300 to 1100 hPa. Altitude: 0 to 30,000 ft.\n\nI2C and SPI Interface. 3.3V operation.\n\n- Select dio User can configure the external DIO on Sensor Interface Connector.\n\nACCESSORIES:"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Master & Gateway Trainer Kit",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Node’s",
+                      "10"
+                    ],
+                    [
+                      "3",
+                      "USB cable",
+                      "06"
+                    ],
+                    [
+                      "4",
+                      "Helix Antenna",
+                      "12"
+                    ],
+                    [
+                      "5",
+                      "Jumper wire Male to Female",
+                      "10"
+                    ],
+                    [
+                      "6",
+                      "Battery Charger",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Router",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "Measurement of Distance and Signal Strength (LQI) & find relation between them.",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Measure the Distance and Signal Strength (LQI).\n- Find the Relation between them."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "An LQI-Based Ranging Technique in ZigBee Sensor Networks.\n\nRanging technology which estimates the distance between two communicating wireless nodes has been widely used as a necessary component in localization solutions for wireless sensor networks (WSN). LQI (Link Quality Indicator) is a metric introduced in IEEE 802.15.4 that measures the error in the incoming modulation of successfully received packets that pass the CRC (Cyclic Redundancy Check). Because of low system cost and less computational complexity, LQI-based ranging techniques are increasingly applied in Zigbee sensor networks. However, due to the environmental affects and electronic noise generated by hardware, raw LQI data could not be directly aligned with distances. To eliminate errors in LQI data and obtain higher ranging accuracy, we design and evaluate a novel LQI-based ranging technique which includes three essential data processing components: pre-correction, error compensation and mixed regression analysis. First, anchor nodes with known locations are used in pre-correction process to correct LQI measurements against the empirical regression function obtained from historical data. Then, error compensation is applied to eliminate the intrinsic error in LQI data. Finally, ranging results are refined by the mixed regression analysis. The proposed ranging technique is implemented and evaluated on a Zigbee sensor prototype– Tarax. Experiment results show that the average ranging error is less than 1m, confirming that the proposed technique is able to achieve higher ranging accuracy and suitable for localization applications in WSN.\nKeywords: Link quality indicator (LQI); ranging techniques; Zigbee; wireless sensor networks; distance estimation."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- First switch on the Master / Gateway Trainer kit.\n- Open folder WSN-IOT_swifiappv1_2Release."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_025.webp",
+                "imageFiles": [
+                  "images/exp3/fig_025.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Click on GennyQtv1.1.exe exe file."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp3/fig_026.webp",
+                "imageFiles": [
+                  "images/exp3/fig_026.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Click on OpenCom."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp3/fig_027.webp",
+                "imageFiles": [
+                  "images/exp3/fig_027.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Now connect to SWIFI_GATEWAY-B2-B1 network."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp3/fig_028.webp",
+                "imageFiles": [
+                  "images/exp3/fig_028.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Click on Connect tab."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp3/fig_029.webp",
+                "imageFiles": [
+                  "images/exp3/fig_029.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Now We get the comport and Master device address on Expt control and ommunication.\n- Now switch on all the nodes.\n- Now click on Get Device List and Show Device List. So we will get the list of numbers of nodes connected in the network."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp3/fig_030.webp",
+                "imageFiles": [
+                  "images/exp3/fig_030.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "- Check LQI on OLED display and measure the distance."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp3/fig_031.webp",
+                "imageFiles": [
+                  "images/exp3/fig_031.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_002",
+                "type": "text",
+                "order": 2,
+                "text": "Now Plot the Graph of LQI v/s Distance."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- WL-WSN NPD’s 10 no’s\n- Master / Gateway Trainer Kit 01 no\n- PC or Laptop with WSN Application software."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "General Specifications\n\n1. Trainer should be a bench top model with an open PCB architecture.\n2. Trainer should be implemented with a Wi-Fi and PAN module.\n3. It should include on board peripherals which can be used for designing various small-scale applications.\n\nTechnical Specifications - System\n\n1. The Trainer should be based on module ESP32-WROOM, which is a powerful, generic Wi-Fi+BT+BLE MCU module and Compatible with IEEE 802.11b/g/n networks, Frequency range 2.4 GHz ~ 2.5 GHz, Data rate: up to 150 Mbps.\n2. System should operate battery.\n3. Trainer should be based on following components: ESP32-WROOM Wi-Fi module: Frequency range 2.4 GHz ~ 2.5 GHz Compatible with IEEE 802.11b/g/n networks Data rate: up to 150 Mbps 20 dBm Output Power at the antenna Capacitive-sensing GPIOs Supply Voltage: 2.7~3.6 VDC Two 12-bit SAR ADCs, Two 8-bit DACs\n\nOn Board Peripheral:\n\n- RELAY: It is an actuator,5V Good SKY SPDT Mechanical Relay Operate Time: 10 mSec. Max.\n- PWM: We should use LED Indication.\n- DAC: User can vary the potentiometer value and check the respective voltage at DAC connector.\n- ADC: Potentiometer: Potentiometer value 1K. For generation of an analog signals.\n- BME Module: Temperature: -40 to 85°C. Humidity: 0 to 100%. Pressure: 300 to 1100 hPa. Altitude: 0 to 30,000 ft.\n\nI2C and SPI Interface. 3.3V operation.\n\n- Select dio User can configure the external DIO on Sensor Interface Connector.\n\nACCESSORIES:"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Master & Gateway Trainer Kit",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Node’s",
+                      "10"
+                    ],
+                    [
+                      "3",
+                      "USB cable",
+                      "06"
+                    ],
+                    [
+                      "4",
+                      "Helix Antenna",
+                      "12"
+                    ],
+                    [
+                      "5",
+                      "Jumper wire Male to Female",
+                      "10"
+                    ],
+                    [
+                      "6",
+                      "Battery Charger",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Router",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "Measurement of Bandwidth Overhead.",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Measurement of Bandwidth Overhead.\n- Measurement of Throughput."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "What is ACT?\nIn some digital communication protocols, ACK is the name of a signal that data has been received successfully (for example, with an acceptable number of errors).The ACK signal is sent by the receiving station (destination) back to the sending station (source) after the receipt of a recognizable block of data of specific size. In order to be recognizable, the data block must conform to the protocol in use. When the source receives the ACK signal from the destination, it transmits the next block of data. If the source fails to receive the ACK signal, it either repeats the block of data or else ceases transmission, depending on the protocol.\n\nNo ack\nNo-Acknowledgement refers to the acknowledge policy used at the MAC level. Enabling no-acknowledgement can result in more efficient throughput but higher error rates in a noisy Radio Frequency (RF) environment. To disable WMM, deselect Wi-Fi Multimedia.\n\nRadio ack\nThe benefits of the acknowledgement feature allow a transmitter user the ability to know for sure if a paired receiver has received your transmission signal, even from kilometers away. The green signal confirms that the receiver has received an acknowledgement request from the receiver.\n\nSoftware ack\nPermission is granted to anyone to use this software for any purpose, including commercial applications, and to alter it and redistribute it freely.\nBandwidth\nIn computer network, bandwidth is defined as the maximum number of bits that can flow through a network connection in a given period of time. The fundamental unit of network bandwidth is bits per second (bps).\n\nISP Bandwidth=256kbps\n\nTheoretically Bandwidth\n256Kbps / 8=31.85KBps\nBandwidth= 31 X 10³ / (PSByte + 20 (Header File Byte))\n\nThroughput\nIn computer network, throughput is defined as the actual number of bits that flows through a network connection in a given period of time. Throughput is always less than or equal to bandwidth but can never exceed bandwidth. In a computer network, the throughput can be affected by many factors as listed below:\nNetwork congestion due to heavy network usage.\n- Too many users are accessing the same server.\n- Low bandwidth allocation between network devices.\n- Medium loss of a computer network.\n- Resources (CPU, RAM) of network devices."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- First switch on the Master / Gateway Trainer kit.\n- Open folder WSN-IOT_swifiappv1_2Release."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_032.webp",
+                "imageFiles": [
+                  "images/exp4/fig_032.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Click on GennyQtv1.1.exe exe file."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp4/fig_033.webp",
+                "imageFiles": [
+                  "images/exp4/fig_033.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Now click on Opencom and select SWIFI_GATEWAY-B2-B1."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp4/fig_034.webp",
+                "imageFiles": [
+                  "images/exp4/fig_034.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Click on Connect tab."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp4/fig_035.webp",
+                "imageFiles": [
+                  "images/exp4/fig_035.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Now We get the comport and Master device address on Expt controland Communication."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp4/fig_036.webp",
+                "imageFiles": [
+                  "images/exp4/fig_036.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Now click on Get Device List and Show Device List. So we will get the list of numbers of nodes connected in the network."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp4/fig_037.webp",
+                "imageFiles": [
+                  "images/exp4/fig_037.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "- To perform this experiment set the parameter as above."
+              },
+              {
+                "id": "procedure_014",
+                "type": "table",
+                "order": 14,
+                "columns": [
+                  "Sr. No.",
+                  "Packet Interval (ms)",
+                  "Duration (sec)",
+                  "Data Packet (Byte)",
+                  "Packet Type",
+                  "ACT Type",
+                  "Packet Transm ission",
+                  "RxTxD Pkt (Maste r)",
+                  "Through put"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "100 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "N",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "2.",
+                    "100 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "H",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "3.",
+                    "100 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "4.",
+                    "100 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "R",
+                    "L",
+                    "",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "Throughput= RxTxDPkt(Master) / DU Sec"
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "table",
+                "order": 1,
+                "columns": [
+                  "Sr.No.",
+                  "PSByte",
+                  "Bandwidth"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "10",
+                    ""
+                  ],
+                  [
+                    "2.",
+                    "20",
+                    ""
+                  ],
+                  [
+                    "3.",
+                    "30",
+                    ""
+                  ],
+                  [
+                    "4.",
+                    "40",
+                    ""
+                  ],
+                  [
+                    "5.",
+                    "50",
+                    ""
+                  ],
+                  [
+                    "6.",
+                    "60",
+                    ""
+                  ],
+                  [
+                    "7.",
+                    "70",
+                    ""
+                  ]
+                ]
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- WL-WSN NPD’s 10 no’s.\n- Master / Gateway Trainer Kit 01 no\n- PC or Laptop with WSN Application software."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "General Specifications\n\n1. Trainer should be a bench top model with an open PCB architecture.\n2. Trainer should be implemented with a Wi-Fi and PAN module.\n3. It should include on board peripherals which can be used for designing various small-scale applications.\n\nTechnical Specifications - System\n\n1. The Trainer should be based on module ESP32-WROOM, which is a powerful, generic Wi-Fi+BT+BLE MCU module and Compatible with IEEE 802.11b/g/n networks, Frequency range 2.4 GHz ~ 2.5 GHz, Data rate: up to 150 Mbps.\n2. System should operate battery.\n3. Trainer should be based on following components: ESP32-WROOM Wi-Fi module: Frequency range 2.4 GHz ~ 2.5 GHz Compatible with IEEE 802.11b/g/n networks Data rate: up to 150 Mbps 20 dBm Output Power at the antenna Capacitive-sensing GPIOs Supply Voltage: 2.7~3.6 VDC Two 12-bit SAR ADCs, Two 8-bit DACs\n\nOn Board Peripheral:\n\n- RELAY: It is an actuator,5V Good SKY SPDT Mechanical Relay Operate Time: 10 mSec. Max.\n- PWM: We should use LED Indication.\n- DAC: User can vary the potentiometer value and check the respective voltage at DAC connector.\n- ADC: Potentiometer: Potentiometer value 1K. For generation of an analog signals.\n- BME Module: Temperature: -40 to 85°C. Humidity: 0 to 100%. Pressure: 300 to 1100 hPa. Altitude: 0 to 30,000 ft.\n\nI2C and SPI Interface. 3.3V operation.\n\n- Select dio User can configure the external DIO on Sensor Interface Connector.\n\nACCESSORIES:"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Master & Gateway Trainer Kit",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Node’s",
+                      "10"
+                    ],
+                    [
+                      "3",
+                      "USB cable",
+                      "06"
+                    ],
+                    [
+                      "4",
+                      "Helix Antenna",
+                      "12"
+                    ],
+                    [
+                      "5",
+                      "Jumper wire Male to Female",
+                      "10"
+                    ],
+                    [
+                      "6",
+                      "Battery Charger",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Router",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "To study Effect of Hops Over Network Transmission Delay.",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Setup End Nodes attached to Master directly.\n- Setup End Nodes attached to Master through Single Hop.\n- Setup End Nodes attached to Master through Two Hops."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "What does Hop means?\nIn computer networks, a hop is an intermediate connection in a string of connections linking two devices. Whenever a router or gateway is an intermediary device between two different and remote hosts, nodes or networks, it is known as a hop.\nFor example, on the Internet, most data packets need to go through several routers before they reach their final destination. Each time the packet is forwarded to the next router, a hop occurs. The more hops, the longer it takes for data to go from source to destination.\nAll computer networks are composed of many different nodes. The routing of data among these networks is performed using routing logic via a router. A router not only performs routing of data in toward a network but also maintains information about learned paths of different networks."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- First switch on the Master / Gateway Trainer kit.\n- Open folder WSN-IOT_swifiappv1_2Release."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_038.webp",
+                "imageFiles": [
+                  "images/exp5/fig_038.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Click on GennyQtv1.1.exe exe file."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp5/fig_039.webp",
+                "imageFiles": [
+                  "images/exp5/fig_039.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Now click on Opencom and click on ScanAP for the SWIFI_GATEWAY-B2-B1 network."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp5/fig_040.webp",
+                "imageFiles": [
+                  "images/exp5/fig_040.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Click on Connect tab."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp5/fig_041.webp",
+                "imageFiles": [
+                  "images/exp5/fig_041.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Now We get the comport and Master device address on Expt control and Communication."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp5/fig_042.webp",
+                "imageFiles": [
+                  "images/exp5/fig_042.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Now switch the all the nodes.\n- Now click on Get Device List and Show Device List. So we will get the list of numbers of nodes connected in the network."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp5/fig_043.webp",
+                "imageFiles": [
+                  "images/exp5/fig_043.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "- Now we will create numbers of Hops in the Network.\n- Click on PANConfig."
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp5/fig_044.webp",
+                "imageFiles": [
+                  "images/exp5/fig_044.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "- Now type master address ‘8000’ in DestDev (Source Device).\n- Then click on GetFltList (Get Filter List).\n- After click on get filter list, we will get the previous setting of network configuration.\n- Now delete all the data from device list except source address and then click on SetList.\n- Now select apply as ‘YES’ and Allow/Block as ‘ALLOW’.\n\nFor example:\n- We have 1001, 1002, 1003 and 1009 Nodes.\n- Now allow 1001 is directly connect to 8000 (Master). And all other nodes are not directly connected with master.\n- Type in Dev1 1001 & NoDev is 1 (SetGetFLT DevLIST).\n- Select YES (Apply) and ALLOW (Allow/Block) in Control FLT DEvList.\n- Then click on SetFltListCtl and SetFltList.\n- Once all thses setting are done then click on Exit."
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp5/fig_045.webp",
+                "imageFiles": [
+                  "images/exp5/fig_045.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "- Again click on PANConfig.\n- Select DestDev as 1001.\n- Then type in Dev1, Dev2, and Dev3 as 1009,1003 and 1002 respectivelly (SetGetFLT DevLIST).\n- Select YES (Apply) and ALLOW (Allow/Block) in Control FLT DEvList.\n- Then click on SetFltListCtl and SetFltList."
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp5/fig_046.webp",
+                "imageFiles": [
+                  "images/exp5/fig_046.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "Once all thses setting are done then click on Exit.\n\n- Now ResetNw.This command will reset the network and reset on default setting.\n- Now click GetDevList. We will get the current network status.\n- Observed the setting on Show Device List."
+              },
+              {
+                "id": "procedure_020",
+                "type": "image",
+                "order": 20,
+                "imageFile": "images/exp5/fig_047.webp",
+                "imageFiles": [
+                  "images/exp5/fig_047.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_021",
+                "type": "image",
+                "order": 21,
+                "imageFile": "images/exp5/fig_048.webp",
+                "imageFiles": [
+                  "images/exp5/fig_048.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_022",
+                "type": "image",
+                "order": 22,
+                "imageFile": "images/exp5/fig_049.webp",
+                "imageFiles": [
+                  "images/exp5/fig_049.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_023",
+                "type": "text",
+                "order": 23,
+                "text": "Note:- Type device address as detected in current network.\n\n- This step will create another hop in network.\n- To check this again reset the network.\n- Now type the device address in source and device list.\n- Repeat all above steps which done previously.\n\nNOTE: After completion of this experiment delete all the setting in PANConfig. Set the network on defult condition."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- WL-WSN NPD 10 no’s\n- Master / Gateway Trainer Kit 01 no\n- PC or Laptop with WSN Application software."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "General Specifications\n\n1. Trainer should be a bench top model with an open PCB architecture.\n2. Trainer should be implemented with a Wi-Fi and PAN module.\n3. It should include on board peripherals which can be used for designing various small-scale applications.\n\nTechnical Specifications - System\n\n1. The Trainer should be based on module ESP32-WROOM, which is a powerful, generic Wi-Fi+BT+BLE MCU module and Compatible with IEEE 802.11b/g/n networks, Frequency range 2.4 GHz ~ 2.5 GHz, Data rate: up to 150 Mbps.\n2. System should operate battery.\n3. Trainer should be based on following components: ESP32-WROOM Wi-Fi module: Frequency range 2.4 GHz ~ 2.5 GHz Compatible with IEEE 802.11b/g/n networks Data rate: up to 150 Mbps 20 dBm Output Power at the antenna Capacitive-sensing GPIOs Supply Voltage: 2.7~3.6 VDC Two 12-bit SAR ADCs, Two 8-bit DACs\n\nOn Board Peripheral:\n\n- RELAY: It is an actuator,5V Good SKY SPDT Mechanical Relay Operate Time: 10 mSec. Max.\n- PWM: We should use LED Indication.\n- DAC: User can vary the potentiometer value and check the respective voltage at DAC connector.\n- ADC: Potentiometer: Potentiometer value 1K. For generation of an analog signals.\n- BME Module: Temperature: -40 to 85°C. Humidity: 0 to 100%. Pressure: 300 to 1100 hPa. Altitude: 0 to 30,000 ft.\n\nI2C and SPI Interface. 3.3V operation.\n\n- Select dio User can configure the external DIO on Sensor Interface Connector.\n\nACCESSORIES:"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Master & Gateway Trainer Kit",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Node’s",
+                      "10"
+                    ],
+                    [
+                      "3",
+                      "USB cable",
+                      "06"
+                    ],
+                    [
+                      "4",
+                      "Helix Antenna",
+                      "12"
+                    ],
+                    [
+                      "5",
+                      "Jumper wire Male to Female",
+                      "10"
+                    ],
+                    [
+                      "6",
+                      "Battery Charger",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Router",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp6",
+          "experimentNumber": "Experiment 6",
+          "title": "To study the Effect of Packet Payload on Network Throughput.",
+          "displayOrder": 6,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study the Effect of Packet Payload on Network Throughput."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "What is PAYLOAD in networking?\nIn computer networking and telecommunications, when a transmission unit is sent from the source to the destination, it contains both a header and the actual data to be transmitted. This actual data is called the payload. The header contains the protocol information as well as the source and destination addresses, which are required for delivery of the payload. The payload is required by the destination client.\nThe following diagram depicts encapsulation of payload field in a data link layer frame. The data packet from the upper layer is framed by adding a header that contains the control information for data transmission, the payload field containing the actual data and the end flag that marks the end of the data frame."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp6/fig_050.webp",
+                "imageFiles": [
+                  "images/exp6/fig_050.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "Fixed and Variable Payload\nThe payload field may be of fixed size or of variable size. If the payload field is of fixed size, then the frame becomes of fixed size. Fixed size frames do not need any end flag, since the frame length acts as delimiter of the frame. In case of variable length payload, a pattern is used as a delimiter to determine the size of frame. Alternatively, a length field is kept that contains the frame size."
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp6/fig_051.webp",
+                "imageFiles": [
+                  "images/exp6/fig_051.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- First switch on the Master / Gateway Trainer kit.\n- Open folder WSN-IOT_swifiappv1_2Release."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp6/fig_052.webp",
+                "imageFiles": [
+                  "images/exp6/fig_052.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Click on GennyQtv1.1.exe exe file."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp6/fig_053.webp",
+                "imageFiles": [
+                  "images/exp6/fig_053.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Click on OpenCom."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp6/fig_054.webp",
+                "imageFiles": [
+                  "images/exp6/fig_054.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Search for SWIFI_GATEWAY-B2-B1 network."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp6/fig_055.webp",
+                "imageFiles": [
+                  "images/exp6/fig_055.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Now We get the comport and Master device address on Expt control and Communication."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp6/fig_056.webp",
+                "imageFiles": [
+                  "images/exp6/fig_056.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Now switch on the nodes.\n- Now click on Get Device List and Show Device List. So we will get the list of numbers of nodes connected in the network."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp6/fig_057.webp",
+                "imageFiles": [
+                  "images/exp6/fig_057.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "- For this experiment we have to vary the parameter from WSN-Expt Parameter.\n- Set the parameter as above."
+              },
+              {
+                "id": "procedure_014",
+                "type": "table",
+                "order": 14,
+                "columns": [
+                  "Sr. No.",
+                  "Packet Interval (ms)",
+                  "Duration (sec)",
+                  "Data Packet (Byte)",
+                  "Packet Type",
+                  "ACT Type",
+                  "Packet Transmi ssion",
+                  "RxTxDPkt (Master)",
+                  "Through put"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "100 ms",
+                    "20",
+                    "10",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "2.",
+                    "100 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "3.",
+                    "100 ms",
+                    "20",
+                    "30",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "4.",
+                    "100 ms",
+                    "20",
+                    "40",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "5.",
+                    "100 ms",
+                    "20",
+                    "50",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "6.",
+                    "100 ms",
+                    "20",
+                    "60",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "7.",
+                    "100 ms",
+                    "20",
+                    "70",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "8.",
+                    "100 ms",
+                    "20",
+                    "80",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "9.",
+                    "100 ms",
+                    "20",
+                    "90",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "Througthput= RxTxDPkt(Master) / DU Sec"
+              },
+              {
+                "id": "procedure_016",
+                "type": "table",
+                "order": 16,
+                "columns": [
+                  "Sr. No.",
+                  "Packet Interval (ms)",
+                  "Duration (sec)",
+                  "Data Packet (Byte)",
+                  "Packet Type",
+                  "ACT Type",
+                  "Packet Transmi ssion",
+                  "RxTxDPkt {Master)",
+                  "Through put"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "50 ms",
+                    "20",
+                    "10",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "2.",
+                    "50 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "3.",
+                    "50 ms",
+                    "20",
+                    "30",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "4.",
+                    "50 ms",
+                    "20",
+                    "40",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "5.",
+                    "50 ms",
+                    "20",
+                    "50",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "6.",
+                    "50 ms",
+                    "20",
+                    "60",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "7.",
+                    "50 ms",
+                    "20",
+                    "70",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "8.",
+                    "50 ms",
+                    "20",
+                    "80",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "9.",
+                    "50 ms",
+                    "20",
+                    "90",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ]
+                ]
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Now Plot the Graph of Throughput v/s PSByte."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- WL-WSN NPD’s 10 no’s\n- Master / Gateway Trainer 01 no\n- PC or Laptop with GNU Application software."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "General Specifications\n\n1. Trainer should be a bench top model with an open PCB architecture.\n2. Trainer should be implemented with a Wi-Fi and PAN module.\n3. It should include on board peripherals which can be used for designing various small-scale applications.\n\nTechnical Specifications - System\n\n1. The Trainer should be based on module ESP32-WROOM, which is a powerful, generic Wi-Fi+BT+BLE MCU module and Compatible with IEEE 802.11b/g/n networks, Frequency range 2.4 GHz ~ 2.5 GHz, Data rate: up to 150 Mbps.\n2. System should operate battery.\n3. Trainer should be based on following components: ESP32-WROOM Wi-Fi module: Frequency range 2.4 GHz ~ 2.5 GHz Compatible with IEEE 802.11b/g/n networks Data rate: up to 150 Mbps 20 dBm Output Power at the antenna Capacitive-sensing GPIOs Supply Voltage: 2.7~3.6 VDC Two 12-bit SAR ADCs, Two 8-bit DACs\n\nOn Board Peripheral:\n\n- RELAY: It is an actuator,5V Good SKY SPDT Mechanical Relay Operate Time: 10 mSec. Max.\n- PWM: We should use LED Indication.\n- DAC: User can vary the potentiometer value and check the respective voltage at DAC connector.\n- ADC: Potentiometer: Potentiometer value 1K. For generation of an analog signals.\n- BME Module: Temperature: -40 to 85°C. Humidity: 0 to 100%. Pressure: 300 to 1100 hPa. Altitude: 0 to 30,000 ft.\n\nI2C and SPI Interface. 3.3V operation.\n\n- Select dio User can configure the external DIO on Sensor Interface Connector.\n\nACCESSORIES:"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Master & Gateway Trainer Kit",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Node’s",
+                      "10"
+                    ],
+                    [
+                      "3",
+                      "USB cable",
+                      "06"
+                    ],
+                    [
+                      "4",
+                      "Helix Antenna",
+                      "12"
+                    ],
+                    [
+                      "5",
+                      "Jumper wire Male to Female",
+                      "10"
+                    ],
+                    [
+                      "6",
+                      "Battery Charger",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Router",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp7",
+          "experimentNumber": "Experiment 7",
+          "title": "To study Effect of Packet Transmission Rate Over Network Throughput.",
+          "displayOrder": 7,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study Effect of Packet Transmission Rate Over Network Throughput."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- First switch on the Master / Gateway Trainer kit.\n- Open folder WSN-IOT_swifiappv1_2Release."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp7/fig_058.webp",
+                "imageFiles": [
+                  "images/exp7/fig_058.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Click on GennyQtv1.1.exe exe file."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp7/fig_059.webp",
+                "imageFiles": [
+                  "images/exp7/fig_059.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Click on OpenCom."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp7/fig_060.webp",
+                "imageFiles": [
+                  "images/exp7/fig_060.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Search for SWIFI_GATEWAY-B2-B1 network."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp7/fig_061.webp",
+                "imageFiles": [
+                  "images/exp7/fig_061.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Now We get the comport and Master device address on Expt control and Communication."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp7/fig_062.webp",
+                "imageFiles": [
+                  "images/exp7/fig_062.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Now switch on the nodes.\n- Now click on Get Device List and Show Device List. So we will get the list of numbers of nodes connected in the network."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp7/fig_063.webp",
+                "imageFiles": [
+                  "images/exp7/fig_063.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "- For this experiment we have to vary the parameter from WSN EXPERIMENT PARAMETER.\n- Set the parameter as above."
+              },
+              {
+                "id": "procedure_014",
+                "type": "table",
+                "order": 14,
+                "columns": [
+                  "Sr. No.",
+                  "Packet Interval (ms)",
+                  "Duration (sec)",
+                  "Data Packet (Byte)",
+                  "Packet Type",
+                  "ACT Type",
+                  "Packet Transmissi on",
+                  "RxTxD Pkt",
+                  "Through put"
+                ],
+                "rows": [
+                  [
+                    "1.",
+                    "50 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "2.",
+                    "100 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "3.",
+                    "200 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "4.",
+                    "300 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "5.",
+                    "400 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ],
+                  [
+                    "6.",
+                    "500 ms",
+                    "20",
+                    "20",
+                    "S",
+                    "A",
+                    "L",
+                    "",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "Througthput= RxTxDPkt(Master) / DU Sec"
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Now Plot the Graph of Throughput v/s PI mS."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- WL-WSN NPD 10 no’s\n- Master / Gateway Trainer Kit 01 no\n- PC or Laptop with WSN Application software."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "General Specifications\n\n1. Trainer should be a bench top model with an open PCB architecture.\n2. Trainer should be implemented with a Wi-Fi and PAN module.\n3. It should include on board peripherals which can be used for designing various small-scale applications.\n\nTechnical Specifications - System\n\n1. The Trainer should be based on module ESP32-WROOM, which is a powerful, generic Wi-Fi+BT+BLE MCU module and Compatible with IEEE 802.11b/g/n networks, Frequency range 2.4 GHz ~ 2.5 GHz, Data rate: up to 150 Mbps.\n2. System should operate battery.\n3. Trainer should be based on following components: ESP32-WROOM Wi-Fi module: Frequency range 2.4 GHz ~ 2.5 GHz Compatible with IEEE 802.11b/g/n networks Data rate: up to 150 Mbps 20 dBm Output Power at the antenna Capacitive-sensing GPIOs Supply Voltage: 2.7~3.6 VDC Two 12-bit SAR ADCs, Two 8-bit DACs\n\nOn Board Peripheral:\n\n- RELAY: It is an actuator,5V Good SKY SPDT Mechanical Relay Operate Time: 10 mSec. Max.\n- PWM: We should use LED Indication.\n- DAC: User can vary the potentiometer value and check the respective voltage at DAC connector.\n- ADC: Potentiometer: Potentiometer value 1K. For generation of an analog signals.\n- BME Module: Temperature: -40 to 85°C. Humidity: 0 to 100%. Pressure: 300 to 1100 hPa. Altitude: 0 to 30,000 ft.\n\nI2C and SPI Interface. 3.3V operation.\n\n- Select dio User can configure the external DIO on Sensor Interface Connector.\n\nACCESSORIES:"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Master & Gateway Trainer Kit",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Node’s",
+                      "10"
+                    ],
+                    [
+                      "3",
+                      "USB cable",
+                      "06"
+                    ],
+                    [
+                      "4",
+                      "Helix Antenna",
+                      "12"
+                    ],
+                    [
+                      "5",
+                      "Jumper wire Male to Female",
+                      "10"
+                    ],
+                    [
+                      "6",
+                      "Battery Charger",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Router",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp8",
+          "experimentNumber": "Experiment 8",
+          "title": "To study and compare Network throughput in Outdoor (line of sight) and indoor setup.",
+          "displayOrder": 8,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Compare Network Throughput in Outdoor and Indoor setup."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- First switch on the Master / Gateway Trainer kit.\n- Open folder WSN-IOT_swifiappv1_2Release."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp8/fig_064.webp",
+                "imageFiles": [
+                  "images/exp8/fig_064.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Click on GennyQtv1.1.exe exe file."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp8/fig_065.webp",
+                "imageFiles": [
+                  "images/exp8/fig_065.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Click on OpenCom."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp8/fig_066.webp",
+                "imageFiles": [
+                  "images/exp8/fig_066.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Search for SWIFI_GATEWAY-B2-B1 network."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp8/fig_067.webp",
+                "imageFiles": [
+                  "images/exp8/fig_067.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Now We get the comport and Master device address on Expt control and Communication."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp8/fig_068.webp",
+                "imageFiles": [
+                  "images/exp8/fig_068.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Now switch on the nodes.\n- Now click on Get Device List and Show Device List. So we will get the list of numbers of nodes connected in the network."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp8/fig_069.webp",
+                "imageFiles": [
+                  "images/exp8/fig_069.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "- For this experiment we have to vary the parameter from WSN EXPERIMENT PARAMETER."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- WL-WSN NPD 10 no’s\n- Master / Gateway Trainer 01 no\n- PC or Laptop with WSN Application software."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "General Specifications\n\n1. Trainer should be a bench top model with an open PCB architecture.\n2. Trainer should be implemented with a Wi-Fi and PAN module.\n3. It should include on board peripherals which can be used for designing various small-scale applications.\n\nTechnical Specifications - System\n\n1. The Trainer should be based on module ESP32-WROOM, which is a powerful, generic Wi-Fi+BT+BLE MCU module and Compatible with IEEE 802.11b/g/n networks, Frequency range 2.4 GHz ~ 2.5 GHz, Data rate: up to 150 Mbps.\n2. System should operate battery.\n3. Trainer should be based on following components: ESP32-WROOM Wi-Fi module: Frequency range 2.4 GHz ~ 2.5 GHz Compatible with IEEE 802.11b/g/n networks Data rate: up to 150 Mbps 20 dBm Output Power at the antenna Capacitive-sensing GPIOs Supply Voltage: 2.7~3.6 VDC Two 12-bit SAR ADCs, Two 8-bit DACs\n\nOn Board Peripheral:\n\n- RELAY: It is an actuator,5V Good SKY SPDT Mechanical Relay Operate Time: 10 mSec. Max.\n- PWM: We should use LED Indication.\n- DAC: User can vary the potentiometer value and check the respective voltage at DAC connector.\n- ADC: Potentiometer: Potentiometer value 1K. For generation of an analog signals.\n- BME Module: Temperature: -40 to 85°C. Humidity: 0 to 100%. Pressure: 300 to 1100 hPa. Altitude: 0 to 30,000 ft.\n\nI2C and SPI Interface. 3.3V operation.\n\n- Select dio User can configure the external DIO on Sensor Interface Connector.\n\nACCESSORIES:"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Master & Gateway Trainer Kit",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Node’s",
+                      "10"
+                    ],
+                    [
+                      "3",
+                      "USB cable",
+                      "06"
+                    ],
+                    [
+                      "4",
+                      "Helix Antenna",
+                      "12"
+                    ],
+                    [
+                      "5",
+                      "Jumper wire Male to Female",
+                      "10"
+                    ],
+                    [
+                      "6",
+                      "Battery Charger",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Router",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp9",
+          "experimentNumber": "Experiment 9",
+          "title": "To study of Network Nodes as IoT Sensor.",
+          "displayOrder": 9,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Use Network Nods as IoT Sensor."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- First switch on the Master / Gateway Trainer kit.\n- Open folder WSN-IOT_swifiappv1_2Release."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp9/fig_070.webp",
+                "imageFiles": [
+                  "images/exp9/fig_070.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Click on GennyQtv1.1.exe exe file."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp9/fig_071.webp",
+                "imageFiles": [
+                  "images/exp9/fig_071.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Click on OpenCom."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp9/fig_072.webp",
+                "imageFiles": [
+                  "images/exp9/fig_072.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Search for SWIFI_GATEWAY-B2-B1 network."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp9/fig_073.webp",
+                "imageFiles": [
+                  "images/exp9/fig_073.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Now We get the comport and Master device address on Expt control and Communication."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp9/fig_074.webp",
+                "imageFiles": [
+                  "images/exp9/fig_074.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Now switch on the nodes.\n- Now click on Get Device List and Show Device List. So we will get the list of numbers of nodes connected in the network."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp9/fig_075.webp",
+                "imageFiles": [
+                  "images/exp9/fig_075.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "For this experiment we have to vary the parameter from WSN-Config/Write IO.\n- Click on Select Device.\n- Select a perticular NPD and operate on board peripheral with WSN GUI.\n- Select perticular NPD number, on board sensor checking.\n- For PWM checking, set PWN value (WSN SENSOR CONTROL COMMAND).\n- As per PWN value PWN LED (LD3) intensity chnges.\n- Now set DAC value (WSN SENSOR CONTROL COMMAND).\n- Check the voltage on the DAC connector on DMM.\n- Click on Read_IO (WSN Read/Write SENSOR I/O).\n- Now check Temp C, Hummd %RH, Press kPa and ADC value.\n- For external click on Config_IO (WSN Read/Write SENSOR I/O).\n- Then Set_IO, select input / output (WSN Read/Write SENSOR I/O).\n- Select input / output port on Sensor Interface Connector (on PCB).\n- Connect external peripheral like relay, LED etc external cable."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- WL-WSN NPD’s 10 no’s.\n- Master / Gateway Trainer Kit 01 nos.\n- PC or Laptop with WSN Application software."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "General Specifications\n\n1. Trainer should be a bench top model with an open PCB architecture.\n2. Trainer should be implemented with a Wi-Fi and PAN module.\n3. It should include on board peripherals which can be used for designing various small-scale applications.\n\nTechnical Specifications - System\n\n1. The Trainer should be based on module ESP32-WROOM, which is a powerful, generic Wi-Fi+BT+BLE MCU module and Compatible with IEEE 802.11b/g/n networks, Frequency range 2.4 GHz ~ 2.5 GHz, Data rate: up to 150 Mbps.\n2. System should operate battery.\n3. Trainer should be based on following components: ESP32-WROOM Wi-Fi module: Frequency range 2.4 GHz ~ 2.5 GHz Compatible with IEEE 802.11b/g/n networks Data rate: up to 150 Mbps 20 dBm Output Power at the antenna Capacitive-sensing GPIOs Supply Voltage: 2.7~3.6 VDC Two 12-bit SAR ADCs, Two 8-bit DACs\n\nOn Board Peripheral:\n\n- RELAY: It is an actuator,5V Good SKY SPDT Mechanical Relay Operate Time: 10 mSec. Max.\n- PWM: We should use LED Indication.\n- DAC: User can vary the potentiometer value and check the respective voltage at DAC connector.\n- ADC: Potentiometer: Potentiometer value 1K. For generation of an analog signals.\n- BME Module: Temperature: -40 to 85°C. Humidity: 0 to 100%. Pressure: 300 to 1100 hPa. Altitude: 0 to 30,000 ft.\n\nI2C and SPI Interface. 3.3V operation.\n\n- Select dio User can configure the external DIO on Sensor Interface Connector.\n\nACCESSORIES:"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Master & Gateway Trainer Kit",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Node’s",
+                      "10"
+                    ],
+                    [
+                      "3",
+                      "USB cable",
+                      "06"
+                    ],
+                    [
+                      "4",
+                      "Helix Antenna",
+                      "12"
+                    ],
+                    [
+                      "5",
+                      "Jumper wire Male to Female",
+                      "10"
+                    ],
+                    [
+                      "6",
+                      "Battery Charger",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Router",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp10",
+          "experimentNumber": "Experiment 10",
+          "title": "To study of Network Nodes as IoT Server.",
+          "displayOrder": 10,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "- This explains the interface between the Gateway, Computer Software & Web App.\n- This explains the settings & operations performed from Software & Web App."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- First switch on the Master / Gateway Trainer kit.\n- Open folder WSN-IOT_swifiappv1_2Release."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp10/fig_076.webp",
+                "imageFiles": [
+                  "images/exp10/fig_076.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Click on GennyQtv1.1.exe exe file."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp10/fig_077.webp",
+                "imageFiles": [
+                  "images/exp10/fig_077.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Click on OpenCom."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp10/fig_078.webp",
+                "imageFiles": [
+                  "images/exp10/fig_078.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Search for SWIFI_GATEWAY-B2-B1 network."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp10/fig_079.webp",
+                "imageFiles": [
+                  "images/exp10/fig_079.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Now We get the comport and Master device address on Expt control and Communication."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp10/fig_080.webp",
+                "imageFiles": [
+                  "images/exp10/fig_080.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Now switch on the nodes.\n- Now click on Get Device List and Show Device List. So we will get the list of numbers of nodes connected in the network."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp10/fig_081.webp",
+                "imageFiles": [
+                  "images/exp10/fig_081.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "Assumptions\nOne installation (college) has a fixed number of master & node devices. A web server is hosted with AWS. The same server shall be used for all installations. A WiFi router is available with the installation.\n\nCommunication\nThe Master also holds a Gateway. Gateway & Master communicate through a serial port. Gateway communicates with the IoT server through a WiFI router. Gateway communicates with the Software through WiFI. Computer connects to the gateway AP.\n\nNOTE: If Gateway is already connected to MQTT, switch off the MASTER and Switch ON.\n\nNow we are setting the Web Server cofiguration.\n- Now click on IotConfige and select Set_IoT Config."
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp10/fig_082.webp",
+                "imageFiles": [
+                  "images/exp10/fig_082.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "- Now we have to set the parameter in IoTconfig."
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp10/fig_083.webp",
+                "imageFiles": [
+                  "images/exp10/fig_083.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "- Now click on IoTconfig select Select Mode."
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp10/fig_084.webp",
+                "imageFiles": [
+                  "images/exp10/fig_084.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "image",
+                "order": 19,
+                "imageFile": "images/exp10/fig_085.webp",
+                "imageFiles": [
+                  "images/exp10/fig_085.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_020",
+                "type": "text",
+                "order": 20,
+                "text": "- When the hardware in the MASTER/GATEWAY module connects to the IoT network, it shifts to MQTT mode and shows ‘Connected’.\n- Close the software.\n- Connect to the computer's WiFi router.\n- Open a web browser and specify the ‘Server URL’."
+              },
+              {
+                "id": "procedure_021",
+                "type": "image",
+                "order": 21,
+                "imageFile": "images/exp10/fig_086.webp",
+                "imageFiles": [
+                  "images/exp10/fig_086.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_022",
+                "type": "text",
+                "order": 22,
+                "text": "- Now type Username and Password. Admin (Username) & Admin@123 (Password)."
+              },
+              {
+                "id": "procedure_023",
+                "type": "image",
+                "order": 23,
+                "imageFile": "images/exp10/fig_087.webp",
+                "imageFiles": [
+                  "images/exp10/fig_087.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_024",
+                "type": "text",
+                "order": 24,
+                "text": "- After typing username this page is open."
+              },
+              {
+                "id": "procedure_025",
+                "type": "image",
+                "order": 25,
+                "imageFile": "images/exp10/fig_088.webp",
+                "imageFiles": [
+                  "images/exp10/fig_088.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_026",
+                "type": "image",
+                "order": 26,
+                "imageFile": "images/exp10/fig_089.webp",
+                "imageFiles": [
+                  "images/exp10/fig_089.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_027",
+                "type": "text",
+                "order": 27,
+                "text": "- Type Student Name and Fetch Device."
+              },
+              {
+                "id": "procedure_028",
+                "type": "image",
+                "order": 28,
+                "imageFile": "images/exp10/fig_090.webp",
+                "imageFiles": [
+                  "images/exp10/fig_090.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_029",
+                "type": "image",
+                "order": 29,
+                "imageFile": "images/exp10/fig_091.webp",
+                "imageFiles": [
+                  "images/exp10/fig_091.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_030",
+                "type": "text",
+                "order": 30,
+                "text": "- Click on created setup (example IITB).\n- An interface like the following picture shall be visible."
+              },
+              {
+                "id": "procedure_031",
+                "type": "image",
+                "order": 31,
+                "imageFile": "images/exp10/fig_092.webp",
+                "imageFiles": [
+                  "images/exp10/fig_092.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_032",
+                "type": "text",
+                "order": 32,
+                "text": "- When the Hub and devices start posting data to the IoT server, you can see the Hub & Nodes status as connected. If Hub do not get the internet mentioned in Router SSID of SetConfig.\n- The sensor data shall be visible for the Connected nodes.\n- Values PWM, DAC, Relay, DIO1Value, DIO2Value, DIO1Mode, DIO2Mode values are writable. The changes in these values shall reflect on the related node.\n- PWM (0 ~ 100) - when set the LED on the node glows in proportion to the PWM value.\n- DAC (0 ~ 255) - the analog output changes from 0 ~ 3.3V depending on the DAC value.\n- Relay - has an option to set on On or Off.\n- DIO1Value - value can be 0 or 1.\n- DIO2Value - value can be 0 or 1.\n- DIO1Mode - value 0 indicates output, 1 indicates input.\n- DIO2Mode - value 0 indicates output, 1 indicates input."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- WL-WSN NPD’s 10 nos.\n- Master / Gateway Trainer Kit 01 nos.\n- PC or Laptop with WSN Application software."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "General Specifications\n\n1. Trainer should be a bench top model with an open PCB architecture.\n2. Trainer should be implemented with a Wi-Fi and PAN module.\n3. It should include on board peripherals which can be used for designing various small-scale applications.\n\nTechnical Specifications - System\n\n1. The Trainer should be based on module ESP32-WROOM, which is a powerful, generic Wi-Fi+BT+BLE MCU module and Compatible with IEEE 802.11b/g/n networks, Frequency range 2.4 GHz ~ 2.5 GHz, Data rate: up to 150 Mbps.\n2. System should operate battery.\n3. Trainer should be based on following components: ESP32-WROOM Wi-Fi module: Frequency range 2.4 GHz ~ 2.5 GHz Compatible with IEEE 802.11b/g/n networks Data rate: up to 150 Mbps 20 dBm Output Power at the antenna Capacitive-sensing GPIOs Supply Voltage: 2.7~3.6 VDC Two 12-bit SAR ADCs, Two 8-bit DACs\n\nOn Board Peripheral:\n\n- RELAY: It is an actuator,5V Good SKY SPDT Mechanical Relay Operate Time: 10 mSec. Max.\n- PWM: We should use LED Indication.\n- DAC: User can vary the potentiometer value and check the respective voltage at DAC connector.\n- ADC: Potentiometer: Potentiometer value 1K. For generation of an analog signals.\n- BME Module: Temperature: -40 to 85°C. Humidity: 0 to 100%. Pressure: 300 to 1100 hPa. Altitude: 0 to 30,000 ft.\n\nI2C and SPI Interface. 3.3V operation.\n\n- Select dio User can configure the external DIO on Sensor Interface Connector.\n\nACCESSORIES:"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Master & Gateway Trainer Kit",
+                      "01"
+                    ],
+                    [
+                      "2",
+                      "Node’s",
+                      "10"
+                    ],
+                    [
+                      "3",
+                      "USB cable",
+                      "06"
+                    ],
+                    [
+                      "4",
+                      "Helix Antenna",
+                      "12"
+                    ],
+                    [
+                      "5",
+                      "Jumper wire Male to Female",
+                      "10"
+                    ],
+                    [
+                      "6",
+                      "Battery Charger",
+                      "01"
+                    ],
+                    [
+                      "7",
+                      "Router",
+                      "01"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1777 @@
+{
+  "manuals": {
+    "acl-fdm": {
+      "manualId": "acl-fdm",
+      "productId": "acl-fdm",
+      "categoryId": "analog-communication",
+      "productName": "ACL-FDM: Frequency Division Multiplexing Trainer Kit",
+      "categoryName": "Analog Communication",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/ANALOG COMMUNICATION/ACL-FDM_VER-26.0/ACL-FDM-VER 26.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "To Study of Amplitude Modulation With and Without Suppressed Carrier",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to study the operation of an AM modulation with and without suppressed carrier."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The amplitude-modulation technique called double-sideband/ suppressed-carrier (DSB-SC) has an important advantage over regular AM (DSB-FC). The carrier is suppressed during the modulation process. As a result, most of the power in a regular AM transmission, which provides no information, is eliminated.\n\nAs will be obvious by simple inspection of the waveform of a DSB-SC signal, an AM rectifier cannot be used to demodulate DSB-SC. Demodulation can be achieved only if a locally generated carrier signal is introduced. It must not only have exactly the correct frequency (be frequency-coherent) but also have a phase very close to what the carrier would have if it had been transmitted; that is, DSB-SC demodulation must also be approximately phase-coherent. The peak detector discussed for demodulation of regular AM (DSB-FC) will not yield the correct result for DSB-SC. For instance, when the input is the sinusoidal tone-modulated DSB- SC signal, the output of a peak detector will be the \"cusp\" signal of Figure a."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_012.webp",
+                "imageFiles": [
+                  "images/exp1/fig_012.webp"
+                ],
+                "caption": "Figure a. Result of non-coherent demodulation of DSC-SC"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp1/fig_011.webp",
+                "imageFiles": [
+                  "images/exp1/fig_011.webp"
+                ],
+                "caption": "FIG 1.1 B LO C K D IA G R A M FO R S S B M O D U L AT IO N"
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Refer to the Block diagram and carry out the following connections and switch settings.\n- Connect the power supply cables with proper polarity to ACL-FDM kit. While connecting this, ensure that the power supply is OFF.\n- Switch on the power supply.\n- Connect the 500Hz, 1Vpp signal from external function generator as a constant signal to the MOD IN 1 post of the FDM Transmitter of ACL-FDM.\n- Connect the onboard carrier frequency 9KHz, 2Vpp to the CARRIER IN 1 post of the FDM Transmitter.\n- Keep the CARRIER NULL at center position by rotating the pot P3, so that the modulator1 is “balanced” and an AM signal with suppressed carrier, as shown in waveform, is obtained across the output whose amplitude is about 1Vpp.\n- Connect the output of Balanced Modulator1 to the input of Band Pass Filter1.\n- Observe the DSB-SC output at the given output test point of the Band Pass Filter1.\n- Repeat the same procedure for Balanced Modulator2.\n- Connect the 1KHz, 1Vpp signal from external function generator as a constant signal to the MOD IN 2 post of the FDM Transmitter of ACL-FDM.\n- Connect the onboard carrier frequency 20KHz, 2Vpp to the CARRIER IN 2 post of the FDM Transmitter.\n- Keep the CARRIER NULL at center position by rotating the pot P4, so that the modulator2 is “balanced” and an AM signal with suppressed carrier, as shown in waveform, is obtained across the output whose amplitude is about 1Vpp.\n- Connect the output of Balanced Modulator2 to the input of Band Pass Filter2.\n- Observe the DSB-SC output at the given output test point of the Band Pass Filter2."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Observe the following waveforms on oscilloscope and plot on the paper.\n- Modulating signal 1 500Hz at MOD IN 1\n- Carrier signal 1 at CARRIER IN 1\n- Balanced Modulator 1 output without suppressed carrier at BM1 output test point\n- Balanced Modulator 1 output with suppressed carrier at BM1 output test point\n- Modulating signal 2 1KHz at MOD IN 2\n- Carrier signal 2 at CARRIER IN 2\n- Balanced Modulator 2 output without suppressed carrier at BM2 output test point\n- Balanced Modulator 2 output with suppressed carrier at BM2 output test point"
+              },
+              {
+                "id": "observation_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_013.webp",
+                "imageFiles": [
+                  "images/exp1/fig_013.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-FDM Kit\n- Dual Channel Function Generator\n- Patch Chords\n- Power Supply (Use only one provided)\n- 20 MHz Dual Channel Oscilloscope\n\nNOTE: Keep All Switch Faults In Off Position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "CH1\nInput Frequency Range : 500 Hz to 1 KHz\nAmplitude\n: 0 to 2Vpp\n\nCH2\nInput Frequency Range : 1 KHz to 2 KHz\nAmplitude\n: 0 to 2Vpp\n\nCarrier Generator\nSub Carrier\n: 1 KHz to 20 KHz and 1 KHz to 30 KHz with Amplitude of 2Vp-p\nPilot Carrier\n: 256 KHz\n\nTransmitter\nHigh frequency transmission using DSB\nMultiplexing\n: Frequency Division Multiplexing Channel\n: 02 Nos.\n\nBand Pass Filter\nPass Band Filter 1 & 3\nFrequency range\n: 7 to 11 KHz with fc=9 KHz\nFilter 2 & 4\nFrequency range\n: 18 to 22 KHz with fc=20 KHz\n\nAM/ DSB Modulator\nModulation : Amplitude Modulation Double Side Band with suppressed carrier using Balanced Modulators\n\nDemodulation : Amplitude Demodulation of DSB-SC using Balanced Demodulator\n\nDe-multiplexing\n: Frequency Division De-multiplexing\n\n: 4^(th) order butter-worth filter\nLow Pass Filter\n\nSwitch Faults : 8 Switch Faults are provided on board to study Different Effects on circuit\n\nInter-Connections : 2 mm Banana Socket\n\nTest Points : 25 Test points are provided to observe various Intermediate signals\n\nPower Supply : GND, +5V, +12V, -12V\n\nOptional\n: A I/O Audio Input Output Kit Switch Faults : 8 switch faults\n\nAccessories:\n\nACL-FDM Quantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "3"
+                    ],
+                    [
+                      "2",
+                      "Mini Links PCS2 Patch cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "3",
+                      "ACL-FDM EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "To Study of Frequency Response of Band Pass Filters",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to study frequency response of band pass filters."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "A band pass filter has a pass band between two cut off frequencies fH and fL such that fH>fL. Any input frequency outside this pass-band is attenuated. Basically there are two types of band pass filters:\n(1) Wide band pass\n(2) Narrow band pass\nA filter is said to be wide band pass if its figure of merit or quality factor Q < 10. If Q >10 then it will be narrow band pass filter. Thus Q is a measure of selectivity, meaning that higher the value of Q, more selective is the filter or narrower is its bandwidth (BW). The relationship between Q, 3-dB bandwidth and the center frequency fc is given by\n\nQ = fc / BW = fc /( fH _- fL )\nFor the wide band pass filter the center frequency fc can be defined as\n\nfc = (fHfL)^(1/2)\nwhere fH= high cut off frequency (Hz)\nfL = low cut off frequency of the wide band pass filter (Hz)"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp2/fig_014.webp",
+                "imageFiles": [
+                  "images/exp2/fig_014.webp"
+                ],
+                "caption": "FIG 2 .1 B LO C K D IA G R A M FO R FR E Q U E N C Y R E S P O N S E O F B A N D P A S S F ILT E R S"
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Refer to the Block diagram and carry out the following connections and switch settings.\n- Connect the power supply cables with proper polarity to ACL-FDM kit. While connecting this, ensure that the power supply is OFF.\n- Switch on the power supply.\n\n- Connect the 500Hz, 1Vpp signal from external function generator as a constant signal to the MOD IN 1 post of the FDM Transmitter of ACL-FDM.\n- Connect the onboard carrier frequency 9KHz, 2Vpp to the CARRIER IN 1 post of the FDM Transmitter.\n- Keep the CARRIER NULL fully clockwise or anticlockwise by rotating the pot P3, so that the BM1 is “unbalanced” and an AM signal with not suppressed carrier, as shown in waveform, is obtained across the output whose amplitude is about 1Vpp.\n- Observe the AM output at the given output test point of the Band Pass Filter1, as shown in waveform.\n- Vary the frequency of CARRIER-1 from 5KHz to 15KHz using pot P1. List the deviations of the output amplitude versus carrier frequency in the table.\n- Note the frequency where you get the maximum output. This is the Center Frequency (fc) of Band Pass Filter1.\n- Repeat the same procedure for Band Pass Filter2.\n- Connect the 1KHz, 1Vpp signal from external function generator to the MOD IN 2 post of the FDM Transmitter of ACL-FDM.\n- Connect the onboard carrier frequency 20KHz, 2Vpp to the CARRIER IN 2 post of the FDM Transmitter.\n- Keep the CARRIER NULL fully clockwise or anticlockwise by rotating the pot P4, so that the BM2 is “unbalanced” and an AM signal with not suppressed carrier, as shown in waveform, is obtained across the output whose amplitude is about 1Vpp.\n- Observe the AM output at the given output test point of the Band Pass Filter2, as shown in waveform.\n- Vary the frequency of CARRIER-2 from 15KHz to 25KHz using pot P2. List the deviations of the output amplitude versus carrier frequency in the table.\n- Note the frequency where you get the maximum output. This is the Center Frequency (fc) of Band Pass Filter2."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Observe the following waveforms on oscilloscope and plot on the paper.\n\n- Balanced Modulator 1 output without suppressed carrier at BM1 output test point\n- Band Pass Filter 1 output at BPF1 output test point\n- Balanced Modulator 2 output without suppressed carrier at BM2 output test point\n- Band Pass Filter 2 output at BPF2 output test point"
+              },
+              {
+                "id": "observation_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_015.webp",
+                "imageFiles": [
+                  "images/exp2/fig_015.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "ACL-FDM Kit\nDual Channel Function Generator\nPatch Chords\nPower Supply (Use only one provided)\n20 MHz Dual Channel Oscilloscope\n\nNOTE: Keep All Switch Faults In Off Position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "CH1\nInput Frequency Range : 500 Hz to 1 KHz\nAmplitude\n: 0 to 2Vpp\n\nCH2\nInput Frequency Range : 1 KHz to 2 KHz\nAmplitude\n: 0 to 2Vpp\n\nCarrier Generator\nSub Carrier\n: 1 KHz to 20 KHz and 1 KHz to 30 KHz with Amplitude of 2Vp-p\nPilot Carrier\n: 256 KHz\n\nTransmitter\nHigh frequency transmission using DSB\nMultiplexing\n: Frequency Division Multiplexing Channel\n: 02 Nos.\n\nBand Pass Filter\nPass Band Filter 1 & 3\nFrequency range\n: 7 to 11 KHz with fc=9 KHz\nFilter 2 & 4\nFrequency range\n: 18 to 22 KHz with fc=20 KHz\n\nAM/ DSB Modulator\nModulation : Amplitude Modulation Double Side Band with suppressed carrier using Balanced Modulators\n\nDemodulation : Amplitude Demodulation of DSB-SC using Balanced Demodulator\n\nDe-multiplexing\n: Frequency Division De-multiplexing\n\n: 4^(th) order butter-worth filter\nLow Pass Filter\n\nSwitch Faults : 8 Switch Faults are provided on board to study Different Effects on circuit\n\nInter-Connections : 2 mm Banana Socket\n\nTest Points : 25 Test points are provided to observe various Intermediate signals\n\nPower Supply : GND, +5V, +12V, -12V\n\nOptional\n: A I/O Audio Input Output Kit Switch Faults : 8 switch faults\n\nAccessories:\n\nACL-FDM Quantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "3"
+                    ],
+                    [
+                      "2",
+                      "Mini Links PCS2 Patch cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "3",
+                      "ACL-FDM EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "To Study Operation of Frequency Division Multiplexing",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to study the Frequency Division Multiplexing."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Multiplexing is a signal processing operation by which a number of independent messages can be combined into a composite signal suitable for transmission over common channel. The technique of separating these messages in frequency is referred to as frequency division multiplexing (FDM)."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_018.webp",
+                "imageFiles": [
+                  "images/exp3/fig_018.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "(a) FDM TRANSMITTER"
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp3/fig_019.webp",
+                "imageFiles": [
+                  "images/exp3/fig_019.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_005",
+                "type": "text",
+                "order": 5,
+                "text": "A block diagram of an FDM transmitter is shown in FIG. (a). The incoming message signals are assumed to be of low-pass type, but their spectra do not necessarily have nonzero values all the way down to zero frequency. Following each signal input, we have shown a low pass filter, which is designed to remove high frequency components that do not contribute significantly to signal representation but are capable of disturbing other message signals that share the common channel. The low pass filters may be omitted only if the input signals are sufficiently band limited initially. The filtered signal is then applied to modulators. Modulation technique used here is amplitude modulation technique, in which the amplitude of high frequency sine wave (carrier) is varied in accordance with the instantaneous value of the modulating signal. The modulators thus shift the frequency ranges of the signals so as to occupy mutually exclusive frequency intervals. The necessary carrier frequencies needed to perform these frequency translations are obtained from a carrier supply. The band-pass filters following the modulators are used with respect to the band of each modulated wave to its prescribed range. The resulting band pass filter outputs are combined in parallel to form the input to the common channel. Spectrum of composite base-band modulating signal is shown in FIG. (b)."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp3/fig_016.webp",
+                "imageFiles": [
+                  "images/exp3/fig_016.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_017.webp",
+                "imageFiles": [
+                  "images/exp3/fig_017.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Refer to the block diagram and carry out the following connections and switch settings.\n- Connect the power supply cables with proper polarity to ACL-FDM kit. While connecting this, ensure that the power supply is OFF.\n- Switch on the power supply.\n\n- Connect the 500Hz, 1Vpp Signal from external function generator to the MOD IN 1 post of ACL-FDM.\n- Connect the 1KHz, 1Vpp Signal from external function generator to the MOD IN 2 post of ACL-FDM.\n- Set carrier frequency CARRIER 1 to 9KHz using pot P1, set carrier frequency CARRIER 2 to 20KHz using pot P2.\n- Connect the CARRIER 1 post of the Carrier Generator to the CARRIER IN1 post of FDM Transmitter and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Transmitter.\n- Keep the CARRIER NULL at center position by rotating the pot P3 and P4, so that both the modulators are “balanced” and an AM signal with suppressed carrier, as shown in waveform, is obtained across the output whose amplitude is about 1Vpp.\n- Observe the signal at the given out put test point of BM1 and BM2 as shown in fig.\n- Observe the Band Pass Filter-1 output at the given output test point, as shown in waveform. There should be maximum signal transmission at center frequency (fc) of about 9KHz.\n- Observe the Band Pass Filter-2 output at the given output test point, as shown in waveform. There should be maximum signal transmission at center frequency (fc) of about 20KHz.\n- Observe the FDM signal at the OUT post of the FDM Transmitter block. Observe the waveform, which is frequency division multiplexed at frequency 256 KHz of pilot carrier."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Observe the following waveforms on oscilloscope and plot on the paper.\n\n- Pilot Carrier at CLK\n- Balanced Modulator 1 output with suppressed carrier at BM1 output test point\n- Band Pass Filter 1 output at BPF1 output test point\n- Balanced Modulator 2 output with suppressed carrier at BM2 output test point\n- Band Pass Filter 2 output at BPF2 output test point\n- Frequency Division Multiplexed output at FDM OUT"
+              },
+              {
+                "id": "observation_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_020.webp",
+                "imageFiles": [
+                  "images/exp3/fig_020.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-FDM Kit\n- Dual Channel Function Generator\n- Patch Chords\n- Power Supply (Use only one provided)\n- 20 MHz Dual Channel Oscilloscope\n\nNOTE: Keep All Switch Faults In Off Position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "CH1\nInput Frequency Range : 500 Hz to 1 KHz\nAmplitude\n: 0 to 2Vpp\n\nCH2\nInput Frequency Range : 1 KHz to 2 KHz\nAmplitude\n: 0 to 2Vpp\n\nCarrier Generator\nSub Carrier\n: 1 KHz to 20 KHz and 1 KHz to 30 KHz with Amplitude of 2Vp-p\nPilot Carrier\n: 256 KHz\n\nTransmitter\nHigh frequency transmission using DSB\nMultiplexing\n: Frequency Division Multiplexing Channel\n: 02 Nos.\n\nBand Pass Filter\nPass Band Filter 1 & 3\nFrequency range\n: 7 to 11 KHz with fc=9 KHz\nFilter 2 & 4\nFrequency range\n: 18 to 22 KHz with fc=20 KHz\n\nAM/ DSB Modulator\nModulation : Amplitude Modulation Double Side Band with suppressed carrier using Balanced Modulators\n\nDemodulation : Amplitude Demodulation of DSB-SC using Balanced Demodulator\n\nDe-multiplexing\n: Frequency Division De-multiplexing\n\n: 4^(th) order butter-worth filter\nLow Pass Filter\n\nSwitch Faults : 8 Switch Faults are provided on board to study Different Effects on circuit\n\nInter-Connections : 2 mm Banana Socket\n\nTest Points : 25 Test points are provided to observe various Intermediate signals\n\nPower Supply : GND, +5V, +12V, -12V\n\nOptional\n: A I/O Audio Input Output Kit Switch Faults : 8 switch faults\n\nAccessories:\n\nACL-FDM Quantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "3"
+                    ],
+                    [
+                      "2",
+                      "Mini Links PCS2 Patch cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "3",
+                      "ACL-FDM EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "To Study Operation of Frequency Division De-multiplexing",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to study the Frequency Division De-multiplexing."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Message recovery or demodulation of FDM is accomplished by using a product detector. The product detector generates the output with the product of the two input signals. The carrier signal and the amplitude-modulated signal are multiplied. The multiplication of two signals produces different components. The signal, which corresponds to the detected signal, is separated via the low pass filter.\nNote that FDM shown in FIG. (c) Operates in only one direction. To achieve two way transmission, as in telephony, for e.g. we have to completely duplicate the de-multiplexing facilities, with components connected in reverse order & with the signal waves preceding from right to left."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_022.webp",
+                "imageFiles": [
+                  "images/exp4/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "(c) FDM RECEIVER\nAt FDM receiver, as shown in FIG (c), a bank of band-pass filters, with their inputs connected in parallel, is used to separate the message signals on a frequency-occupancy basis. Finally, the original message signals are recovered by individual demodulators."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp4/fig_021.webp",
+                "imageFiles": [
+                  "images/exp4/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Refer to the Block diagram and carry out the following connections and switch settings.\n- Connect the power supply cables with proper polarity to ACL-FDM kit. While connecting this, ensure that the power supply is OFF.\n- Switch on the power supply.\n- For de-multiplexing, keep the connections same as given in the procedure steps 5 to 13 of experiment no. 3 and then continue with the following procedure.\n- Connect the FDM signal from the OUT post of the FDM Transmitter to the IN post of the FDM Receiver.\n- Connect the CARRIER 1 post of the CARRIER GENERATOR to the CARRIER IN1 post of FDM Receiver and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Receiver.\n- Observe the Band pass filter response at the given output test points of BPF3 and BPF4 of the FDM Receiver.\n- Observe the demodulated output at the posts OUT1 and OUT2 of the FDM Receiver.\n- Connect the demodulated output from the OUT1 post of the FDM Receiver to the IN post of the Filter 1 and the OUT2 post of the FDM Receiver to the IN post of the Filter 2.\n- Observe the recovered filtered sine wave at both the OUT posts of Filter 1 and Filter 2."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Observe the following waveforms on oscilloscope and plot on the paper.\n- Frequency Division Multiplexed signal at IN post of FDM Receiver\n- Band Pass Filter 3 output at BPF3 output test point\n- Carrier signal 1 at CARRIER IN 1\n- Demodulated signal at OUT 1\n- Recovered signal at OUT of FILTER 1\n- Band Pass Filter 4 output at BPF4 output test point\n- Carrier signal 2 at CARRIER IN 2\n- Demodulated signal at OUT 2\n- Recovered signal at OUT of FILTER 2"
+              },
+              {
+                "id": "observation_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_023.webp",
+                "imageFiles": [
+                  "images/exp4/fig_023.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-FDM Kit\n- Dual Channel Function Generator\n- Patch Chords\n- Power Supply (Use only one provided)\n- 20 MHz Dual Channel Oscilloscope\n\nNOTE: Keep All Switch Faults In Off Position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "CH1\nInput Frequency Range : 500 Hz to 1 KHz\nAmplitude\n: 0 to 2Vpp\n\nCH2\nInput Frequency Range : 1 KHz to 2 KHz\nAmplitude\n: 0 to 2Vpp\n\nCarrier Generator\nSub Carrier\n: 1 KHz to 20 KHz and 1 KHz to 30 KHz with Amplitude of 2Vp-p\nPilot Carrier\n: 256 KHz\n\nTransmitter\nHigh frequency transmission using DSB\nMultiplexing\n: Frequency Division Multiplexing Channel\n: 02 Nos.\n\nBand Pass Filter\nPass Band Filter 1 & 3\nFrequency range\n: 7 to 11 KHz with fc=9 KHz\nFilter 2 & 4\nFrequency range\n: 18 to 22 KHz with fc=20 KHz\n\nAM/ DSB Modulator\nModulation : Amplitude Modulation Double Side Band with suppressed carrier using Balanced Modulators\n\nDemodulation : Amplitude Demodulation of DSB-SC using Balanced Demodulator\n\nDe-multiplexing\n: Frequency Division De-multiplexing\n\n: 4^(th) order butter-worth filter\nLow Pass Filter\n\nSwitch Faults : 8 Switch Faults are provided on board to study Different Effects on circuit\n\nInter-Connections : 2 mm Banana Socket\n\nTest Points : 25 Test points are provided to observe various Intermediate signals\n\nPower Supply : GND, +5V, +12V, -12V\n\nOptional\n: A I/O Audio Input Output Kit Switch Faults : 8 switch faults\n\nAccessories:\n\nACL-FDM Quantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "3"
+                    ],
+                    [
+                      "2",
+                      "Mini Links PCS2 Patch cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "3",
+                      "ACL-FDM EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "To Study Effect Of Out Of Band Signaling",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to study the effect of out of band signaling."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "In telecommunications, the term out-of-band signaling has the following meanings.\n- Signaling that uses a portion of the channel bandwidth provided by the transmission medium, e.g. the carrier channel which portion is above the highest frequency used and is denied to the speech or intelligence path by filters. Out-of-band signaling results in a lowered fH of the effective available bandwidth.\n- Signaling via a different channel (either FDM or TDM) from that used for the primary information transfer. Example: SS7. Theoretically the output of the out-of-band detector is at high level when signaling occurs and at low level when no signaling is recorded."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp5/fig_024.webp",
+                "imageFiles": [
+                  "images/exp5/fig_024.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Refer to the Block diagram and carry out the following connections and switch settings.\n- Connect the power supply cables with proper polarity to ACL-FDM kit. While connecting this, ensure that the power supply is OFF.\n- Switch on the power supply.\n- Connect the 500Hz, 1Vpp Signal from external function generator to the MOD IN 1 post of ACL-FDM.\n- Connect the 1KHz, 1Vpp Signal from external function generator to the MOD IN 2 post of ACL-FDM.\n- Set carrier frequency CARRIER 1 to 9KHz using pot P1, set carrier frequency CARRIER 2 to 20KHz using pot P2.\n\n- Connect the patch cord from CARRIER 1 post of the Carrier Generator to the CARRIER IN1 post of FDM Transmitter and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Transmitter.\n- Keep the CARRIER NULL at center position by rotating the pot P3 and P4, so that both the modulators are “balanced” and an AM signal with suppressed carrier, as shown in waveform, is obtained across the output whose amplitude is about 1Vpp.\n- Observe the signal at the given out put test point of BM1 and BM2 as shown in fig.\n- Observe the Band Pass Filter-1 output at the given output test point, as shown in waveform. There should be maximum signal transmission at center frequency (Fc) of about 9KHz, 2Vpp.\n- Observe the Band Pass Filter-2 output at the given output test point, as shown in waveform. There should be maximum signal transmission at center frequency (Fc) of about 20KHz, 2Vpp.\n- Observe the FDM signal at the OUT post of the FDM Transmitter block. Observe the waveform, which is frequency division multiplexed at frequency 256KHz of pilot carrier.\n- Connect the FDM signal from the OUT post of the FDM Transmitter to the IN post of the FDM Receiver.\n- Connect the patch cord from CARRIER 1 post of the CARRIER GENERATOR to the CARRIER IN1 post of FDM Receiver and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Receiver.\n- Observe the Band pass filter response at the given output test points of BF3 and BF4 of the FDM Receiver.\n- Observe the demodulated output at the out posts OUT1 and OUT2 of the FDM Receiver.\n- Connect the demodulated output from the OUT1 post of the FDM Receiver to the IN post of the Filter 1 and the OUT2 post of the FDM Receiver to the IN post of the Filter 2.\n- Observe the recovered filtered sine wave at both the OUT posts of Filter 1 and Filter 2.\n- Now vary the carrier frequency by varying pot P1 of the Carrier Generator and observe the effect of out of band signaling on the recovered signal at the OUT post of Filter 1.\n- Similarly, vary the carrier frequency by varying pot P2 of the Carrier Generator and observe the effect of out of band signaling on the recovered signal at the OUT post of Filter 2."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Observe the following waveforms on oscilloscope and plot on the paper.\n\n- Frequency Division Multiplexed signal at IN post of FDM Receiver\n- Band Pass Filter 3 output at BPF3 output test point\n- Carrier signal 1 at CARRIER IN 1\n- Demodulated signal at OUT 1\n- Recovered signal at OUT of FILTER 1\n- Band Pass Filter 4 output at BPF4 output test point\n- Carrier signal 2 at CARRIER IN 2\n- Demodulated signal at OUT 2\n- Recovered signal at OUT of FILTER 2"
+              },
+              {
+                "id": "observation_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_025.webp",
+                "imageFiles": [
+                  "images/exp5/fig_025.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-FDM Kit\n- Dual Channel Function Generator\n- Patch Chords\n- Power Supply (Use only one provided)\n- 20 MHz Dual Channel Oscilloscope\n\nNOTE: Keep All Switch Faults In Off Position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "CH1\nInput Frequency Range : 500 Hz to 1 KHz\nAmplitude\n: 0 to 2Vpp\n\nCH2\nInput Frequency Range : 1 KHz to 2 KHz\nAmplitude\n: 0 to 2Vpp\n\nCarrier Generator\nSub Carrier\n: 1 KHz to 20 KHz and 1 KHz to 30 KHz with Amplitude of 2Vp-p\nPilot Carrier\n: 256 KHz\n\nTransmitter\nHigh frequency transmission using DSB\nMultiplexing\n: Frequency Division Multiplexing Channel\n: 02 Nos.\n\nBand Pass Filter\nPass Band Filter 1 & 3\nFrequency range\n: 7 to 11 KHz with fc=9 KHz\nFilter 2 & 4\nFrequency range\n: 18 to 22 KHz with fc=20 KHz\n\nAM/ DSB Modulator\nModulation : Amplitude Modulation Double Side Band with suppressed carrier using Balanced Modulators\n\nDemodulation : Amplitude Demodulation of DSB-SC using Balanced Demodulator\n\nDe-multiplexing\n: Frequency Division De-multiplexing\n\n: 4^(th) order butter-worth filter\nLow Pass Filter\n\nSwitch Faults : 8 Switch Faults are provided on board to study Different Effects on circuit\n\nInter-Connections : 2 mm Banana Socket\n\nTest Points : 25 Test points are provided to observe various Intermediate signals\n\nPower Supply : GND, +5V, +12V, -12V\n\nOptional\n: A I/O Audio Input Output Kit Switch Faults : 8 switch faults\n\nAccessories:\n\nACL-FDM Quantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "3"
+                    ],
+                    [
+                      "2",
+                      "Mini Links PCS2 Patch cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "3",
+                      "ACL-FDM EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp6",
+          "experimentNumber": "Experiment 6",
+          "title": "To Study Voice Communication Through FDM (Optional)",
+          "displayOrder": 6,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to study the voice communication through FDM."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Voice being analog signal is sampled by using any one method at transmitter end and reconstructed using filter of different order like the 2^(nd) and 4^(th) order low pass butter-worth filter at the receiver side. For performing voice communication, set up the basic Frequency Division Multiplexing and De-multiplexing experiment as mentioned earlier and then feed voice signal as input and the reconstructed output to the speaker."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp6/fig_026.webp",
+                "imageFiles": [
+                  "images/exp6/fig_026.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Refer to the Block diagram and carry out the following connections and switch settings.\n- Connect the CON1 post of Noise and Audio Pre-Amplifier kit to the CON1 post of ACL- FDM kit using power connection cable.\n- Connect the CON2 post of Audio Amplifier kit to the CON2 post on ACL-FDM kit using power connection cable.\n- Connect the power supply in proper polarity to the ACL-FDM kit.\n- Switch on the power supply.\n- Connect the Microphone to the MIC IN post of Noise and Audio Pre-Amplifier kit.\n- Connect 500Hz, 1Vpp Signal from external function generator to the MOD IN 1 post of ACL-FDM.\n- Connect the audio signal from the AUDIO IN post to the MOD IN 2 post of ACL-FDM.\n- Set carrier frequency CARRIER 1 to 9KHz using pot P1. Set carrier frequency CARRIER 2 to 20KHz using pot P2.\n\n- Connect the CARRIER 1 post of the Carrier Generator to the CARRIER IN1 post of FDM Transmitter and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Transmitter.\n- Keep the CARRIER NULL at center position by rotating the pot P3 and P4, so that both the modulators are “balanced” and an AM signal with suppressed carrier is obtained across the output whose amplitude is about 1Vpp.\n- Connect the FDM signal from the OUT post of the FDM Transmitter to the IN post of the FDM Receiver.\n- Connect the CARRIER 1 post of the CARRIER GENERATOR to the CARRIER IN1 post of FDM Receiver and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Receiver.\n- Connect the demodulated output from the OUT1 post of the FDM Receiver to the IN post of the Filter 1 and the OUT2 post of the FDM Receiver to the IN post of the Filter 2.\n- Put the jumper in Audio Amplifier kit towards speaker selection as shown in fig.\n- Connect the speaker provided with the kit to the speaker jack on Audio Amplifier kit.\n- Then connect the output signal from OUT post of the Filter 2 to the AUDIO OUT post and check the voice link.\n\nSWITCHFAULTS\nSwitch fault section on ACL-FDM is provided with 8 switches. These switches can be used to simulate fault conditions in various parts of the circuit. In order to keep ACL-FDM kit fully operational, all switches should be set to OFF position before use.\nSwitch faults are introduced one at a time.\n\n1. Effect Of Switch Fault No. 1 In Carrier Generator 1 Section\n\nDESCRIPTION\n\nThe ICL8038 waveform generator is a monolithic integrated circuit capable of producing high accuracy sine, square, triangular saw tooth and pulse waveforms with a minimum of external components. The sine wave is created by feeding the triangle wave into a nonlinear network (sine converter). This circuit generates a carrier frequency varying from 1 KHz to 20 KHz with amplitude 2Vpp."
+              },
+              {
+                "id": "procedure_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp6/fig_027.webp",
+                "imageFiles": [
+                  "images/exp6/fig_027.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp6/fig_028.webp",
+                "imageFiles": [
+                  "images/exp6/fig_028.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "First keep switch 1 of SF1 to OFF position.\n- Connect power supply as per polarity and switch it on.\n- Observe the waveform at the given CARRIER-1 post of the Carrier Generator."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp6/fig_029.webp",
+                "imageFiles": [
+                  "images/exp6/fig_029.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "Now put the switch 1 of SF1 in the Switch Fault to ON position and observe its effect. Waveform After Switch Fault"
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp6/fig_030.webp",
+                "imageFiles": [
+                  "images/exp6/fig_030.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "Action and Effect\nWhen we put the switch 1 of SF1 in Switch Fault section to ON position, resistor R209 will get shorted to R14 in the CARRIER 1 section. This leads to change in carrier frequency i.e. center frequency of Balanced Modulator1 and Band Pass Filter1 causing instability in FDM Transmitter output.\n\n2. Effect Of Switch Fault No. 2 In Band Pass Filter 1 Section BAND PASS FILTER 1: 7 TO 12 KHz"
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp6/fig_031.webp",
+                "imageFiles": [
+                  "images/exp6/fig_031.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "DESCRIPTION\n\nThis filter uses only one op-amp. It has two feedback paths, hence the name multiple-feedback filter. The op-amp is used in the inverting mode. The filter is built around op-amp U14 (IC TL082) with pass band frequency range of 7KHz to 12KHz and cut off frequency of 9KHz.\n\nFirst keep switch 2 of SF1 to OFF position.\n\n- Connect power supply as per polarity and switch it on.\n- Connect the 500Hz, 1Vpp signal from external function generator to the MOD IN 1 post of the FDM Transmitter of ACL-FDM.\n- Connect the onboard carrier frequency 9KHz, 2Vpp to the CARRIER IN 1 post of the FDM Transmitter.\n- Keep the CARRIER NULL at center position by rotating the pot P3 as per the procedure for suppressed carrier in previous part, so that the BM1 is balanced and an AM signal with suppressed carrier is obtained across the output whose amplitude is about 1Vpp.\n- Observe the DSB-SC output at the given BPF1OUT post of the Band Pass Filter1."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp6/fig_032.webp",
+                "imageFiles": [
+                  "images/exp6/fig_032.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "Now put the switch 2 of SF1 in the Switch Fault to ON position and observe its effect."
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp6/fig_033.webp",
+                "imageFiles": [
+                  "images/exp6/fig_033.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "Effect\nWhen we put the switch 2 of SF1 in Switch Fault section to ON position, resistor R144 will get shorted to resistor R141 due to which center frequency of BPF1 gets distorted. This leads to instability in BPF1 output and further in FDM Transmitter output.\n\n3. Effect Of Switch Fault No. 3 In Balanced Modulator 1 Section"
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp6/fig_034.webp",
+                "imageFiles": [
+                  "images/exp6/fig_034.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "DESCRIPTION\n\nThe integrated circuit LM1496 consists in a quadruple differential amplifier, driven by a further differential stage. The output signal consists in a constant, which multiplies the product of the two input signals CARRIER and SIGNAL. The trimmer NULL CARRIER enables the balancing or unbalancing of the circuit: in the first case the output is exactly the product of the input signals, and the circuit operates as balanced modulator; in the second case the output contains a fixed component of the signal CARRIER and the circuit operates as amplitude, which is taken from the transistor emitter.\n\nFirst keep switch 3 of SF1 to OFF position.\n- Connect power supply as per polarity and switch it on.\n- Connect the 500Hz, 1Vpp signal from external function generator to the MOD IN 1 post of the FDM Transmitter of ACL-FDM.\n- Connect the onboard carrier frequency 9KHz, 2Vpp to the CARRIER IN 1 post of the FDM Transmitter.\n- Keep the CARRIER NULL at center position by rotating the pot P3, so that the BM1 is as per the procedure for suppressed carrier in previous part and an AM signal with not suppressed carrier is obtained across the output whose amplitude is about 1Vpp.\n- Observe the waveform at the given BM1 output test point."
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp6/fig_035.webp",
+                "imageFiles": [
+                  "images/exp6/fig_035.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "Now put the switch 3 of SF1 in the Switch Fault to ON position and observe its effect."
+              },
+              {
+                "id": "procedure_020",
+                "type": "image",
+                "order": 20,
+                "imageFile": "images/exp6/fig_036.webp",
+                "imageFiles": [
+                  "images/exp6/fig_036.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_021",
+                "type": "text",
+                "order": 21,
+                "text": "When we put the switch 3 of SF1 in Switch Fault section to ON position, it will short resistor R202 in parallel with pin no.5 of U12 in the BALANCED MODULATOR 1 section and ground signal. Due to this, biasing voltage of IC U12 gets affected results in disappearance of signal at BM1 output test point.\n\n4. Effect Of Switch Fault No. 4 In Demodulator 1 Section"
+              },
+              {
+                "id": "procedure_022",
+                "type": "image",
+                "order": 22,
+                "imageFile": "images/exp6/fig_037.webp",
+                "imageFiles": [
+                  "images/exp6/fig_037.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_023",
+                "type": "text",
+                "order": 23,
+                "text": "DESCRIPTION\n\nThe product detector multiplies the two input signals between them and can be used alone, to demodulate the signals modulated in phase.\nThis demodulator multiplies signal coming from BPF3 with carrier-1 frequency resulting in demodulated output signal.\n\nFirst keep switch 4 of SF1 to OFF position.\n- Connect power supply as per polarity and switch it on.\n- Connect the 500Hz,1Vpp Signal from external function generator to the MOD IN 1 post of ACL-FDM.\n- Connect the 1KHz, 1Vpp Signal from external function generator to the MOD IN 2 post of ACL-FDM.\n- Set carrier frequency CARRIER 1 to 9KHz using pot P1, set carrier frequency CARRIER 2 to 20KHz using pot P2.\n- Connect the CARRIER 1 post of the Carrier Generator to the CARRIER IN1 postof FDM Transmitter and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 postof FDM Transmitter.\n\n- Keep the CARRIER NULL at center position by rotating the pot P3 and P4, so that both the modulators are “balanced” and an AM signal with suppressed carrier, as shown in waveform, is obtained across the output whose amplitude is about 1Vpp.\n- Connect the FDM signal (which is frequency division multiplexed at frequency 256KHz of pilot carrier) from the OUT post of the FDM Transmitter to the IN post of the FDM Receiver.\n- Connect the CARRIER 1 post of the CARRIER GENERATOR to the CARRIER IN1 postof FDM Receiver and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 postof FDM Receiver.\n- Observe the demodulated output at OUT1 post of the FDM Receiver."
+              },
+              {
+                "id": "procedure_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp6/fig_038.webp",
+                "imageFiles": [
+                  "images/exp6/fig_038.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_025",
+                "type": "text",
+                "order": 25,
+                "text": "Now put the switch 4 of SF1 in the Switch Fault to ON position and observe its effect.\nWaveform after switch fault"
+              },
+              {
+                "id": "procedure_026",
+                "type": "image",
+                "order": 26,
+                "imageFile": "images/exp6/fig_039.webp",
+                "imageFiles": [
+                  "images/exp6/fig_039.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_027",
+                "type": "text",
+                "order": 27,
+                "text": "Action and Effect\nWhen we put the switch 4 of SF1 in Switch Fault section to ON position, it will short the resistor R203 in parallel with pin no. 5 of U24 (Demodulator 1) and ground. This will result in imbalance of bias voltage of IC U24 and distorted output at OUT1 post of Demodulator 1 section\n\n5. Effect Of Switch Fault No. 5 In Balanced Modulator 2 Section"
+              },
+              {
+                "id": "procedure_028",
+                "type": "image",
+                "order": 28,
+                "imageFile": "images/exp6/fig_040.webp",
+                "imageFiles": [
+                  "images/exp6/fig_040.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_029",
+                "type": "text",
+                "order": 29,
+                "text": "DESCRIPTION\n\nThe integrated circuit LM1496 consists in a quadruple differential amplifier, driven by a further differential stage. The output signal consists in a constant, which multiplies the product of the two input signals CARRIER and SIGNAL. The trimmer NULL CARRIER enables the balancing or unbalancing of the circuit: in the first case the output is exactly the product of the input signals, and the circuit operates as balanced modulator; in the second case the output contains a fixed component of the signal CARRIER and the circuit operates as amplitude, which is taken from the transistor emitter.\n\nFirst keep switch 5 of SF2 to OFF position.\n- Connect power supply as per polarity and switch it on.\n- Connect the 1KHz, 1Vpp signal from external function generator to the MOD IN 2 post of the FDM Transmitter of ACL-FDM.\n- Connect the onboard carrier frequency 20KHz, 2Vpp to the CARRIER IN 2 post of the FDM Transmitter.\n- Keep the CARRIER NULL at center position by rotating the pot P4 as per the procedure for suppressed carrier in previous part, so that the BM2 is balanced and an AM signal with suppressed carrier is obtained across the output whose amplitude is about 1Vpp.\n- Observe the waveform at the given BM2 output test point."
+              },
+              {
+                "id": "procedure_030",
+                "type": "image",
+                "order": 30,
+                "imageFile": "images/exp6/fig_041.webp",
+                "imageFiles": [
+                  "images/exp6/fig_041.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_031",
+                "type": "text",
+                "order": 31,
+                "text": "- Now put the switch 5 of SF2 in the Switch Fault to ON position and observe its effect.\n\nWaveform after switch fault"
+              },
+              {
+                "id": "procedure_032",
+                "type": "image",
+                "order": 32,
+                "imageFile": "images/exp6/fig_042.webp",
+                "imageFiles": [
+                  "images/exp6/fig_042.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_033",
+                "type": "text",
+                "order": 33,
+                "text": "Action and Effect\nWhen we put the switch 5 of SF2 in Switch Fault section to ON position, it will open resistor R134 in series from pin no. 5 of U13 in the BALANCED MODULATOR 2 section. It will result in imbalance of biasing voltage for IC U13 due to which output at BM2 test point will disappear.\n\n6. Effect Of Switch Fault No. 6 In Band Pass Filter 3 Section"
+              },
+              {
+                "id": "procedure_034",
+                "type": "image",
+                "order": 34,
+                "imageFile": "images/exp6/fig_043.webp",
+                "imageFiles": [
+                  "images/exp6/fig_043.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_035",
+                "type": "text",
+                "order": 35,
+                "text": "DESCRIPTION\n\nA wide band pass filter can be formed by simply cascading high pass and low pass sections and is generally the choice for simplicity of design and performance.\nThis filter is built around op-amp U17 (IC TL082) with pass band frequency range of 7KHz to 11KHz and cut off frequency of 9KHz.\n\nFirst keep switch 6 of SF2 to OFF position.\n- Connect power supply as per polarity and switch it on.\n- Connect the 500Hz,1Vpp Signal from external function generator to the MOD IN 1 post of ACL-FDM.\n- Connect the 1KHz, 1Vpp Signal from external function generator to the MOD IN 2 post of ACL-FDM.\n- Set carrier frequency CARRIER 1 to 9KHz using pot P1, set carrier frequency CARRIER 2 to 20KHz using pot P2.\n- Connect the CARRIER 1 post of the Carrier Generator to the CARRIER IN1 post of FDM Transmitter and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Transmitter.\n- Keep the CARRIER NULL at center position by rotating the pot P3 and P4, so that both the modulators are “balanced” and an AM signal with suppressed carrier, as shown in waveform, is obtained across the output whose amplitude is about 1Vpp.\n- Connect the FDM signal (which is frequency division multiplexed at frequency 256KHz of pilot carrier) from the OUT post of the FDM Transmitter to the IN post of the FDM Receiver.\n- Connect the CARRIER 1 post of the CARRIER GENERATOR to the CARRIER IN1 post of FDM Receiver and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Receiver.\n- Observe the Band pass filter output at the given output test point of BPF3 of the FDM Receiver."
+              },
+              {
+                "id": "procedure_036",
+                "type": "image",
+                "order": 36,
+                "imageFile": "images/exp6/fig_044.webp",
+                "imageFiles": [
+                  "images/exp6/fig_044.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_037",
+                "type": "text",
+                "order": 37,
+                "text": "Now put the switch 6 of SF2 in the Switch Fault to ON position and observe its effect."
+              },
+              {
+                "id": "procedure_038",
+                "type": "image",
+                "order": 38,
+                "imageFile": "images/exp6/fig_045.webp",
+                "imageFiles": [
+                  "images/exp6/fig_045.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_039",
+                "type": "text",
+                "order": 39,
+                "text": "Action and Effect\nWhen we put the switch 6 of SF2 in Switch Fault section to ON position, it will open capacitor C32 from pin no. 5 IC U17 of the BPF3.Center frequency of BPF 3 gets distorted, which will result in unwanted signal at the output of BPF3 section.\n\n7. Effect of switch fault no. 7 in Filter 1 Section"
+              },
+              {
+                "id": "procedure_040",
+                "type": "image",
+                "order": 40,
+                "imageFile": "images/exp6/fig_046.webp",
+                "imageFiles": [
+                  "images/exp6/fig_046.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_041",
+                "type": "text",
+                "order": 41,
+                "text": "DESCRIPTION\n\nFourth order low pass butter-worth Filter is formed by U21 (IC TL084) using resistors and capacitors.\n\nFirst keep switch 7 of SF2 to OFF position.\n- Connect power supply as per polarity and switch it on.\n- Connect the 500Hz,1Vpp Signal from external function generator to the MOD IN 1 post of ACL-FDM.\n- Connect the 1KHz, 1Vpp Signal from external function generator to the MOD IN 2 post of ACL-FDM.\n- Set carrier frequency CARRIER 1 to 9KHz using pot P1, set carrier frequency CARRIER 2 to 20KHz using pot P2.\n- Connect the CARRIER 1 post of the Carrier Generator to the CARRIER IN1 post of FDM Transmitter and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Transmitter.\n- Keep the CARRIER NULL at center position by rotating the pot P3 and P4, so that both the modulators are “balanced” and an AM signal with suppressed carrier, as shown in waveform, is obtained across the output whose amplitude is about 1Vpp.\n- Connect the FDM signal (which is frequency division multiplexed at frequency 256KHz of pilot carrier) from the OUT post of the FDM Transmitter to the IN post of the FDM Receiver.\n- Connect the CARRIER 1 post of the CARRIER GENERATOR to the CARRIER IN1 post of FDM Receiver and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Receiver.\n- Observe the recovered filtered sine wave at OUT post of Filter 1."
+              },
+              {
+                "id": "procedure_042",
+                "type": "image",
+                "order": 42,
+                "imageFile": "images/exp6/fig_047.webp",
+                "imageFiles": [
+                  "images/exp6/fig_047.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_043",
+                "type": "text",
+                "order": 43,
+                "text": "Now put the switch 7 of SF2 in the Switch Fault to ON position and observe its effect."
+              },
+              {
+                "id": "procedure_044",
+                "type": "image",
+                "order": 44,
+                "imageFile": "images/exp6/fig_048.webp",
+                "imageFiles": [
+                  "images/exp6/fig_048.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_045",
+                "type": "text",
+                "order": 45,
+                "text": "Action and Effect\nWhen we put the switch 7 of SF2 in Switch Fault section to ON position, it will open capacitor C64 with pin no. 3 of IC U21 of the FILTER 1 section. It will result in imbalance of filter 1 due to which ripples will be observed at the OUT post of FILTER1.\n\n8. Effect of switch fault no. 8 in Demodulator 2 Section\n\nDEMODULATOR 2"
+              },
+              {
+                "id": "procedure_046",
+                "type": "image",
+                "order": 46,
+                "imageFile": "images/exp6/fig_049.webp",
+                "imageFiles": [
+                  "images/exp6/fig_049.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_047",
+                "type": "text",
+                "order": 47,
+                "text": "DESCRIPTION\n\nThe product detector multiplies the two input signals between them and can be used alone, to demodulate the signals modulated in phase.\nThis demodulator multiplies signal coming from BPF4 with carrier-2 frequency resulting in demodulated output signal.\n\nFirst keep switch 8 of SF2 to OFF position.\n- Connect power supply as per polarity and switch it on.\n- Connect the 500Hz,1Vpp Signal from external function generator to the MOD IN 1 post of ACL-FDM.\n- Connect the 1KHz, 1Vpp Signal from external function generator to the MOD IN 2 post of ACL-FDM.\n- Set carrier frequency CARRIER 1 to 9KHz using pot P1, set carrier frequency CARRIER 2 to 20KHz using pot P2.\n- Connect the CARRIER 1 post of the Carrier Generator to the CARRIER IN1 post of FDM Transmitter and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Transmitter.\n- Keep the CARRIER NULL at center position by rotating the pot P3 and P4, so that both the modulators are “balanced” and an AM signal with suppressed carrier, as shown in waveform, is obtained across the output whose amplitude is about 1Vpp.\n- Connect the FDM signal (which is frequency division multiplexed at frequency 256KHz of pilot carrier) from the OUT post of the FDM Transmitter to the IN post of the FDM Receiver.\n- Connect the CARRIER 1 post of the CARRIER GENERATOR to the CARRIER IN1 post of FDM Receiver and also connect CARRIER 2 post of the Carrier Generator to the CARRIER IN2 post of FDM Receiver.\n- Observe the demodulated output at OUT2 post of Demodulator 2 in FDM Receiver."
+              },
+              {
+                "id": "procedure_048",
+                "type": "image",
+                "order": 48,
+                "imageFile": "images/exp6/fig_050.webp",
+                "imageFiles": [
+                  "images/exp6/fig_050.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_049",
+                "type": "text",
+                "order": 49,
+                "text": "Now put the switch 8 of SF2 in the Switch Fault to ON position and observe its effect.\n\nWaveform after switch fault"
+              },
+              {
+                "id": "procedure_050",
+                "type": "image",
+                "order": 50,
+                "imageFile": "images/exp6/fig_051.webp",
+                "imageFiles": [
+                  "images/exp6/fig_051.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_051",
+                "type": "text",
+                "order": 51,
+                "text": "Action and Effect\nWhen we put the switch 8 of SF2 in Switch Fault section to ON position, it will affect the Demodulator 2 section. Output is not obtained. Due to this, signal connected to pin no. 4 of U25 will be disconnected and it will result in distorted output at output test point of Demodulator 2."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- ACL-FDM Kit\n- Dual Channel Function Generator\n- Patch Chords\n- Audio Input Output Kit\n- Power Supply (Use only one provided)\n- 20 MHz Dual Channel Oscilloscope\n\nNOTE: Keep All Switch Faults In Off Position."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "CH1\nInput Frequency Range : 500 Hz to 1 KHz\nAmplitude\n: 0 to 2Vpp\n\nCH2\nInput Frequency Range : 1 KHz to 2 KHz\nAmplitude\n: 0 to 2Vpp\n\nCarrier Generator\nSub Carrier\n: 1 KHz to 20 KHz and 1 KHz to 30 KHz with Amplitude of 2Vp-p\nPilot Carrier\n: 256 KHz\n\nTransmitter\nHigh frequency transmission using DSB\nMultiplexing\n: Frequency Division Multiplexing Channel\n: 02 Nos.\n\nBand Pass Filter\nPass Band Filter 1 & 3\nFrequency range\n: 7 to 11 KHz with fc=9 KHz\nFilter 2 & 4\nFrequency range\n: 18 to 22 KHz with fc=20 KHz\n\nAM/ DSB Modulator\nModulation : Amplitude Modulation Double Side Band with suppressed carrier using Balanced Modulators\n\nDemodulation : Amplitude Demodulation of DSB-SC using Balanced Demodulator\n\nDe-multiplexing\n: Frequency Division De-multiplexing\n\n: 4^(th) order butter-worth filter\nLow Pass Filter\n\nSwitch Faults : 8 Switch Faults are provided on board to study Different Effects on circuit\n\nInter-Connections : 2 mm Banana Socket\n\nTest Points : 25 Test points are provided to observe various Intermediate signals\n\nPower Supply : GND, +5V, +12V, -12V\n\nOptional\n: A I/O Audio Input Output Kit Switch Faults : 8 switch faults\n\nAccessories:\n\nACL-FDM Quantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "3"
+                    ],
+                    [
+                      "2",
+                      "Mini Links PCS2 Patch cord Male To Male",
+                      "7"
+                    ],
+                    [
+                      "3",
+                      "ACL-FDM EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

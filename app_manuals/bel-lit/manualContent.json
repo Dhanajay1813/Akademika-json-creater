@@ -1,0 +1,3464 @@
+{
+  "manuals": {
+    "bel-lit": {
+      "manualId": "bel-lit",
+      "productId": "bel-lit",
+      "categoryId": "basic-electronics",
+      "productName": "BEL-LIT: Linear IC Trainer Kit",
+      "categoryName": "Basic Electronics",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/BASIC ELECTRONICS/BEL-LIT_VER-19.0/BEL-LIT_VER 19.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "To Study Parameters of High Speed Comparator LM710",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study the parameters such as input offset voltage, input bias & offset current, response time, slew rate and CMRR."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "1)\nInput Offset Voltage\nIn an operational amplifier, the input offset voltage is the difference in the voltage between the + and - input pins when negative feedback is applied. In a comparator, the input offset voltage is the comparison voltage (threshold voltage) error. Although ideally 0, in an operational amplifier, there is a difference between VBE of the + and - input transistors in the input-stage differential amplifier, which becomes the input offset voltage.\n\nIn actual use; for example when using an operational amplifier with an input offset voltage of VlO ≤ ±5mV, if ×100 amplification is created, there will be an error of up to ±5×100= ±500mV at the output. Therefore, when using a circuit that handles very small input signals, you must either select a product with a small input offset voltage, or adjust the offset externally."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_004.webp",
+                "imageFiles": [
+                  "images/exp1/fig_004.webp"
+                ],
+                "caption": "FIG.1 Input offset voltage measurement."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Connect the circuit as shown in Figure 1.\n- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7v using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Measure the DC output voltage at pin 9 using multimeter and record the result in Table Calculate the input offset voltage using the formula Vi = Vout / 1000 and record the value in table 2"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_005.webp",
+                "imageFiles": [
+                  "images/exp1/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "Example\nVoltage at pin 11 = 2.1V\nTherefore input offset voltage by above formula =\nVi = Vout / 1000\n= 2.1V / 1000\n= 2.1 mV\n\n2) a) Input Offset Current It is defined as the algebraic difference between the currents into the inverting and non inverting terminals is refereed to as input offset current (see figure below). In the form of an equation Iio= | IB1 – IB2|"
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp1/fig_006.webp",
+                "imageFiles": [
+                  "images/exp1/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "b) Input Bias Current Input Bias current IBis the averageof the currents that flows intothe inverting and non inverting input terminals of the comparator. In equation form,\n\nIB = | IB1 + IB2| / 2\n\n- Connect the circuit as shown in Figure 3.\n- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7v using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp1/fig_007.webp",
+                "imageFiles": [
+                  "images/exp1/fig_007.webp"
+                ],
+                "caption": "FIG3: Input bias and input offset current"
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- To measure IB1 short point A and B. the equivalent circuit is as shown below."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp1/fig_008.webp",
+                "imageFiles": [
+                  "images/exp1/fig_008.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Measure output voltage and mark as Vo”. Calculate the IB1 using formula, IB1 = Vo”/ 220K.\n- To measure IB2short point C and D. the equivalent circuit is as shown below."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp1/fig_009.webp",
+                "imageFiles": [
+                  "images/exp1/fig_009.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Measure the output voltage and mark as Vo’. Calculate the IB2 using formula, IB2= Vo’/ 220K.\n- Now by using IB1and IB2calculate input offset current Iio= | IB1 – IB2| and input bias current IB = | IB1 + IB2| / 2\n\nEXAMPLE\nVo” is measured as 2.4V. Therefore IB1=2.4/ 220K\nIB1 = 10.4uA.\nVo’ is measured as -0.5V. Therefore IB2 =-0.5/ 220K\nIB2= -2.27uA.\nInput bias current IB can be calculated by using IB1 & IB2.\nThus Input bias current = |10.4| + | 2.27| / 2\n= 6.585uA.\nAnd Input offset current = |10.4| - | 2.27|\n= 8.63uA\n\n2)\nResponse Time\nThe response time prescribes the time between when a signal input to the comparator exceeds the reference voltage (Vref) and when the output amplitude reaches 50%. See figure below."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp1/fig_010.webp",
+                "imageFiles": [
+                  "images/exp1/fig_010.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "image",
+                "order": 13,
+                "imageFile": "images/exp1/fig_011.webp",
+                "imageFiles": [
+                  "images/exp1/fig_011.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_014",
+                "type": "text",
+                "order": 14,
+                "text": "- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7V using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Adjust 5Vdc square wave of frequency 1 KHz from function generator and connect to pin 3 of LM710.\n- Observe the output of comparator on DSO.\n- As per definitions set the markers and calculate the response time.\n\nEXAMPLE\n\nDue to voltage divider network at inverting input of comparator reference voltage at that pi is set to 0.5V. Thus set the first marker at 0.5V on input waveform & set second marker at 50% level of output waveform. Refer below fig.\n\nThe calculated response time is around 32nS."
+              },
+              {
+                "id": "procedure_015",
+                "type": "image",
+                "order": 15,
+                "imageFile": "images/exp1/fig_012.webp",
+                "imageFiles": [
+                  "images/exp1/fig_012.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_016",
+                "type": "text",
+                "order": 16,
+                "text": "3) Slew Rate This is the minimum rate of change of voltage per unit time. SR = dvo / dtmax. It is expressed in V/u sec. SR is measured in the unity gain voltage follower circuit. The SR is measured in the amplifier driven by high frequency wave of sufficient magnitude. The SR is slope of the transition between output levels frequently. Positive and negative swings have different SR and both must be examined. In such case lower SR is commonly specified."
+              },
+              {
+                "id": "procedure_017",
+                "type": "image",
+                "order": 17,
+                "imageFile": "images/exp1/fig_013.webp",
+                "imageFiles": [
+                  "images/exp1/fig_013.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_018",
+                "type": "text",
+                "order": 18,
+                "text": "- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7V using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Adjust 10Vp-p square wave of frequency 25 KHz from function generator and connect to pin 3 of LM710.\n- Observe the output of comparator on DSO.\n- First measure the voltage swing at rising edge of the signal. Set the markers at 10% and 90% level of signal. (Refer fig in example below). Also measure the voltage swing at falling edge of the signal.\n- Express SR in V/usec.\n\nEXAMPLE\nFig below shows the voltage swing at rising edge of the output signal."
+              },
+              {
+                "id": "procedure_019",
+                "type": "image",
+                "order": 19,
+                "imageFile": "images/exp1/fig_014.webp",
+                "imageFiles": [
+                  "images/exp1/fig_014.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_020",
+                "type": "text",
+                "order": 20,
+                "text": "SR for rising or positive swing is 2.92V / 40nS.\nFig below shoes the SR for falling or negative edge of the signal."
+              },
+              {
+                "id": "procedure_021",
+                "type": "image",
+                "order": 21,
+                "imageFile": "images/exp1/fig_015.webp",
+                "imageFiles": [
+                  "images/exp1/fig_015.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_022",
+                "type": "text",
+                "order": 22,
+                "text": "SR for rising or negetive swing is 2.88V / 88nS.\n\n4) Common Mode Rejection Ratio (CMRR)\n\nIt is defined as the ability of a differential amplifier to reject a common-mode signal is expressed by a ration called Common Mode Rejection Ratio, denoted as CMRR”. CMRR is defined as the ratio of the differential voltage gain Ad to common mode voltage gain Ac.\nCMRR = Ad / Ac\nIdeally Ac is zero. Hence, the ideal value of CMRR is ∞.\nTheoretical Background of CMRR\nA\nCMRR\nd\nThe common mode rejection ratio (CMRR) is defined as\nwhere\nA and A are d c A\nc\nthe difference mode and common mode gains respectively. The voltage between the inverting terminal and non-inverting terminal is\nV\nV\ne\n2\n1"
+              },
+              {
+                "id": "procedure_023",
+                "type": "image",
+                "order": 23,
+                "imageFile": "images/exp1/fig_016.webp",
+                "imageFiles": [
+                  "images/exp1/fig_016.webp"
+                ],
+                "caption": "FIG. 4 CMRR"
+              },
+              {
+                "id": "procedure_024",
+                "type": "text",
+                "order": 24,
+                "text": "R\n2 V\nV\nS\n2\nR R\n2 1\n\nThen we have\nR\n1\nV\ne\nO\nR R\n2 1\nLet\nV be the common-mode voltage, then\nC\ne\ne\nR\nwhen\n. Since\n, we have R\nV A e A\nV\nV\nV\nV\nC C d O\n2\nS\nC\n1\n2\n2\n2\nR\nV\nR V 1 O O\n1\nA\nV\nV A\n))\n\n(\nS C\nd\nO\nR\nR\nR R ( 2 2\n1\n2 1 R\n1\nWhen\nA>>\nA and\n, the above equation yields the following expression for 1\nAd\nd\nc\nR\nR\n2\n1\nthe CMRR\nV\nA\nR R S\nd\n2 1 CMRR\nV\nA\nR C\nO\n1 For the values of R1 and R2 used in the circuit shown in the above figure, V S CMRR\n1001 V O\n\n- Do the connection as shown in fig 4.\n- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7V using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Adjust 5Vp-p square wave of frequency 1 KHz from function generator and connect to LM710 as shown in fig 4.\n- Measure the output voltage using DMM or DSO. And calculate the CMRR using Equation 1. To get the CMRR in dB use following formula,\n\n- CMRR = 20 log [1001 (Vs/Vo)] dB.\n- Repeat the calculations for different frequency.\n\nEXAMPLE"
+              },
+              {
+                "id": "procedure_025",
+                "type": "table",
+                "order": 25,
+                "columns": [
+                  "Frequency",
+                  "O V",
+                  "O S V V CMRR 1001  , S V=5V",
+                  "CMRR in dB"
+                ],
+                "rows": [
+                  [
+                    "10 Hz",
+                    "118mV",
+                    "42415",
+                    "92"
+                  ],
+                  [
+                    "100 Hz",
+                    "118mV",
+                    "42415",
+                    "92"
+                  ],
+                  [
+                    "1 kHz",
+                    "110mV",
+                    "45500",
+                    "93"
+                  ],
+                  [
+                    "10 kHz",
+                    "95mV",
+                    "52684",
+                    "94"
+                  ]
+                ]
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DSO\n- DMM\n- Function generator"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "To Study LM710 as Comparator",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study the LM710 as voltage comparator"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The LM710 series are high-speed voltage comparators intended for use as an accurate lowlevel digital level sensor or as a replacement for operational amplifiers in comparator applications where speed is of prime importance. The circuit has a differential input and a single-ended output with saturated output levels compatible with practically all types of integrated logic The device is built on a single silicon chip which insures low offset and thermal drift The use of a minimum number of stages along with minority-carrier lifetime control (gold doping) makes the circuit much faster than operational amplifiers in saturating comparator applications In fact the low stray and wiring capacitances that can be realized with monolithic construction make the device difficult to duplicate with discrete components operating at equivalent power levels. The LM710 series are useful as pulse height discriminators voltage comparators in high-speed AD converters or go no-go detectors in automatic test equipment. They also have applications in digital systems as an adjustablethreshold line receiver or an interface between logic types In addition the low cost of the units suggests them for applications replacing relatively simple discrete component circuitry Schematic and Connection Diagrams"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Do the connection as shown in fig below."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_017.webp",
+                "imageFiles": [
+                  "images/exp2/fig_017.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7V using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Adjust 10Vp-p triangular wave of frequency 1 KHz from function generator and connect to pin 3 of LM710.\n- Observe the output on DSO at pin 9 of LM710.\n- O/p of the comparator switches to Positive level when i/p is greater than 0v and o/p of the comparator switches to Negative level when i/p is less than 0v\n\nOBSERVATION & WAVEFORMS:-\n\nOutput of comparatoris up to 3.2V when it is switches to positive level and -0.5V when it switches to negative level.\n\n1)\nComparator output for\n2) Comparator output for input frequency of 1 KHz input frequency of 10 KHz"
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp2/fig_018.webp",
+                "imageFiles": [
+                  "images/exp2/fig_018.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp2/fig_019.webp",
+                "imageFiles": [
+                  "images/exp2/fig_019.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_006",
+                "type": "text",
+                "order": 6,
+                "text": "3)\nComparator output for\n4) Comparator output for input frequency of 10 KHz. input frequency of 2MHz."
+              },
+              {
+                "id": "procedure_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp2/fig_020.webp",
+                "imageFiles": [
+                  "images/exp2/fig_020.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp2/fig_021.webp",
+                "imageFiles": [
+                  "images/exp2/fig_021.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DSO\n- Function generator"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "To Study LM710 as Level Detector",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study the LM710 as Level Detector"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The following figure shows the two simplest configurations for voltage level detectors. The diagrams below the circuits give the output results in a graphical form.\nFor these circuits the REFERENCE voltage is fixed at one-half of the supply voltage while the INPUT voltage is variable from zero to the supply voltage.\nIn theory the REFERENCE and INPUT voltages can be anywhere between zero and the supply voltage but there are practical limitations on the actual range depending on the particular device used."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_022.webp",
+                "imageFiles": [
+                  "images/exp3/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "In Circuit A reference voltage is set at non inverting input & input signal is fed to inverting input of comparator. The output for such configuration is shown on fig above. The output of comparator is inverted.\nIn Circuit B input is given to non inverting input and reference voltage is connected to inverting input of comparator. The output for this circuit is non inverted form as shown above."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp3/fig_023.webp",
+                "imageFiles": [
+                  "images/exp3/fig_023.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7V using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Adjust 4VDC triangular wave of frequency 1 KHz from function generator and connect to pin 3 of LM710.\n- Connect voltage divider network as shown in fig above and set 2V dc as reference voltage by adjusting Pot at inverting input of comparator.\n\n- Observe the output on DSO at pin 9 of LM710.\n- Now vary either amplitude of the input signal or reference voltage and observe the effect on output of comparator. Also vary the frequency of the input signal and observe the effect on output.\n- To operate comparator in inverting configuration connect input signal to inverting pin (pin 4) and set reference voltage at non inverting pin (pin 2). And repeat the steps from 4 to 6.\n\nOBSERVATIONS AND WAVEFORMS:-\n\n- Output of comparator when operated in non inverting mode."
+              },
+              {
+                "id": "procedure_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp3/fig_024.webp",
+                "imageFiles": [
+                  "images/exp3/fig_024.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_004",
+                "type": "text",
+                "order": 4,
+                "text": "- Output of comparator when operated in inverting mode."
+              },
+              {
+                "id": "procedure_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp3/fig_025.webp",
+                "imageFiles": [
+                  "images/exp3/fig_025.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DSO\n- DMM\n- Function generator"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "To Study LM710 as Schmitt Trigger",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study the application of LM710 as voltage comparator"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The Schmitt trigger is a comparator application which switches the output negative when the input passes upward through a positive reference voltage. It then uses negative feedback to prevent switching back to the other state until the input passes through a lower threshold voltage, thus stabilizing the switching against rapid triggering by noise as it passes the trigger point."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_026.webp",
+                "imageFiles": [
+                  "images/exp4/fig_026.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "In other words it is a circuit which converts irregular shaped waveforms to a square wave pulse. The input voltage triggers the output voltage every time it exceeds certain voltage levels called Upper Threshold Voltage (VUT) and Lower Threshold Voltage (VLT). These voltages are obtained by using voltage divider R1 and R2. Where voltage across R1 is fed back. Reference threshold voltage across R1 is a variable ref. threshold voltage that depends on value and polarity of output voltage Vo.\n\nWhen Vo is at positive level, the voltage across R1 is called Upper threshold voltage (VUT). The input voltage must be slightly more positive than VUTto switch from positive level to negative level.\nVUT = (R1 / R1+R2) X +V\nWhen Vo is at negative level, the voltage across R1 is called Lower threshold voltage (VLT). The input voltage must be slightly more negative than VLTto switch from negative level to positive level.\n\nVLT = (R1 / R1+R2) X -V\nMoreover, VUT&VLT If are made longer than the input noise voltages, the positive feedback will eliminate the false output transitions. Also due to regenerative action of positive feedback it will make Vo to switch faster between positive and negative level."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Do the connection as shown in fig below."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_027.webp",
+                "imageFiles": [
+                  "images/exp4/fig_027.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7V using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Design VUT using formula VUT = (R1 / R1+R2) X +V. In LM 710 maximum output level is +3.2V, so design VUT to 1.6V & assume R1 =10K\n- 1.6V = (10K / 10K + R2) X 3.2V\n\nThus R2 = 10K\nSimilarly calculate VLT by considering values of R1 & R2 as 10K.\nVLT = (R1 / R1+R2) X -V.\nIn LM710 maximum negative level is -0.5V. Considering -V as -0.5 V calculate VLT. VLT = (10K / 20K) X -.0.5\nVLT = -0.25V\n- Adjust 10Vp-p sine wave of frequency 1 KHz from function generator and connect to pin 3 of LM710.\n- Observe the output at pin 11 & compare it with input signal.\n- Compare the practical and theoretical VUTandVLT.\n\nOBSERVATION AND WAVEFORM:-\n\n- Input and output waveforms of Schmitt trigger."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp4/fig_028.webp",
+                "imageFiles": [
+                  "images/exp4/fig_028.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Measurement of VUTandVLT."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp4/fig_029.webp",
+                "imageFiles": [
+                  "images/exp4/fig_029.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DSO\n- DMM\n- Function generator"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "To Study LM710 as Pulse Width Modulator",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study the application of LM710 as Pulse Width Modulator"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "In the pulse-width modulator to be designed, the output pulse width tH relative to the period Ts is determined by an analog input voltage Vm,\nThe pulse width tH relative to the period Ts is called the duty ratio D of the output waveform. With the analog PWM input Vm, the output duty ratio D is proportional to the to the input voltage\nVm,\n\nD = tH / Ts\n= Vm / VM;"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_030.webp",
+                "imageFiles": [
+                  "images/exp5/fig_030.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp5/fig_031.webp",
+                "imageFiles": [
+                  "images/exp5/fig_031.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_004",
+                "type": "text",
+                "order": 4,
+                "text": "Where VM is a constant. The output duty ratio goes from D = 0 for vm ≤ 0, to D = 1 for vm ≥ VM."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Do the connection as shown in fig below."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_032.webp",
+                "imageFiles": [
+                  "images/exp5/fig_032.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Adjust +14V using VR1 and connect to pin 11 of LM710 similarly adjust -7V using VR2 and connect to pin 6 of LM710. Connect pin 2 to ground.\n- Adjust 6VDC triangular wave of frequency 10 KHz from function generator and connect to pin 4 of LM710. it will act as carrier.\n- Adjust 2Vp-p sine wave of frequency 500Hz from function generator and connect to pin 3 of LM710. This will act as modulating signal.\n- Observe the output of comparator with respect to input modulating signal.\n- Observe the effect of output by varying the frequency and amplitude of the modulating signal.\n\nOBSERVATION AND WAVEFORMS:-\n\n1)\nPWM output for modulating signal\n2) PWM output for modulating signal of 500Hz. of 1 KHz"
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp5/fig_033.webp",
+                "imageFiles": [
+                  "images/exp5/fig_033.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp5/fig_034.webp",
+                "imageFiles": [
+                  "images/exp5/fig_034.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DSO\n- DMM\n- Function generator"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp6",
+          "experimentNumber": "Experiment 6",
+          "title": "To Study the Function Generator Using ICL8038",
+          "displayOrder": 6,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To design the function generator using ICL8038"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The ICL8038 Function Generator is a voltage-controlled oscillator of exceptional linearity with buffered square wave and triangle wave outputs. The frequency of oscillation is determined by an external resistor and capacitor and the voltage applied to the control terminal. The oscillator can be programmed over a ten-to-one frequency range by proper selection of an external resistance and modulated over a ten-to-one range by the control voltage, with exceptional linearity.\n\nInternal block diagram of ICL8038"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp6/fig_035.webp",
+                "imageFiles": [
+                  "images/exp6/fig_035.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "The ICL8038 Function Generator is a general purpose voltage-controlled oscillator designed for highly linear frequency modulation. The circuit provides simultaneous square wave and\n\ntriangle wave outputs at frequencies up to 1MHz. A typical connection diagram is shown in Figure below."
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp6/fig_036.webp",
+                "imageFiles": [
+                  "images/exp6/fig_036.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Do the connection as shown in fig below."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp6/fig_037.webp",
+                "imageFiles": [
+                  "images/exp6/fig_037.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Connect fixed 12v supply to pin no0 6 of ICL8038 and connect -12V supply to pin no 11.\n- Connect POT1 (1K) to pin no 8.\n- Connect capacitor C11 (330PF) to pin no 10.\n- Observe the output of function generator (Sine, Square & Triangular) on the DSO.\n\nOBSERVATION AND WAVEFORMS:-\n\nThe practical value of the frequency of is not same as per theoretical values. It is due to the component tolerances & connecting cables. Also both the outputs are DC shifted from ground."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp6/fig_038.webp",
+                "imageFiles": [
+                  "images/exp6/fig_038.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DSO\n- Function generator"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp7",
+          "experimentNumber": "Experiment 7",
+          "title": "To Study ICL8038 as Frequency Modulator.",
+          "displayOrder": 7,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study the application of ICL8038 as frequency modulator"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Do the connection as shown in circuit below same circuit is used as in EXPT 6."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp7/fig_039.webp",
+                "imageFiles": [
+                  "images/exp7/fig_039.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Modulating signal of 5 Vp-p 10 KHz sine wave is connect to pin 8 through a 1uF capacitor.\n- Observe the frequency modulated output at pin 2 & 3 of ICL8038. Compare the output with modulating signal simultaneously.\n- Observe the effect on output by varying the frequency of the modulating signal.\n\nOBSERVATION AND WAVEFORMS:-"
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp7/fig_040.webp",
+                "imageFiles": [
+                  "images/exp7/fig_040.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DSO\n- Function generator"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp8",
+          "experimentNumber": "Experiment 8",
+          "title": "To Study the Opto-coupler MCT2E.",
+          "displayOrder": 8,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study and design the application of MCT2E"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Standard Single Channel Phototransistor Couplers. The MCT2/ MCTE family is an Industry Standard Single Channel Phototransistor. Each opto coupler consists of gallium arsenide infrared LED and a silicon NPN phototransistor."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Do the connection as shown in fig. below."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp8/fig_041.webp",
+                "imageFiles": [
+                  "images/exp8/fig_041.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Connect a square wave of 1 KHz, 3.3V dc to the anode of MCT2E. Connect cathode to the Ground point of the Function generator. Does not short board ground with Function Generator ground.\n- Connect a collector resistor of 270E between supply and collector of MCT2E. Output is also taken from collector and emitter is short to board ground.\n- Observe the input and output simultaneously on DSO. Observe the output by changing the input frequency.\n\n- Now change the position of resistor as shown in fig below. And observe the effect on output.\n- Compare the outputs in both the configurations."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp8/fig_042.webp",
+                "imageFiles": [
+                  "images/exp8/fig_042.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "OBSERVATIONS AND WAVEFORMS:-\n\nUsing optocoupler MCT2E designer can interface two different voltage level signals from different circuits. Optocoupler is basically used for isolation purpose. It can also be used as AC mains detection, telephone ring detection, logic ground isolation, logic coupling with high frequency noise rejection etc.\n\n- Output taken from collector"
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp8/fig_043.webp",
+                "imageFiles": [
+                  "images/exp8/fig_043.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Output taken from emitter:"
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp8/fig_044.webp",
+                "imageFiles": [
+                  "images/exp8/fig_044.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DSO\n- Function generator"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp9",
+          "experimentNumber": "Experiment 9",
+          "title": "To Study the Voltage Regulators LM7805 and LM7905",
+          "displayOrder": 9,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To design and understand operation of voltage regulators LM7805 and LM7905 and study of load and line regulation"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The unregulated power supply consists of transformer, rectifier and filter. The output of filter is DC voltage. If AC input to transformer fluctuates the DC voltage at the output of filter also fluctuates. The fluctuation in DC voltage may cause irregular functioning of the devices or an instrument. Unregulated power supply is the type of power supply in which the output DC voltage changes as per its input AC voltage.\nIn regulated power supply, the output voltage Vo remains constant & independent of 1) Change in AC input voltage. 2) Load current 3) Temperature. A voltage regulator is a circuit which supplies constant voltage under varying load and input voltage.\n\nPositive Voltage Regulator (78XX)\nThe LM78XX series of three terminal positive regulators are available in the TO- 220 package and with several fixed output voltages, making them useful in a wide range of applications. Each type employs internal current limiting, thermal shut down and safe operating area protection, making it essentially indestructible. If adequate heat sinking is provided; they can deliver over 1A output current. Although designed primarily as fixed voltage regulators, these devices can be used with external components to obtain adjustable voltages and currents."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp9/fig_045.webp",
+                "imageFiles": [
+                  "images/exp9/fig_045.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp9/fig_046.webp",
+                "imageFiles": [
+                  "images/exp9/fig_046.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_004",
+                "type": "text",
+                "order": 4,
+                "text": "Negative Voltage Regulator (79XX)\nThe L7900 series of three-terminal negative regulators is available in TO-220, TO-220FP, TO-3 and D2PAK packages and several fixed output voltages, making it useful in a wide range of applications. These regulators can provide local on-card regulation, eliminating the distribution problems associated with single point regulation; furthermore, having the same voltage option as the L7800 positive standard series, they are particularly suited for split power supplies. If adequate heat sinking is provided, they can deliver over 1.5A output current."
+              },
+              {
+                "id": "theory_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp9/fig_047.webp",
+                "imageFiles": [
+                  "images/exp9/fig_047.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_006",
+                "type": "text",
+                "order": 6,
+                "text": "Pin Assignment of 79XX"
+              },
+              {
+                "id": "theory_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp9/fig_048.webp",
+                "imageFiles": [
+                  "images/exp9/fig_048.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_008",
+                "type": "text",
+                "order": 8,
+                "text": "LOAD Regulation\nLoad regulation is the capability of regulator to maintain a constant voltage (or current) level on the output channel of a power supply despite changes in load.\nLoad Regulation can be defined as a percentage by the equation:\n% Load Regulation = (VNO LOAD – V FULL LOAD) / VNO LOAD) X100% ----- Equation 1\nFull Load is the load that draws the greatest current (is the lowest specified load resistance - never short circuit)\nMinimum Load or No load is the load that draws the least current (is the highest specified load resistance - possibly open circuit for some types of linear supplies, usually limited by pass transistor minimum bias levels)\nFor switching power supplies, the primary source of regulation error is switching ripple rather than control loop inefficiency. In such cases Load Regulation is defined without normalizing to Voltage at Nominal Load and then has the units of volts.\nLoad Regulation, volts = Voltage (No Load) − Voltage (Full Load)\n\nLINE Regulation\nLine regulation is the capability to maintain a constant output voltage level on the output channel of a power supply despite changes to the input voltage level. Line regulation is expressed as percent of change in the output voltage relative to the change in the input line voltage"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "a) LINE Regulation\n- Do the connection as shown in figure below."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp9/fig_049.webp",
+                "imageFiles": [
+                  "images/exp9/fig_049.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- It is not required to connect decoupling capacitor because decoupling capacitors are connected from bottom side of the PCB for all regulators.\n- Adjust load resistor on rheostat to 67E to draw 75mA current from the regulator under test. Connect load between output and ground as shown in fig above.\n- Switch on the power supply and Adjust on board power supply 1.5V. Connect to input of the device under test (7805).\n- Vary the input voltage from 1.5V to 20V and take down the corresponding output readings on DMM. Tabulate the readings.\n- For line regulation of 7905 refer following figure and repeat the same procedure from 2 to 5. For 7905 apply negative voltage provided on board.\n- Draw the graphs for line regulation of both 7805 and 7905."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp9/fig_050.webp",
+                "imageFiles": [
+                  "images/exp9/fig_050.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "1) Line Regulation Results Observed For LM7805"
+              },
+              {
+                "id": "observation_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "SR NO",
+                  "Vin (VOLTS)",
+                  "Vout (VOLTS)",
+                  "LOAD CURRENT (A)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "1.5",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "2",
+                    "2",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "3",
+                    "3",
+                    "1.54",
+                    "0.024"
+                  ],
+                  [
+                    "4",
+                    "4",
+                    "2.47",
+                    "0.036"
+                  ],
+                  [
+                    "5",
+                    "5",
+                    "3.54",
+                    "0.053"
+                  ],
+                  [
+                    "6",
+                    "6",
+                    "4.5",
+                    "0.066"
+                  ],
+                  [
+                    "7",
+                    "7",
+                    "5.08",
+                    "0.075"
+                  ],
+                  [
+                    "8",
+                    "8",
+                    "5.08",
+                    "0.075"
+                  ],
+                  [
+                    "9",
+                    "9",
+                    "5.08",
+                    "0.075"
+                  ],
+                  [
+                    "10",
+                    "10",
+                    "5.08",
+                    "0.075"
+                  ],
+                  [
+                    "11",
+                    "12",
+                    "5.08",
+                    "0.075"
+                  ],
+                  [
+                    "12",
+                    "14",
+                    "5.08",
+                    "0.075"
+                  ],
+                  [
+                    "13",
+                    "16",
+                    "5.08",
+                    "0.075"
+                  ],
+                  [
+                    "14",
+                    "18",
+                    "5.08",
+                    "0.075"
+                  ],
+                  [
+                    "15",
+                    "20",
+                    "5.08",
+                    "0.075"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_003",
+                "type": "text",
+                "order": 3,
+                "text": "(Table given for reference only actual values may differ from above)"
+              },
+              {
+                "id": "observation_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp9/fig_051.webp",
+                "imageFiles": [
+                  "images/exp9/fig_051.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_005",
+                "type": "text",
+                "order": 5,
+                "text": "2) Line Regulation Results Observed For LM7905."
+              },
+              {
+                "id": "observation_006",
+                "type": "table",
+                "order": 6,
+                "columns": [
+                  "SR NO",
+                  "Vin (-VOLTS)",
+                  "Vout (-VOLTS)",
+                  "LOAD CURRENT (A)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "1.5",
+                    "0",
+                    "0"
+                  ],
+                  [
+                    "2",
+                    "2",
+                    "0.014",
+                    "0.001"
+                  ],
+                  [
+                    "3",
+                    "3",
+                    "0.642",
+                    "0.011"
+                  ],
+                  [
+                    "4",
+                    "4",
+                    "2.433",
+                    "0.037"
+                  ],
+                  [
+                    "5",
+                    "5",
+                    "4.27",
+                    "0.064"
+                  ],
+                  [
+                    "6",
+                    "6",
+                    "5.08",
+                    "0.075"
+                  ],
+                  [
+                    "7",
+                    "7",
+                    "5.08",
+                    "0.076"
+                  ],
+                  [
+                    "8",
+                    "8",
+                    "5.08",
+                    "0.076"
+                  ],
+                  [
+                    "9",
+                    "9",
+                    "5.08",
+                    "0.076"
+                  ],
+                  [
+                    "10",
+                    "10",
+                    "5.08",
+                    "0.076"
+                  ],
+                  [
+                    "11",
+                    "12",
+                    "5.08",
+                    "0.076"
+                  ],
+                  [
+                    "12",
+                    "14",
+                    "5.08",
+                    "0.076"
+                  ],
+                  [
+                    "13",
+                    "16",
+                    "5.08",
+                    "0.076"
+                  ],
+                  [
+                    "14",
+                    "18",
+                    "5.08",
+                    "0.076"
+                  ],
+                  [
+                    "15",
+                    "20",
+                    "5.08",
+                    "0.076"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_007",
+                "type": "text",
+                "order": 7,
+                "text": "(Table given for reference only actual values may differ from above)\n\nThese are specimen readings the reading may vary board to board due to various parameter such as component tolerances, power supply of boards, temperature etc."
+              },
+              {
+                "id": "observation_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp9/fig_052.webp",
+                "imageFiles": [
+                  "images/exp9/fig_052.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_009",
+                "type": "text",
+                "order": 9,
+                "text": "b) Load Regulation\n\nLoad Regulation Of LM7805\n\n- Do the connection as per line regulation setup.\n- Switch on the power supply and Adjust on board power supply 10V. Connect to input of the device under test (7805).\n- Initially remove load from output and take down the reading of output voltage as VNO LOAD.\n- Now increase the load current to 50mA by changing the load resistance and take the reading of output voltage. Similarly take the load current VS output voltage reading for 100mA, 150mA, 200mA and 250mA.\n- Calculate the load regulation of 7805 using equation 1.\n\nLoad Regulation Of LM7905\n\n- Do the connection as per line regulation setup.\n- Switch on the power supply and Adjust on board power supply -10V. Connect to input of the device under test (7905).\n- Initially remove load from output and take down the reading of output voltage as VNO LOAD.\n- Now increase the load current to 50mA by changing the load resistance and take the reading of output voltage. Similarly take the load current VS output voltage reading for 100mA, 150mA, 200mA and 250mA.\n- Calculate the load regulation of 7905 using equation 1.\n\n1) Load Regulation Of LM7805"
+              },
+              {
+                "id": "observation_010",
+                "type": "table",
+                "order": 10,
+                "columns": [
+                  "SR NO",
+                  "LOAD CURRENT (mA)",
+                  "OUTPUT VOLTAGE (VOLT)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "0",
+                    "5.09"
+                  ],
+                  [
+                    "2",
+                    "50",
+                    "5.08"
+                  ],
+                  [
+                    "3",
+                    "100",
+                    "5.08"
+                  ],
+                  [
+                    "4",
+                    "150",
+                    "5.08"
+                  ],
+                  [
+                    "5",
+                    "200",
+                    "5.08"
+                  ],
+                  [
+                    "6",
+                    "250",
+                    "5.08"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_011",
+                "type": "text",
+                "order": 11,
+                "text": "(Table given for reference only actual values may differ from above)"
+              },
+              {
+                "id": "observation_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp9/fig_053.webp",
+                "imageFiles": [
+                  "images/exp9/fig_053.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_013",
+                "type": "text",
+                "order": 13,
+                "text": "Test conditions: input = 10v fixed. Load current is set to 250mA max.\n\nHere our full load is at 250mA therefore for calculation consider VFull loadis the voltage at IL = 250mA\nV250mA = 5.08V and\nVno load = 5.09V\nAccording to equation 1 Load Regulation = ((5.09–5.08)/5.09) X 100 = 0.19%\nLoad regulation of 7805 is 0.19% for designed test conditions.\n\n2) Load Regulation Of LM7905"
+              },
+              {
+                "id": "observation_014",
+                "type": "table",
+                "order": 14,
+                "columns": [
+                  "SR NO",
+                  "LOAD CURRENT (-mA)",
+                  "OUTPUT VOLTAGE (-VOLT)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "0",
+                    "5.10"
+                  ],
+                  [
+                    "2",
+                    "50",
+                    "5.09"
+                  ],
+                  [
+                    "3",
+                    "100",
+                    "5.09"
+                  ],
+                  [
+                    "4",
+                    "150",
+                    "5.09"
+                  ],
+                  [
+                    "5",
+                    "200",
+                    "5.09"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_015",
+                "type": "text",
+                "order": 15,
+                "text": "(Table given for reference only actual values may differ from above)"
+              },
+              {
+                "id": "observation_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp9/fig_054.webp",
+                "imageFiles": [
+                  "images/exp9/fig_054.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_017",
+                "type": "text",
+                "order": 17,
+                "text": "Test conditions: input = -10v fixed. Load current is set to -250mA max.\n\nHere our full load is at -250mA therefore for calculation consider VFull loadis the voltage at IL = -250mA\nV250mA = 5.09V and\nVno load = 5.10V\nAccording to equation 1 Load Regulation = ((5.10–5.09/5.10) X 100 ) = 0.196%\nLoad regulation of 7905 is 0.196% for designed test conditions."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DMM (2 nos)\n- Rheostat (0 to100E and 5W)\n- Ammeter or DMM"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp10",
+          "experimentNumber": "Experiment 10",
+          "title": "To Study the Applications of Voltage Regulators",
+          "displayOrder": 10,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study the voltage boost of 7805 using zener diode and resistors"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) Voltage boost of 7805 using zener diode.\n- Do the connection as shown in figure below."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp10/fig_055.webp",
+                "imageFiles": [
+                  "images/exp10/fig_055.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Select value of R1 such that I1 is 5mA. For 7805, Vout₍₇₈₀₅₎ = 5V. Therefore value of R1 = 5V/ 5 mA = 1K.\n- Connect a zener of 2.4 V to pin 2 as show in above figure.\n- According the formula the Vout= Vout₍₇₈₀₅₎+ Vz. The total output voltage = 5 + 2.4 = 7.4V.\n- Switch on the power supply and apply variable voltage from 2V to 15V at input and observe the output voltage. Tabulate the readings. Compare the theoretical and practical result."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "table",
+                "order": 1,
+                "columns": [
+                  "SR NO.",
+                  "Vin (VOLTS)",
+                  "Vout (VOLTS)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "1.5",
+                    "1.005"
+                  ],
+                  [
+                    "2",
+                    "2",
+                    "1.203"
+                  ],
+                  [
+                    "3",
+                    "3",
+                    "1.505"
+                  ],
+                  [
+                    "4",
+                    "4",
+                    "1.812"
+                  ],
+                  [
+                    "5",
+                    "5",
+                    "3.657"
+                  ],
+                  [
+                    "6",
+                    "6",
+                    "4.96"
+                  ],
+                  [
+                    "7",
+                    "7",
+                    "5.78"
+                  ],
+                  [
+                    "8",
+                    "8",
+                    "6.72"
+                  ],
+                  [
+                    "9",
+                    "9",
+                    "7.66"
+                  ],
+                  [
+                    "10",
+                    "10",
+                    "7.82"
+                  ],
+                  [
+                    "11",
+                    "12",
+                    "7.82"
+                  ],
+                  [
+                    "12",
+                    "14",
+                    "7.82"
+                  ],
+                  [
+                    "13",
+                    "16",
+                    "7.82"
+                  ],
+                  [
+                    "14",
+                    "18",
+                    "7.83"
+                  ],
+                  [
+                    "15",
+                    "20",
+                    "7.83"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_002",
+                "type": "text",
+                "order": 2,
+                "text": "(Table given for reference only actual values may differ from above)\n\nB) Voltage Boost Of 7805 Using Resistors\n- Do the connection as shown in figure below."
+              },
+              {
+                "id": "observation_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp10/fig_056.webp",
+                "imageFiles": [
+                  "images/exp10/fig_056.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_004",
+                "type": "text",
+                "order": 4,
+                "text": "- According to the datasheet of 7805 Quiescent current IB(Typ) = 4.6mA. Design output voltage to 9V.\n- Assume R2 = 270E. Now calculate the value of R1 using above formula,\n- 9 = 5 (1 + 270/ R1) + 270 X 4.6mA\n- Thus R1 = 489E. As 489E is not standard resistor value therefore Select R1 as 470E. Taking R1= 470E Vout is around 9.1V.\n- Connect variable power supply to the input of the 7805 and vary its voltage from 1.5V to 20V. Measure the output voltage of 7805 on DMM. Tabulate the readings.\n- Compare the theoretical result with practical values."
+              },
+              {
+                "id": "observation_005",
+                "type": "table",
+                "order": 5,
+                "columns": [
+                  "SR NO.",
+                  "Vin (VOLTS)",
+                  "Vout (VOLTS)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "1.5",
+                    "0.014"
+                  ],
+                  [
+                    "2",
+                    "2",
+                    "0.020"
+                  ],
+                  [
+                    "3",
+                    "3",
+                    "0.915"
+                  ],
+                  [
+                    "4",
+                    "4",
+                    "2.70"
+                  ],
+                  [
+                    "5",
+                    "5",
+                    "3.76"
+                  ],
+                  [
+                    "6",
+                    "6",
+                    "4.65"
+                  ],
+                  [
+                    "7",
+                    "7",
+                    "5.66"
+                  ],
+                  [
+                    "8",
+                    "8",
+                    "6.67"
+                  ],
+                  [
+                    "9",
+                    "9",
+                    "7.62"
+                  ],
+                  [
+                    "10",
+                    "10",
+                    "8.65"
+                  ],
+                  [
+                    "11",
+                    "12",
+                    "9.01"
+                  ],
+                  [
+                    "12",
+                    "14",
+                    "9.02"
+                  ],
+                  [
+                    "13",
+                    "16",
+                    "9.03"
+                  ],
+                  [
+                    "14",
+                    "18",
+                    "9.04"
+                  ],
+                  [
+                    "15",
+                    "20",
+                    "9.05"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_006",
+                "type": "text",
+                "order": 6,
+                "text": "(Table given for reference only actual values may differ from above)"
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DSO\n- DMM (02 nos)"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp11",
+          "experimentNumber": "Experiment 11",
+          "title": "To Study the Adjustable Voltage Regulators LM317 and LM 337",
+          "displayOrder": 11,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To design and understand operation of adjustable voltage regulators LM317 and LM337 and study of load and line regulation"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Positive Adjustable Voltage Regulator\nThe LM317 is an adjustable three-terminal positive-voltage regulator capable of supplying more than 1.5 A over an output-voltage range of 1.25 V to 37 V. It is exceptionally easy to use and requires only two external resistors to set the output voltage.\nIn addition to having higher performance than fixed regulators, this device includes on-chip current limiting, thermal overload protection, and safe operating-area protection. All overload protection remains fully functional, even if the ADJUST terminal is disconnected.\nThe LM317 is versatile in its applications, including uses in programmable output regulation and local on-card regulation. Or, by connecting a fixed resistor between the ADJUST and OUTPUT terminals, the LM317 can function as a precision current regulator. An optional output capacitor can be added to improve transient response. The ADJUST terminal can be bypassed to achieve very high ripple-rejection ratios, which are difficult to achieve with standard three-terminal regulators.\n\nPin Diagram of LM317"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp11/fig_057.webp",
+                "imageFiles": [
+                  "images/exp11/fig_057.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "Negative Adjustable Voltage Regulator\nThe LM137/LM337 are adjustable 3-terminal negative voltage regulators capable of supplying in excess of −1.5A over an output voltage range of −1.2V to −37V. These regulators are exceptionally easy to apply, requiring only 2 external resistors to set the output\n\nvoltage and 1 output capacitor for frequency compensation. The circuit design has been optimized for excellent regulation and low thermal transients.\nFurther, the LM137 series features internal current limiting, thermal shutdown and safe-area compensation, making them virtually blowout-proof against overloads.\nThe LM137/LM337 serves a wide variety of applications including local on-card regulation, programmable-output voltage regulation or precision current regulation. The LM137/ LM337 are ideal complements to the LM117/LM317 adjustable positive regulators.\n\nPin Diagram of LM337"
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp11/fig_058.webp",
+                "imageFiles": [
+                  "images/exp11/fig_058.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) Line Regulation\nI) Line Regulation Of 317\n- Do the connections as shown if figure below.\n- It is not required to connect decoupling capacitor because decoupling capacitors are connected from bottom side of the PCB for all regulators."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp11/fig_059.webp",
+                "imageFiles": [
+                  "images/exp11/fig_059.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "test. Connect load between output and ground as shown in fig above.\n- Adjust variable power supply to 10V and connect to the input of regulator 317.\n- Measure the output voltage and set it to 5V using pot at R2.\n- Set variable power supply to 1.5V and increase up to 20V instep of 1 V and take down the reading of Vin VS Vout."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "table",
+                "order": 1,
+                "columns": [
+                  "SR NO",
+                  "Vin (VOLTS)",
+                  "Vout (VOLTS)",
+                  "LOAD CURRENT (A)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "1.5",
+                    "0.0232",
+                    "0.003"
+                  ],
+                  [
+                    "2",
+                    "2",
+                    "0.501",
+                    "0.006"
+                  ],
+                  [
+                    "3",
+                    "3",
+                    "1.456",
+                    "0.022"
+                  ],
+                  [
+                    "4",
+                    "4",
+                    "2.428",
+                    "0.036"
+                  ],
+                  [
+                    "5",
+                    "5",
+                    "3.40",
+                    "0.051"
+                  ],
+                  [
+                    "6",
+                    "6",
+                    "4.38",
+                    "0.065"
+                  ],
+                  [
+                    "7",
+                    "7",
+                    "5.00",
+                    "0.075"
+                  ],
+                  [
+                    "8",
+                    "8",
+                    "5.00",
+                    "0.075"
+                  ],
+                  [
+                    "9",
+                    "9",
+                    "5.00",
+                    "0.075"
+                  ],
+                  [
+                    "10",
+                    "10",
+                    "5.00",
+                    "0.075"
+                  ],
+                  [
+                    "11",
+                    "12",
+                    "5.00",
+                    "0.075"
+                  ],
+                  [
+                    "12",
+                    "14",
+                    "5.00",
+                    "0.075"
+                  ],
+                  [
+                    "13",
+                    "16",
+                    "5.00",
+                    "0.075"
+                  ],
+                  [
+                    "14",
+                    "18",
+                    "5.00",
+                    "0.075"
+                  ],
+                  [
+                    "15",
+                    "20",
+                    "5.00",
+                    "0.075"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_002",
+                "type": "text",
+                "order": 2,
+                "text": "(Table\ngiven for reference\nonly actual\nvalues may\ndiffer above) from"
+              },
+              {
+                "id": "observation_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp11/fig_060.webp",
+                "imageFiles": [
+                  "images/exp11/fig_060.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_004",
+                "type": "text",
+                "order": 4,
+                "text": "II) Line Regulation of 337\n- Do the connections as shown if figure below."
+              },
+              {
+                "id": "observation_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp11/fig_061.webp",
+                "imageFiles": [
+                  "images/exp11/fig_061.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_006",
+                "type": "text",
+                "order": 6,
+                "text": "- Adjust load resistor on rheostat to 67E to draw 75mA current from the regulator under test. Connect load between output and ground as shown in fig above.\n- Adjust variable power supply to -10V and connect to the input of regulator 337.\n- Measure the output voltage and set it to -5V using pot at R2.\n- Set variable power supply to -1.5V and increase up to -20V instep of 1 V and take down the reading of Vin VS Vout."
+              },
+              {
+                "id": "observation_007",
+                "type": "table",
+                "order": 7,
+                "columns": [
+                  "SR NO",
+                  "Vin (-VOLTS)",
+                  "Vout (-VOLTS)",
+                  "LOAD CURRENT (A)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "1.5",
+                    "0.220",
+                    "0.003"
+                  ],
+                  [
+                    "2",
+                    "2",
+                    "0.598",
+                    "0.010"
+                  ],
+                  [
+                    "3",
+                    "3",
+                    "1.492",
+                    "0.024"
+                  ],
+                  [
+                    "4",
+                    "4",
+                    "2.452",
+                    "0.038"
+                  ],
+                  [
+                    "5",
+                    "5",
+                    "3.42",
+                    "0.052"
+                  ],
+                  [
+                    "6",
+                    "6",
+                    "4.39",
+                    "0.066"
+                  ],
+                  [
+                    "7",
+                    "7",
+                    "5.01",
+                    "0.075"
+                  ],
+                  [
+                    "8",
+                    "8",
+                    "5.01",
+                    "0.075"
+                  ],
+                  [
+                    "9",
+                    "9",
+                    "5.01",
+                    "0.075"
+                  ],
+                  [
+                    "10",
+                    "10",
+                    "5.01",
+                    "0.075"
+                  ],
+                  [
+                    "11",
+                    "12",
+                    "5.01",
+                    "0.075"
+                  ],
+                  [
+                    "12",
+                    "14",
+                    "5.01",
+                    "0.075"
+                  ],
+                  [
+                    "13",
+                    "16",
+                    "5.01",
+                    "0.075"
+                  ],
+                  [
+                    "14",
+                    "18",
+                    "5.01",
+                    "0.075"
+                  ],
+                  [
+                    "15",
+                    "20",
+                    "5.01",
+                    "0.075"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_008",
+                "type": "text",
+                "order": 8,
+                "text": "(Table given for reference only actual values may differ from above)"
+              },
+              {
+                "id": "observation_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp11/fig_062.webp",
+                "imageFiles": [
+                  "images/exp11/fig_062.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_010",
+                "type": "text",
+                "order": 10,
+                "text": "B) Load Regulation\n\nLoad Regulation Of 317\n\n- Do the connection as per line regulation setup.\n- Switch on the power supply and Adjust on board power supply 18V. Connect to input of the device under test (317) and Measure the output voltage and set it to 10V using pot at R2.\n- Adjust load resistor on rheostat such that the 100 mA current is drawn from the regulator. Observe the reading of ammeter. Take down the reading of output voltage.\n- Increase the load current to 150mA by changing rheostat and take down the reading of output voltage. Similarly take the output voltage readings for 200mA.\n- Now remove the load and take the reading of output voltage as Vno load\n- Calculate the load regulation of 317.\n\nLoad Regulation Of 337\n\n- Do the connection as per line regulation setup.\n\n- Switch on the power supply and Adjust on board power supply -18V. Connect to input of the device under test (317) and Measure the output voltage and set it to -10V using pot at R2.\n- Adjust load resistor on rheostat such that the 100mA current is drawn from the regulator. Observe the reading of ammeter. Take down the reading of output voltage. Increase the load current to 150mA by changing rheostat and take down the reading of output voltage. Similarly take the output voltage readings for 200mA.\n- Now remove the load and take the reading of output voltage as Vno load.\n- Calculate the load regulation of 337.\n\n1) Load Regulation Of LM317"
+              },
+              {
+                "id": "observation_011",
+                "type": "table",
+                "order": 11,
+                "columns": [
+                  "SR NO",
+                  "LOAD CURRENT (mA)",
+                  "OUTPUT VOLTAGE (VOLT)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "0",
+                    "9.98"
+                  ],
+                  [
+                    "2",
+                    "100",
+                    "9.96"
+                  ],
+                  [
+                    "3",
+                    "150",
+                    "9.94"
+                  ],
+                  [
+                    "4",
+                    "200",
+                    "9.95"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_012",
+                "type": "text",
+                "order": 12,
+                "text": "(Table given for reference only actual values may differ from above)"
+              },
+              {
+                "id": "observation_013",
+                "type": "image",
+                "order": 13,
+                "imageFile": "images/exp11/fig_063.webp",
+                "imageFiles": [
+                  "images/exp11/fig_063.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_014",
+                "type": "text",
+                "order": 14,
+                "text": "Test conditions: input = 18V fixed. Load current is set to 200mA max.\nHere our full load is at 200mA therefore for calculation consider VFull loadis the voltage at IL = 200mA\nV200mA = 9.95V and\nVno load =9.98 V\nLoad Regulation = ((9.98– 9.95)/9.98) X 100\n= 0.3%\nLoad regulation of 317 is 0.3% for designed test conditions.\n\n2) Load Regulation Of LM337"
+              },
+              {
+                "id": "observation_015",
+                "type": "image",
+                "order": 15,
+                "imageFile": "images/exp11/fig_064.webp",
+                "imageFiles": [
+                  "images/exp11/fig_064.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_016",
+                "type": "table",
+                "order": 16,
+                "columns": [],
+                "rows": [
+                  [
+                    "1",
+                    "0",
+                    "9.95"
+                  ],
+                  [
+                    "2",
+                    "100",
+                    "9.97"
+                  ],
+                  [
+                    "3",
+                    "150",
+                    "9.97"
+                  ],
+                  [
+                    "4",
+                    "200",
+                    "9.86"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_017",
+                "type": "text",
+                "order": 17,
+                "text": "(Table given for reference only actual values may differ from above)"
+              },
+              {
+                "id": "observation_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp11/fig_065.webp",
+                "imageFiles": [
+                  "images/exp11/fig_065.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_019",
+                "type": "text",
+                "order": 19,
+                "text": "Test conditions: input = -18V fixed. Load current is set to 200mA max.\n\nHere our full load is at -200mA therefore for calculation consider VFull loadis the voltage at IL = -200mA\nV200mA = -9.86V and\nVno load = -9.95V\nLoad Regulation = ((9.95–9.86)/9.95) X 100\n= 0.9 %\nLoad regulation of 337 is 0.9% for designed test conditions."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DMM (2 nos)\n- Rheostat (0 to100E and 5W)\n- Ammeter or DMM."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp12",
+          "experimentNumber": "Experiment 12",
+          "title": "To Study the Application of Adjustable Voltage Regulators 317 And 337",
+          "displayOrder": 12,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study the operation of adjustable voltage regulator as basic variable voltage regulator with improved ripple rejection."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Application of 317 as variable voltage regulator with improved ripple rejection"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp12/fig_066.webp",
+                "imageFiles": [
+                  "images/exp12/fig_066.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "A. Ci is not required, but is recommended, particularly if the regulator is not in close proximity to the power-supply filter capacitors. A 0.1-uF disc or 1-uF tantalum provides sufficient bypassing for most applications, especially when adjustment and output capacitors are used.\nB. CO improves transient response, but is not needed for stability."
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp12/fig_067.webp",
+                "imageFiles": [
+                  "images/exp12/fig_067.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_005",
+                "type": "text",
+                "order": 5,
+                "text": "Because IAdj typically is 50 mA, it is negligible in most applications.\nD. CADJ is used to improve ripple rejection; it prevents amplification of the ripple as the output voltage is adjusted higher. If CADJ is used, it is best to include protection diodes. E. If the input is shorted to ground during a fault condition, protection diodes provide measures to prevent the possibility of external capacitors discharging through lowimpedance paths in the IC. By providing low-impedance discharge paths for CO and CADJ, respectively, D1 and D2 prevent the capacitors from discharging into the output of the regulator."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Do the connection as shown in figure above.\n- Do not connect protection diodes and capacitors as it is connected from bottom side of the PCB.\n- Connect pot of 5k at R2.\n- For input and output voltage measurement connect DMM or voltmeter at input and output of device under test.\n- Switch on the power supply and apply 25V from external power supply to the input of Device under test.\n- Keep R2 at minimum position and measure the output voltage. Now increase the value of R2 by moving it in clockwise direction and measure the output voltage.\n- Note down the readings of output voltage when R2 is at fully clockwise position.\n- Verify the calculated and practical values of the output voltage.\n- Do the same procedure for negative voltage regulator and note down the readings. While applying inputs and measuring outputs take care of polarities of supply."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DMM (2 nos)\n- Rheostat (0 to100E and 5W)\n- Ammeter or DMM."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp13",
+          "experimentNumber": "Experiment 13",
+          "title": "To Study the Voltage Regulator IC 723",
+          "displayOrder": 13,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study the load and line regulation of voltage regulator\nTo study application of 723 as low and high voltage regulator."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The LM723/LM723C is a voltage regulator designed primarily for series regulator applications. By itself, it will supply output currents up to 150 mA; but external transistors can be added to provide any desired load current. The circuit features extremely low standby current drain, and provision is made for either linear or fold back current limiting. The LM723/LM723C is also useful in a wide range of other applications such as a shunt regulator, a current regulator or a temperature controller"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) LM 723 as low voltage regulator."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp13/fig_068.webp",
+                "imageFiles": [
+                  "images/exp13/fig_068.webp"
+                ],
+                "caption": "Fig. 13.1 LM723 AS LOW VOLTAGE REGULAATOR (6V)"
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Do the connections as shown in fig.13.1 for designing the values refer the design procedure given below.\n- Connect voltmeter and current meter at their respective places.\n- Adjust rheostat to 60E before turn ON the supply so that maximum 100mA current is drawn from 723.\n- Connect the supply with proper polarity and switch ON the supply.\n- Vary the input voltage from 0V to 20V in step of 1V and note down the output voltage and current. This table provides the Line regulation of 723."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp13/fig_069.webp",
+                "imageFiles": [
+                  "images/exp13/fig_069.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- For Load regulation keep 15V input voltage to 723 and take reading of current without any load .i.e. (VNO LOAD.)\n- Now apply load (60E rheostat) and note down the current.i.e. (VFULL LOAD)\n- Calculate the Load regulation by using formula:\n\nLoad regulation = (VNL – VFL / VNL ) X 100%"
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp13/fig_070.webp",
+                "imageFiles": [
+                  "images/exp13/fig_070.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Do the connection as shown in fig. 13.2"
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp13/fig_071.webp",
+                "imageFiles": [
+                  "images/exp13/fig_071.webp"
+                ],
+                "caption": "FIG- 13.2"
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Connect voltmeter and current meter at their respective places.\n- Adjust rheostat to 112E before turn ON the supply so that maximum 107mA current is drawn from 723.\n- Connect the supply with proper polarity and switch ON the supply.\n- Vary the input voltage from 0V to 20V in step of 1V and note down the output voltage and current. This table provides the Line regulation of 723.\n- For Load regulation keep 20V input voltage to 723 and take reading of current without any load .i.e. (VNO LOAD.)\n- Now apply load (112 E rheostat) and note down the current.i.e. (VFULL LOAD)\n- Calculate the Load regulation by using formula:\n- Load regulation = (VNL– VFL / VNL) X 100%"
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "1) Line Regulation"
+              },
+              {
+                "id": "observation_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "SR NO",
+                  "Vin (VOLTS)",
+                  "Vout (VOLTS)",
+                  "LOAD CURRENT (A)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "1",
+                    "0.002",
+                    "0.000"
+                  ],
+                  [
+                    "2",
+                    "2",
+                    "0.553",
+                    "0.008"
+                  ],
+                  [
+                    "3",
+                    "3",
+                    "1.358",
+                    "0.023"
+                  ],
+                  [
+                    "4",
+                    "4",
+                    "2.150",
+                    "0.036"
+                  ],
+                  [
+                    "5",
+                    "5",
+                    "3.033",
+                    "0.052"
+                  ],
+                  [
+                    "6",
+                    "6",
+                    "3.786",
+                    "0.063"
+                  ],
+                  [
+                    "7",
+                    "7",
+                    "4.612",
+                    "0.077"
+                  ],
+                  [
+                    "8",
+                    "8",
+                    "5.426",
+                    "0.090"
+                  ],
+                  [
+                    "9",
+                    "9",
+                    "5.931",
+                    "0.099"
+                  ],
+                  [
+                    "10",
+                    "10",
+                    "5.933",
+                    "0.099"
+                  ],
+                  [
+                    "11",
+                    "12",
+                    "5.936",
+                    "0.099"
+                  ],
+                  [
+                    "12",
+                    "14",
+                    "5.937",
+                    "0.099"
+                  ],
+                  [
+                    "13",
+                    "16",
+                    "5.938",
+                    "0.099"
+                  ],
+                  [
+                    "14",
+                    "18",
+                    "5.937",
+                    "0.099"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_003",
+                "type": "text",
+                "order": 3,
+                "text": "(Table given for reference only actual values may differ from above)\n\n2) Load Regulation\n\nLoad regulation = (VNL – VFL / VNL) X 100% = (5.956 – 5.935 / 5.956) X 100% = 0.35%\n\n1) Line Regulation"
+              },
+              {
+                "id": "observation_004",
+                "type": "table",
+                "order": 4,
+                "columns": [
+                  "SR NO",
+                  "Vin (VOLTS)",
+                  "Vout (VOLTS)",
+                  "LOAD CURRENT (A)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "0",
+                    "0.000",
+                    "0.000"
+                  ],
+                  [
+                    "2",
+                    "1",
+                    "0.005",
+                    "0.000"
+                  ],
+                  [
+                    "3",
+                    "2",
+                    "0.610",
+                    "0.005"
+                  ],
+                  [
+                    "4",
+                    "3",
+                    "1.475",
+                    "0.014"
+                  ],
+                  [
+                    "5",
+                    "4",
+                    "2.431",
+                    "0.023"
+                  ],
+                  [
+                    "6",
+                    "5",
+                    "3.321",
+                    "0.030"
+                  ],
+                  [
+                    "7",
+                    "6",
+                    "4.294",
+                    "0.039"
+                  ],
+                  [
+                    "8",
+                    "7",
+                    "5.138",
+                    "0.046"
+                  ],
+                  [
+                    "9",
+                    "8",
+                    "6.089",
+                    "0.055"
+                  ],
+                  [
+                    "10",
+                    "9",
+                    "6.986",
+                    "0.063"
+                  ],
+                  [
+                    "11",
+                    "10",
+                    "7.914",
+                    "0.071"
+                  ],
+                  [
+                    "12",
+                    "11",
+                    "8.870",
+                    "0.080"
+                  ],
+                  [
+                    "13",
+                    "12",
+                    "9.811",
+                    "0.088"
+                  ],
+                  [
+                    "14",
+                    "14",
+                    "11.566",
+                    "0.104"
+                  ],
+                  [
+                    "15",
+                    "16",
+                    "11.669",
+                    "0.105"
+                  ],
+                  [
+                    "16",
+                    "18",
+                    "11.67",
+                    "0.105"
+                  ],
+                  [
+                    "17",
+                    "20",
+                    "11.669",
+                    "0.105"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_005",
+                "type": "text",
+                "order": 5,
+                "text": "(Table given for reference only actual values may differ from above)\n\n2) Load Regulation\n\nLoad regulation = (VNL– VFL / VNL) X 100%\n= (11.679 – 11.670 / 11.679) X 100% = 0.07%"
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DMM (2 nos), Rheostat (0 to100E and 5W)\n- Ammeter or DMM."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp14",
+          "experimentNumber": "Experiment 14",
+          "title": "To Study the Phase Lock Loop IC 565",
+          "displayOrder": 14,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) To study the design of VCO and lock and capture rage of PLL.\nB) To Study PLL as a multiplier."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The LM565 and LM565C are general purpose phase locked loops containing a stable, highly linear voltage controlled oscillator for low distortion FM demodulation, and a double balanced phase detector with good carrier suppression.\nThe VCO frequency is set with an external resistor and capacitor, and a tuning range of 10:1 can be obtained with the same capacitor. The characteristics of the closed loop system bandwidth, response speed, capture and pull in range may be adjusted over a wide range with an external resistor and capacitor. The loop may be broken between the VCO and the phase detector for insertion of a digital frequency divider to obtain frequency multiplication. In designing with phase locked loops such as the LM565, the important parameters of interest are:\n\nFree Running Frequency\n\nfo = (0.25 / RTCT) Hz. -------- EQ. 1\n\nWhere f0 = VCO output frequency,\nR₀= external timing resistor,\nC0 = external timing capacitor,\n\nA value between 2 K and 20 K is recommended for RT. The VCO free running\nFrequency is adjusted with RT and CT to be at the centre fo the input frequency range.\n\nLock Range\nThe range of frequencies in the vicinity of foover which the VCO, once locked to the input signal, will remain locked. Lock Range is given by formula;\n\nfL = ± (8 fo / vcc) Hz. ------- EQ. 2\n\nCapture Range\nThe range of frequencies about over fo which the loop will acquire lock with an input signal initially starting out of lock. It can be calculated by formula;\n\nfC= ± [fL/ (2π) (3.6) (10³) C₂] ½ -------EQ. 3"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_003.webp",
+                "imageFiles": [
+                  "images/general/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) Study of VCO, Lock Range and Capture Range.\n\n1.\nConnect the circuit using the component values as shown in the figure below."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp14/fig_072.webp",
+                "imageFiles": [
+                  "images/exp14/fig_072.webp"
+                ],
+                "caption": "FIG. 14.1 Study of VCO, Lock range and Capture range."
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Measure the free running frequency of VCO at pin 4 with the input signal Vin set to zero or ground. Compare it with the calculated value = (0.25 / RTCT).\n- Now apply the input signal of 1Vp-p square wave at 1 KHz to pin 2 of 565.\n- Connect channel 1 of the scope to pin 2 and channel 2 to pin 4 of 565.\n- Gradually increase the input frequency till the PLL is locked to the input frequency. This frequency f1 gives the lower end of the capture range. Go on increase the input frequency, till PLL tracks the input signal, say to a frequency f₂. This frequency f₂ gives the upper end of the lock range. If the input frequency is increased further the loop will get unlocked.\n- Now gradually decrease the input frequency till the PLL is again locked. This is the frequency f3, the upper end of the capture range. Keep on decreasing the input frequency until the loop is unlocked. This frequency f₄ gives the lower end of the lock range.\n- The lock range ΔfL = (f₂ - f₄) compare it with the calculated value from EQ 2. Also the capture range is ΔfC = (f3 – f1). Compare it with the calculated values of capture range from EQ. 3\n\nB) Study Of PLL As A Frequency Multiplier\n- Connect the circuit using the component values as shown in the figure below.\n- The circuit uses a 4 bit binary counter 7490 used as a divided by 5 circuit.\n- Set the input signal at 1Vp-p square wave at 10KHz.\n- Vary the VCO frequency by adjusting the 50K potentiometer till the PLL is locked. Measure the Phase comparator In and VCO output frequency. From these readings we can observe that PLL multiplies the input frequency by 5."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp14/fig_075.webp",
+                "imageFiles": [
+                  "images/exp14/fig_075.webp"
+                ],
+                "caption": "FIG. PLL as multiplier"
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Fo 37KHz.(Theoretically) and Fo 41.7KHz when i/p is grounded. Fo 41.3KHz when 1Vp-p square wave at 1 KHz is connected to 565.\n- f1 =41.18 KHz. Lower end of capture range.\n- f2 =52 KHz. Upper end of Lock Range.\n- f3 =41.6 KHz. Upper end of capture Range.\n- f4 =28 KHz. Lower end of Lock range.\n- ΔfL = (f2 - f4) = (52 KHz – 28 KHz) = 24 KHz practically.\n- According to EQ. 2 ΔfL = 24.66 KHz.\n- ΔfC = (f₃ – f₁) = (41.61 KHz – 41.18 KHz) = 430Hz. Practically.\n- According to EQ. 3 Δfc = 330 Hz."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- BEL-LIT board\n- Power supply\n- Patch chords\n- DSO\n- Function Generator"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- On board Linear ICs\n- High Speed Comparator IC710.\n- Function Generator IC ICL8038.\n- Phase Locked Loop IC NE 565.\n- Fixed Voltage regulator LM7805, LM7905.\n- Variable Voltage Regulator IC317, IC337 and LM723.\n- Opto Coupler MCT2E\n- On Board Interfaces\n- Resistor Bank\n- Capacitor Bank\n- Zener Diode\n- IC Socket\n- Potentiometers\n- 20 pin ZIF socket\n- Power Supply\n\nFixed Power Supply ±25V, ±12V, GND\n\n- Bread Board\n\nAll Interconnections are made using 2mm patch cords."
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "Deliverables"
+                },
+                {
+                  "id": "datasheet_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- Input to PLL 1KHz 1Vp-p square wave."
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp14/fig_073.webp",
+                  "imageFiles": [
+                    "images/exp14/fig_073.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "- Centre frequency of PLL."
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp14/fig_074.webp",
+                  "imageFiles": [
+                    "images/exp14/fig_074.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "- PLL is locked to input frequency."
+                },
+                {
+                  "id": "referenceSignal_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/exp14/fig_076.webp",
+                  "imageFiles": [
+                    "images/exp14/fig_076.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "- PLL works as multiplier."
+                },
+                {
+                  "id": "referenceSignal_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/exp14/fig_077.webp",
+                  "imageFiles": [
+                    "images/exp14/fig_077.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/exp14/fig_078.webp",
+                  "imageFiles": [
+                    "images/exp14/fig_078.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

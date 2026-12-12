@@ -1,0 +1,1118 @@
+{
+  "manuals": {
+    "acl-fs": {
+      "manualId": "acl-fs",
+      "productId": "acl-fs",
+      "categoryId": "analog-communication",
+      "productName": "ACL-FS: Fourier Synthesis Kit",
+      "categoryName": "Analog Communication",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/ANALOG COMMUNICATION/ACL-FS_VER-26.0/ACL-FS-VER 26.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "To Study of Square Waveform Synthesis",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to study square wave synthesis"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Square Wave Synthesis\nA square-wave spectrum is made of the sum of all the harmonics being odd of the fundamental, with decreasing amplitude according to a said. In other words, the square wave can be obtained by summing up the infinite sine waves as per the following relation:\n\nSin (2πF.t) sin (2π.3.F.t) sin (2π.5.F.t)\nS (t) = --------------- + ----------------- + ----------------- …………… 1\n3\n5"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp1/fig_017.webp",
+                "imageFiles": [
+                  "images/exp1/fig_017.webp"
+                ],
+                "caption": "FIG. 1.1"
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Connect power supply with proper polarity to the kit & Switch on the power supply.\n- by referring fig.1.1 set Odd harmonics (1/3/5/7/9): three-way switches “-/0/+” on “+” and three-way switches “sin/cos” on “sin”\n- Even harmonics (2/4/6/8) : two-way switches “-/0/+” on “0”\n- Connect the oscilloscope with the amplifier output of the fundamental (1^(st)) and adjust the amplitude at 10Vpp\n\n- Connect the oscilloscope with the output of the 3^(rd) – harmonic amplifier (3rd) and adjust the amplitude at 10/3 ~ 3.3Vpp.\n- Connect the oscilloscope with the output of the 5^(th) – harmonic amplifier (5^(th)) and adjust the amplitude at 10/5 ~ 2Vpp.\n- Connect the oscilloscope with the output of the 7^(th) – harmonic amplifier (7^(th)) and adjust the amplitude at 10/7 ~ 1.4Vpp.\n- Connect the oscilloscope with the output of the 9^(th) – harmonic amplifier (9^(th) ) and adjust the amplitude at 10/9 ~ 1.1Vpp\n- Connect the oscilloscope at the OUT post and check that there is the signal corresponding to the component sum.\n- Remove some harmonics (put the relating two-way switch on “0”) and check that by adding some harmonics the square wave is better approximated."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Fundamental wave of 10 kHz at TP1\n- 3^(rd) harmonic at TP3\n- 5^(th) harmonic at TP5\n- 7^(th) harmonic at TP7\n- 9^(th) harmonic at TP9.\n- Adder output at OUT post as shown in fig.1.2"
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Fourier Synthesis Kit\n- Patch chord\n- Experimental manual\n- Power supply\n- Oscilloscope"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- 10 sinusoidal generators (one dominant wave at 10 KHz + 9 harmonic waves 20/30/40/50/60/70/80/90/100 KHz)\n- 10 three-position two-way switches (one each sine curve) for the selection of: direct signal (+), reverse (-), null (0)\n- 10 two-way switches (one each signal) for the selection either of the sine function or of the cosine one.\n- 10 amplifiers (one each signal) having a release –adjustable gain (1 to10 Vpp max.)\n- A direct voltage generator from -2.5V to +2.5V\n- An adder stage that sums up the ten sine signals and the direct voltage.\n- Adjustable amplitude from 0 to 10 Vpp\n- Accessories\n\nACL-FS\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "2",
+                      "ACL-FS EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_013",
+                  "type": "image",
+                  "order": 13,
+                  "imageFile": "images/general/fig_014.webp",
+                  "imageFiles": [
+                    "images/general/fig_014.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_014",
+                  "type": "image",
+                  "order": 14,
+                  "imageFile": "images/general/fig_015.webp",
+                  "imageFiles": [
+                    "images/general/fig_015.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_015",
+                  "type": "image",
+                  "order": 15,
+                  "imageFile": "images/general/fig_016.webp",
+                  "imageFiles": [
+                    "images/general/fig_016.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp1/fig_018.webp",
+                  "imageFiles": [
+                    "images/exp1/fig_018.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "To Study of Triangular Waveform Synthesis",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to study triangular wave synthesis"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Triangular Wave Synthesis\nA triangular-wave spectrum is made of the sum of all the harmonics being odd of the fundamental, with decreasing amplitude according to a said law. In other words, the triangular wave can be obtained by summing up the infinite cosine waves as per the following relation:\nThe Fourier series development of a triangular wave gives:\n\ncos (2πF.t) cos (2π.3.F.t) cos (2π.5.F.t)\nS (t) = -------------- + ----------------- + ------------------ …………… 1²\n3²\n5²"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp2/fig_019.webp",
+                "imageFiles": [
+                  "images/exp2/fig_019.webp"
+                ],
+                "caption": "FIG. 2.1"
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Connect power supply with proper polarity to the kit & Switch on the power supply.\n- by referring fig 2.1, set Odd harmonics (1/3/5/7/9) : three-way switches “-/0/+” on “+” and two-way switches “sin/cos” on “cos”\n- Even harmonics (2/4/6/8) : two-way switches “-/0/+” on “0”\n- Adjust the fundamental amplitude (1^(st)) at 10Vpp.\n- Adjust the amplitude of the odd harmonics as follows:\n\n3^(rd) 10/3² 1.1 Vpp\n5^(th) 10/5² 0.4 Vpp\n7^(th) 10/7² 0.2 Vpp\n9^(th) 10/9² 0.1 Vpp\n- Connect oscilloscope at OUT post and check that there is the signal corresponding to the sum of the components.\n- Remove some harmonics (put the relating two-way switches on”0”) and check that when adding some harmonics the triangular wave is better approximated."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Fundamental wave of 10 kHz at TP1\n- 3^(rd) harmonic at TP3\n- 5^(th) harmonic at TP5\n- 7^(th) harmonic at TP7\n- 9^(th) harmonic at TP9.\n- Adder output at OUT post as shown in fig.2.2"
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Fourier Synthesis Kit\n- Patch chord\n- Experimental manual\n- Power supply\n- Oscilloscope"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- 10 sinusoidal generators (one dominant wave at 10 KHz + 9 harmonic waves 20/30/40/50/60/70/80/90/100 KHz)\n- 10 three-position two-way switches (one each sine curve) for the selection of: direct signal (+), reverse (-), null (0)\n- 10 two-way switches (one each signal) for the selection either of the sine function or of the cosine one.\n- 10 amplifiers (one each signal) having a release –adjustable gain (1 to10 Vpp max.)\n- A direct voltage generator from -2.5V to +2.5V\n- An adder stage that sums up the ten sine signals and the direct voltage.\n- Adjustable amplitude from 0 to 10 Vpp\n- Accessories\n\nACL-FS\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "2",
+                      "ACL-FS EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_013",
+                  "type": "image",
+                  "order": 13,
+                  "imageFile": "images/general/fig_014.webp",
+                  "imageFiles": [
+                    "images/general/fig_014.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_014",
+                  "type": "image",
+                  "order": 14,
+                  "imageFile": "images/general/fig_015.webp",
+                  "imageFiles": [
+                    "images/general/fig_015.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_015",
+                  "type": "image",
+                  "order": 15,
+                  "imageFile": "images/general/fig_016.webp",
+                  "imageFiles": [
+                    "images/general/fig_016.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp2/fig_020.webp",
+                  "imageFiles": [
+                    "images/exp2/fig_020.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "ToStudy Of Saw-Tooth Waveform Synthesis",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to study saw-tooth wave synthesis"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Saw-Tooth Wave Synthesis\nA saw-tooth spectrum is made of the sum of all the harmonics being odd and even of the fundamental, with decreasing amplitude according to a said law. In other words, the sawtooth wave can be obtained by summing up the infinite sine waves as per the following relation:\nThe Fourier-series development of saw-tooth wave gives:\n\nSin (2πF.t) sin (2π.2.F.t) sin (2π.3.F.t)\nS (t) = --------------- - ----------------- + -----------------\n1\n2\n3\n\nSin (2π.4F.t) sin (2π.5.F.t) sin (2π.6.F.t)\n- --------------- + ----------------- - ----------------- ………… 4 5 6"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp3/fig_021.webp",
+                "imageFiles": [
+                  "images/exp3/fig_021.webp"
+                ],
+                "caption": "FIG. 3.1"
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Connect power supply with proper polarity to the kit & Switch on the power supply.\n- by referring fig 3.1, set Odd harmonics (1/3/5/7/9): three-way switches “-/0/+” on “+” and two-way switches “sin/cos” on “sin”\n\n- Even harmonics (2/4/6/8): two-way switches “-/0/+” on “-” and two-way switches “sin/cos” on “sin”\n- Adjust the fundamental amplitude (1st) at 10Vpp.\n- Adjust the harmonic amplitude as follows: 2^(nd) 10/2 = 5 Vpp 3^(rd) 10/3 3.3 Vpp 4^(th) 10/4 2.5 Vpp 5^(th) 10/5 = 2 Vpp\n- Connect the oscilloscope at OUT post, and check that there is that signal corresponding to the component sum\n- Remove some harmonics (put the relating two-way switch on”0”) and check that by adding some harmonics the triangular wave is better approximated."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Fundamental wave of 10 kHz at TP1\n- 2^(nd) harmonic at TP2\n- 3^(rd) harmonic at TP3\n- 4^(th) harmonic at TP4\n- 5^(th) harmonic at TP5\n- 6^(th) harmonic at TP6\n- 7^(th) harmonic at TP7\n- 8^(th) harmonic at TP8\n- 9^(th) harmonic at TP9\n- 10^(th) harmonic at TP10.\n- Adder output at OUT post as shown in fig.3.2"
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Fourier Synthesis Kit\n- Patch chord\n- Experimental manual\n- Power supply\n- Oscilloscope"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- 10 sinusoidal generators (one dominant wave at 10 KHz + 9 harmonic waves 20/30/40/50/60/70/80/90/100 KHz)\n- 10 three-position two-way switches (one each sine curve) for the selection of: direct signal (+), reverse (-), null (0)\n- 10 two-way switches (one each signal) for the selection either of the sine function or of the cosine one.\n- 10 amplifiers (one each signal) having a release –adjustable gain (1 to10 Vpp max.)\n- A direct voltage generator from -2.5V to +2.5V\n- An adder stage that sums up the ten sine signals and the direct voltage.\n- Adjustable amplitude from 0 to 10 Vpp\n- Accessories\n\nACL-FS\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "2",
+                      "ACL-FS EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_013",
+                  "type": "image",
+                  "order": 13,
+                  "imageFile": "images/general/fig_014.webp",
+                  "imageFiles": [
+                    "images/general/fig_014.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_014",
+                  "type": "image",
+                  "order": 14,
+                  "imageFile": "images/general/fig_015.webp",
+                  "imageFiles": [
+                    "images/general/fig_015.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_015",
+                  "type": "image",
+                  "order": 15,
+                  "imageFile": "images/general/fig_016.webp",
+                  "imageFiles": [
+                    "images/general/fig_016.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp3/fig_022.webp",
+                  "imageFiles": [
+                    "images/exp3/fig_022.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "To Study Of Amplitude Modulated Signal Synthesis",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to study amplitude modulated signal synthesis"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Amplitude- Modulated Signal Synthesis\nBe a sine wave modulating at frequency f:\nVm (t) = cos (2πf.t)\nAnd a sine signal carrying at a higher frequency\nVC(t) = m* cos (2π F.t)\nThe amplitude-modulated signal shows the following shape: VM(t) = [1= m.cos (2πf.t)] * cos (2πF.t)\n\nBy using simple trigonometric operations the former relation becomes: m\nm\nVM(t) =cos (2πF.t) + --- * cos [2π(F - f)*t] + --- * cos [ 2π(F + f)*t] 2\n2\n\nWhich we deduct from that the amplitude-modulated signal consists of three sine components:\nCos (2πF.t)\nCarrier\n\nm\n---- * cos [2π(F - f)*t] Lower sideband\n2\n\nm\n---- * cos [2π(F + f)*t] Upper sideband 2\nIf: F = 9.F and f = F0\nThe relation expressing the amplitude-modulated signal becomes: m\nm\nVM(t) =cos (2π.9F0.t) + --- * cos [ 2π*8*F0* t ] + --- * cos[2π*10F0 *t] 2\n2\n\nUsing frequency 9F0 as a carrier and frequencies 8F0 and 10 F0 as sidebands, the waveform corresponding to amplitude modulation can be synthesized"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp4/fig_023.webp",
+                "imageFiles": [
+                  "images/exp4/fig_023.webp"
+                ],
+                "caption": "FIG. 4.1"
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Connect power supply with proper polarity to the kit & Switch on the power supply.\n- By referring fig 4.1, set harmonics (8^(th), 9^(th) and 10^(th) ): three-way switches “-/0/+” on “+” and two-way switches “sin/cos” on “cos”\n- Adjust the fundamental amplitude (8^(th)) at 5Vpp.\n- Adjust the fundamental amplitude (9^(th) ) at 10Vpp\n- Adjust the fundamental amplitude (10^(th) ) at 5Vpp\n- Connect the oscilloscope at OUT post, and check that there is the signal corresponding to the component sum"
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- 8^(th) harmonic at TP8\n- 9^(th) harmonic at TP9\n- 10^(th) harmonic at TP10\n- Adder output at OUT post as shown in fig.4.2"
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Fourier Synthesis Kit\n- Patch chord\n- Experimental manual\n- Power supply\n- Oscilloscope"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- 10 sinusoidal generators (one dominant wave at 10 KHz + 9 harmonic waves 20/30/40/50/60/70/80/90/100 KHz)\n- 10 three-position two-way switches (one each sine curve) for the selection of: direct signal (+), reverse (-), null (0)\n- 10 two-way switches (one each signal) for the selection either of the sine function or of the cosine one.\n- 10 amplifiers (one each signal) having a release –adjustable gain (1 to10 Vpp max.)\n- A direct voltage generator from -2.5V to +2.5V\n- An adder stage that sums up the ten sine signals and the direct voltage.\n- Adjustable amplitude from 0 to 10 Vpp\n- Accessories\n\nACL-FS\nQuantity"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "2"
+                    ],
+                    [
+                      "2",
+                      "ACL-FS EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_013",
+                  "type": "image",
+                  "order": 13,
+                  "imageFile": "images/general/fig_014.webp",
+                  "imageFiles": [
+                    "images/general/fig_014.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_014",
+                  "type": "image",
+                  "order": 14,
+                  "imageFile": "images/general/fig_015.webp",
+                  "imageFiles": [
+                    "images/general/fig_015.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_015",
+                  "type": "image",
+                  "order": 15,
+                  "imageFile": "images/general/fig_016.webp",
+                  "imageFiles": [
+                    "images/general/fig_016.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/exp4/fig_024.webp",
+                  "imageFiles": [
+                    "images/exp4/fig_024.webp"
+                  ],
+                  "caption": "FIG 4.2"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

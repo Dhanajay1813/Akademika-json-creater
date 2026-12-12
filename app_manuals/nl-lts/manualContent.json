@@ -1,0 +1,3149 @@
+{
+  "manuals": {
+    "nl-lts": {
+      "manualId": "nl-lts",
+      "productId": "nl-lts",
+      "categoryId": "computer-networks",
+      "productName": "NL-LTS: Local Area Network Trainer Kit",
+      "categoryName": "Computer Networks",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/NETWORKS/NL-LTS_VER-26.0/NL-LTS LITE_VER 26.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "Study Network Topologies",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study network topologies"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp1/fig_002.webp",
+                "imageFiles": [
+                  "images/exp1/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_003.webp",
+                "imageFiles": [
+                  "images/exp1/fig_003.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1. Connect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports.\n2. Switch on the NL-LTS & Computers.\n3. Run L-SIM software on all the computers, one should be server and others should be clients.\n4. On the server computer select type of network as LAN.\n5. On the server computer select the topology as STAR, select protocol as Stop & Wait click on create network button.\n6. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7. Disconnect any of the client computers from the NL-LTS port.\n8. Server computer software display will indicate client-disconnected status.\n9. Reconnect the client disconnected from NL-LTS &. Still display will show disconnected status.\n10. To bring the reconnected client into network you have to destroy existing network and recreate the network.\n11. Thus we found that in star topology any of the clients is removed will not affect the working of other computers in network.\n12. Close L-SIM software windows on all computers & remove connection of all computers from star topology.\n13. Connect 4 computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS Ring topology ports.\n14. Run L-SIM software on all the computers, one should be server and others should be clients.\n\n15. On the server computer select type of network as LAN.\n16. On the server computer select the topology as RING, select protocol as Token Ring and to visualize token passing keep minimum token time & click on create network button.\n17. You will see token passing from first client to second then to third and back to server. Here actual time will vary from set time depending on system processing speed, i.e. some variations in allocated token duration may take place.\n18. For actual process of file transfer you need to keep token time to maximum level so that sufficient time will be available to you to select file, packet size.\n19. Disconnect any of the client computers from the NL-LTS port.\n20. Ring broken message will popup and you have to destroy the network, reconnect the client and recreate the network.\n21. Thus we found that in ring topology any of the clients is removed will break the network and we cannot work further with this network.\n22. Close L-SIM software windows on all computers &remove connection of all computers from ring topology.\n23. Connect 5 computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS Bus topology ports.\n24. Run L-SIM software on all the computers, one should be server and others should be clients.\n25. On the server computer select type of network as LAN.\n26. On the server computer select the topology as BUS, select protocol as Token Bus and to visualize token passing keep minimum token time & click on create network button.\n27. You will see token passing from first client to second to third then to fourth and back to server. Here actual time will vary from set time depending on system processing speed, i.e. some variations in allocated token duration may take place.\n28. For actual process of file transfer you need to keep token time to maximum level so that sufficient time will be available to you to select file, packet size."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- L-SIM LAN protocol analyzer and simulator software"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "Study Stop & Wait Protocol",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study Stop & Wait protocol"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp2/fig_004.webp",
+                "imageFiles": [
+                  "images/exp2/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_005.webp",
+                "imageFiles": [
+                  "images/exp2/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1. Connect 2 computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports.\n2. Switch on the NL-LTS &Computers.\n3. Run L-SIM software on all the computers, one should be server and others should be clients.\n4. On the server computer select type of network as LAN.\n5. On the server computer select the topology as STAR, select protocol as Stop & Wait click on create network button.\n6. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7. Select the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n8. File size will appear in the software window, select the packet size ,inter packet delay and click OK."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp2/fig_006.webp",
+                "imageFiles": [
+                  "images/exp2/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "9.\nTotal packets formed for that file will be indicated on computers."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp2/fig_007.webp",
+                "imageFiles": [
+                  "images/exp2/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "10.\nSame details of file will appear on remote computer to which file is to be transmitted.\n11.\nClick on file transfer button to transfer file."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp2/fig_008.webp",
+                "imageFiles": [
+                  "images/exp2/fig_008.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "Transmission started screen in transmitter"
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp2/fig_009.webp",
+                "imageFiles": [
+                  "images/exp2/fig_009.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "12.\nDuring file transfer process you can insert errors into data packets being transmitted through softwarewindow.\n13.\nSee the effect of Bad packet error, Packet negative acknowledgment error or auto errors on filetransfer."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp2/fig_010.webp",
+                "imageFiles": [
+                  "images/exp2/fig_010.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "14.\nSelect BAD PACKET error and click on Generate button in the transmitter window when say 7^(th)packet is in the transmission state."
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp2/fig_011.webp",
+                "imageFiles": [
+                  "images/exp2/fig_011.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "You will see that 7^(th)packet in the receiver window will be marked as bad 15.\npacket."
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp2/fig_012.webp",
+                "imageFiles": [
+                  "images/exp2/fig_012.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "7^(th)packet will be retransmitted from transmitter. 16."
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp2/fig_013.webp",
+                "imageFiles": [
+                  "images/exp2/fig_013.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "Retransmitted 7^(th)packet will be received correctly this time. 17."
+              },
+              {
+                "id": "procedure_020",
+                "type": "image",
+                "order": 20,
+                "imageFile": "images/exp2/fig_014.webp",
+                "imageFiles": [
+                  "images/exp2/fig_014.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_021",
+                "type": "text",
+                "order": 21,
+                "text": "18.\nSelect ACK LOST error and click on Generate button in the transmitter window when say 23^(rd)packet is in the transmission state."
+              },
+              {
+                "id": "procedure_022",
+                "type": "image",
+                "order": 22,
+                "imageFile": "images/exp2/fig_015.webp",
+                "imageFiles": [
+                  "images/exp2/fig_015.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_023",
+                "type": "text",
+                "order": 23,
+                "text": "You will see that 23^(rd)packet in the receiver window will be marked as 19.\nunacknowledged."
+              },
+              {
+                "id": "procedure_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp2/fig_016.webp",
+                "imageFiles": [
+                  "images/exp2/fig_016.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_025",
+                "type": "text",
+                "order": 25,
+                "text": "23^(rd)packet will be retransmitted from transmitter. 20."
+              },
+              {
+                "id": "procedure_026",
+                "type": "image",
+                "order": 26,
+                "imageFile": "images/exp2/fig_017.webp",
+                "imageFiles": [
+                  "images/exp2/fig_017.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_027",
+                "type": "text",
+                "order": 27,
+                "text": "Retransmitted 23^(rd)packet will be received correctly this time. 21."
+              },
+              {
+                "id": "procedure_028",
+                "type": "image",
+                "order": 28,
+                "imageFile": "images/exp2/fig_018.webp",
+                "imageFiles": [
+                  "images/exp2/fig_018.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_029",
+                "type": "text",
+                "order": 29,
+                "text": "22.\nSelect AUTO ERROR and click on Generate button in the transmitter window at any packet is in the transmission state, errors are generated at random intervals and no other error insertion facility will be available to user."
+              },
+              {
+                "id": "procedure_030",
+                "type": "image",
+                "order": 30,
+                "imageFile": "images/exp2/fig_019.webp",
+                "imageFiles": [
+                  "images/exp2/fig_019.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_031",
+                "type": "text",
+                "order": 31,
+                "text": "23.\nStatus of packets received when auto error is selected.\n24.\nFile transfer from one computer to another will take place.\n25.\nMultiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n26.\nClose file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created.\n\n27.\nUnder Network analyzer window click on Graph analyzer button. 28.\nCalculate through put and click on Plot graph button.\n29.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n30.\nThis plot can be printed by clicking on print button."
+              },
+              {
+                "id": "procedure_032",
+                "type": "image",
+                "order": 32,
+                "imageFile": "images/exp2/fig_020.webp",
+                "imageFiles": [
+                  "images/exp2/fig_020.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_033",
+                "type": "text",
+                "order": 33,
+                "text": "Graph for Stop & Wait protocol without any packet errors"
+              },
+              {
+                "id": "procedure_034",
+                "type": "image",
+                "order": 34,
+                "imageFile": "images/exp2/fig_021.webp",
+                "imageFiles": [
+                  "images/exp2/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_035",
+                "type": "text",
+                "order": 35,
+                "text": "Graph for Stop & Wait protocol with one ACK lost packet error"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- LAN protocol analyzer and simulator software"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "Study Go Back N Protocol",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study Go Back N protocol"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp3/fig_022.webp",
+                "imageFiles": [
+                  "images/exp3/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_023.webp",
+                "imageFiles": [
+                  "images/exp3/fig_023.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1.\nConnect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS & Computers.\n3.\nRun L-SIM software on all the computers, one should be server and others should beclients.\n4.\nOn the server computer select type of network as LAN.\n5.\nOn the server computer select the topology as STAR, select protocol as Go Back N click on createnetwork button.\n6.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can selectanyfile,whichistobetransmitted.\n8.\nFile size will appear in the software window, select the packet size, inter packet delay, window size and click OK."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp3/fig_024.webp",
+                "imageFiles": [
+                  "images/exp3/fig_024.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "9.\nTotal packets formed for that file will be indicated on computers."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp3/fig_025.webp",
+                "imageFiles": [
+                  "images/exp3/fig_025.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "10.\nSame details of file will appear on remote computer to which file is to be transmitted.\n11.\nClick on file transfer button to transfer file."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp3/fig_026.webp",
+                "imageFiles": [
+                  "images/exp3/fig_026.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "Transmission started screen in transmitter clearly show window size of 3 with 3 packets are transmitted at a time"
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp3/fig_027.webp",
+                "imageFiles": [
+                  "images/exp3/fig_027.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "12.\nDuring file transfer process you can insert errors into data packets being transmitted through software window.\n13.\nSee the effect of Bad packet error, Packet negative acknowledgment error or auto errors on file transfer; observe carefully which packet/packets are transmitted."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp3/fig_028.webp",
+                "imageFiles": [
+                  "images/exp3/fig_028.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "14.\nSelect BAD PACKET error and click on Generate button in the transmitter window when say 15^(th)packet is in the transmission state."
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp3/fig_029.webp",
+                "imageFiles": [
+                  "images/exp3/fig_029.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "You will see that 15^(th)packet in the receiver window will be marked as bad 15.\npacket."
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp3/fig_030.webp",
+                "imageFiles": [
+                  "images/exp3/fig_030.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "15^(th), 16^(th)& 17^(th)packets will be retransmitted from transmitter.\n16."
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp3/fig_031.webp",
+                "imageFiles": [
+                  "images/exp3/fig_031.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "Retransmitted 15^(th), 16^(th)& 17^(th)packets will be received correctly this time, 17.\nreceiver will discard 16^(th)& 17^(th)packets and only 15^(th)packet is accepted."
+              },
+              {
+                "id": "procedure_020",
+                "type": "image",
+                "order": 20,
+                "imageFile": "images/exp3/fig_032.webp",
+                "imageFiles": [
+                  "images/exp3/fig_032.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_021",
+                "type": "text",
+                "order": 21,
+                "text": "18.\nSelect ACK LOST error and click on Generate button in the transmitter window when say 21^(st)packet is in the transmission state."
+              },
+              {
+                "id": "procedure_022",
+                "type": "image",
+                "order": 22,
+                "imageFile": "images/exp3/fig_033.webp",
+                "imageFiles": [
+                  "images/exp3/fig_033.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_023",
+                "type": "text",
+                "order": 23,
+                "text": "You will see that 21^(st)packet in the receiver window will be marked as 19.\nunacknowledged."
+              },
+              {
+                "id": "procedure_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp3/fig_034.webp",
+                "imageFiles": [
+                  "images/exp3/fig_034.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_025",
+                "type": "text",
+                "order": 25,
+                "text": "21^(st), 22^(nd)& 23^(rd)packets will be retransmitted from transmitter. 20."
+              },
+              {
+                "id": "procedure_026",
+                "type": "image",
+                "order": 26,
+                "imageFile": "images/exp3/fig_035.webp",
+                "imageFiles": [
+                  "images/exp3/fig_035.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_027",
+                "type": "text",
+                "order": 27,
+                "text": "Retransmitted 21^(st), 22^(nd)& 23^(rd)packets will be received and discarded by 21.\nreceiver as they were received correctly earlier."
+              },
+              {
+                "id": "procedure_028",
+                "type": "image",
+                "order": 28,
+                "imageFile": "images/exp3/fig_036.webp",
+                "imageFiles": [
+                  "images/exp3/fig_036.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_029",
+                "type": "text",
+                "order": 29,
+                "text": "22.\nSelect AUTO ERROR and click on Generate button in the transmitter window at any packet is in the transmission state, errors are generated at random intervals and no other error insertion facility will be available to user."
+              },
+              {
+                "id": "procedure_030",
+                "type": "image",
+                "order": 30,
+                "imageFile": "images/exp3/fig_037.webp",
+                "imageFiles": [
+                  "images/exp3/fig_037.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_031",
+                "type": "text",
+                "order": 31,
+                "text": "23.\nStatus of packets received when auto error is selected.\n24.\nFile transfer from one computer to another will take place.\n\n25.\nMultiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n26.\nClose file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created. 27.\nUnder Network analyzer window click on Graph analyzer button.\n28.\nCalculate through put and click on Plot graph button.\n29.\nDetailed graph of throughput v/s packet size for the total file transfer activity will appear on graph window."
+              },
+              {
+                "id": "procedure_032",
+                "type": "image",
+                "order": 32,
+                "imageFile": "images/exp3/fig_038.webp",
+                "imageFiles": [
+                  "images/exp3/fig_038.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_033",
+                "type": "text",
+                "order": 33,
+                "text": "Graph for Go Back N protocol without any packet errors\n\n30.\nThis plot can be printed by clicking on print button."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- L-SIM LAN protocol analyzer and simulator software"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "Study Selective Repeat Protocol",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study Selective Repeat protocol"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp4/fig_039.webp",
+                "imageFiles": [
+                  "images/exp4/fig_039.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_040.webp",
+                "imageFiles": [
+                  "images/exp4/fig_040.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "31.\nConnect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 32.\nSwitch on the NL-LTS&Computers.\n33.\nRun L-SIM software on all the computers, one should be server and others should beclients.\n34.\nOn the server computer select type of network as LAN.\n35.\nOn the server computer select the topology as STAR, select protocol as Selective Repeat click on create network button.\n36.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see onlyserver.\n37.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n38.\nFile size will appear in the software window, select the packet size, inter packet delay, window size and click OK."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp4/fig_041.webp",
+                "imageFiles": [
+                  "images/exp4/fig_041.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "39.\nTotal packets formed for that file will be indicated on computers."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp4/fig_042.webp",
+                "imageFiles": [
+                  "images/exp4/fig_042.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "40.\nSame details of file will appear on remote computer to which file is to be transmitted.\n41.\nClick on file transfer button to transfer file."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp4/fig_043.webp",
+                "imageFiles": [
+                  "images/exp4/fig_043.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "42.\nTransmission started screen in transmitter clearly show window size of 3 with 3 packets are transmitted at atime"
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp4/fig_044.webp",
+                "imageFiles": [
+                  "images/exp4/fig_044.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "43.\nTransmission started screen in receiver\n\n44.\nDuring file transfer process you can insert errors into data packets being transmitted through softwarewindow.\n45.\nSee the effect of Bad packet error, Packet negative acknowledgment error or auto errors on file transfer; observe carefully which packet/packets are transmitted."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp4/fig_045.webp",
+                "imageFiles": [
+                  "images/exp4/fig_045.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "46.\nSelect BAD PACKET error and click on Generate button in the transmitter window when say 13^(th)packet is in the transmission state."
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp4/fig_046.webp",
+                "imageFiles": [
+                  "images/exp4/fig_046.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "You will see that 13^(th)packet in the receiver window will be marked as bad 47.\npacket."
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp4/fig_047.webp",
+                "imageFiles": [
+                  "images/exp4/fig_047.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "13^(th)packet will be retransmitted from transmitter.\n48."
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp4/fig_048.webp",
+                "imageFiles": [
+                  "images/exp4/fig_048.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "Retransmitted 13^(th)packet will be received correctly this time. 49."
+              },
+              {
+                "id": "procedure_020",
+                "type": "image",
+                "order": 20,
+                "imageFile": "images/exp4/fig_049.webp",
+                "imageFiles": [
+                  "images/exp4/fig_049.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_021",
+                "type": "text",
+                "order": 21,
+                "text": "50.\nSelect ACK LOST error and click on Generate button in the transmitter window when say 26^(th)packet is in the transmission state."
+              },
+              {
+                "id": "procedure_022",
+                "type": "image",
+                "order": 22,
+                "imageFile": "images/exp4/fig_050.webp",
+                "imageFiles": [
+                  "images/exp4/fig_050.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_023",
+                "type": "text",
+                "order": 23,
+                "text": "You will see that 26^(th)packet in the receiver window will be marked as 51.\nunacknowledged."
+              },
+              {
+                "id": "procedure_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp4/fig_051.webp",
+                "imageFiles": [
+                  "images/exp4/fig_051.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_025",
+                "type": "text",
+                "order": 25,
+                "text": "26^(th)packet will be retransmitted from transmitter.\n52."
+              },
+              {
+                "id": "procedure_026",
+                "type": "image",
+                "order": 26,
+                "imageFile": "images/exp4/fig_052.webp",
+                "imageFiles": [
+                  "images/exp4/fig_052.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_027",
+                "type": "text",
+                "order": 27,
+                "text": "Retransmitted 26^(th)packet will be received and discarded by receiver as it 53.\nwas received correctly earlier."
+              },
+              {
+                "id": "procedure_028",
+                "type": "image",
+                "order": 28,
+                "imageFile": "images/exp4/fig_053.webp",
+                "imageFiles": [
+                  "images/exp4/fig_053.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_029",
+                "type": "text",
+                "order": 29,
+                "text": "54.\nSelect AUTO ERROR and click on Generate button in the transmitter window at any packet is in the transmission state, errors are generated at random intervals and no other error insertion facility will be available to user."
+              },
+              {
+                "id": "procedure_030",
+                "type": "image",
+                "order": 30,
+                "imageFile": "images/exp4/fig_054.webp",
+                "imageFiles": [
+                  "images/exp4/fig_054.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_031",
+                "type": "text",
+                "order": 31,
+                "text": "55.\nStatus of packets received when auto error is selected.\n56.\nFile transfer from one computer to another will take place.\n57.\nMultiple file transfer between various server-client combinations should beperformed to observe throughput v/s packet size graph on transmitter computer.\n58.\nClose file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created.\n\n59.\nUnder Network analyzer window click on Graph analyzer button. 60.\nCalculate through put and click on Plot graph button.\n61.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window."
+              },
+              {
+                "id": "procedure_032",
+                "type": "image",
+                "order": 32,
+                "imageFile": "images/exp4/fig_055.webp",
+                "imageFiles": [
+                  "images/exp4/fig_055.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_033",
+                "type": "text",
+                "order": 33,
+                "text": "62.\nGraph for Selective Repeat protocol without any packet errors 63.\nThis plot can be printed by clicking on print button."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- L-SIM LAN protocol analyzer and simulator software"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "Study CSMA-CA protocol using Ethernet LAN",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study CSMA-CA protocol using Ethernet LAN\n\nA.\nTo study CSMA-CA protocol using Ethernet LAN."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp5/fig_056.webp",
+                "imageFiles": [
+                  "images/exp5/fig_056.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_057.webp",
+                "imageFiles": [
+                  "images/exp5/fig_057.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1.\nConnect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS &Computers.\n3.\nRun L-SIM software on all the computers, one should be server and others should beclients.\n4.\nOn the server computer select type of network as LAN.\n5.\nOn the server computer select the topology as STAR, select protocol as CSMA-CA click on create networkbutton.\n6.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see onlyserver.\n7.\nClick on the Send RTS button to get your computer in to transmitter mode. 8.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n9.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n10.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n11.\nClick on file transfer button to transfer file."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp5/fig_058.webp",
+                "imageFiles": [
+                  "images/exp5/fig_058.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "12.\nDuring file transfer process try to get access to transmit file by clicking on Send RTS button, you will be prompted with channel is busy message. 13.\nThus collision of two packets transmitted simultaneously from two senders is avoided.\n14.\nFile transfer from one computer to another will take place.\n15.\nMultiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n16.\nClose file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created. 17.\nUnder Network analyzer window click on Graph analyzer button.\n18.\nCalculate through put and click on Plot graph button."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp5/fig_059.webp",
+                "imageFiles": [
+                  "images/exp5/fig_059.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "Graph for CSMA-CA protocol without any packet errors\n19.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n\n20.\nThis plot can be printed by clicking on print button.\n\nB.\nTo study CSMA-CA protocol using Wireless LAN.\n\n1.\nInstall the driver for Wireless USB Adapter on the computers you are going to use for the experiment, using the driver CD for the same (see for the installation details at the beginning of this manual).\n2.\nConnect wireless access point to one of the ports in Star topology using RJ- 45 to RJ-45 LAN connecting cable provided with the wireless access point. 3.\nConnect Wireless USB adapters to the USB ports of the computers you are going to use for the experiment.\n4.\nYou will find wireless LAN detection on your computers, Assign IP address to the detected wireless LAN and connect it. Connection of wireless LAN will be indicated on your computers.\n5.\nSwitch on the NL-LTS &.\n6.\nRun L-SIM software on all the computers, one should be server and others should be clients.\n7.\nOn the server computer select type of network as WLAN.\n8.\nOn the server computer select the topology as STAR, select protocol as CSMA-CA click on create network button.\n9.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n10.\nClick on the Send RTS button to get your computer in to transmitter mode. 11.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n12.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n13.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n14.\nClick on file transfer button to transfer file.\n15.\nDuring file transfer process try to get access to transmit file by clicking on Send RTS button, you will be prompted with channel is busy message.\n\n16.\nThus collision of two packets transmitted simultaneously from two senders is avoided.\n17.\nFile transfer from one computer to another will take place.\n18.\nMultiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n19.\nClose file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created. 20.\nUnder Network analyzer window click on Graph analyzer button.\n21.\nCalculate through put and click on Plot graph button.\n21.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp5/fig_060.webp",
+                "imageFiles": [
+                  "images/exp5/fig_060.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "22.\nThis plot can be printed by clicking on print button."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- L-SIM LAN protocol analyzer and simulator software\n\n- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and USB port available on them L-SIM LAN protocol analyzer and simulator software\n- Access point with accessories\n- Wireless LAN Access cards with USB driver installed on respective computers"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp6",
+          "experimentNumber": "Experiment 6",
+          "title": "Study CSMA-CD Protocol",
+          "displayOrder": 6,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study CSMA-CD protocol"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp6/fig_061.webp",
+                "imageFiles": [
+                  "images/exp6/fig_061.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp6/fig_062.webp",
+                "imageFiles": [
+                  "images/exp6/fig_062.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1.\nConnect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS &Computers.\n3.\nRun L-SIM software on all the computers, one should be server and others should be clients.\n4.\nOn the server computer select type of network as LAN.\n5.\nOn the server computer select the topology as STAR, select protocol as CSMA-CD click on create network button.\n6.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n8.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n9.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n10.\nClick on file transfer button to transfer file.\n11.\nDuring file transfer process try to send file to same receiver from another computer, file transfer from second transmitter will also gets initiated."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp6/fig_063.webp",
+                "imageFiles": [
+                  "images/exp6/fig_063.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp6/fig_064.webp",
+                "imageFiles": [
+                  "images/exp6/fig_064.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_006",
+                "type": "text",
+                "order": 6,
+                "text": "12.\nWhen packet from second sender collides with first sender it will be indicated as collision packet on server & Client-1."
+              },
+              {
+                "id": "procedure_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp6/fig_065.webp",
+                "imageFiles": [
+                  "images/exp6/fig_065.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_008",
+                "type": "text",
+                "order": 8,
+                "text": "13.\nFile from first sender will resume after some time and second sender file will be kept on hold till first file transfer gets completed."
+              },
+              {
+                "id": "procedure_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp6/fig_066.webp",
+                "imageFiles": [
+                  "images/exp6/fig_066.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_010",
+                "type": "text",
+                "order": 10,
+                "text": "14.\nOnce the first sender file reached to server its display is refreshed and server will show packet status for second sender.\n15.\nSecond sender file transfer will also get completed and thus collision of two packets transmitted simultaneously from two senders is detected and cleared.\n\n16.\nMultiple file transfer between various server-client combinations should be performed to observe through put v/s packet size graph on transmitter computer.\n17.\nClose file transfer window and click on protocol analyzer and Network analyzerbuttonsontransmittercomputertoviewdetailsofthelogcreated.\n18.\nUnder Network analyzer window click on Graph analyzer button.\n19.\nCalculate through put and click on Plot graph button."
+              },
+              {
+                "id": "procedure_011",
+                "type": "image",
+                "order": 11,
+                "imageFile": "images/exp6/fig_067.webp",
+                "imageFiles": [
+                  "images/exp6/fig_067.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_012",
+                "type": "text",
+                "order": 12,
+                "text": "20.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n21.\nThis plot can be printed by clicking on print button."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- L-SIM LAN protocol analyzer and simulator software"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp7",
+          "experimentNumber": "Experiment 7",
+          "title": "Study Pure ALOHA protocol",
+          "displayOrder": 7,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study Pure ALOHA protocol"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp7/fig_068.webp",
+                "imageFiles": [
+                  "images/exp7/fig_068.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp7/fig_069.webp",
+                "imageFiles": [
+                  "images/exp7/fig_069.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1. Connect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports.\n2. Switch on the NL-LTS &Computers.\n3. Run L-SIM software on all the computers, one should be server and others should be clients.\n4. On the server computer select type of network as LAN.\n5. On the server computer select the topology as STAR, select protocol as Pure ALOHA click on create network button.\n6. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7. Select the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n\n8. File size will appear in the software window, select the packet size up to 8192 and click OK."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp7/fig_070.webp",
+                "imageFiles": [
+                  "images/exp7/fig_070.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "9. One packet formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n10. Click on file transfer button to transfer file."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp7/fig_071.webp",
+                "imageFiles": [
+                  "images/exp7/fig_071.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "11. During file transfer process try to send file to same receiver from another computer, file transfer from second transmitter will also gets initiated.\n\n12. When packet from second sender collides with first sender it will be indicated as collision packet on server & Client-1 and client-2."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp7/fig_072.webp",
+                "imageFiles": [
+                  "images/exp7/fig_072.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "13. Click on OK button to the server and client-1and retransmit the File from first sender to the receiver. Receiver receive file successfully when no other Clients are transmitting file"
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp7/fig_073.webp",
+                "imageFiles": [
+                  "images/exp7/fig_073.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "14. Multiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n\n15. Close file transfer window and click on protocol analyzer and Network analyzer buttons on transmitter computer to view details of the log created.\n16. Under Network analyzer window click on Graph analyzer button.\n17. Calculate through put and click on Plot graph button."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp7/fig_074.webp",
+                "imageFiles": [
+                  "images/exp7/fig_074.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "18. Detailed graph of throughput v/s packet size for the total file transfer activity will appear on graph window.\n19. This plot can be printed by clicking on print button.\n20. Similarly Comparison of two different protocols is per formed in Network Analyzer"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- LAN protocol analyzer and simulator software"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp8",
+          "experimentNumber": "Experiment 8",
+          "title": "Study Slotted ALOHA Protocol",
+          "displayOrder": 8,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study slotted ALOHA protocol"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp8/fig_075.webp",
+                "imageFiles": [
+                  "images/exp8/fig_075.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp8/fig_076.webp",
+                "imageFiles": [
+                  "images/exp8/fig_076.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1. Connect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports.\n2. Switch on the NL-LTS &Computers.\n3. Run L-SIM software on all the computers, one should be server and others should be clients.\n4. On the server computer select type of network as LAN.\n5. On the server computer select the topology as STAR, select protocol as Slotted ALOHA click on create network button.\n6. Remote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7. File transmit button will get activated for fixed slot duration and same will be indicated by Green symbol on respective client window."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp8/fig_077.webp",
+                "imageFiles": [
+                  "images/exp8/fig_077.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "8. Select the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n9. File size will appear in the software window, select the packet size up to 8192 and click OK."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp8/fig_078.webp",
+                "imageFiles": [
+                  "images/exp8/fig_078.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "10. One packet formed for that file will be indicated on computers, same details of file will appear on remote computer on which file is to be transmitted.\n11. Click on file transfer button to transfer file."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp8/fig_079.webp",
+                "imageFiles": [
+                  "images/exp8/fig_079.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "12. During file transfer process try to send file to same receiver from another computer, file transfer from second transmitter will also gets initiated.\n13. When packet from second sender collides with first sender it will be indicated as collision packet on server & Client-1 and client-2."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp8/fig_080.webp",
+                "imageFiles": [
+                  "images/exp8/fig_080.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "14. Click on OK button to the server and first sender. First sender is auto ready to retransmit the File from first sender to the receiver. Receiver receive file successfully when no other Clients are transmitting file"
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp8/fig_081.webp",
+                "imageFiles": [
+                  "images/exp8/fig_081.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "First sender ready to transmit"
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp8/fig_082.webp",
+                "imageFiles": [
+                  "images/exp8/fig_082.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "15. File transmission started from first sender to the receiver."
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp8/fig_083.webp",
+                "imageFiles": [
+                  "images/exp8/fig_083.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "17. Click on OK to the second sender and second sender is auto ready to retransmit the same file to the server. Receiver receive file successfully when no other Clients are transmitting file\n18. Multiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n19. Close file transfer window and click on protocol analyzer and Network analyzerbuttonsontransmittercomputertoviewdetailsofthelogcreated.\n20. Under Network analyzer window click on Graph analyzer button.\n21. Calculate through put and click on Plot graph button."
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp8/fig_084.webp",
+                "imageFiles": [
+                  "images/exp8/fig_084.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "Graph for SLOTED ALOHA protocol\n\n22. Detailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n23. This plot can be printed by clicking on print button.\n24. Similarly Comparison of two different protocols is performed in Network Analyzer window."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- LAN protocol analyzer and simulator software"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp9",
+          "experimentNumber": "Experiment 9",
+          "title": "Study Token Bus Protocol",
+          "displayOrder": 9,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study token bus protocol"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp9/fig_085.webp",
+                "imageFiles": [
+                  "images/exp9/fig_085.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp9/fig_086.webp",
+                "imageFiles": [
+                  "images/exp9/fig_086.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1. Connect four or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS bus topology ports.\n2. Switch on the NL-LTS & Computers.\n3. Run L-SIM software on all the computers, one should be server and others should be client. Run the software in the sequence of connection i.e. server first followed by first client to last client.\n4. On the server computer select type of network as LAN."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp9/fig_087.webp",
+                "imageFiles": [
+                  "images/exp9/fig_087.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "5.\nOn the server computer select the topology as BUS, select protocol as Token Bus and select token activation time as desired, click on create network button.\n6.\nTo just observe how token passes from one computer to another computer and effect of token time keep token duration from 5 to 40 seconds and to do actual file transfer keep token duration as 50 or 60 seconds.\n7.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n8.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n9.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n10.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n11.\nClick on file transfer button to transfer file.\n12.\nFile transfer from one computer to another will take place.\n13.\nRemove connection of last client and see the effect on file transfer or token transfer. You will find that token will process till the client who is connected in network.\n14.\nRemove connection of client which is in between the server and last client and see the effect on file transfer or token transfer. You will find that token will process till the client who is connected in network from client and will not process for the client get disconnected from network."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- LAN protocol analyzer and simulator software"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp10",
+          "experimentNumber": "Experiment 10",
+          "title": "Study Token Ring Protocol",
+          "displayOrder": 10,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study token ring protocol"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp10/fig_088.webp",
+                "imageFiles": [
+                  "images/exp10/fig_088.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp10/fig_089.webp",
+                "imageFiles": [
+                  "images/exp10/fig_089.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1. Connect four computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS ring topology ports.\n2. Switch on the NL-LTS & Computers.\n3. Run L-SIM software on all the computers, one should be server and other 3 should be client. Run the software in the sequence of connection i.e. server first followed by first client to last client.\n4. On the server computer select type of network as LAN."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp10/fig_090.webp",
+                "imageFiles": [
+                  "images/exp10/fig_090.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "5.\nOn the server computer select the topology as RING, select protocol as Token Ring and select token activation time as desired, click on create network button.\n6.\nTo just observe how token passes from one computer to another computer and effect of token time keep token duration from 5 to 40 seconds and to do actual file transfer keep token duration as 50 or 60 seconds.\n7.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n8.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n9.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n10.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n11.\nClick on file transfer button to transfer file.\n12.\nFile transfer from one computer to another will take place.\n13.\nTo see the effect of ring break state remove any of the client from the hardware and close L-SIM window for that client. Ring broken message will be prompted on server computer and network will get destroyed, you need to reconfigure the network. Since the network is created with logical ring physical removal of computer from hardware will be detected when token completes its cycle and reaches to the client whose connection is removed, hence it will take some time to show disconnection of computer in case of unplugging of computer."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 4 Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- L-SIM LAN protocol analyzer and simulator software"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp11",
+          "experimentNumber": "Experiment 11",
+          "title": "Study Data Encryption and Decryption",
+          "displayOrder": 11,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study data encryption and decryption"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp11/fig_091.webp",
+                "imageFiles": [
+                  "images/exp11/fig_091.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp11/fig_092.webp",
+                "imageFiles": [
+                  "images/exp11/fig_092.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1. Connect at least two computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports.\n2. Switch on the NL-LTS & Computers.\n3. Run L-SIM software on both the computers, one should be server and another should be client.\n4. On the server computer select type of network as LAN.\n5. On the server computer select the topology as STAR and select protocol as Stop & Wait and click on create network button.\n6. Remote computer details will appear on the computers connected in network, server will be able to see client and client will be able to see server.\n7. Select the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted, if notepad text file is selected encryption information can be viewed very clearly for each packet formed for that file.\n8. File size will appear in the software window, select the packet size, inter packet delay and click OK.\n9. Total packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n10. Click on file transfer button to transfer file.\n11. Click on pause button to interrupt file transfer and click on encrypt/decrypt button to see file packet encrypted and decrypted."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp11/fig_093.webp",
+                "imageFiles": [
+                  "images/exp11/fig_093.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "12.\nYou will see actual file selected packet content and encrypted data content in encryption details window."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp11/fig_094.webp",
+                "imageFiles": [
+                  "images/exp11/fig_094.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "13.\nYou can type any text at the bottom box, which you want to encrypt and provide key text for encryption. Similarly same key can be typed again to decrypt and recover encrypted text. If the key at decryption stage differ from key at encryption stage, decrypted data will not be perfect as per original data."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp11/fig_095.webp",
+                "imageFiles": [
+                  "images/exp11/fig_095.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "14.\nTo understand the working of how encryption took place you can view visual explanation of encryption and decryption process by clicking on visual help button."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp11/fig_096.webp",
+                "imageFiles": [
+                  "images/exp11/fig_096.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "15.\nVisual help showing decryption procedure.\n16.\nYou can resume file transfer by clicking on continue button.\n17.\nEncrypted format of each packet can thus be seen if you pause the file transfer at respective packet when it is under transmission state.\n18.\nFile transfer from one computer to another will take place.\n19.\nTo study programming of Cryptography with Encryption and Decryption process sample executable file & program is provided inside program files\n- L-SIM Folder – Sample Cryptography.\n\n20.\nWhen user extracts this folder he will find cryptography folder inside which cryptography.cpp & cryptography.exe files are provided."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp11/fig_097.webp",
+                "imageFiles": [
+                  "images/exp11/fig_097.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "21.\nIf user runs the cryptography.exe file screen with browse option for selection of file to be encrypted and enter key for encryption option will get open for user to select the file and enter encryption key."
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp11/fig_098.webp",
+                "imageFiles": [
+                  "images/exp11/fig_098.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "22.\nWhen user clicks on Encrypt button a message with Encryption completed will popup. Encrypted file will be stored at the same location from where file for encryption is selected."
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp11/fig_099.webp",
+                "imageFiles": [
+                  "images/exp11/fig_099.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "23.\nUser has to select file to be decrypted and enter decryption key."
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp11/fig_100.webp",
+                "imageFiles": [
+                  "images/exp11/fig_100.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "24.\nWhen user clicks on Decrypt button a message with Decryption completed will popup. Decrypted file will be stored at the same location from where file for decryption is selected.\n25.\nTo verify encryption and decrypted files user has to close the cryptography.exe file be for e opening the encrypted and decrypted files. 26.\nActual programming can be checked from cryptography.cpp program."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- L-SIM LAN protocol analyzer and simulator software"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp12",
+          "experimentNumber": "Experiment 12",
+          "title": "Plot Throughput V/S Packet Size",
+          "displayOrder": 12,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To plot throughput v/s packet size"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp12/fig_101.webp",
+                "imageFiles": [
+                  "images/exp12/fig_101.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp12/fig_102.webp",
+                "imageFiles": [
+                  "images/exp12/fig_102.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "1.\nConnect 3 or more computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports. 2.\nSwitch on the NL-LTS & Computers.\n3.\nRun L-SIM software on all the computers, one should be server and other should be clients.\n4.\nOn the server computer select type of network as LAN.\n5.\nOn the server computer select the topology as STAR, select protocol as desired let say Stop & Wait click on create network button.\n6.\nRemote computer details will appear on the computers connected in network, server will be able to see all clients and all clients will be able to see only server.\n7.\nSelect the computer to whom data file is to be transferred, from the Browse button, previously stored/selected file information can be Browsed or you can select any file, which is to be transmitted.\n8.\nFile size will appear in the software window, select the packet size, inter packet delay and click OK.\n9.\nTotal packets formed for that file will be indicated on computers, same details of file will appear on remote computer to which file is to be transmitted.\n10.\nClick on file transfer button to transfer file.\n11.\nDuring file transfer process you can insert errors into data packets being transmitted through software window.\n12.\nSee the effect of Bad packet error, Packet no acknowledgment error or auto errors on file transfer.\n13.\nFile transfer from one computer to another will take place.\n\n14.\nMultiple file transfer between various server-client combinations should be performed to observe throughput v/s packet size graph on transmitter computer.\n15.\nClose file transfer window and click on protocol analyzer and Network analyzerbuttonsontransmittercomputertoviewdetailsofthelogcreated. 16.\nUnder Network analyzer window click on Graph analyzer button. 17.\nCalculate through put and click on Plot graph button.\n18.\nDetailed graph of through put v/s packet size for the total file transfer activity will appear on graph window.\n19.\nThis plot can be printed by clicking on print button.\n20.\nNetwork connection can be destroyed by clicking on destroy\nnetwork button.\n21.\nSimilarly other networks can be created with selection of topology and protocol.\n22.\nSimilar file transfers activity can be performed to observe throughput v/s packet size plot for the selected topology and protocol."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 3 or more Computers with win-2K/XP and Ethernet port available on them RJ-45 to RJ-45 LAN connecting cables\n- L-SIM LAN protocol analyzer and simulator software"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp13",
+          "experimentNumber": "Experiment 13",
+          "title": "Socket Processing",
+          "displayOrder": 13,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Study of socket processing"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "functionalBlock_002",
+                "type": "text",
+                "order": 2,
+                "text": "VER-26.0"
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp13/fig_103.webp",
+                "imageFiles": [
+                  "images/exp13/fig_103.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp13/fig_104.webp",
+                "imageFiles": [
+                  "images/exp13/fig_104.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp13/fig_105.webp",
+                "imageFiles": [
+                  "images/exp13/fig_105.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp13/fig_106.webp",
+                "imageFiles": [
+                  "images/exp13/fig_106.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp13/fig_107.webp",
+                "imageFiles": [
+                  "images/exp13/fig_107.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp13/fig_108.webp",
+                "imageFiles": [
+                  "images/exp13/fig_108.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "1. Connect 2 computer LAN ports using RJ-45 to RJ-45 LAN connecting cables provided with the system to NL-LTS star topology ports.\n2. Switch on the NL-LTS & Computers.\n3. Run VC++ editor on both thecomputers.\n4. Created Ialog based application, for Server on any of the PC in VC++\n5. Created ialog based application, for Client on other PC in VC++\n6. TCP Test Server.exe, TCP Test Client.exe, server.h, server.cpp, client.h & client.cpp files will be stored in the directory program files – LSIM – SampleApplication.zip.\n7. After extracting the said zip files all these files can be used for socket programming.\n8. Copy the server.h & server.cpp files in server work space on first PC.\n9. Copy the client.h & client.cpp files in Client workspace on second computer.\n10. server.h file contain following functions:\na. Create Socket (int port Number)\nb. Listen Socket();\nc. Send Message (C String strMessage);\nd. Send File(C String str File Path);\ne. Receive File();\nf. Close Connection();\ng. Error ();\n11. client.h file contain following functions:\n\nCreate Socket ();\nConnection (C String IP Address of Server,into port Number);\nSend Message (C String str Message)\nSend File (C String str File Path);\nReceive File ();\nClose Connection (); Error\n() ;\n\n12. Crate an Object of Server classas:ServerobjServer\n13. Create an Object of Client classas:ClientobjClient\n14. Call the Create Socket () , Listen Socket() function for the Server object pass the port number for server.\n15. Call the Create Socket() , Connection() function for the Client object , in the connection function pass the IP address of the server and port number given at server.\n16. After the connection call the Send Message () function from Server or Client object. Pass the message to send as parameter.\n17. To Send a File call the Send File() function from Server or Client and pass the absolute path of the File to send.\n18. Close Connection () function can be called from server or client object to close the connection.\n19. Thus students can use these functions to do the socket processing for TCP.\n20. Students can create their own GUI and can define their own parameters after making use of the given classes and prove the irprogramming skills.\n21. Thus socket processing can be carried out.\n22. To see the functionality with sample executables use TCP TestServer.exe & TCP Test Client.exe on two different computers.\n23. In L-SIM Folder – Sample – TCP – Client / Server."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp13/fig_109.webp",
+                "imageFiles": [
+                  "images/exp13/fig_109.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "24. Run TCP Test Server.exe on one of the computer and pass port number."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp13/fig_110.webp",
+                "imageFiles": [
+                  "images/exp13/fig_110.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "25. Run TCP Test Client.exe on other computer and pass IP address of server computer and port number provided at server.\n26. Check the functionality by sending message and/or files.\n\nNote: To see the code of specific function, open the server.cpp or client.cpp file & then check the code of the function."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- NL-LTS trainer kit\n- 2 Computers with win-2K/XP and Visual C++ installed and Ethernet port available on them\n- RJ-45 to RJ-45 LAN connecting cables"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Hardware:\n\nTopology\ni)\nStar\nii)\nBus\niii)\nRing\n\nNodes\n: 4 Nodes for Bus, 4 nodes for Star & 4 Nodes for Ring topology\nData Rate\n: 10/100Mbps\nInterconnection\n: RJ45 connection cable to connect hardware to computer LAN card.\n\nSystem Requirements\n\nPC: Dual Core or Core2duo\nOne LAN card on board or on PCIs lot with 10/100Mbps speed. 1GBRAM\nOperating System: Windows XP/ Windows 7\nMinimum4 computers are required.\n\nDeliverables:\nNL-LTS"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "RJ-45 LAN 3 Meter Chord",
+                      "5"
+                    ],
+                    [
+                      "2",
+                      "NL-LTS Manual",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Chord",
+                      "1"
+                    ],
+                    [
+                      "4",
+                      "L-SIM software Pendrive",
+                      "1"
+                    ],
+                    [
+                      "Other Accessories (as per purchase order)",
+                      "",
+                      ""
+                    ],
+                    [
+                      "1",
+                      "L-SIM FILE",
+                      "1"
+                    ],
+                    [
+                      "2",
+                      "Wireless LAN Router",
+                      "1"
+                    ],
+                    [
+                      "3",
+                      "Power Adaptor",
+                      "1"
+                    ]
+                  ]
+                },
+                {
+                  "id": "datasheet_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "VER-26.0"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

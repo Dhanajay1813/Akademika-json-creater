@@ -1,0 +1,1190 @@
+{
+  "manuals": {
+    "vna-libre": {
+      "manualId": "vna-libre",
+      "productId": "vna-libre",
+      "categoryId": "rf-microwave-antenna",
+      "productName": "VNA-LIBRE: 6GHz PC Based Vector Network Analyser",
+      "categoryName": "RF / Microwave / Antenna / Radar",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/RF.MICROWAVE.ANTENNA.RADAR/VNA-LIBRE_VER-26.0/LibreVNA manual_VER_26.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "Calibration of Vector Network Analyzer (VNA).",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The object of this experiment is to introduce the students to familiarize calibration of vector network analyzer (VNA).\n\n- To understand the purpose of a calibration kit.\n- Basic knowledge on Vector network analyzer measurement and concept.\n- Verification of the calibration of vector network analyzer."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "One-Path Two-Port Calibration\nOne-path two-port calibration is used for measurements of the DUT parameters in one direction, e.g. S11 and S21. This method involves connection of the three calibration standards to port 1, and connection of a THROUGH standard between port 1 and port 2 (See figure a)."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_003.webp",
+                "imageFiles": [
+                  "images/exp1/fig_003.webp"
+                ],
+                "caption": "Fig 1: One-Path Two-Port Calibration"
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "Two-Path Two-Port Calibration\ntwo-path two-port calibration is used for measurements of the DUT parameters in both the directions, e.g., S11, S22 and S12, S21. This method involves connection of the three calibration standards (short, open, and load) to both ports that is port 1 and port 2, and connection of a THROUGH standard between port 1 and port 2.\n\nExperimental Setup & Procedure Using VNA\n1. Plug-in the VNA into a free USB port on your PC. (Also, you can connect 5V DC 1.5A external power using input jack. In this case no current is drawn from the USB port).\n2. Start the application LibreVNA-GUI v1.6.4.\n3. After some time, only the ‘Power’ and ‘ready’ LEDs should stay ON. If the “Ready” LED does not turn on or the “Booting” LED indicates an error code, there is a problem and the device will not function properly. Note: when software will start then Port 1 and Port 2 LED also turns on."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp1/fig_004.webp",
+                "imageFiles": [
+                  "images/exp1/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "4. Go to ‘calibration’ in the toolbar menu and click on ‘calibration measurement’."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp1/fig_005.webp",
+                "imageFiles": [
+                  "images/exp1/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "5. In this window, click on “Create Default Measurement for” drop-down option."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp1/fig_006.webp",
+                "imageFiles": [
+                  "images/exp1/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "6. For full 2-port VNA calibration, select “2 Port SOLT”. Window will appear like below figure."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp1/fig_007.webp",
+                "imageFiles": [
+                  "images/exp1/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "7. Connect the coaxial cable to both ports (Port 1 and Port 2) of the VNA, and SMA to SMA connector to cables at the other end. Now connect the “Short” connector at port 1 of the VNA.\n8. In the GUI window, select the respective connector type and the port number, for example when you connect short connector to the port 1 of the VNA then select Type-Short, Cal kit standard-short, Ideal short standard, and settings-port 1. Initially in statistics “Not available” messages will appear and “timestamp” will blank.\n9. Now click on “Measure”, the message will appear in “timestamp” section as given in the figure below."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp1/fig_008.webp",
+                "imageFiles": [
+                  "images/exp1/fig_008.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "10. Repeat the similar steps by connecting the short, Open, and Load at both ports and selecting the respective “Cal kit Standards” and “settings” followed by “Measure”."
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp1/fig_009.webp",
+                "imageFiles": [
+                  "images/exp1/fig_009.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "11. After repeating the above steps for Short, Open, and Load at both ports of the VNA, the screen will look like the above figure, see tick mark for SOLT, Port 1 and SOLT, Port 2.\n12. Now connect the “Through” connector along with the SMA cable between Port 1 and Port 2 of the VNA.\n13. In the GUI, in Through type, select “Through, ideal through standard” from-”1” to “2” and activate “tick” in the Reversed tick box.\n14. Now click on “Measure”. Green tick marks appear after through measurement."
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp1/fig_010.webp",
+                "imageFiles": [
+                  "images/exp1/fig_010.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "15. After doing all above steps, the calibration of the VNA is now completed.\n16. To activate any calibration data to the measurement, click on that calibration (green tick marks), e.g., to activate calibration for reflection measurement at both ports, click on SOLT, Ports [1,2], and to activate calibration for transmission measurement, click on “ThroughNormalization, Ports [1,2]. After selecting the desired calibration, the Activate button will appear. Click on “Activate” will apply the calibration for your measurement."
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp1/fig_011.webp",
+                "imageFiles": [
+                  "images/exp1/fig_011.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "17. You can close this window now.\n18. Now you can connect any two port components for transmission parameter measurement by applying ThroughNormalize[1,2] calibration data.\n19. You can connect any single port components at any port of the VNA and can measure reflection parameters by applying SOLT [1,2] calibration or SOLT 1 or SOLT 2 for their respective ports number.\n1. Additional features on this screen:\na) Add: you can add the desired calibration type from here."
+              },
+              {
+                "id": "procedure_020",
+                "type": "image",
+                "order": 20,
+                "imageFile": "images/exp1/fig_012.webp",
+                "imageFiles": [
+                  "images/exp1/fig_012.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_021",
+                "type": "text",
+                "order": 21,
+                "text": "b) Delete: by selecting any calibration, you can delete it from the list."
+              },
+              {
+                "id": "procedure_022",
+                "type": "image",
+                "order": 22,
+                "imageFile": "images/exp1/fig_013.webp",
+                "imageFiles": [
+                  "images/exp1/fig_013.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_023",
+                "type": "text",
+                "order": 23,
+                "text": "c) Up and down arrows: by clicking it, you can move the selected calibration type up and down.\nd) Measure: used to take the calibration.\ne) Clear: used to clear the selected calibration.\nf) Electronic calibration: opens a dialog, where calibration is performed on LibreCal kit."
+              },
+              {
+                "id": "procedure_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp1/fig_014.webp",
+                "imageFiles": [
+                  "images/exp1/fig_014.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_025",
+                "type": "text",
+                "order": 25,
+                "text": "Note: when you open the software for the next time, the window for VNA will open and you can load the saved calibration data from Calibration→Load. Keep in mind that SMA cable and connector should be the same as what you used when you did previous calibration, otherwise you need to do new calibration.\n\nNote: when the VNA interface will open and also calibration is completed, to apply any calibration like ThroughNormalize [1,2] or SOLT [1,2], see option on the right corner as Calibration and checkbox. Select the desired calibration and a tick mark will appear here indicating that the calibration is applied now."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "(a) List of Equipment’s /Accessories needed for performing the experiments"
+              },
+              {
+                "id": "equipments_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "DUT, Equipment’s and Accessories",
+                  "Quantity"
+                ],
+                "rows": [
+                  [
+                    "Vector Network Analyzer (VNA)",
+                    "1"
+                  ],
+                  [
+                    "Calibration Kits (OPEN, SHORT, LOAD) Through connectors",
+                    "1 2"
+                  ],
+                  [
+                    "ss405 SMA Male to SMA Male 50-ohm coaxial cable",
+                    "2"
+                  ],
+                  [
+                    "USB A to USB C type cable",
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "id": "equipments_003",
+                "type": "text",
+                "order": 3,
+                "text": "1) VNA Introduction The vector network Analyzer Product utilizes the concept of measuring the transmitted and reflected waves as a signal pass through a device under test. VNAs are used in a wide range of RF and high frequency design applications. VNA are used to test component specifications and verify design simulations to make sure systems and their components work properly together. The commonly VNAs are used for performance testing of components such as amplifiers, filters, antennas, cables, mixers, etc. In some cases, VNA are even used in field operations to verify and troubleshoot deployed RF and microwave systems. Vector Network Analyzer can be measured as Return Loss, VSWR, Impedance, Reflection coefficient and phase etc."
+              },
+              {
+                "id": "equipments_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp1/fig_001.webp",
+                "imageFiles": [
+                  "images/exp1/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "equipments_005",
+                "type": "text",
+                "order": 5,
+                "text": "A Vector Network Analyzer contains both a source and receiver, used to determine changes to signal caused by the device-under-test or DUT.\nVector Network Analyzer (VNA) perform two types of measurements – transmission and reflection.\nThere are a variety of different VNAs available on the market, each with a different number of ports for which the signal flows. For 1-port VNA, the DUT is connected to the input side and only the reflected signals can be measured. For full 2-port VNA, the DUT can be connected to either port in either direction because the instrument has the capability of reversing the signal flow so that the reflections at both ports (S11 and S22), as well as the forward and reverse transmissions (S21 and S12), can be measured at a time."
+              },
+              {
+                "id": "equipments_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp1/fig_002.webp",
+                "imageFiles": [
+                  "images/exp1/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "equipments_007",
+                "type": "text",
+                "order": 7,
+                "text": "In the Forward case, Port 1 is transmitting the a1 signal and a matched load is applied to Port 2, resulting in zero signal reflection at the load (a2 = 0). S11 corresponds to the reflection coefficient at Port 1, or ratio of b1 over a1 . S21 is the forward transmission coefficient through the DUT and is the ratio of b2 over a1.\n\nIn the Reverse case, Port 2 is transmitting the a2 signal and a matched load is applied to Port 1 (a1 = 0). S22 corresponds to the reflection coefficient at Port 2, or ratio of b2 over a2. S12 is the reverse transmission coefficient through the DUT and is the ratio of b1 over a2.\n\n2) Why Is Calibration Needed?\n\nComponents of the measurement setup such as imperfect connectors, cabling, and even the response of the test instruments can introduce errors into measurements. For both transmission and reflection measurements, impedance mismatches within the test setup cause measurement uncertainties that appear as ripples superimposed on the measured data. These errors can distort the signal and make it difficult to determine which reflections are from the DUT and which are from other sources.\n\nCalibration is required for accurate measurements. Even though calibration does take a few minutes to complete, it saves time and money compared to costs associated with erroneous measurement data.\n\n3) VNA Calibration Procedure\n\nThe calibration processes for the S-parameter characterization of the passive circuits are described below. These are only described as general information, the actual process described in the User Manual of the Instrument at the user end should be followed.\n\nIn some VNA’s only one port (namely Port 1) is capable of applying a RF signal while the other port acts as a receiving port. The two-port calibration process for the above described VNA is called One Path Two Port Calibration.\nWhile some VNAs are capable of applying and receiving the RF signal in both the direction. The two-port calibration process for the described VNA is called two-path two port calibration. This VNA require SOLT (Short, Open, Load, Through) calibration at both the ports."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "7\n\n2\nKey features\n8\n\n9 3\nExperiment 1\nVNA Calibration\n21 4\nExperiment 2\nMeasurement of multi-port devices characteristics\n37 5\nExperiment 3\nMeasurement of single port devices characteristics\n\n44 6\nExperiment 4\nMeasurement of RMSA antenna characteristics\n50 3\nExperiment 5\nMeasurement of antenna characteristics for 2 *1 patch\nantenna\n\nTechnical Specifications for VNA\n\n- Frequency range 100KHz-6GHz.\n- Full 2-port Calibration using open-short-load and through for accurate results.\n- Range of Z from 30 to 60 ohm\n- Two ports VNA with S11, S22 and S21, S12; displayed and save results\n- Low power consumption, 1.5A @ 5 V DC\n- SMA connectors for better isolation\n- User friendly interface for PC: Windows\n- Integrated Smith chart in software\n- Export data in several formats – PNG, CSV, S2P.\n- Import saved data in several format-CSV, S2P.\n\nKey Features\nOpen-source hardware and software: Full access to design files, FPGA code,\n- firmware, and PC GUI applications for Windows, Linux, and macOS. Dynamic Range: typically, over 95 dB for frequencies up to 3 GHz and greater\n- than 50 dB up to 6 GHz. The device uses a 16-bit ADC with an ultra-low noise power supply design, achieving effective dynamics up to 100 dB in ideal conditions. However, performance decreases beyond 3 GHz, with isolation dropping to about 50 dB at 6 GHz, and below 1 MHz the effective dynamic range reduces to approximately 70 dB at 100 kHz. Wide frequency range: Measures from 100 kHz to 6 GHz.\n- Full 2-port VNA: Capable of measuring all S-parameters—S11, S21, S12, S22—\n- for reflection and transmission characteristics. High speed and resolution: Over 10,000 dual-port point measurements per\n- second, effective dynamic range up to 100 dB Three simultaneous ADCs and FPGA: Uses high-performance 16-bit ADCs and\n- an onboard FPGA for real-time data acquisition and signal processing. Basic spectrum analyzer and signal generator capability: Although designed\n- as a VNA, the architecture allows for basic two-channel spectrum analysis and CW (continuous wave) signal generation. Low power and portable: Powered via standard 5V USB-C or DC, with compact\n- design. Lab-grade measurement features: Upgraded PCB design for improved high\n- frequency port matching and port isolation, especially at S12 port. Cross-platform support: LibreVNA-GUI software available for all major operating\n- systems; supports firmware and software updates via USB connection. Comprehensive calibration kit included: Typically ships with open, short, load,\n- and adapter standards for accurate calibration Inbuilt impedance matching network calculator into the software.\n- Can be used as Signal generator and Spectrum analyzer with inbuilt tracking\n- generator. File Import/Export: can save files in JPG, S2P, and CSV format. can import saved\n- files and see results."
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "Study of Basic RF Performance Parameters of multi-port RF/microwave devices using VNA6000.",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To measure and analyze the RF performance parameters of multi-port RF/microwave devices using VNA6000, including insertion loss, return loss, VSWR, impedance, inductance, capacitance, quality factor, group delay, and bandwidth.\n\nThis experiment helps in understanding device matching, transmission behavior, frequency\nresponse,\nand\noverall\nnetwork\nperformance\nusing\nS-parameter measurements.\n\nAs an example, Akademika’s Coupled Line Directional Coupler operating around 2 GHz may be characterized and evaluated.\n\n(Optional: - Many active and passive DUTs are available with Akademika, like Model – RFL-MCT-A microstrip component trainer. Visit www.akademika.in for more information)"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "BASIC PARAMETERS\n\n1. Return Loss This bounce back reflection is called “return”. Return loss is the measure of how small the “return” or reflection is. We want a small return, so a large loss on the return “echo” is good. Smaller return loss is bad, and means less energy is going into our antenna. RF engineers often measure return loss on a “dB” logarithmic scale, which can make it seem more complicated than it really is. However, just remember better return loss is indicated by bigger return loss numbers, and that is better for your antenna. Here are some examples of the logarithmic scale, or loss in decibels:"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_016.webp",
+                "imageFiles": [
+                  "images/exp2/fig_016.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp2/fig_017.webp",
+                "imageFiles": [
+                  "images/exp2/fig_017.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_004",
+                "type": "text",
+                "order": 4,
+                "text": "32% reflection, 68% power into the\n-5 dB\n3.5 antenna"
+              },
+              {
+                "id": "procedure_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp2/fig_018.webp",
+                "imageFiles": [
+                  "images/exp2/fig_018.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_006",
+                "type": "text",
+                "order": 6,
+                "text": "2. VSWR Voltage Standing Wave Ratio (VSWR) is an indication of the quality of the impedance match. VSWR is often abbreviated as SWR. A high VSWR is an indication the signal is reflected prior to being radiated by the antenna. VSWR and reflected power are different ways of measuring and expressing the same thing. A VSWR of 2.0:1 or less is often considered acceptable. Most commercial antennas are specified to be 1.5:1 or less over some bandwidth. Based on a 100-watt radio, a 1.5:1 VSWR equates to a forward power of 96 watts and a reflected power of 4 watts, or the reflected power is 4.2% of the forward power.\n\n3. Impedance Matching\n\nImpedance Matching is the process of removing mismatch loss. That is, we want to minimize the reflection coefficient, to reduce the power reflected from the load (the antenna), and maximize the power delivered to the antenna. This is one of the fundamental tasks in getting an antenna to radiate, and hence is one of the more important topics in antenna theory.\nTo achieve perfect matching, we want the antenna or load impedance to match the transmission line. That is, we want ZL=Z0 (or Zin=Z0).\n\nSmith chart\nAnother popular output is for the impedance to be measured on a Smith Chart. A Smith Chart is basically a graphical way of viewing input impedance (or reflection coefficient) that is easy to read. The center of the Smith Chart represented zero reflection coefficient, so that the antenna is perfectly matched to the VNA. The perimeter of the Smith Chart represents a reflection coefficient with a magnitude of 1 (all power reflected), indicating that the antenna is very poorly matched to the VNA. The magnitude of the reflection coefficient (which should be small for an antenna to receive or transmit properly) depends on how far from the center of the Smith Chart you are. In Smith Chart terms, we want to move the impedance ZL towards the center of the Smith Chart, where the reflection coefficient\nis zero.\n\n4. Bandwidth Bandwidth of an antenna is an important concept. The bandwidth of an antenna refers to the range of frequencies over which the antenna satisfies a particular parameter specification. The parameters generally specified are gain, radiation pattern, the VSWR etc. Most commonly, the VSWR is chosen as the parameter for bandwidth considerations and this bandwidth is called the impedance bandwidth. The lower and upper frequencies\n\nconforming to the desired VSWR set the frequency band over which the antenna meets the VSWR specification. A VSWR specification commonly adopted is a 2:1 VSWR, which means that the range of frequencies over which the VSWR is less than 2 is chosen as the bandwidth of operation.\n\nAs you can see from the plot, the absolute bandwidth over which the antenna meets the 2:1 VSWR specification is 2.66 GHz – 2.38 GHz = 0.28 GHz = 280 MHz.\n\nAnother commonly used way to specify bandwidth is percentage bandwidth, which is explained in more detail in the theory section. It requires specifying the center frequency of operation, which in this case is 2.5 GHz. For this antenna, the percentage bandwidth"
+              },
+              {
+                "id": "procedure_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp2/fig_019.webp",
+                "imageFiles": [
+                  "images/exp2/fig_019.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_008",
+                "type": "text",
+                "order": 8,
+                "text": "Phase measurements are made using S-parameters, just like amplitude measurements. A phase measurement is a relative (ratio) measurement and not an absolute measurement. Phase measurements compare the phase of the signal going into a device (the incident signal) to the phase of the device's response signal. The response signal can be either reflected or transmitted. Assuming an accurate calibration has been performed, the difference in phase between the two signals (known as phase shift) is a result of the electrical characteristics of the device under test.\n\nA typical phase measurement required for the tracking of magnitude and phase between several receiver blocks. Phase measurement has the advantages of less variation due to external disturbance, specification of the direction of energy flow.\n\nA. SET UP & PROCEDURE:\nMeasurement of Return loss (S11 / S22) and Insertion loss S21 / S12\n\n1. Connect the USB cable type A to the Pc and Type C to the VNA to give the power supply to the VNA.\n2. Open the VNA GUI software.\n3. Connect 50ohm standard coaxial cable to the ports of the Vector Network Analyzer and perform the calibration described in Calibration experiment 1.\n4. Perform the VNA calibration according to the available DUTs frequency band Example for Akademika’s Coupled line directional coupler following setting is required\n- Frequency range : 1700MHz to 3GHz No. of points : 501\n- Power Level : 0dBm or below\n- IMPORTANT: If for any reason any of the above settings or hardware connection are changed while performing the experiments, calibration should be performed otherwise the results displayed may not be reliable. Measurement of Insertion and return loss between port 1 and port 2"
+              },
+              {
+                "id": "procedure_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp2/fig_020.webp",
+                "imageFiles": [
+                  "images/exp2/fig_020.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp2/fig_021.webp",
+                "imageFiles": [
+                  "images/exp2/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "5. Connect Port 1 of the VNA to port 1 of the DUT.\n6. Connect Port 2 of the VNA to port 2 of the DUT.\n7. Connect 50-ohm load termination to rest of the ports (if available).\n8. Run the measurement by clicking RUN/STOP. Also check the Toggle play/pause button to run the experiments.\n9. Now the plots for Insertion Loss S21, S12, on top right and bottom left of the screen return loss S11 and S22, on top left and bottom right of the screen are displayed on the screen.\n10. Apply the marker on the S11/S22 plots and see the values of VSWR, Impedance, Inductance, Capacitance, Quality-factor, and group delay over frequency range.\n11. Observe the plot and compare it with the ideal characteristics of the DUT.\n12. Simultaneously the insertion loss of port 1 when input is applied to port 2 (S12) is displayed on the same screen.\n13. From smith chart, 50-ohm match condition can be identified where VSWR should be around 1, and return loss S11 / S22 should be high negative value for any RF device like coupled line directional coupler (DUT used )."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp2/fig_022.webp",
+                "imageFiles": [
+                  "images/exp2/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "Observations from above figure for used DUT (Coupled line directional coupler)\nS21 / S12 → around 0dBm over the frequency range\nS11 / S22 → high negative value (< -25dBm) at design frequency.\nIn similar way multi-port RF components parameters can be measured by using the VNA6000. Example: for a 4-port coupler, Insertion loss, return loss, coupling factor, and isolation measurement can be done using the VNA6000.\n\nNote 1: - This VNA is applying the RF signal power from both the ports therefore you can connect any port of the DUT to any ports of the VNA. You only need to care the port number of the VNA with the plotted graph and the DUTs ports.\n\nExample: - Measurement of Insertion and return loss between port 1 and port 3"
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp2/fig_023.webp",
+                "imageFiles": [
+                  "images/exp2/fig_023.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "image",
+                "order": 15,
+                "imageFile": "images/exp2/fig_024.webp",
+                "imageFiles": [
+                  "images/exp2/fig_024.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_016",
+                "type": "text",
+                "order": 16,
+                "text": "1. Connect Port 1 of the VNA to port 1 of the coupled line directional coupler.\n2. Connect Port 2 of the VNA to port 3 of the Coupled line directional coupler.\n3. Connect 50ohm termination load to port 2 and port 4 of the directional coupler module\n4. Run the measurement by clicking RUN/STOP. Also check the Toggle play/pause button to run the experiments.\n5. The plot on top right and bottom left of the screen is for the insertion loss between port 1 and port 3 of the directional coupler.\n\n6. Smith chart plots are for the return loss S11 of port 1 and S33 of port 3.\n7. Apply the marker, observe the plot and compare it with the ideal characteristics.\n8. Here connection is like: VNA Port 1 → Coupler Port 1 VNA Port 2 → Coupler Port 3 Displayed parameters on screen → S11, S22, S21, S12 Thus S21 → S31, S12 → S13, S22 → S33 VNA display the plots with respect to its Port numbering (Note 1)."
+              },
+              {
+                "id": "procedure_017",
+                "type": "image",
+                "order": 17,
+                "imageFile": "images/exp2/fig_025.webp",
+                "imageFiles": [
+                  "images/exp2/fig_025.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_018",
+                "type": "text",
+                "order": 18,
+                "text": "9. The screen shows the isolation of port 3 when input is applied to port 1 (S31) (S21 plot in above figure) and also show the isolation of port 1 when input is applied to port 3 simultaneously.\n10. Now from return loss S11 and S33 parameters like VSWR, Impedance, Inductance, Capacitance, Quality-factor, and group delay, of Coupled Line Directional coupler at 2GHz center frequency can be observed on the screen for applied markers."
+              },
+              {
+                "id": "procedure_019",
+                "type": "image",
+                "order": 19,
+                "imageFile": "images/exp2/fig_026.webp",
+                "imageFiles": [
+                  "images/exp2/fig_026.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_020",
+                "type": "text",
+                "order": 20,
+                "text": "Isolation (S31)\nObservation from above figure S21 which is plotted for S31\nS31 = -60.4dBm at f = 1.87GHz showing the perfect isolation of port 3 (isolated port) from Port 1 at frequency f."
+              },
+              {
+                "id": "procedure_021",
+                "type": "image",
+                "order": 21,
+                "imageFile": "images/exp2/fig_027.webp",
+                "imageFiles": [
+                  "images/exp2/fig_027.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_022",
+                "type": "text",
+                "order": 22,
+                "text": "S31 and S11\n\nFrom S11 plot (marker 1), it can be observed that the return loss < -10dBm over the complete frequency band showing the perfect small reflection at port 1 and thus maximum (S21=0dBm) transmission from port 1 to other ports.\n\nMeasurement of Insertion and return loss between port 1 and port 4"
+              },
+              {
+                "id": "procedure_023",
+                "type": "image",
+                "order": 23,
+                "imageFile": "images/exp2/fig_028.webp",
+                "imageFiles": [
+                  "images/exp2/fig_028.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp2/fig_029.webp",
+                "imageFiles": [
+                  "images/exp2/fig_029.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_025",
+                "type": "text",
+                "order": 25,
+                "text": "1. Connect Port 1 of the VNA to port 1 of the coupled line directional coupler.\n2. Connect Port 2 of the VNA to port 4 of the Coupled line directional coupler.\n3. Connect 50ohm termination load to port 2 and port 3 of the directional coupler module\n4. Run the measurement by clicking RUN/STOP. Also check the Toggle play/pause button to run the experiments.\n\n5. The plot on top right and bottom left of the screen is for the insertion loss S14/S41 between port 1 and port 4 of the directional coupler. You can see the return loss in these plots by right clicking the mouse and selecting S11 or S44.\n6. Smith chart plots are for the return loss S11 at port 1 and S44 port 4.\n7. Apply the marker, observe the plot and compare it with the ideal characteristics."
+              },
+              {
+                "id": "procedure_026",
+                "type": "image",
+                "order": 26,
+                "imageFile": "images/exp2/fig_030.webp",
+                "imageFiles": [
+                  "images/exp2/fig_030.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_027",
+                "type": "text",
+                "order": 27,
+                "text": "8. Now you can observe the transmission line parameters like Insertion Loss S41 or coupling, S14, Return loss S11 and S44 simultaneously\n9. This plot shows the coupling of -13dBm at 2GHz at port 4 when input is applied to port 1 (S41) and vice versa also.\n11. From Return loss S11 and S44 VSWR, Impedance, Inductance, Capacitance, Quality-factor, and group delay, of Coupled Line Directional coupler at 2GHz center frequency can be observed on the screen for applied markers."
+              },
+              {
+                "id": "procedure_028",
+                "type": "image",
+                "order": 28,
+                "imageFile": "images/exp2/fig_031.webp",
+                "imageFiles": [
+                  "images/exp2/fig_031.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_029",
+                "type": "text",
+                "order": 29,
+                "text": "Note: you can measure single port component by connecting that to anyone ports of the VNA and see plot of respective ports. For example, if you connect port 1 of the VNA to the single port DUT then see the plot of S11 for transmission line parameters value."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "table",
+                "order": 1,
+                "columns": [
+                  "DUT, Equipment and Accessories",
+                  "Quantity",
+                  "Optional Model"
+                ],
+                "rows": [
+                  [
+                    "Any two/three/four port device e.g. Akademika’s Coupled Line directional coupler",
+                    "1",
+                    "RFL-MCT-A / RFL-RFT- C/M/A"
+                  ],
+                  [
+                    "Vector Network Analyzer-VNA6000",
+                    "1",
+                    ""
+                  ],
+                  [
+                    "SMA Male to SMA Male 50-ohm coaxial cable",
+                    "1",
+                    "ss405"
+                  ],
+                  [
+                    "Calibration Kit -short, open, Load Through",
+                    "1 2",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "equipments_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_015.webp",
+                "imageFiles": [
+                  "images/exp2/fig_015.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "7\n\n2\nKey features\n8\n\n9 3\nExperiment 1\nVNA Calibration\n21 4\nExperiment 2\nMeasurement of multi-port devices characteristics\n37 5\nExperiment 3\nMeasurement of single port devices characteristics\n\n44 6\nExperiment 4\nMeasurement of RMSA antenna characteristics\n50 3\nExperiment 5\nMeasurement of antenna characteristics for 2 *1 patch\nantenna\n\nTechnical Specifications for VNA\n\n- Frequency range 100KHz-6GHz.\n- Full 2-port Calibration using open-short-load and through for accurate results.\n- Range of Z from 30 to 60 ohm\n- Two ports VNA with S11, S22 and S21, S12; displayed and save results\n- Low power consumption, 1.5A @ 5 V DC\n- SMA connectors for better isolation\n- User friendly interface for PC: Windows\n- Integrated Smith chart in software\n- Export data in several formats – PNG, CSV, S2P.\n- Import saved data in several format-CSV, S2P.\n\nKey Features\nOpen-source hardware and software: Full access to design files, FPGA code,\n- firmware, and PC GUI applications for Windows, Linux, and macOS. Dynamic Range: typically, over 95 dB for frequencies up to 3 GHz and greater\n- than 50 dB up to 6 GHz. The device uses a 16-bit ADC with an ultra-low noise power supply design, achieving effective dynamics up to 100 dB in ideal conditions. However, performance decreases beyond 3 GHz, with isolation dropping to about 50 dB at 6 GHz, and below 1 MHz the effective dynamic range reduces to approximately 70 dB at 100 kHz. Wide frequency range: Measures from 100 kHz to 6 GHz.\n- Full 2-port VNA: Capable of measuring all S-parameters—S11, S21, S12, S22—\n- for reflection and transmission characteristics. High speed and resolution: Over 10,000 dual-port point measurements per\n- second, effective dynamic range up to 100 dB Three simultaneous ADCs and FPGA: Uses high-performance 16-bit ADCs and\n- an onboard FPGA for real-time data acquisition and signal processing. Basic spectrum analyzer and signal generator capability: Although designed\n- as a VNA, the architecture allows for basic two-channel spectrum analysis and CW (continuous wave) signal generation. Low power and portable: Powered via standard 5V USB-C or DC, with compact\n- design. Lab-grade measurement features: Upgraded PCB design for improved high\n- frequency port matching and port isolation, especially at S12 port. Cross-platform support: LibreVNA-GUI software available for all major operating\n- systems; supports firmware and software updates via USB connection. Comprehensive calibration kit included: Typically ships with open, short, load,\n- and adapter standards for accurate calibration Inbuilt impedance matching network calculator into the software.\n- Can be used as Signal generator and Spectrum analyzer with inbuilt tracking\n- generator. File Import/Export: can save files in JPG, S2P, and CSV format. can import saved\n- files and see results."
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "Measurement of single port DUT eg. WIRE DIPOLE Antenna characteristics like Return loss S11, VSWR, Impedance, Inductance, Capacitance, Quality-factor, group delay, and Bandwidth.",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Antenna characteristics likeMeasurement of Return loss, VSWR, Impedance, Inductance, Capacitance, Quality-factor, group delay, and Bandwidth of WIRE DIPOLE Antenna at center frequency of around 2.4GHz.\n- Study of Basic Antenna characteristics."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "MEASUREMENT OF ANTENNA PARAMETERS USING VNA\n\nA. SET UP & PROCEDURE: Using Vector Network Analyzer\nMeasurement of Return loss, VSWR, Impedance, Inductance, Capacitance, Quality-factor, group delay, and Bandwidth:\n\n1. Connect the USB cable type A to the PC and Type C to the VNA to give the power supply to the VNA.\n2. Open the VNA GUI software.\n3. Connect 50ohm standard coaxial cable to the ports of the Vector Network Analyzer and perform the calibration described in Calibration experiment 1.\n4. Perform the VNA calibration for the following settings before starting with the experiments and observations\n\nFrequency range : 100MHz to 1.5GHz\n- No. of points : 501\n- Power Level : 0dBm or below\n- To change the frequency and other parameters, go to window→Preference"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_032.webp",
+                "imageFiles": [
+                  "images/exp3/fig_032.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "A window will open like below figure. Here you can change the initial settings for the VNA before performing calibration."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp3/fig_033.webp",
+                "imageFiles": [
+                  "images/exp3/fig_033.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "Fill the desired parameters like frequency range, stimulus power level as 0dBm or below, no. of points and IF frequency.\nClick Apply and then OK\nIMPORTANT: If for any reason any of the above settings or hardware connection are changed while performing the experiments, calibration should be performed again for the new settings or the data displayed may not be reliable."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp3/fig_034.webp",
+                "imageFiles": [
+                  "images/exp3/fig_034.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "5. Connect port 1 of the VNA to the single port DUT that is WIRE DIPOLE Antenna.\n6. The plots on the screen will be smith chart of S11 and S22 and the 2D plot is for S21 and S12. See the VNA PC interface S11 plot (Note: when you connect port 2 of the VNA to the DUT then see S22 plot).\n7. Click RUN/STOP, you can disable other parameters measurement by clicking on run/stop arrow on left top corner.\n8. To add S11 on 2D plot, right click the mouse and add the desired parameter from the list of magnitude.\n9. Add marker and move it to the resonance frequency (CF) and observe the plot of smith chart which will give very low return loss, impedance of around 50-ohm, VSWR around 1, and reflection around 0 at CF. Write your observation in discussion section.\n10. Double click on individual plot and see in expanded single plot."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp3/fig_035.webp",
+                "imageFiles": [
+                  "images/exp3/fig_035.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp3/fig_036.webp",
+                "imageFiles": [
+                  "images/exp3/fig_036.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_010",
+                "type": "text",
+                "order": 10,
+                "text": "11. To see the phase, right click mouse and add S11 from below list in 2D plot."
+              },
+              {
+                "id": "procedure_011",
+                "type": "image",
+                "order": 11,
+                "imageFile": "images/exp3/fig_037.webp",
+                "imageFiles": [
+                  "images/exp3/fig_037.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_012",
+                "type": "text",
+                "order": 12,
+                "text": "12. From the phase plot, you can observe that at CF the phase will be positive (A negative phase implies that the reflection is predominantly due to Capacitive reactance similarly a positive phase implies that the reflection is predominantly due to Inductive reactance).\n13. Also, you will observe that the impedance is complex with real part as positive and around 50-ohm and imaginary as positive small value implies that the impedance is inductive giving phase as positive.\n\nCalculation: For an open-ended wire dipole modeled as two open-circuited λ/4 transmission-line sections, the input reactance is capacitive (Im{Zin} < 0) when each arm length l < λ/4, and becomes inductive (Im{Zin} > 0) when l > λ/4, crossing resonance (Im{Zin} ≈ 0) near l ≈ λ/4 per arm (total ≈ λ/2)"
+              },
+              {
+                "id": "procedure_013",
+                "type": "image",
+                "order": 13,
+                "imageFile": "images/exp3/fig_038.webp",
+                "imageFiles": [
+                  "images/exp3/fig_038.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_014",
+                "type": "text",
+                "order": 14,
+                "text": "when load is open circuited.\n\nMeasure the length of the dipole manual using the scale and calculate the resonance frequency using the formula,"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "List of equipment needed for performing the experiments"
+              },
+              {
+                "id": "equipments_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "DUT, Equipment and Accessories",
+                  "Model Name",
+                  "Quantity"
+                ],
+                "rows": [
+                  [
+                    "WIRE DIPOLE Antenna",
+                    "",
+                    "1"
+                  ],
+                  [
+                    "Vector Network Analyzer",
+                    "VNA",
+                    "1"
+                  ],
+                  [
+                    "SMA Coaxial Cable",
+                    "Standard 50-ohm ss405 SMA Male to SMA male",
+                    "1"
+                  ],
+                  [
+                    "Calibration Kit – short, open, Load Through",
+                    "Standard 50-ohm connectors",
+                    "1 2"
+                  ],
+                  [
+                    "USB A to USB C type cable",
+                    "",
+                    "1"
+                  ]
+                ]
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "7\n\n2\nKey features\n8\n\n9 3\nExperiment 1\nVNA Calibration\n21 4\nExperiment 2\nMeasurement of multi-port devices characteristics\n37 5\nExperiment 3\nMeasurement of single port devices characteristics\n\n44 6\nExperiment 4\nMeasurement of RMSA antenna characteristics\n50 3\nExperiment 5\nMeasurement of antenna characteristics for 2 *1 patch\nantenna\n\nTechnical Specifications for VNA\n\n- Frequency range 100KHz-6GHz.\n- Full 2-port Calibration using open-short-load and through for accurate results.\n- Range of Z from 30 to 60 ohm\n- Two ports VNA with S11, S22 and S21, S12; displayed and save results\n- Low power consumption, 1.5A @ 5 V DC\n- SMA connectors for better isolation\n- User friendly interface for PC: Windows\n- Integrated Smith chart in software\n- Export data in several formats – PNG, CSV, S2P.\n- Import saved data in several format-CSV, S2P.\n\nKey Features\nOpen-source hardware and software: Full access to design files, FPGA code,\n- firmware, and PC GUI applications for Windows, Linux, and macOS. Dynamic Range: typically, over 95 dB for frequencies up to 3 GHz and greater\n- than 50 dB up to 6 GHz. The device uses a 16-bit ADC with an ultra-low noise power supply design, achieving effective dynamics up to 100 dB in ideal conditions. However, performance decreases beyond 3 GHz, with isolation dropping to about 50 dB at 6 GHz, and below 1 MHz the effective dynamic range reduces to approximately 70 dB at 100 kHz. Wide frequency range: Measures from 100 kHz to 6 GHz.\n- Full 2-port VNA: Capable of measuring all S-parameters—S11, S21, S12, S22—\n- for reflection and transmission characteristics. High speed and resolution: Over 10,000 dual-port point measurements per\n- second, effective dynamic range up to 100 dB Three simultaneous ADCs and FPGA: Uses high-performance 16-bit ADCs and\n- an onboard FPGA for real-time data acquisition and signal processing. Basic spectrum analyzer and signal generator capability: Although designed\n- as a VNA, the architecture allows for basic two-channel spectrum analysis and CW (continuous wave) signal generation. Low power and portable: Powered via standard 5V USB-C or DC, with compact\n- design. Lab-grade measurement features: Upgraded PCB design for improved high\n- frequency port matching and port isolation, especially at S12 port. Cross-platform support: LibreVNA-GUI software available for all major operating\n- systems; supports firmware and software updates via USB connection. Comprehensive calibration kit included: Typically ships with open, short, load,\n- and adapter standards for accurate calibration Inbuilt impedance matching network calculator into the software.\n- Can be used as Signal generator and Spectrum analyzer with inbuilt tracking\n- generator. File Import/Export: can save files in JPG, S2P, and CSV format. can import saved\n- files and see results."
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "Measurement of Planar RMSA Antenna characteristics like Return loss S11, VSWR, Impedance, Inductance, Capacitance, Quality-factor, group delay, and Bandwidth.",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Antenna characteristics likeMeasurement of Return loss, VSWR, Impedance, Inductance, Capacitance, Quality-factor, group delay, and Bandwidth of PLANAR RMSA Antenna at center frequency of around 2.4GHz.\n- Study of Basic Antenna characteristics."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "MEASUREMENT OF ANTENNA PARAMETERS USING VNA B. SET UP & PROCEDURE: Using Vector Network Analyzer\nMeasurement of Return loss, VSWR, Impedance, Inductance, Capacitance, Quality-factor, group delay, and Bandwidth:\n\n1. Connect the USB cable type A to the PC and Type C to the VNA to give the power supply to the VNA.\n2. Open the VNA GUI software.\n3. Connect 50ohm standard coaxial cable to the ports of the Vector Network Analyzer and perform the calibration described in Calibration experiment 1.\n4. Perform the VNA calibration for the following settings before starting with the experiments and observations\n\nFrequency range : 2GHz to 3GHz\n- No. of points : 501\n- Power Level : 0dBm or below\n- To change the frequency and other parameters, go to window→Preference"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_039.webp",
+                "imageFiles": [
+                  "images/exp4/fig_039.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "A window will open like below figure. Here you can change the initial settings for the VNA before performing calibration."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp4/fig_040.webp",
+                "imageFiles": [
+                  "images/exp4/fig_040.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "Fill the desired parameters like frequency range, stimulus power level as 0dBm or below, no. of points and IF frequency.\nClick Apply and then OK\nIMPORTANT: If for any reason any of the above settings or hardware connection are changed while performing the experiments, calibration should be performed again for the new settings or the data displayed may not be reliable."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp4/fig_041.webp",
+                "imageFiles": [
+                  "images/exp4/fig_041.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "5. Connect port 1 of the VNA to the single port DUT that is PLANAR RMSA Antenna.\n6. The plots on the screen will be smith chart of S11 and S22 and the 2D plot is for S21 and S12. See the VNA PC interface S11 plot (Note: when you connect port 2 of the VNA to the DUT then see S22 plot).\n7. Click RUN/STOP, you can disable other parameters measurement by clicking on run/stop arrow on left top corner.\n8. To add S11 on 2D plot, right click the mouse and add the desired parameter from the list of magnitude.\n9. Add marker and move it to the resonance frequency (CF) and observe the plot of smith chart which will give very low return loss, impedance of around 50-ohm, VSWR around 1, and reflection around 0 at CF. Write your observation in discussion section.\n10. Double clicks on individual plot and save it for the later references."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp4/fig_042.webp",
+                "imageFiles": [
+                  "images/exp4/fig_042.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp4/fig_043.webp",
+                "imageFiles": [
+                  "images/exp4/fig_043.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_010",
+                "type": "text",
+                "order": 10,
+                "text": "11. To see the phase, right click mouse and add S11 from below list in 2D plot."
+              },
+              {
+                "id": "procedure_011",
+                "type": "image",
+                "order": 11,
+                "imageFile": "images/exp4/fig_044.webp",
+                "imageFiles": [
+                  "images/exp4/fig_044.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_012",
+                "type": "text",
+                "order": 12,
+                "text": "12. From the phase plot, you can observe that at CF the phase will be negative (A negative phase implies that the reflection is predominantly due to Capacitive reactance similarly a positive phase implies that the reflection is predominantly due to Inductive reactance).\n13. Also, you will observe that the impedance is complex with real part as positive and around 50-ohm and imaginary as negative small value implies that the impedance is capacitive giving phase as negative."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "List of equipment needed for performing the experiments"
+              },
+              {
+                "id": "equipments_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "DUT, Equipment and Accessories",
+                  "Model Name",
+                  "Quantity"
+                ],
+                "rows": [
+                  [
+                    "PLANAR RMSA Antenna",
+                    "",
+                    "1"
+                  ],
+                  [
+                    "Vector Network Analyzer",
+                    "VNA",
+                    "1"
+                  ],
+                  [
+                    "SMA Coaxial Cable",
+                    "Standard 50-ohm ss405 SMA Male to SMA male",
+                    "1"
+                  ],
+                  [
+                    "Calibration Kit – short, open, Load Through",
+                    "Standard 50-ohm connectors",
+                    "1 2"
+                  ],
+                  [
+                    "USB A to USB C type cable",
+                    "",
+                    "1"
+                  ]
+                ]
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "7\n\n2\nKey features\n8\n\n9 3\nExperiment 1\nVNA Calibration\n21 4\nExperiment 2\nMeasurement of multi-port devices characteristics\n37 5\nExperiment 3\nMeasurement of single port devices characteristics\n\n44 6\nExperiment 4\nMeasurement of RMSA antenna characteristics\n50 3\nExperiment 5\nMeasurement of antenna characteristics for 2 *1 patch\nantenna\n\nTechnical Specifications for VNA\n\n- Frequency range 100KHz-6GHz.\n- Full 2-port Calibration using open-short-load and through for accurate results.\n- Range of Z from 30 to 60 ohm\n- Two ports VNA with S11, S22 and S21, S12; displayed and save results\n- Low power consumption, 1.5A @ 5 V DC\n- SMA connectors for better isolation\n- User friendly interface for PC: Windows\n- Integrated Smith chart in software\n- Export data in several formats – PNG, CSV, S2P.\n- Import saved data in several format-CSV, S2P.\n\nKey Features\nOpen-source hardware and software: Full access to design files, FPGA code,\n- firmware, and PC GUI applications for Windows, Linux, and macOS. Dynamic Range: typically, over 95 dB for frequencies up to 3 GHz and greater\n- than 50 dB up to 6 GHz. The device uses a 16-bit ADC with an ultra-low noise power supply design, achieving effective dynamics up to 100 dB in ideal conditions. However, performance decreases beyond 3 GHz, with isolation dropping to about 50 dB at 6 GHz, and below 1 MHz the effective dynamic range reduces to approximately 70 dB at 100 kHz. Wide frequency range: Measures from 100 kHz to 6 GHz.\n- Full 2-port VNA: Capable of measuring all S-parameters—S11, S21, S12, S22—\n- for reflection and transmission characteristics. High speed and resolution: Over 10,000 dual-port point measurements per\n- second, effective dynamic range up to 100 dB Three simultaneous ADCs and FPGA: Uses high-performance 16-bit ADCs and\n- an onboard FPGA for real-time data acquisition and signal processing. Basic spectrum analyzer and signal generator capability: Although designed\n- as a VNA, the architecture allows for basic two-channel spectrum analysis and CW (continuous wave) signal generation. Low power and portable: Powered via standard 5V USB-C or DC, with compact\n- design. Lab-grade measurement features: Upgraded PCB design for improved high\n- frequency port matching and port isolation, especially at S12 port. Cross-platform support: LibreVNA-GUI software available for all major operating\n- systems; supports firmware and software updates via USB connection. Comprehensive calibration kit included: Typically ships with open, short, load,\n- and adapter standards for accurate calibration Inbuilt impedance matching network calculator into the software.\n- Can be used as Signal generator and Spectrum analyzer with inbuilt tracking\n- generator. File Import/Export: can save files in JPG, S2P, and CSV format. can import saved\n- files and see results."
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "Measurement of Planar 2×1 Patch Antenna characteristics like Return loss S11, VSWR, Impedance, Inductance, Capacitance, Quality-factor, group delay, and Bandwidth.",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Study of Basic Antenna characteristics.\n- Antenna characteristics likeMeasurement of Return loss, VSWR, Impedance, Inductance, Capacitance, Quality-factor, group delay, and Bandwidth of PLANAR 2×1 Patch Antenna at center frequency of around 2.4GHz."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "MEASUREMENT OF ANTENNA PARAMETERS USING VNA\n\nA. SET UP & PROCEDURE: Using Vector Network Analyzer\nMeasurement of Return loss S11, VSWR, Impedance, Inductance, Capacitance, Quality-factor, group delay, and Bandwidth:\n\n1. Connect the USB cable type A to the PC and Type C to the VNA to give the power supply to the VNA.\n2. Open the VNA GUI software.\n3. Connect 50ohm standard coaxial cable to the ports of the Vector Network Analyzer and perform the calibration described in Calibration experiment 1.\n4. Perform the VNA calibration for the following settings before starting with the experiments and observations\n\nFrequency range : 2GHz to 3GHz\n- No. of points : 501\n- Power Level : 0dBm or below\n- To change the frequency and other parameters, go to window→Preferences"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_045.webp",
+                "imageFiles": [
+                  "images/exp5/fig_045.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "A window will open like below figure. Here you can change the initial settings for the VNA before performing calibration."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp5/fig_046.webp",
+                "imageFiles": [
+                  "images/exp5/fig_046.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "Fill the required parameters that is frequency range, stimulus power level as 0dBm or below, no. of points and IF frequency.\nClick Apply and then OK\nIMPORTANT: If for any reason any of the above settings or hardware connection are changed while performing the experiments, calibration should be performed again for the new settings or the data displayed may not be reliable."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp5/fig_047.webp",
+                "imageFiles": [
+                  "images/exp5/fig_047.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "5. Connect port 1 of the VNA to the single port DUT that is PLANAR 2×1 Patch Antenna.\n6. The plots on the screen will be smith chart of S11 and S22 and the 2D plot is for S21 and S12. See the VNA PC interface S11 plot (Note: when you connect port 2 of the VNA to the DUT then see S22 plot).\n7. Click RUN/STOP, you can disable other parameters measurement by clicking on run/stop arrow on left top corner.\n8. To add S11 on 2D plot, right click the mouse and add the desired parameter from the list of magnitude.\n9. Add marker and move it to the center frequency (CF) and observe the plot of smith chart which will give very low return loss, impedance of around 50-ohm, VSWR around 1, and reflection around 0 at CF. Write your observation in discussion section.\n10. Double clicks on individual plot to see its zoom form and save it for the later references."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp5/fig_048.webp",
+                "imageFiles": [
+                  "images/exp5/fig_048.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp5/fig_049.webp",
+                "imageFiles": [
+                  "images/exp5/fig_049.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_010",
+                "type": "text",
+                "order": 10,
+                "text": "11. To see the phase, right click mouse and add S11 from below list in 2D plot."
+              },
+              {
+                "id": "procedure_011",
+                "type": "image",
+                "order": 11,
+                "imageFile": "images/exp5/fig_050.webp",
+                "imageFiles": [
+                  "images/exp5/fig_050.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_012",
+                "type": "text",
+                "order": 12,
+                "text": "12. From the phase plot, you can observe that at CF the phase will be around -90 degrees (A negative phase implies that the reflection is predominantly due to Capacitive reactance similarly a positive phase implies that the reflection is predominantly due to Inductive reactance).\n13. Also, you will observe that the impedance is complex with real part as positive and around 50-ohm and imaginary as negative small value implies that the impedance is capacitive giving phase as negative."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "List of equipment needed for performing the experiments"
+              },
+              {
+                "id": "equipments_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "DUT, Equipment and Accessories",
+                  "Model Name",
+                  "Quantity"
+                ],
+                "rows": [
+                  [
+                    "2×1 Patch Antenna",
+                    "",
+                    "1"
+                  ],
+                  [
+                    "Vector Network Analyzer",
+                    "VNA",
+                    "1"
+                  ],
+                  [
+                    "SMA Coaxial Cable",
+                    "Standard 50-ohm ss405 SMA Male to SMA male",
+                    "1"
+                  ],
+                  [
+                    "Calibration Kit – short, open, Load Through",
+                    "Standard 50-ohm connectors",
+                    "1 2"
+                  ],
+                  [
+                    "USB A to USB C type cable",
+                    "",
+                    "1"
+                  ]
+                ]
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "7\n\n2\nKey features\n8\n\n9 3\nExperiment 1\nVNA Calibration\n21 4\nExperiment 2\nMeasurement of multi-port devices characteristics\n37 5\nExperiment 3\nMeasurement of single port devices characteristics\n\n44 6\nExperiment 4\nMeasurement of RMSA antenna characteristics\n50 3\nExperiment 5\nMeasurement of antenna characteristics for 2 *1 patch\nantenna\n\nTechnical Specifications for VNA\n\n- Frequency range 100KHz-6GHz.\n- Full 2-port Calibration using open-short-load and through for accurate results.\n- Range of Z from 30 to 60 ohm\n- Two ports VNA with S11, S22 and S21, S12; displayed and save results\n- Low power consumption, 1.5A @ 5 V DC\n- SMA connectors for better isolation\n- User friendly interface for PC: Windows\n- Integrated Smith chart in software\n- Export data in several formats – PNG, CSV, S2P.\n- Import saved data in several format-CSV, S2P.\n\nKey Features\nOpen-source hardware and software: Full access to design files, FPGA code,\n- firmware, and PC GUI applications for Windows, Linux, and macOS. Dynamic Range: typically, over 95 dB for frequencies up to 3 GHz and greater\n- than 50 dB up to 6 GHz. The device uses a 16-bit ADC with an ultra-low noise power supply design, achieving effective dynamics up to 100 dB in ideal conditions. However, performance decreases beyond 3 GHz, with isolation dropping to about 50 dB at 6 GHz, and below 1 MHz the effective dynamic range reduces to approximately 70 dB at 100 kHz. Wide frequency range: Measures from 100 kHz to 6 GHz.\n- Full 2-port VNA: Capable of measuring all S-parameters—S11, S21, S12, S22—\n- for reflection and transmission characteristics. High speed and resolution: Over 10,000 dual-port point measurements per\n- second, effective dynamic range up to 100 dB Three simultaneous ADCs and FPGA: Uses high-performance 16-bit ADCs and\n- an onboard FPGA for real-time data acquisition and signal processing. Basic spectrum analyzer and signal generator capability: Although designed\n- as a VNA, the architecture allows for basic two-channel spectrum analysis and CW (continuous wave) signal generation. Low power and portable: Powered via standard 5V USB-C or DC, with compact\n- design. Lab-grade measurement features: Upgraded PCB design for improved high\n- frequency port matching and port isolation, especially at S12 port. Cross-platform support: LibreVNA-GUI software available for all major operating\n- systems; supports firmware and software updates via USB connection. Comprehensive calibration kit included: Typically ships with open, short, load,\n- and adapter standards for accurate calibration Inbuilt impedance matching network calculator into the software.\n- Can be used as Signal generator and Spectrum analyzer with inbuilt tracking\n- generator. File Import/Export: can save files in JPG, S2P, and CSV format. can import saved\n- files and see results."
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

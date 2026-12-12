@@ -1,0 +1,1297 @@
+{
+  "manuals": {
+    "fol-m-gp": {
+      "manualId": "fol-m-gp",
+      "productId": "fol-m-gp",
+      "categoryId": "fiber-optics",
+      "productName": "FOL-M-GP: Fiber Optic Trainer Kit for Glass and Plastic Fiber",
+      "categoryName": "Fiber Optics",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/FIBER OPTIC/FOL-M-GP_VER-26.0/FOL-M-GP_VER 26.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "A) Plot the V-I characteristics for 1310nm Laser source for the CW. B) Plot the V-I characteristics for 660nm LED source for the CW. C) Plot the I-P characteristics for 1310nm Laser source for the CW.",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study and plot the V-I characteristics for 1310nm Laser source for the CW"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) V-I characteristics for 1310nm Laser source\n\n- Refer to fig 1a and carry out the connections.\n- Make sure that the power supply of FOL-M-GP is off.\n- Keep Intensity Control pot POT1 fully anticlockwise.\n- Keep jumper J6 to VI/IP.\n- Connect voltmeter between jumpers JP2 with respective polarity, which indicates voltage across the laser.\n- Connect voltmeter between jumpers JP4 with respective polarity, which indicates current through LASER in terms of voltage.\n\nNote: by referring schematic given above, for current measurement, we are actually measuring the voltage across 1E resistor and by using OHMs law V=IR, we can directly get current flowing through laser.\nE.g. if the voltmeter reads 50mV then it corresponds to 50 mA current.\n\n- Turn the Intensity Control pot slightly in the clockwise direction.\n\n- Record the current in mA and the corresponding voltage in volts.\n- Repeat the procedure for current readings up to the 45mA.\n- Plot the graph for Current (mA) vs Voltage (V).\n- Find out the Threshold Current (Ith) in mA from the I-V graph."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Laser Sr No:"
+              },
+              {
+                "id": "observation_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_002.webp",
+                "imageFiles": [
+                  "images/exp1/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp1/fig_003.webp",
+                "imageFiles": [
+                  "images/exp1/fig_003.webp"
+                ],
+                "caption": "FIG 1B EXPERIMENTAL SETUP FOR VI CHARACTERISTIC OF 660nm LED."
+              },
+              {
+                "id": "observation_004",
+                "type": "text",
+                "order": 4,
+                "text": "B) V-I characteristics for 660nm LED source\n\n- Refer to fig 1b and carry out the connections.\n- Make sure that the power supply of FOL-M-GP is off.\n- Keep Intensity Control pot POT2 fully anticlockwise.\n- Keep jumper J6 to VI/IP.\n- Keep jumper JP6 and JP8 to analog position and JP7 to digital position.\n- Connect voltmeter between jumpers JP3 with respective polarity, which indicates voltage across the LED.\n- Connect ammeter between jumpers JP5 with respective polarity, which indicates current through LED.\n- Turn the Intensity Control pot slightly in the clockwise direction\n- Record the current in mA and the corresponding voltage in volts.\n- Repeat the procedure for current readings up to the mA.\n- Plot the graph for Current (mA) VS Voltage (v)."
+              },
+              {
+                "id": "observation_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp1/fig_004.webp",
+                "imageFiles": [
+                  "images/exp1/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp1/fig_005.webp",
+                "imageFiles": [
+                  "images/exp1/fig_005.webp"
+                ],
+                "caption": "FIG 1C EXPERIMENTAL SETUP FOR I-P CHARACTERISTIC OF LASER DIODE."
+              },
+              {
+                "id": "observation_007",
+                "type": "text",
+                "order": 7,
+                "text": "C) I-P characteristics for 1310nm Laser source\n\n- Refer to fig 1C and carry out the connections\n- Make sure that the power supply of FOL-M-GP is off.\n- Keep Intensity Control pot POT1 fully anticlockwise.\n- Keep jumper J6 to VI/IP.\n- Connect voltmeter between jumpers JP2 with respective polarity, which indicates voltage across the laser.\n- Connect voltmeter between jumpers JP4 with respective polarity, which indicates current through LASER in terms of voltage.\n\nNote: by referring schematic given above, for current measurement, we are actually measuring the voltage across 1E resistor and by using OHMs law V=IR, we can directly get current flowing through laser.\nE.g. if the voltmeter reads 50mV then it corresponds to 50 mA current.\n\n- Connect Laser output to optical power meter using 1 meter single mode patch chord provided. Keep wavelength setting of power meter to 1310nm.\n- Turn the Intensity Control pot slightly in the clockwise direction\n\n- Record the current in mA and the corresponding power in Watts.\n- Repeat the procedure for current readings up to the 45mA.\n- Plot the graph for Current (mA) VS Power (W).\n- Find out the Threshold Current (Ith) in mA from the I-P graph after which laser enter into lasing action.\n\nLaser Sr No:"
+              },
+              {
+                "id": "observation_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp1/fig_006.webp",
+                "imageFiles": [
+                  "images/exp1/fig_006.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- FOL-M-GP.\n- Power supply.\n- Voltmeters/ DMM.\n- Optical power meter.\n- 1 meter single mode fiber Patch chord.\n- Jumper to Crocodile Links."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Source 1\nType\n: Laser\nCentral wavelength\n: 1310nm\nSpectral width\n: 1nm\nOutput power\n: 1.5mW\nThreshold Current\n: 15mA Max\nForward Current\n: 85mA Max\nFeedback\n: Built-in InGaAs monitor detector Receptacle Housing\n: SC\n\nSource 2\nType\n: LED red visible\nCentral wavelength\n: 660nm\nSpectral Width\n: 25nm\nOutput Power\n: 200µW@If = 10mA Forward Current\n: 50mA Max\nReceptacle Housing\n: “Connector-less” Style package\n\nDetector 1\nType\n: InGaAs PIN photo diode Spectral Bandwidth\n: 1250nm ~ 1600nm Responsivity\n: 0.9 A/W @ 10µW of 1310nm Bandwidth\n: 1.5 GHz\nReturn loss\n: 14dB\nReverse voltage, VR\n: 30V (Maximum)\nReverse current, IR\n: 500µA Max.\n\nDetector 2\nType\n: Silicon PIN photo transistor Spectral bandwidth\n: 400nm ~ 1100nm Max. Photo sensitivity λ\n: 850nm\nResponsivity\n: 0.8 mA / 10µW VCE = 5V Rise and fall time\n: 20ms\n\nFiber cable:\nType\n: Glass fiber single & multimode Core diameter\n: 62.5 and 9μm\nClad diameter\n: 125μm\nPrimary coating diameter : 250μm\nTotal outer diameter\n: 2.2mm\nNumber of fibers\n: 02\n\nLength of fiber\n: 01 meter each Type\n: plastic optical cable, step index, multimode Core refractive index-n1 : 1.492 Clad refractive index-n2\n: 1.406 Numerical aperture\n: 0.50\nAcceptance angle\n: 60º\nFiber diameter\n: 1000microns Outer diameter\n: 2.2mm"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "To study and measure the Responsivity and frequency response of detector.",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) Measure the Responsivity of the pin photo diode.\nB) Plot the frequency response of pin photo transistor with different values of load."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp2/fig_007.webp",
+                "imageFiles": [
+                  "images/exp2/fig_007.webp"
+                ],
+                "caption": "FIG 2A EXPERIMENTAL SETUP FOR MEASUREMENT OF RESPONSIVITY OF PHOTO DIODE."
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "A) Responsivity of PIN photo diode\n1. To perform this experiment a stable reference source of light at about 1310nm is required.\n2. The 1310 nm laser current can be set by a potentiometer POT1. By referring experimental procedure A) connect the voltmeters to observe the voltage across and current flowing through Laser.\n3. Keep the jumper JP9 to RESP. position\n4. Connect voltmeter between J1 with proper polarity.\n5. Connect power supply to the FOL-M-GP trainer and switch it ON.\n6. Connect Laser to the optical power meter using the fiber patch chord provided and adjust the optical power to 10µW. while adjusting this make sure that laser must be in lasing mode( use 10dB attenuator to reduce the power to 10µW.)\n7. Note down the exact optical power for reference. Ensure that fiber optic power meter is set for operation of 1310nm, by pressing the λ key.\n8. The optical power level set is now the reference power for rest of the exercise and should not be altered again. Make sure also that the fiber is not under\n\nstress or tightly wound when taking the reference reading as this could make the reference setting invalid.\n9. Connect laser source which is set at 10 µW to D3 using patch chord provided.\n10. The current in the Photo detector can be measured by connecting a voltmeter across load resistor POT3 using J1.\n11. Note down the voltmeter reading (which is generally in mV range). Convert this voltage reading to current using ohms law. In our case R = 100KE.\n12. Now set the o/p power to 20 µW, 30 µW, 40µW & 50 µW and repeat the procedure from 9 to 11\n13. Verify the Responsivity of the photo diode with datasheet."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Case I) I/p power 10 µW @1310 laser\nVoltage across POT3 =_____V\nBy ohms law current I = ______I\nResponsivity of detector @10 µW = ______ A/W\n\nCase II) I/p power 20 µW @1310 laser\nVoltage across POT3 =_____V\nBy ohms law current I = ______I\nResponsivity of detector @10 µW = ______ A/W\n\nCase III) I/p power 30 µW @1310 laser\nVoltage across POT3 =_____V\nBy ohms law current I = ______I\nResponsivity of detector @10 µW = ______ A/W\n\nCase IV) I/p power 40 µW @1310 laser\nVoltage across POT3 =_____V\nBy ohms law current I = ______I\nResponsivity of detector @10 µW = ______ A/W\n\nCase V) I/p power 50 µW @1310 laser\nVoltage across POT3 =_____V\nBy ohms law current I = ______I\nResponsivity of detector @10 µW = ______ A/W"
+              },
+              {
+                "id": "observation_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_008.webp",
+                "imageFiles": [
+                  "images/exp2/fig_008.webp"
+                ],
+                "caption": "FIG 2B EXPERIMENTAL SETUP FOR STUDYING FREQUENCY RESPONSE OF DETECTOR"
+              },
+              {
+                "id": "observation_003",
+                "type": "text",
+                "order": 3,
+                "text": "B) Frequency response of PIN photo transistor.\n1. Do the experimental setup as shown in Fig. 2B.\n2. APPLY 1 KHz, 1Vp-p sine wave from function generator to IN2 post.\n3. Short jumpers JP6, JP7 and JP8 to analog position.\n4. Connect Optical O/P of LED D2 to photo transistor D4 using 1 meter plastic fiber patch chord provided.\n5. Connect DMM between J1 with proper polarity and keep it on resistance / Ohm mode. Now set the resistance of Load D4 to 500E and remove the DMM from J1\n6. Connect power supply to the FOL-M-GP trainer and switch it ON.\n7. Now observe the output at DET2 OUT post, and set it to 1Vp-p using intensity control POT2.\n\n8. Now vary the frequency from function generator and find out the bandwidth at same setting. Note down the readings.\n9. Switch off the power supply and repeat the procedure from 5 to 8 for different load values.\n10. By observing the reading we conclude that the response of detector depends on load.\n\nCase I) Resistance of load POT4 = 500E\nObserved bandwidth = _____KHz.\n\nCase II) Resistance of load POT4 = 1KE\nObserved bandwidth = _____KHz.\n\nCase III) Resistance of load POT4 = 1.5KE\nObserved bandwidth = _____KHz."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- FOL-M-GP.\n- Power supply.\n- Voltmeters/ DMM.\n- Optical power meter.\n- 1-meter single mode fiber Patch chord.\n- 1 meter plastic fiber.\n- Connecting Links."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Source 1\nType\n: Laser\nCentral wavelength\n: 1310nm\nSpectral width\n: 1nm\nOutput power\n: 1.5mW\nThreshold Current\n: 15mA Max\nForward Current\n: 85mA Max\nFeedback\n: Built-in InGaAs monitor detector Receptacle Housing\n: SC\n\nSource 2\nType\n: LED red visible\nCentral wavelength\n: 660nm\nSpectral Width\n: 25nm\nOutput Power\n: 200µW@If = 10mA Forward Current\n: 50mA Max\nReceptacle Housing\n: “Connector-less” Style package\n\nDetector 1\nType\n: InGaAs PIN photo diode Spectral Bandwidth\n: 1250nm ~ 1600nm Responsivity\n: 0.9 A/W @ 10µW of 1310nm Bandwidth\n: 1.5 GHz\nReturn loss\n: 14dB\nReverse voltage, VR\n: 30V (Maximum)\nReverse current, IR\n: 500µA Max.\n\nDetector 2\nType\n: Silicon PIN photo transistor Spectral bandwidth\n: 400nm ~ 1100nm Max. Photo sensitivity λ\n: 850nm\nResponsivity\n: 0.8 mA / 10µW VCE = 5V Rise and fall time\n: 20ms\n\nFiber cable:\nType\n: Glass fiber single & multimode Core diameter\n: 62.5 and 9μm\nClad diameter\n: 125μm\nPrimary coating diameter : 250μm\nTotal outer diameter\n: 2.2mm\nNumber of fibers\n: 02\n\nLength of fiber\n: 01 meter each Type\n: plastic optical cable, step index, multimode Core refractive index-n1 : 1.492 Clad refractive index-n2\n: 1.406 Numerical aperture\n: 0.50\nAcceptance angle\n: 60º\nFiber diameter\n: 1000microns Outer diameter\n: 2.2mm"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "Analog Signal transmission for 660nm LED Source.",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To study the Analog Signal transmission for 660nm LED Source."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp3/fig_009.webp",
+                "imageFiles": [
+                  "images/exp3/fig_009.webp"
+                ],
+                "caption": "FIG 3 EXPERIMENTAL SETUP FOR ANALOG SIGNAL TRANSMISSION"
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Refer to fig 3 and carry out the connections\n- Keep Intensity Control pot POT2 fully anticlockwise.\n- Keep jumper JP6, JP7 and JP8 to analog mode.\n- Make sure that the power supply of FOL-M-GP is off.\n- Apply 1Vp-p sine wave of frequency 1 KHz from function generator to the IN2 post of analog buffer.\n- Connect Optical O/P of LED D2 to photo transistor D4 using 1 meter plastic fiber patch chord provided.\n- Vary the Intensity control Pot POT2 and observe the detected signal at DET2 OUT post.\n- Go on increasing the Function Generator sine wave frequency in steps of 1 KHz and observe the Detected Signal.\n- Note down the Frequency for the Function Generator sine wave at which the Detected Signal O/P. to get the undistorted detected signal adjust load using POT 4."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp3/fig_010.webp",
+                "imageFiles": [
+                  "images/exp3/fig_010.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_002",
+                "type": "text",
+                "order": 2,
+                "text": "CH1: input signal from Function generator. CH2: detected signal through fiber optic link."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- FOL-M-GP.\n- Power supply.\n- 1 meter plastic fiber patch chord.\n- Function generator.\n- DSO.\n- Connecting Links."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Source 1\nType\n: Laser\nCentral wavelength\n: 1310nm\nSpectral width\n: 1nm\nOutput power\n: 1.5mW\nThreshold Current\n: 15mA Max\nForward Current\n: 85mA Max\nFeedback\n: Built-in InGaAs monitor detector Receptacle Housing\n: SC\n\nSource 2\nType\n: LED red visible\nCentral wavelength\n: 660nm\nSpectral Width\n: 25nm\nOutput Power\n: 200µW@If = 10mA Forward Current\n: 50mA Max\nReceptacle Housing\n: “Connector-less” Style package\n\nDetector 1\nType\n: InGaAs PIN photo diode Spectral Bandwidth\n: 1250nm ~ 1600nm Responsivity\n: 0.9 A/W @ 10µW of 1310nm Bandwidth\n: 1.5 GHz\nReturn loss\n: 14dB\nReverse voltage, VR\n: 30V (Maximum)\nReverse current, IR\n: 500µA Max.\n\nDetector 2\nType\n: Silicon PIN photo transistor Spectral bandwidth\n: 400nm ~ 1100nm Max. Photo sensitivity λ\n: 850nm\nResponsivity\n: 0.8 mA / 10µW VCE = 5V Rise and fall time\n: 20ms\n\nFiber cable:\nType\n: Glass fiber single & multimode Core diameter\n: 62.5 and 9μm\nClad diameter\n: 125μm\nPrimary coating diameter : 250μm\nTotal outer diameter\n: 2.2mm\nNumber of fibers\n: 02\n\nLength of fiber\n: 01 meter each Type\n: plastic optical cable, step index, multimode Core refractive index-n1 : 1.492 Clad refractive index-n2\n: 1.406 Numerical aperture\n: 0.50\nAcceptance angle\n: 60º\nFiber diameter\n: 1000microns Outer diameter\n: 2.2mm"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "Digital Signal transmission using 1310nm LASER and 660nm LED Source.",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) To study the digital Signal transmission using 1310nm LASER\nB) To study the digital Signal transmission using 660nm LED Source."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp4/fig_011.webp",
+                "imageFiles": [
+                  "images/exp4/fig_011.webp"
+                ],
+                "caption": "FIG 4A EXPERIMENTAL SETUP FOR DIGITAL SIGNAL TRANSMISSION USING LASER"
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "A) Digital Signal transmission using 1310nm LASER and InGaAs photo detector.\n\n- Refer to fig 4a and carry out the connections\n- Keep Intensity Control pot POT1 fully anticlockwise.\n- Keep jumper J6 and JP9 to TTL mode.\n- Connect the power supply of FOL-M-GP and switch it ON.\n- Apply TTL signal of frequency 1 KHz from function generator to the IN1 post of Digital buffer.\n- Connect Optical O/P of Laser D1 to photo diode D3 using 1 meter single mode glass fiber patch chord provided.\n- Vary the Intensity control Pot POT1 and observe the detected signal at DET1 OUT post.\n- Go on increasing the Function Generator TTL frequency in steps of 1 KHz and observe the Detected Signal.\n- To get the undistorted detected signal adjust load using POT 3."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp4/fig_012.webp",
+                "imageFiles": [
+                  "images/exp4/fig_012.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_002",
+                "type": "text",
+                "order": 2,
+                "text": "CH1: Input signal from Function generator CH2: Detected signal through fiber optic link"
+              },
+              {
+                "id": "observation_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp4/fig_013.webp",
+                "imageFiles": [
+                  "images/exp4/fig_013.webp"
+                ],
+                "caption": "FIG 4B EXPERIMENTAL SETUP FOR DIGITAL SIGNAL TRANSMISSION USING LED"
+              },
+              {
+                "id": "observation_004",
+                "type": "text",
+                "order": 4,
+                "text": "B) Digital Signal transmission using 660nm LED and PIN photo transistor.\n\n- Refer to fig 4b and carry out the connections\n- Keep Intensity Control pot POT2 fully anticlockwise.\n- Keep jumper J6 to TTL mode.\n- Keep jumper JP6, JP7 and JP8 to Digital mode.\n- Connect the power supply of FOL-M-GP and switch it ON.\n- Apply TTL signal of frequency 1 KHz from function generator to the IN1 post of Digital buffer.\n- Connect Optical O/P of LED D2 to photo transistor D4 using 1 meter plastic fiber patch chord provided.\n- Vary the Intensity control Pot POT2 and observe the detected signal at DET2 OUT post.\n- Go on increasing the Function Generator TTL frequency in steps of 1 KHz and observe the Detected Signal.\n- To get the undistorted detected signal adjust load using POT 4."
+              },
+              {
+                "id": "observation_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp4/fig_014.webp",
+                "imageFiles": [
+                  "images/exp4/fig_014.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_006",
+                "type": "text",
+                "order": 6,
+                "text": "CH1: Input signal from Function generator. CH2: Detected signal through fiber optic link."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- FOL-M-GP\n- Power supply\n- 1 meter plastic fiber\n- 1 meter single mode glass fiber patch chord\n- Function generator\n- DSO\n- Connecting Links"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Source 1\nType\n: Laser\nCentral wavelength\n: 1310nm\nSpectral width\n: 1nm\nOutput power\n: 1.5mW\nThreshold Current\n: 15mA Max\nForward Current\n: 85mA Max\nFeedback\n: Built-in InGaAs monitor detector Receptacle Housing\n: SC\n\nSource 2\nType\n: LED red visible\nCentral wavelength\n: 660nm\nSpectral Width\n: 25nm\nOutput Power\n: 200µW@If = 10mA Forward Current\n: 50mA Max\nReceptacle Housing\n: “Connector-less” Style package\n\nDetector 1\nType\n: InGaAs PIN photo diode Spectral Bandwidth\n: 1250nm ~ 1600nm Responsivity\n: 0.9 A/W @ 10µW of 1310nm Bandwidth\n: 1.5 GHz\nReturn loss\n: 14dB\nReverse voltage, VR\n: 30V (Maximum)\nReverse current, IR\n: 500µA Max.\n\nDetector 2\nType\n: Silicon PIN photo transistor Spectral bandwidth\n: 400nm ~ 1100nm Max. Photo sensitivity λ\n: 850nm\nResponsivity\n: 0.8 mA / 10µW VCE = 5V Rise and fall time\n: 20ms\n\nFiber cable:\nType\n: Glass fiber single & multimode Core diameter\n: 62.5 and 9μm\nClad diameter\n: 125μm\nPrimary coating diameter : 250μm\nTotal outer diameter\n: 2.2mm\nNumber of fibers\n: 02\n\nLength of fiber\n: 01 meter each Type\n: plastic optical cable, step index, multimode Core refractive index-n1 : 1.492 Clad refractive index-n2\n: 1.406 Numerical aperture\n: 0.50\nAcceptance angle\n: 60º\nFiber diameter\n: 1000microns Outer diameter\n: 2.2mm"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "Study of Numerical Aperture of Optical Fiber.",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to measure the numerical aperture of the plastic Fiber provided with the kit using 660nm wavelength LED."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Numerical aperture refers to the maximum angle at the light incident on the fiber end is totally internally reflected and is transmitted properly along the Fiber. The cone formed by the rotations of this angle along the axis of the Fiber is the cone of acceptance of the Fiber. The light ray should strike the fiber end within its cone of acceptance; else it is refracted out of the fiber core.\n\nConsideration in a Measurement\n- It is very important that the source should be properly aligned with the cable & the distance from the launched point & the cable be properly selected to ensure that the maximum amount of Optical Power is transferred to the cable.\n- This experiment is best performed in a less illuminated room."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp5/fig_015.webp",
+                "imageFiles": [
+                  "images/exp5/fig_015.webp"
+                ],
+                "caption": "FIG.5 EXPERIMENTAL SETUP FOR NUMERICAL APERTURE MEASUREMENT."
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Make connections as shown in FIG5.Connect the power supply with proper polarity to FOL-M-GP Kit. While connecting this, ensure that the power supply is OFF.\n- Keep Intensity control pot POT2towards minimumposition.\n- Keep jumpers JP6, JP7 and JP8 to analog mode.\n- Switch ON the power supply.\n\n- Slightly unscrew the cap of SFH756V (660nm). Do not remove the cap from the connector. Once the cap is loosened, insert the 1 Meter Fiber into the cap. Now tighten the cap by screwing it back.\n- Insert the other end of the Fiber into the numerical aperture measurement jig. Adjust the fiber such that its cut face is perpendicular to the axis of the Fiber.\n- Keep the distance of about 5mm between the fiber tip and the screen. Gently tighten the screw and thus fix the fiber in the place.\n- Increase the intensity pot POT2 to get bright red light circular patch.\n- Now observe the illuminated circular patch of light on the screen.\n- Measure exactly the distance d and also the vertical and horizontal diameters MR and PN as indicated in the FIG 5.\n- Mean radius is calculated using the following formula r = (MR+PN)/4\n- Find the numerical aperture of the Fiber using the formula\n\nNA = sinθmax = r / d² + r²\n\nWhere θmax is the maximum angle at which the light incident is properly transmitted through the fiber."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- FOL-M-GP.\n- Power supply.\n- 1 meter plastic fiber.\n- NA Jig."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Source 1\nType\n: Laser\nCentral wavelength\n: 1310nm\nSpectral width\n: 1nm\nOutput power\n: 1.5mW\nThreshold Current\n: 15mA Max\nForward Current\n: 85mA Max\nFeedback\n: Built-in InGaAs monitor detector Receptacle Housing\n: SC\n\nSource 2\nType\n: LED red visible\nCentral wavelength\n: 660nm\nSpectral Width\n: 25nm\nOutput Power\n: 200µW@If = 10mA Forward Current\n: 50mA Max\nReceptacle Housing\n: “Connector-less” Style package\n\nDetector 1\nType\n: InGaAs PIN photo diode Spectral Bandwidth\n: 1250nm ~ 1600nm Responsivity\n: 0.9 A/W @ 10µW of 1310nm Bandwidth\n: 1.5 GHz\nReturn loss\n: 14dB\nReverse voltage, VR\n: 30V (Maximum)\nReverse current, IR\n: 500µA Max.\n\nDetector 2\nType\n: Silicon PIN photo transistor Spectral bandwidth\n: 400nm ~ 1100nm Max. Photo sensitivity λ\n: 850nm\nResponsivity\n: 0.8 mA / 10µW VCE = 5V Rise and fall time\n: 20ms\n\nFiber cable:\nType\n: Glass fiber single & multimode Core diameter\n: 62.5 and 9μm\nClad diameter\n: 125μm\nPrimary coating diameter : 250μm\nTotal outer diameter\n: 2.2mm\nNumber of fibers\n: 02\n\nLength of fiber\n: 01 meter each Type\n: plastic optical cable, step index, multimode Core refractive index-n1 : 1.492 Clad refractive index-n2\n: 1.406 Numerical aperture\n: 0.50\nAcceptance angle\n: 60º\nFiber diameter\n: 1000microns Outer diameter\n: 2.2mm"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp6",
+          "experimentNumber": "Experiment 6",
+          "title": "Study of Losses in Optical Fiber. A. Measurement of Propagation loss. B. Measurement of Bending loss",
+          "displayOrder": 6,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "The objective of this experiment is to measure propagation loss & bending losses for two different wavelengths in plastic Fiber provided with the kit."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Optical Fibers are available in different variety of materials. These materials are usually selected by taking into account their absorption characteristics for different wavelengths of light. In case of Optical Fiber, since the signal is transmitted in the form of light, which is completely different in nature as that of electrons, one has to consider the interaction of matter the radiation to study the losses in fiber.\nLosses are introduced in fiber due to various reasons. As light propagates from one end of Fiber to another end, part of it is absorbed in the material exhibiting absorption loss. Also part of the light is reflected back or in some other directions from the impurity particles present in the material contributing to the loss of the signal at the other end of the Fiber. In general terms it is known as propagation loss. Plastic Fibers have higher loss of the order of 180 dB/Km\nWhenever the condition for angle of incidence of the incident lights is violated the losses are introduced due to refraction of light. This occurs when fiber is subjected to bending. Lower the radius of curvature more is the loss. Other losses are due to the coupling of Fiber at LED & photo detector ends."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp6/fig_016.webp",
+                "imageFiles": [
+                  "images/exp6/fig_016.webp"
+                ],
+                "caption": "FIG 6 EXPERIMENTAL SETUP FOR PROPAGATION LOSS MEASUREMENT"
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp6/fig_017.webp",
+                "imageFiles": [
+                  "images/exp6/fig_017.webp"
+                ],
+                "caption": "FIG 6.1 FIBER BENDING FOR LOSS MEASUREMENT"
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Refer to fig 6 and carry out the connections\n- Keep Intensity Control pot POT2 fully anticlockwise.\n- Keep jumper JP6, JP7 and JP8 to analog mode.\n- Connect the power supply with proper polarity to FOL-M-GP Kit.\n- Apply 2Vp-p sine wave of frequency 1 KHz from function generator to the IN2 post of analog buffer.\n- Slightly unscrew the cap of diode D2, SFH756V (660nm). Do not remove the cap from the connector. Once the cap is loosened, insert the 1 Meter Fiber into the cap. Now tighten the cap by screwing it back.\n- Connect the other end of the Fiber to detector D4, SFH350V (Photo Transistor Detector) very carefully as per the instructions in above step.\n- Observe the detected signal at post DET2 OUTon oscilloscope. Adjust Intensity control pot POT2 Optical Power control potentiometer so that you receive signal of 2Vpp amplitude.\n- Measure the peak value of the received signal at DET2 OUT post. Let this value be V1.\n- Now replace 1 meter Fiber by 3 Meter Fiber between same LED and Detector. Do not disturb any settings. Again take the peak voltage reading and let it be V2.\n- If is the attenuation of the Fiber then we have. αdB = (10/L1-L2) log10 (V2/V1) Where α = dB / Km, L1 = Fiber Length for V1 L2 = Fiber Length for V2\n\nThis is for peak wavelength of 660nm\n\nMeasurement of Bending Losses\n- Set up the 660 nm analog link using 1-meter fiber as per procedure above.\n- Bend the Fiber in a loop. (As shown in FIG. 6.1) measure the amplitude of the received signal.\n- Keep reducing the diameter of bend to about 2 cm & take corresponding out voltage readings. (Do not reduce loop diameter less than 1 cm).\n- Plot a graph of the received signal amplitude versus the loop diameter."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- FOL-M-GP.\n- Power supply.\n- 1 meter and 3 meter plastic fiber.\n- DSO.\n- Function generator.\n- Connecting Links."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Source 1\nType\n: Laser\nCentral wavelength\n: 1310nm\nSpectral width\n: 1nm\nOutput power\n: 1.5mW\nThreshold Current\n: 15mA Max\nForward Current\n: 85mA Max\nFeedback\n: Built-in InGaAs monitor detector Receptacle Housing\n: SC\n\nSource 2\nType\n: LED red visible\nCentral wavelength\n: 660nm\nSpectral Width\n: 25nm\nOutput Power\n: 200µW@If = 10mA Forward Current\n: 50mA Max\nReceptacle Housing\n: “Connector-less” Style package\n\nDetector 1\nType\n: InGaAs PIN photo diode Spectral Bandwidth\n: 1250nm ~ 1600nm Responsivity\n: 0.9 A/W @ 10µW of 1310nm Bandwidth\n: 1.5 GHz\nReturn loss\n: 14dB\nReverse voltage, VR\n: 30V (Maximum)\nReverse current, IR\n: 500µA Max.\n\nDetector 2\nType\n: Silicon PIN photo transistor Spectral bandwidth\n: 400nm ~ 1100nm Max. Photo sensitivity λ\n: 850nm\nResponsivity\n: 0.8 mA / 10µW VCE = 5V Rise and fall time\n: 20ms\n\nFiber cable:\nType\n: Glass fiber single & multimode Core diameter\n: 62.5 and 9μm\nClad diameter\n: 125μm\nPrimary coating diameter : 250μm\nTotal outer diameter\n: 2.2mm\nNumber of fibers\n: 02\n\nLength of fiber\n: 01 meter each Type\n: plastic optical cable, step index, multimode Core refractive index-n1 : 1.492 Clad refractive index-n2\n: 1.406 Numerical aperture\n: 0.50\nAcceptance angle\n: 60º\nFiber diameter\n: 1000microns Outer diameter\n: 2.2mm"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp7",
+          "experimentNumber": "Experiment 7",
+          "title": "To estimate the bandwidth of given fiber link.",
+          "displayOrder": 7,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To estimate bandwidth of link using\nA) EYE pattern method.\nB) Rise time calculation of the link."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "The eye-pattern technique is a simple but powerful measurement method for assessing the data-handling ability of a digital transmission system. This method has been used extensively for evaluating the performance of wire systems and can also be applied to optical fiber data links. The eye-pattern measurements are made in the time domain and allow the effects of waveform distortion to be shown immediately on an oscilloscope. An eye-pattern can be observed with the basic equipment shown in Fig.7. The output from a pseudorandom data pattern generator is applied to the vertical input of an oscilloscope and the data rate is used to trigger the horizontal sweep. This results in the type of pattern, which is called the eye pattern because the display shape resembles a human eye. To see how the display pattern is formed, consider the eight possible 4-bit-long NRZ combinations. When these sixteen combinations are superimposed simultaneously, an eye pattern is formed.\nTo measure system performance with the eye-pattern method, a variety of word patterns should be provided. A convenient approach is to generate a random data signal, because this is the characteristic of data streams found in practice. This type of signal generates ones and zeros at a uniform rate but in a random manner. A variety of pseudorandom\n\npattern generators are available for this purpose. The word pseudorandom means that the generated combination or sequence of ones and zeros will eventually repeat but that it is sufficiently random for test purposes. A pseudorandom bit sequence comprises four different 2-bit-long combinations, eight different 3-bit-long combinations, sixteen different 4-bit-long combinations and so on (that is, sequences of different N-bit-long combinations) up to a limit set by the instrument. After this limit has been generated, the data sequence will repeat.\nA great deal of system performance information can be deduced from the eye-pattern display. To interpret the eye pattern, follow the procedure ahead."
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp7/fig_018.webp",
+                "imageFiles": [
+                  "images/exp7/fig_018.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Make connections as shown in fig.7. Connect the power supply with proper polarity to FOL-M-GP Kit. While connecting this, ensure that the power supply is OFF.\n- Keep switch SW2 as shown in fig 7 to generate PRBS signal.\n- Keep the jumper setting as shown in fig 7.\n- Keep the switch SW1 at fiber optic detector D3 to EYE position.\n- Select PRBS generator clock at 32 KHz by keeping jumper CLKat first position.\n- Keep Jumper J6towards TTLposition.\n- Switch ON the power supply.\n- Select PRBS generator clock at 32 KHz by keeping CLK jumper at firstposition.\n- Switch ON the power supply.\n- Connect the post DATA OUT of PRBS Generator to the IN1post of digital buffer.\n- Connect laser output of D1 to detector D3 using 1 meter single mode patch chord provided.\n- Connect PRBS CLKof PRBS Generator to EXT. TRIG.Of oscilloscope.\n- Connect detected signal DET1 OUT to vertical channel Y input of oscilloscope. Then observe EYE PATTERN by selecting EXT. TRIG KNOB on oscilloscope. Observe the Eye pattern for different clock frequencies. As clock frequency increases the EYE opening becomes smaller."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp7/fig_019.webp",
+                "imageFiles": [
+                  "images/exp7/fig_019.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- FOL-M-GP.\n- Power supply.\n- 1 meter glass fiber.\n- DSO.\n- Function Generator.\n- Connecting Links."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Source 1\nType\n: Laser\nCentral wavelength\n: 1310nm\nSpectral width\n: 1nm\nOutput power\n: 1.5mW\nThreshold Current\n: 15mA Max\nForward Current\n: 85mA Max\nFeedback\n: Built-in InGaAs monitor detector Receptacle Housing\n: SC\n\nSource 2\nType\n: LED red visible\nCentral wavelength\n: 660nm\nSpectral Width\n: 25nm\nOutput Power\n: 200µW@If = 10mA Forward Current\n: 50mA Max\nReceptacle Housing\n: “Connector-less” Style package\n\nDetector 1\nType\n: InGaAs PIN photo diode Spectral Bandwidth\n: 1250nm ~ 1600nm Responsivity\n: 0.9 A/W @ 10µW of 1310nm Bandwidth\n: 1.5 GHz\nReturn loss\n: 14dB\nReverse voltage, VR\n: 30V (Maximum)\nReverse current, IR\n: 500µA Max.\n\nDetector 2\nType\n: Silicon PIN photo transistor Spectral bandwidth\n: 400nm ~ 1100nm Max. Photo sensitivity λ\n: 850nm\nResponsivity\n: 0.8 mA / 10µW VCE = 5V Rise and fall time\n: 20ms\n\nFiber cable:\nType\n: Glass fiber single & multimode Core diameter\n: 62.5 and 9μm\nClad diameter\n: 125μm\nPrimary coating diameter : 250μm\nTotal outer diameter\n: 2.2mm\nNumber of fibers\n: 02\n\nLength of fiber\n: 01 meter each Type\n: plastic optical cable, step index, multimode Core refractive index-n1 : 1.492 Clad refractive index-n2\n: 1.406 Numerical aperture\n: 0.50\nAcceptance angle\n: 60º\nFiber diameter\n: 1000microns Outer diameter\n: 2.2mm"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp8",
+          "experimentNumber": "Experiment 8",
+          "title": "To study and measurement of BER.",
+          "displayOrder": 8,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Measurement of BER using 1310nm LASER."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Bit Error Rate\nIn telecommunication transmission, the bit error rate (BER) is a Ratio of bits that have errors relative to the total number of bits received in a transmission. The BER is an indication of how often a packet or other data unit has to be retransmitted because of an error. Too high BER may indicate that a slower data rate would actually improve overall transmission time for a given amount of transmitted data since the BER might be reduced, lowering the number of packets that had to be resent.\n\nMeasuring Bit Error Rate\nA BERT (bit error rate tester) is a procedure or device that measures the BER\nFor a given transmission. The BER or quality of the digital link is calculated from the number of bits received in error divided by the number of bits transmitted.\n\nBER= (Bits in Error) / (Total bits transmitted)\n\nUsing a bench test setup, this is easily measured by means of a comparator in which the transmitted bits are matched in an XOR gate with the received bits.\nFig shows the schematic of the device used for the following measurements."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp8/fig_021.webp",
+                "imageFiles": [
+                  "images/exp8/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "If the bits are alike at the XOR gate input, when clocked in from the D flip flop, the output is low. If they are different, the XOR output goes high, causing an event count. The event counter can be set for various time periods. In general, the longer the time period, the more accurate is the count.\n\nA random character generator and white noise source should be used for these measurements.\nThe number of bit errors is dependent upon the amount of noise entering the system. White noise or background noise has an average or RMS value that is exceeded periodically by peaks that rise many times that level. These peaks exist only for a very short period of time. When the peak equals or exceeds the signal level, that is noise energy = bit energy, there is a 50/50 chance of error. The peak time periods can be calculated statistically from the error function.\nIn Link-B, PRBS sequence is generated by using a 4-bit right shift register whose feedback is completed by the EX-OR gate.\nLet initially 1001 be the 4-bit switch setting on the SW7.\n\nClock States\nD1\nD2\nD3\nD4 A\nB C 1\n1\n0\n0\n1 1 2\n1\n1\n0\n0 0 3\n0\n1\n1\n0 1 4\n1\n0\n1\n1 0 5\n0\n1\n0\n1 1 6\n1\n0\n1\n0 1 7\n1\n1\n0\n1 1 8\n1\n1\n1\n0 1 9\n1\n1\n1\n1 0 10\n0\n1\n1\n1 0 11\n0\n0\n1\n1 0 12\n0\n0\n0\n1 1 13\n1\n0\n0\n0 0 14\n0\n1\n0\n0 0 15\n0\n0\n1\n0 1 16\n1\n0\n0\n1 1\n\nThus the sequence repeats constantly with a period corresponding to 16 clock states. Length of sequence = 2⁴ =16\nNow the Pseudo Random Sequence pattern is C = 1010111100010011"
+              }
+            ],
+            "functionalBlock": [],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp8/fig_020.webp",
+                "imageFiles": [
+                  "images/exp8/fig_020.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Make connections as shown in fig.8. Connect the power supply with proper polarity to FOL-M-GP Kit. While connecting this, ensure that the power supply is OFF.\n- Keep switch SW2 as shown in fig 8 to generate PRBS signal.\n- Keep the jumper setting as shown in fig 8.\n- Keep the switch SW1 at fiber optic detector D3 to TTL position.\n- Select PRBS generator clock at 32 KHz by keeping jumper CLKat first position.\n- Keep Jumper J6towards TTLposition.\n- Switch ON the power supply.\n- Connect the post DATA OUT of PRBS Generator to the IN1post of Digital Buffer and also to the DATA IN post of BER COUNTER section\n- Connect laser output of D1 to detector D3 using 1 meter single mode patch chord provided.\n- Connect detected signal DET1 OUT to post IN3of Noise Source.\n- Connect post OUT3 of Noise Source to post RXDATA INof Bit Error Rate event counter.\n- Connect post PRBS CLKof PRBS Generator to post CLK INof BER counter.\n- Press Switch aboveIN1to start counter.\n- Vary pot POT5 for Noise Level to observe effect of noise level on the error count.\n\n- Observe the Error Count LEDs for the error count in received signal in time 10 seconds.\n\nBER Measurement\nAs per the definition the BER is a ratio of Errored bits (Eb) to total bits Transmitted (Tb) in a period of time t seconds.\ni.e. BER = Eb / Tb\nFor eg. In this experiment if PRBS data is transmitted at 32Kbits per second (i.e. jumper selection at 32 KHz) for a period of 10 seconds.\nSo total bits transmitted in 10 seconds (Tb) = 320Kbits.\nThe TTL OUT data & data with noise is fed to BER counter which compares the two data inputs at each clock input.\nThe counter displays the Error count (Eb) on LED in 10-bit binary form (e.g. 0000001010), which has to be converted in decimal form (it becomes 10) so the BER ratio then becomes BER = 10 / (320 x 10 E 3)\n= 0.00003125\ni.e. the channel Bit Error Rate ratio is 3.1x10E-5 ( 3 / 100000 ) or in other words we can say that out of 100000 bits transmitted through the channel the channel gives 3 bits in error.\n\nDATASHEET Plastic Fiber Optic Transmitter Diode Plastic Connector Housing\nSFH756 SFH756V Features\n- 2.2 mm Aperture holds Standard 1000 Micron Plastic Fiber\n- No Fiber Stripping Required\n- Good Linearity (Forward current > 2 mA)\n- Molded Microlens for Efficient Coupling\n\nPlastic Connector Housing\n- Mounting Screw Attached to the Connector\n- Interference Free Transmission from light-Tight Housing\n- Transmitter and Receiver can be flexibly positioned\n- No Cross Talk\n- Auto insertable and Wave solderable\n- Supplied in Tubes\n\nApplications\n- Household Electronics"
+              },
+              {
+                "id": "procedure_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp8/fig_022.webp",
+                "imageFiles": [
+                  "images/exp8/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_004",
+                "type": "table",
+                "order": 4,
+                "columns": [
+                  "Type",
+                  "Ordering Code"
+                ],
+                "rows": [
+                  [
+                    "SFH756",
+                    "Q62702-P1716"
+                  ],
+                  [
+                    "SFH756V",
+                    "Q62702-P1715"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "SFH756 SFH756V Technical Data\n\nAbsolute Maximum Ratings"
+              },
+              {
+                "id": "procedure_006",
+                "type": "table",
+                "order": 6,
+                "columns": [
+                  "Parameter",
+                  "Symbol",
+                  "Limit Values",
+                  "",
+                  "Unit"
+                ],
+                "rows": [
+                  [
+                    "",
+                    "",
+                    "min.",
+                    "max.",
+                    ""
+                  ],
+                  [
+                    "Operating Temperature Range",
+                    "TOP",
+                    "−40",
+                    "+85",
+                    "°C"
+                  ],
+                  [
+                    "Storage Temperature Range",
+                    "TSTG",
+                    "−40",
+                    "+100",
+                    "°C"
+                  ],
+                  [
+                    "Junction Temperature",
+                    "TJ",
+                    "",
+                    "100",
+                    "°C"
+                  ],
+                  [
+                    "Soldering Temperature (2 mm from case bottom, t ≤ 5 s)",
+                    "TS",
+                    "",
+                    "260",
+                    "°C"
+                  ],
+                  [
+                    "Reverse Voltage",
+                    "VR",
+                    "",
+                    "3",
+                    "V"
+                  ],
+                  [
+                    "Forward Current",
+                    "IF",
+                    "",
+                    "50",
+                    "mA"
+                  ],
+                  [
+                    "Surge Current (t ≤ 10 µs, D = 0)",
+                    "IFSM",
+                    "",
+                    "1",
+                    "A"
+                  ],
+                  [
+                    "Power Dissipation",
+                    "PTOT",
+                    "",
+                    "120",
+                    "mW"
+                  ],
+                  [
+                    "Thermal Resistance, Junction/Air",
+                    "RthJA",
+                    "",
+                    "450",
+                    "K/W"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "3-19\n\nSFH756\nSFH756V\nTechnical Data\nCharacteristics (T_A = 25°C)"
+              },
+              {
+                "id": "procedure_008",
+                "type": "table",
+                "order": 8,
+                "columns": [
+                  "Parameter",
+                  "Symbol",
+                  "Value",
+                  "Unit"
+                ],
+                "rows": [
+                  [
+                    "Peak Wavelength",
+                    "λPeak",
+                    "660",
+                    "nm"
+                  ],
+                  [
+                    "Spectral Bandwidth",
+                    "Δλ",
+                    "25",
+                    "nm"
+                  ],
+                  [
+                    "Switching Times (R_G = 50 Ω), I_F(LOW) = 0.1 mA, I_F(HIGH) = 50 mA) 10% to 90% 90% to 10%",
+                    "t_R t_F",
+                    "0.1 0.1",
+                    "µs"
+                  ],
+                  [
+                    "Capacitance (f = 1 MHz, V_R = 0 V)",
+                    "C_O",
+                    "30",
+                    "pF"
+                  ],
+                  [
+                    "Forward Voltage (I_F = 50 mA)",
+                    "V_F",
+                    "2.1 (≤ 2.8)",
+                    "V"
+                  ],
+                  [
+                    "Output Power Coupled Into Plastic Fiber (I_F = 10 mA)¹",
+                    "Φ_IN",
+                    "200 (≥ 100)",
+                    "µW"
+                  ],
+                  [
+                    "Temperature Coefficient Φ_IN",
+                    "TC_Φ",
+                    "−0.4",
+                    "%/K"
+                  ],
+                  [
+                    "Temperature Coefficient V_F",
+                    "TC_V",
+                    "−3",
+                    "mV/K"
+                  ],
+                  [
+                    "Temperature Coefficient λ_Peak",
+                    "TC_λ",
+                    "0.16",
+                    "nm/K"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "The output power coupled into plastic fiber is measured with a large area detector after a short fiber (about 30 cm). This value must not used for calculating the power budget for a fiber optic system with a long fiber because the numerical aperture of plastics fibers is decreasing on the first meters. Therefore the fiber seems to have compared with the specified value a higher attenuation on the first meters.\n\nSFH756 SFH756V Technical Data"
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp8/fig_023.webp",
+                "imageFiles": [
+                  "images/exp8/fig_023.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "SFH756 SFH756V Technical Data"
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp8/fig_024.webp",
+                "imageFiles": [
+                  "images/exp8/fig_024.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "SFH756 SFH756V Technical Data"
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp8/fig_025.webp",
+                "imageFiles": [
+                  "images/exp8/fig_025.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "Plastic Fiber Optic\nPhototransistor Detector\nPlastic Connector Housing\n\nSFH350 SFH350V\n\nFeatures"
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp8/fig_026.webp",
+                "imageFiles": [
+                  "images/exp8/fig_026.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "- 2.2 mm Aperture holds Standard 1000 Micron Plastic Fiber\n- No Fiber Stripping Required\n- Good Linearity\n- Sensitive in visible and near IR Range\n- Molded Microlens for Efficient Coupling\n\nPlastic Connector Housing\n- Mounting Screw Attached to the Connector\n- Interference Free Transmission from light-Tight Housing\n- Transmitter and Receiver can be flexibly positioned\n- No Cross Talk\n- Auto insertable and Wave solderable\n- Supplied in Tubes\n\nSFH350 SFH350V Technical Data\n\nAbsolute Maximum Ratings"
+              },
+              {
+                "id": "procedure_018",
+                "type": "table",
+                "order": 18,
+                "columns": [
+                  "Parameter",
+                  "Symbol",
+                  "Limit Values",
+                  "",
+                  "Unit"
+                ],
+                "rows": [
+                  [
+                    "",
+                    "",
+                    "min.",
+                    "max.",
+                    ""
+                  ],
+                  [
+                    "Operating Temperature Range",
+                    "T_OP",
+                    "-40",
+                    "+85",
+                    "°C"
+                  ],
+                  [
+                    "Storage Temperature Range",
+                    "T_STG",
+                    "-40",
+                    "+100",
+                    "°C"
+                  ],
+                  [
+                    "Soldering Temperature (2 mm from case bottom, t ≤ 5 s)",
+                    "T_S",
+                    "",
+                    "260",
+                    "°C"
+                  ],
+                  [
+                    "Collector- Emitter Voltage",
+                    "V_CE",
+                    "",
+                    "50",
+                    "V"
+                  ],
+                  [
+                    "Collector Current",
+                    "I_C",
+                    "",
+                    "50",
+                    "mA"
+                  ],
+                  [
+                    "Collector Peak Current (t ≤ 10 s)",
+                    "I_CP",
+                    "",
+                    "100",
+                    "mA"
+                  ],
+                  [
+                    "Emitter-Bias Voltage",
+                    "V_EB",
+                    "",
+                    "7",
+                    "V"
+                  ],
+                  [
+                    "Reverse Voltage",
+                    "V_R",
+                    "",
+                    "30",
+                    "V"
+                  ],
+                  [
+                    "Power Dissipation T_A = 25°C",
+                    "P_TOT",
+                    "",
+                    "200",
+                    "mW"
+                  ],
+                  [
+                    "Thermal Resistance, Junction/Air",
+                    "R_thJA",
+                    "",
+                    "375",
+                    "K/W"
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "SFH350 SFH350V Technical Data\n\nCharacteristics (T_A = 25°C)"
+              },
+              {
+                "id": "procedure_020",
+                "type": "table",
+                "order": 20,
+                "columns": [
+                  "Parameter",
+                  "Symbol",
+                  "Values",
+                  "",
+                  "",
+                  "Unit"
+                ],
+                "rows": [
+                  [
+                    "",
+                    "",
+                    "min.",
+                    "typ.",
+                    "max.",
+                    ""
+                  ],
+                  [
+                    "Maximum Photosensitivity Wavelength",
+                    "λSmax",
+                    "",
+                    "850",
+                    "",
+                    "nm"
+                  ],
+                  [
+                    "Photosensitivity Spectral Range (S = 10% Smax)",
+                    "λ",
+                    "400",
+                    "",
+                    "1100",
+                    "nm"
+                  ],
+                  [
+                    "Dark Current (V_R = 20 V)",
+                    "I_R",
+                    "",
+                    "1 (≤ 10)",
+                    "",
+                    "nA"
+                  ],
+                  [
+                    "Capacitance (f = 1 MHz, without light) (V_CE = 0 V) (V_CB = 0 V) (V_EB = 0 V)",
+                    "C_CE C_CB C_EB",
+                    "",
+                    "10.5 21.5 20.5",
+                    "",
+                    "pF"
+                  ],
+                  [
+                    "Rise and Fall Times of Photo Current (R_L = 1 kΩ, V_CE = 5 V, I_C = 1.0 mA, λ = 959 nm) 10% to 90% 90% to 10%",
+                    "t_R t_F",
+                    "",
+                    "20 20",
+                    "",
+                    "µs"
+                  ],
+                  [
+                    "Current Gain",
+                    "HFE",
+                    "",
+                    "500",
+                    "",
+                    ""
+                  ],
+                  [
+                    "Collector Dark Current (V_CE = 5 V)",
+                    "I_CE0",
+                    "",
+                    "2 (≤ 50)",
+                    "",
+                    "nA"
+                  ],
+                  [
+                    "Photo Current (V_CE = 5 V, Φ_IN = 10 µW coupled from the end of a plastic fiber, λ = 660 nm)",
+                    "I_CE",
+                    "",
+                    "0.8 (≥ 0.16)",
+                    "",
+                    "mA"
+                  ],
+                  [
+                    "Temperature Coefficient HFE",
+                    "TC_HFE",
+                    "",
+                    "0.55",
+                    "",
+                    "%/K"
+                  ],
+                  [
+                    "Temperature Coefficient I_CE λ = 560 to 660 nm",
+                    "TC_I",
+                    "",
+                    "0.34",
+                    "",
+                    "%/K"
+                  ],
+                  [
+                    "Temperature Coefficient I_CE",
+                    "",
+                    "",
+                    "0.49",
+                    "",
+                    ""
+                  ]
+                ]
+              },
+              {
+                "id": "procedure_021",
+                "type": "image",
+                "order": 21,
+                "imageFile": "images/exp8/fig_027.webp",
+                "imageFiles": [
+                  "images/exp8/fig_027.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_022",
+                "type": "text",
+                "order": 22,
+                "text": "SFH350 SFH350V Technical Data"
+              },
+              {
+                "id": "procedure_023",
+                "type": "image",
+                "order": 23,
+                "imageFile": "images/exp8/fig_028.webp",
+                "imageFiles": [
+                  "images/exp8/fig_028.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp8/fig_029.webp",
+                "imageFiles": [
+                  "images/exp8/fig_029.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- FOL-M-GP.\n- Power supply.\n- 1 meter glass fiber patch chord.\n- DSO.\n- Connecting Links."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Source 1\nType\n: Laser\nCentral wavelength\n: 1310nm\nSpectral width\n: 1nm\nOutput power\n: 1.5mW\nThreshold Current\n: 15mA Max\nForward Current\n: 85mA Max\nFeedback\n: Built-in InGaAs monitor detector Receptacle Housing\n: SC\n\nSource 2\nType\n: LED red visible\nCentral wavelength\n: 660nm\nSpectral Width\n: 25nm\nOutput Power\n: 200µW@If = 10mA Forward Current\n: 50mA Max\nReceptacle Housing\n: “Connector-less” Style package\n\nDetector 1\nType\n: InGaAs PIN photo diode Spectral Bandwidth\n: 1250nm ~ 1600nm Responsivity\n: 0.9 A/W @ 10µW of 1310nm Bandwidth\n: 1.5 GHz\nReturn loss\n: 14dB\nReverse voltage, VR\n: 30V (Maximum)\nReverse current, IR\n: 500µA Max.\n\nDetector 2\nType\n: Silicon PIN photo transistor Spectral bandwidth\n: 400nm ~ 1100nm Max. Photo sensitivity λ\n: 850nm\nResponsivity\n: 0.8 mA / 10µW VCE = 5V Rise and fall time\n: 20ms\n\nFiber cable:\nType\n: Glass fiber single & multimode Core diameter\n: 62.5 and 9μm\nClad diameter\n: 125μm\nPrimary coating diameter : 250μm\nTotal outer diameter\n: 2.2mm\nNumber of fibers\n: 02\n\nLength of fiber\n: 01 meter each Type\n: plastic optical cable, step index, multimode Core refractive index-n1 : 1.492 Clad refractive index-n2\n: 1.406 Numerical aperture\n: 0.50\nAcceptance angle\n: 60º\nFiber diameter\n: 1000microns Outer diameter\n: 2.2mm"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_001.webp",
+                  "imageFiles": [
+                    "images/general/fig_001.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

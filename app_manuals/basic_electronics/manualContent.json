@@ -1,0 +1,171 @@
+{
+  "manuals": {
+    "basic_electronics": {
+      "manualId": "basic_electronics",
+      "productId": "basic_electronics",
+      "categoryId": "basic-electronics",
+      "productName": "BEL-ADT: Analog And Digital Trainer Kit",
+      "categoryName": "Basic Electronics",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/BASIC ELECTRONICS/BEL-ADT_VER-26.0/BEL-ADT-VER 26.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "User Manual",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp1/fig_001.webp",
+                "imageFiles": [
+                  "images/exp1/fig_001.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_002",
+                "type": "text",
+                "order": 2,
+                "text": "BEL-ADT\n\nANALOG AND DIGITALTRAINER\n\nEXPERIMENTAL MANUAL\n\n…. A MESSAGE FROM"
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp1/fig_002.webp",
+                "imageFiles": [
+                  "images/exp1/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_004",
+                "type": "text",
+                "order": 4,
+                "text": "Today’s system designers are faced with tomorrow’s problems. Basic electronics is one of the important subject need to teach while learning electronics.\nIt is our vision to provide you with the product you need for training ensuring lasting reliability & quality.\n\nAKADEMIKA LAB SOLUTIONS\n\nUnit No 128/129, Hema Industries, Sarvodaya Nagar,\nIncome Tax Colony, Estate, Jogeshwari (E, Mumbai,\nMaharashtra 400060\n\nINDIA\nContact No.:+91-7447438443\nEmail: lab@akademika.in\nwww.akademika.in\n\n8\n\n4\nHow to operate the BEL-ADT board\n9\n\n5\nBEL-ADT Top Board 14\n12\n\nBEL-ADT is High-Level, High-Quality Analog-Digital Trainer kit. It combines all essential functions of Analog and Digital Experiment with removable breadboard, Includes DC power supply, Function Generator, Two Pulse Switches, 8 ohm 0.5W Speaker etc.\n\nAnalog signals equate levels of electric voltage or current to amounts of information by applying some rule. Consider for instance, an analog clock, where the passage of time is displayed as the motion of the clock hands. In electric signals, a certain amount of voltage corresponds directly to a measured physical phenomenon. For instance, on an accelerometer, the amount of acceleration, measured in g's will correspond directly to volts. So at one g, we have 1 volt output, at 2 g's we have 2 volts output, etc. Analog signals have an advantage that they can represent any fractional quantity, by outputting an equivalent fractional quantity of voltage or current. Put in a different manner an Analog signal is continuous in time and also continuous in value.\n\nDigital simply means represented by digits. Think about how many times each day you encounter analog values that are represented with digits. The temperature is 79.8 degrees. The speed limit is 45 miles per hour, etc. Not surprisingly, digital electronics represents values with digits.\n\nThe term digital is also used when referring to binary devices such as the circuitry that makes a calculator work, the microprocessor in a computer, and the BASIC Stamp microcontroller. It's true - they are all digital devices. Binary devices are digital devices using two digits, 0 and 1.\n\nHOW TO OPERATE THE BEL-ADT BOARD\n\n1) Power Supply Section\n\nBEL-ADT trainer kit provides on board power supply of following specifications.\nDC power supply.\nFixed DC Output\n:\n+5V, +12V, -5V and -12V, 500mA\nVariable DC Output :\nDual DC 0 to 30V positive and single 0 to 30V negative, 500mA.\nAC power supply : 5-0-5 and 12-0-12\n\nA) AC Power Supply\n\nHere 12-0-12 and 5-0-5 tabs of direct AC power supply are given. Step down transformer is used to convert AC230V to AC12V and 5V. User can directly uses the required AC power from these tabs using patch cord provided with the trainer kit.\n\nB) Fixed DC Power Supply\n\nHere +12V, GND, -12V and +5V, GND, -5V tabs of fixed DC power supply are given. Normal regulator IC’s are used to convert AC supply into required fixed DC power supply. Power ON LED shows the +5V supply is working fine. User can directly uses the required fixed DC power from these tabs using patch cord provided with the trainer kit.\n\nC) Variable DC Power Supply\n\nHere VR1 is a negative power supply, VR2 is positive power supply and VR3 is an isolated GND positive power supply. All of these power supplies vary from 0 to 30V. User can set the required output voltage at the output post of respective power supply by varying respective power supply. I.e. to set the VR1 for 8V then vary the VR1 POT in clockwise direction or anticlockwise direction to get the output =8V at VR1 output post. User can directly uses the required DC power from these tabs using patch cord provided with the trainer kit.\n\nNote: - All GND are same but VR3-GNDA is totally isolated from GND which is circuit gnd.\n\n2) Onboard Function Generator\n\nBEL-ADT trainer kit provides on board function generator of following specification.\n\nFunction generator\nWave forms : Sine, Triangular, square and TTL\nSine Wave : Frequency from 1 Hz to 1MHz in 5 steps and amplitude from 0 to 6Vp-p. Triangular Wave: Frequency from 1 Hz to 800 KHz in 5 steps and amplitude from 0 to 6Vpp.\nSquare Wave : Frequency from 1 Hz to 800 KHz in 5 steps and amplitude from 0 to 5V. TTL Wave : Frequency from 1 Hz to 1 MHz in 5 steps and fixed amplitude 5V.\n\nFunction Generator has a direct output tab for TTL, square wave and GND output. There is one tab which is common for sine and triangular wave. Slide switch W-SW is used to either\n\nselect Sine wave (keep left side) or Triangular wave (keep right side). User can set the frequency of wave form using “Frequency Range Select” switch and “Frequency” POT. Use “Frequency Range Select” switch in clock wise direction 5 steps to increase the frequency range. Use “Frequency” POT in anti-clock wise direction to increase the frequency. Use “Amplitude” POT in anti-clock wise direction to increase the amplitude of the selected frequency.\n\nUser can directly use the patch cord provided with the trainer kit for further connectivity.\n\n3) Pulse Input Generator\n\nBEL-ADT trainer kit provides on board pulse input generator of following specification. Specifications\nPush Buttons contain switches De-bouncer for eliminating the bounce caused by switch from “Open” to “Close” or from “Close” to “Open” position.\nWhen user press the switch then output pulses are present on respective output tabs. Switch A is used to create positive going pulse at A tab and negative going pulse at A_bar tab. Switch B is used to create positive going pulse at B tab and negative going pulse at B_bar tab. User can directly use the patch cord provided with the trainer kit for further connectivity.\n\n4) Digital Data Switch\n\nBEL-ADT trainer kit provides on board 16 digital inputs of following specification.\nSpecifications:-\n16 Toggle Switches and corresponding output point. When switch is set at “Down” position, the output is LOW level; contrarily, it is to be ‘High’ level while setting at “Up” position. User can directly use the patch cord provided with the trainer kit for further connectivity.\n\n5) Potentiometer Bank2\n\nBEL-ADT trainer kit provides on board potentiometers of following specification.\nSpecifications:-\nPotentiometers\nVariable Resistor POT-01\n:\n1KΩ\nVariable Resistor POT-02\n:\n10KΩ\nUser can directly use the patch cord provided with the trainer kit for further connectivity.\n\n6) 16 Led Output’s\n\nBEL-ADT trainer kit provides on board 16 LED’s for any analog light application or digital signal indication of following specification.\nSpecifications\nBEL-ADT board has separate 16-LED's input terminal. The LED will be lighted up when input is at “High level”, and it will be turned OFF when it is at “No Input’ or at “Low level”. User can directly use the patch cord provided with the trainer kit for further connectivity.\n\n7) Two Digit 7-Segment Display\n\nBEL-ADT trainer kit provides on board two 7 segment display of following specification. Specifications:-\nBCD to 7 segment decoder is used with 7 segment display. Use the following truth table of BCD to 7 segment decoder IC to justify the functionality of display.\n\nUser can directly use the patch cord provided with the trainer kit for further connectivity."
+              },
+              {
+                "id": "theory_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp1/fig_004.webp",
+                "imageFiles": [
+                  "images/exp1/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp1/fig_005.webp",
+                "imageFiles": [
+                  "images/exp1/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_007",
+                "type": "text",
+                "order": 7,
+                "text": "8) Channel Adaptor\n\nBEL-ADT trainer kit provides on board two 7 segment display of following specification. Specifications:-\n\nFour Channel Adaptors\nThe two banana sockets' and two BNC jacks' point tips are changeable. It is suitable for the trainer to be connected with peripherals. Using this adapter facility user can connect outside world devices like function generator and oscilloscope for testing purpose to BEL-ADT trainer kit.\nUser can directly use the patch cord provided with the trainer kit for further connectivity.\n\n9) Speaker\n\nBEL-ADT trainer kit provides on board one speaker of following specification.\nSpecifications:-\nOne 8Ω/0.5W speaker\nUsed for loading purpose or for audio signal testing purpose. User can directly use the patch cord provided with the trainer kit for further connectivity.\n\nBEL-ADT TOP BOARD\n\nBEL-ADT Top Board provides 4-ZIF sockets and bread board to build basic level circuit and test it."
+              },
+              {
+                "id": "theory_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp1/fig_006.webp",
+                "imageFiles": [
+                  "images/exp1/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_009",
+                "type": "text",
+                "order": 9,
+                "text": "1) ZIF Sockets 4 ZIF Sockets (40 pin-1 , 28 pin-2, 20 pin-1). User can insert any IC in the ZIF socket and test it using BEL-ADT board resources. User can directly use the patch cord provided with the trainer kit for further connectivity.\n2) Single Bread Board Interconnected with Tie points Nickel Plated Contact, fitted with all DIP sizes and all components with Lead and Solid Wire. It can be changed and replaced for different purpose and can be connected with demonstration panel. Therefore, it is very convenient for both teachers and students. One bread board (2 power + 2 sips) User can build the basic level circuit and test it using BEL-ADT broad resources."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp1/fig_003.webp",
+                "imageFiles": [
+                  "images/exp1/fig_003.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [],
+            "observation": [],
+            "equipments": [],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "5\n\n2\n\n- Power Supply\n\nDual DC 0 To 30v, 0 To 30v Variable Positive On-Board Power Supply.\n\nFixed DC -+5v and -+12v power supply.\n\nSingle Negative Variable 0-30v Fixed Power Supply.\n\n-5v-0-5v, +12v-0-12v AC Power Supply.\n\n- POT Bank Variable Potentiometer -2 (1k and 10k) Function Generator: Wave from Sine, Triangular, Square and TTL\n\nSine Wave: - Frequency from 1Hz to 1MHz in 5 Steps and Amplitude from 0 to 6Vp-P.\n\nTriangular Wave :- Frequency From 1hz To 800 KHZ In 5 Steps And Amplitude From 0 To 6Vp-P.\n\nSquare Wave: - Frequency from 1 Hz to 800 KHZ in 5 Steps and Amplitude from 0 to 5V.\n\nTTL Wave: - Frequency from 1 Hz to 1 MHZ in 5 Steps and Fixed Amplitude 5V.\n\n- Digital Input\n\n16 Digital Inputs Facility to Provide either Low or High Input (Slide Switch)\n\n- Two Single Stepping Inputs\n\nA and B with Inverting and Non-Inverting Polarities\n\n- Adapter\n\nBNC to BS2 = 2\n\nBanana CONNECTOR TO Bs2 = 2\n\n- Speaker\n\nOne 8 Ohm Speaker\n\nTwo Seven Segment Display\n\n16 LED Display\n\nOne Bread Board (2 Power + 2 Sips), 4 ZIF Socket (40 Pin-1, 28 Pin-2, 20 Pin-1)\n\n- Accessories\n\nQuantity BEL-ADT"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "Single Stand PCS2 links",
+                      "10"
+                    ],
+                    [
+                      "4",
+                      "EXPT Manual",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "Power Supply",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

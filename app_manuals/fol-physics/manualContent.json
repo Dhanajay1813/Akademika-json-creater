@@ -1,0 +1,1259 @@
+{
+  "manuals": {
+    "fol-physics": {
+      "manualId": "fol-physics",
+      "productId": "fol-physics",
+      "categoryId": "fiber-optics",
+      "productName": "FOL-PHYSICS: Physics of Fiber Optic Lab",
+      "categoryName": "Fiber Optics",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/FIBER OPTIC/FOL-PHYSICS_VER-26.0/FOL-PLYSICS.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "Mode Observation in Single Mode & Multimode Optical Fiber",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Single Mode Fiber\n\nIn fiber-optic communication, a single-mode optical fiber (SMF) is an optical fiber designed to carry only a single ray of light (mode). This ray of light often contains a variety of different wavelengths. Although the ray travels parallel to the length of the fiber, it is often called the transverse mode since its electromagnetic vibrations occur perpendicular (transverse) to the length of the fiber. Single-mode optical fibers are also called monomode optical fibers, single-mode optical waveguide.\n\nUnlike multi-mode optical fibers, single mode fibers do not exhibit dispersion resulting from multiple spatial modes. Single mode fibers are also better at retaining the fidelity of each light pulse over long distances than are multi-mode fibers. For these reasons, single-mode fibers can have a higher bandwidth than multi-mode fibers. Equipment for single mode fiber is more expensive than equipment for multi-mode optical fiber, but the single mode fiber itself is usually cheaper in bulk.\n\nA typical single mode optical fiber has a core diameter between 8 and 10 µm [1] and a cladding diameter of 125 µm; the wavelength of the light is 1310 or 1550 nm [2]. There are a number of special types of single-mode optical fiber which have been chemically or physically altered to give special properties, such as dispersion-shifted fiber and nonzero dispersion-shifted fiber. Data rates are limited by polarization mode dispersion and chromatic dispersion. In 2005, data rates of up to 10 gigabits per second were possible at distances of over 60 km with commercially available transceivers\nThe lowest order bound mode is ascertained for the wavelength of interest by solving Maxwell's equations for the boundary conditions imposed by the fiber, e.g., core (spot) size and the refractive indices of the core and cladding. The solution of Maxwell's equations for the lowest order bound mode will permit a pair of orthogonally polarized fields in the fiber, and this is the usual case in a communication fiber.\nIn step-index guides, single-mode operation occurs when the normalized frequency, V, is less than 2.405. For power-law profiles, single-mode operation occurs for a normalized frequency, V, less than approximately, where g is the profile parameter.\nIn practice, the orthogonal polarizations may not be associated with degenerate modes.\n\nMultimode Fiber\nMulti-mode optical fiber (multimode fiber or MM fiber or fiber) is a type of optical fiber mostly used for communication over shorter distances, such as within a building or on a campus. Multi-mode fibers support applications from 10 Mbit/s to 10 Gbit/s over link lengths of up to 550 meters—more than sufficient for the majority of premises applications.\nThe equipment used for communications over multi-mode optical fiber is less expensive than that for single-mode optical fiber. Typical transmission speeds/distances limits are 100 Mbit/s up to 2 km (100BASE-FX), 1 Gbit/s for distances up to 500–600 meters (1000BASE-SX), and 10 Gbit/s for distances up to 300 meters (10GBASE-SR).\nBecause of its high capacity and reliability, multi-mode optical fiber generally is used for backbone applications in buildings. An increasing number of users are taking the benefits of fiber closer to the user by running fiber to the desktop or to the zone. Standards-compliant architectures such as Centralized Cabling and Fiber to the Telecom Enclosure offer users the ability to leverage the distance capabilities of fiber by centralizing electronics in telecommunications rooms, rather than having active electronics on each floor.\nMultimode fiber has higher \"light-gathering\" capacity than single-mode optical fiber. In practical terms, the larger core size simplifies connections and also allows the use of lower-cost electronics such as light-emitting diodes (LEDs) and vertical-cavity surfaceemitting lasers (VCSELs) which operate at the 850 nm wavelength (single-mode fibers operate at 1310 or 1550 nm and require more expensive laser sources [1]). However, compared to single-mode fibers, the limit on speed × distance is lower. Because multimode fiber has a larger numerical aperture than single-mode fiber, it supports more than one propagation mode, hence it is limited by modal dispersion, where single mode is not. Consequently, multi-mode fiber has higher pulse spreading rates than single mode fiber, limiting multi-mode fiber ‘s information transmission capacity.\nMulti-mode fibers are described by their core and cladding diameters. Thus, 62.5/125 µm multimode fiber has a core size of 62.5 micrometers (µm) and a cladding diameter of 125 µm. In addition, multi-mode fibers are described using a system of classification\ndetermined by the ISO 11801 standard - OM1, OM2, and OM3 - which is based on the bandwidth of the multi-mode fiber.\n\nFor many years 62.5/125 µm (OM1) and conventional 50/125 µm multi-mode fiber (OM2) were widely deployed in premises applications. These fibers easily support applications ranging from Ethernet (10 Mbit/s) to Gigabit Ethernet (1 Gbit/s) and, because of their relatively large core size, were ideal for use with LED transmitters. Newer deployments often use laser-optimized 50/125 µm multi-mode fiber (OM3). Fibers that meet this designation provide sufficient bandwidth to support 10 Gigabit Ethernet up to 300 meters. Optical fiber manufacturers have greatly refined their manufacturing process since that standard was issued and cables can be made that support 10 GbE up to 550 meters. Laser optimized multi-mode fiber (LOMMF) is designed for use with 850 nm VCSELs.\nThe migration to LOMMF/OM3 has occurred as users upgrade to higher speed networks. LEDs have a maximum modulation rate of 622 Mbit/s because they cannot be turned on/off fast enough to support higher bandwidth applications. VCSELs are capable of modulation over 10 Gbit/s and are used in many high-speed networks.\nVCSEL power profiles, along with variations in fiber uniformity, can cause modal dispersion which is measured by differential modal delay (DMD). Modal dispersion is an effect that caused by the different speeds of the individual modes in a light pulse. The net effect causes the light pulse to separate or spread over distance, making it difficult for receivers to identify the individual 1's and 0's. The greater the length, the greater the modal dispersion. To combat modal dispersion, LOMMF is manufactured in a way that eliminates variations in the fiber which could affect the speed that a light pulse can travel. The refractive index profile is enhanced for VCSEL transmission and to prevent the pulse spreading. As a result, the fibers maintain signal integrity over longer distances, thereby maximizing bandwidth."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp1/fig_002.webp",
+                "imageFiles": [
+                  "images/exp1/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Identify the components from the kit: Laser source, Laser-to-fiber coupler, optical fibers, height adjustable stand, XYZ translational stage, and fiber holder stand.\n- Refer to Fig. 1 for the complete setup layout and component placement on the optical breadboard.\n- Mount the height adjustable stand on the breadboard and set up the laser on it - refer to the assembly reference image for stand assembly and laser mounting.\n- Mount the XYZ translational stage on the breadboard in front of the laser - refer to the assembly reference image. Mount the laser-to-fiber coupler holder on the XYZ stage in the orientation shown in the reference image.\n- Power on the laser source and align the beam to the center of the laser-to-fiber coupler holder using the XYZ stage adjustments.\n- Insert the laser-to-fiber coupler into the holder with the ST receptacle facing away from the laser head - refer to the assembly reference image.\n- Fine-adjust the XYZ stage and stand until the laser beam falls on the center of the coupler lens. Confirm a clean circular spot at the ST receptacle output using the white screen. Ensure the back reflection from the coupler lens returns along the same path into the laser exit aperture - this confirms correct alignment.\n- Select the 62.5 µm multimode patch cord (orange). Connect one end to the ST receptacle of the laser-to-fiber coupler.\n- Mount the fiber holder stand on the breadboard - refer to the assembly reference image. Connect the other end of the patch cord to the ST receptacle on the fiber holder stand.\n- Place the white screen below the fiber holder stand to observe the output beam.\n\n- Fine-tune the tilt adjustment screws on the coupler until a bright red multimode pattern is visible on the screen.\n- Replace the multimode patch cord with the single-mode patch cord, without disturbing the existing alignment.\n- Fine-tune the tilt adjustment screws again to observe the guided modes through the single-mode fiber. Adjusting these screws changes the angle of incidence at the fiber input, which changes the observed mode pattern."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- With the multimode fiber, a speckled bright red spot with multiple bright and dark regions is observed on the screen, indicating propagation of multiple modes.\n- With the single-mode fiber, a single smooth circular red spot is observed, indicating propagation of only the fundamental mode."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "1) Optical breadboard.\n2) He-Ne Laser Source with stand.\n3) X-Y-Z Translational stage.\n4) Laser to fiber coupler holder.\n5) Laser to fiber coupler\n6) 9 µm and 62.5 µm – single mode and multimode optical fiber patch cords.\n7) Optical fiber holder stand.\n8) Display screen.\n9) Allen Bolts: Laser stand – M6 x 15mm-8 no’s Fiber holder – M6 x 15mm-2 no’s, M4 x 15mm-1, M3 x 10mm-2 no’s Translational stage – M6 x 15mm-4 no’s Laser to fiber coupler – M4 x 10mm-4 no’s, M3 x 10mm-3 no’s\n10) Allen Keys."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- He-Ne laser source with 1mW output power and 633.5 nm wavelength\n- Laser to fiber coupler with Lens adjustment facility to adjust beam into core of fiber, Coupling Efficiency of >70% for SM fibers and > 90% for MM fibers, Wavelength of operation 180to 2000nm, power handling capacity more than 1 watt\n- Laser power meter with separate sensor unit with stand and separate display unit, power measurement up to 40mW. Si detector with 9 mm diameter. Wavelength of operation 400nm - 1100 nm and calibrated to 633nm.\n- Optical fiber patch chords and accessories required for experimentation purpose\n- 9 µm single mode glass fiber patch chord\n- 62.5µm multimode glass fiber patch chord\n- 100µm multimode glass fiber patch chord\n- 62.5µm multimode glass fiber pigtail\n- FOL-FIBER unit with multimode fiber of 100m, 500m and 1000m length.\n- ST to SC Matting Sleeve –2\n- Optical platform\n- Laser to fiber coupler holder\n- Laser Source holder\n- Fiber Holder with vertical and horizontal positioning facility\n- Rotary stage with angle rotation in steps better than½ degree.\n- Display screenLaser to fiber coupling alignment procedure\n\nNOTE:\nAll experiments described in this manual should be performed in a darkroom, with ambient light reduced to a minimum, to ensure precise and reliable readings.\n\nThe absolute intensity/power values recorded during these experiments are influenced by ambient light conditions and the quality of optical alignment achieved. Consequently, obtaining exact magnitude values as stated in the manual is not essential. What is critical is the nature and trend of the readings -i.e., the shape of the resulting graph (e.g., the intensity distribution pattern, the relative variation with angle, or the decay trend) -as this reflects the correct underlying physical phenomenon being studied.\n\n- Deliverables Optical Bread Board : 01 He-Ne Laser Source : 01 Laser Power Meter : 01 He-Ne Laser height adjustable stand : 02 X-Y-Z Translational stage : 01 Laser to fiber coupler : 01 Rotary Stage : 01 Laser to fiber Coupler holder : 01 Laser to fiber coupler holder base : 01 Rotary Stage Block : 01 : 01 Fiber Holder Stand\na. vertical plate\nb. horizontal plate with receptacle\nc. stand base Rotary Fiber Holder with Receptacle : 01 Fiber Coupler with Groove Fiber holder : 01 Fiber Coupler with Groove Fiber holder Block : 01 Photo detector cap With Receptacle : 01 Photo detector cap With Knife-edge Slit : 01 Photo detector Holder adjustable stand : 01 Photodetector holder : 01\n\nFiber Cable\n(A) 9/125 µm Single mode ST-ST patch cord 1m\n: 01 (B) 62.5/125 µm Multimode ST-ST patch cord 1m\n: 01 (C) 62.5/125 µm Multimode Pigtail\n: 03 (D) 100/140 µm Multimode ST-ST patch cord 1m\n: 01 (E) 62.5/125µm Multimode ST-SC 1m\n: 02 : 01 (F) 3 in 1 Multimode spool (100m, 500m, 1000m)\n\nAllen Key Set\n: 01 Allen Bolt set\n: 01 Fiber cleaver\n: 01 Fiber Stripper\n: 01 Fiber cleaning alcohol\n: 01 Fiber cleaning tissues\n:01 Experimental manual\n: 01"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "Finding the Numerical Aperture of the Multimode optical fiber.",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "In laser physics, the numerical aperture is defined slightly differently. Laser beams spread out as they propagate, but slowly. Far away from the narrowest part of the beam, the spread is roughly linear with distance—the laser beam forms a cone of light in the \"far field\". The same relation gives the NA,\n\nMultimode optical fiber will only propagate light that enters the fiber within a certain cone, known as the acceptance cone of the fiber. The half-angle of this cone is called the acceptance angle, θmax. For step-index multimode fiber, the acceptance angle is determined only by\n\nthe indices of refraction:\n\nwhere n1 is the refractive index of the fiber core, and n2 is the refractive index of the cladding."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_003.webp",
+                "imageFiles": [
+                  "images/exp2/fig_003.webp"
+                ],
+                "caption": "Fig2. Experimental setup for finding Numerical Aperture"
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp2/fig_004.webp",
+                "imageFiles": [
+                  "images/exp2/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_004",
+                "type": "text",
+                "order": 4,
+                "text": "When a light ray is incident from a medium of refractive index n to the core of index n1, Snell ‘s law at medium-core interface gives\n\nFrom the above figure and using trigonometry, we get:\n\nWhere:"
+              },
+              {
+                "id": "theory_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp2/fig_005.webp",
+                "imageFiles": [
+                  "images/exp2/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_006",
+                "type": "text",
+                "order": 6,
+                "text": "the critical angle for total internal reflection, since Substituting for sin θr in Snell ‘s law we get:"
+              },
+              {
+                "id": "theory_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp2/fig_006.webp",
+                "imageFiles": [
+                  "images/exp2/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_008",
+                "type": "text",
+                "order": 8,
+                "text": "By squaring both sides"
+              },
+              {
+                "id": "theory_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp2/fig_007.webp",
+                "imageFiles": [
+                  "images/exp2/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_010",
+                "type": "text",
+                "order": 10,
+                "text": "Thus,\n\nfrom where the formula given above follows.\n\nThis has the same form as the numerical aperture in other optical systems, so it has become common to define the NA of any type of fiber to be"
+              },
+              {
+                "id": "theory_011",
+                "type": "image",
+                "order": 11,
+                "imageFile": "images/exp2/fig_008.webp",
+                "imageFiles": [
+                  "images/exp2/fig_008.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_012",
+                "type": "text",
+                "order": 12,
+                "text": "where n1 is the refractive index along the central axis of the fiber. Note that when this definition is used, the connection between the NA and the acceptance angle of the fiber becomes onlyanapproximation. Inparticular, manufacturersoftenquote ―NA‖ for singlemode fiber based on this formula, even though the acceptance angle for single-mode fiber is quite different and cannot be determined from the indices of refraction alone.\n\nThe number of bound modes, the mode volume, is related to the normalized frequency and thus to the NA.\n\nIn multimode fibers, the term equilibrium numerical aperture is sometimes used. This refers to the numerical aperture with respect to the extreme exit angle of a ray emerging from a fiber in which equilibrium mode distribution has been established."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Identify the components from the kit: Laser source, optical fiber, Rotary Stage, Rotary stage holder with Receptacle and laser power meter.\n- Refer to Fig. 2 for the complete setup layout and component placement on the optical breadboard.\n- Mount the height adjustable stand on the breadboard and set up the laser on it - refer to the assembly reference image for stand assembly and laser mounting.\n- Mount the rotary stage on the breadboard in front of the laser head - refer to the assembly reference image.\n- Fix the rotary stage fiber holder at the center of the rotary stage, with the receptacle facing away from the laser head - refer to the assembly reference image.\n- Power on the laser source and align the beam to the center of the fiber holder receptacle.\n- Select the 62.5/125 µm or 100/140 µm multimode patch cord. Connect one end to the ST receptacle of the rotary stage fiber holder.\n- Fix the photo detector cap with receptacle onto the power meter's detector head - refer to the assembly reference image. Connect the other end of the patch cord to the ST receptacle on the photo detector cap.\n- Connect the power meter readout to the detector head using the connecting cable and power it on. Allow a minimum 15-minute warm-up for stable readings.\n- Loosen the locking screw in front of the rotary stage and set the micrometer to 5 mm on its linear scale (central position).\n- Fine-adjust the laser stand screws to direct the beam onto the fiber face such that the back reflection returns along the same path as the incident beam. Rotate the fiber holder manually (not via micrometer) if needed.\n- Lock the rotary stage using the locking screw. Set the dial's zero marking to the zero of the angular scale. Locking the stage this way still allows fine rotation via the micrometer.\n\n- Rotate the stage using the micrometer, on either side, to find the position giving the maximum reading on the power meter - this is the point of exact beam-to-fiber alignment. Set this as the micrometer's zero reference.\n- Loosen the locking screw and set the micrometer to 0 mm on its linear scale.Rotate the stage clockwise in 1° steps using the micrometer, noting the power meter reading at each step, up to 8°.\n- To take anticlockwise readings, first return to the position of maximum reading. Loosen the locking screw, set the micrometer to 10 mm, then lock the stage again.\n- Rotate the stage anticlockwise in 1° steps, noting the power meter reading at each step, up to 8°.\n- Plot laser intensity versus sin θ, normalizing the maximum reading to 100%.\n- Determine the NA as half the full angle between the two 5%-intensity points on the graph."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "Finding the Numerical Aperture of the Multimode optical fiber.\n\nObservation: - 1) Anticlockwise Direction (+ve)."
+              },
+              {
+                "id": "observation_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "Sr.no.",
+                  "Angle (degree)",
+                  "Laser intensity (μW)",
+                  "In (%)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "0",
+                    "54.8",
+                    "100"
+                  ],
+                  [
+                    "2",
+                    "1",
+                    "53.7",
+                    "98"
+                  ],
+                  [
+                    "3",
+                    "2",
+                    "51.0",
+                    "93"
+                  ],
+                  [
+                    "4",
+                    "3",
+                    "43.5",
+                    "79"
+                  ],
+                  [
+                    "5",
+                    "4",
+                    "35.5",
+                    "65"
+                  ],
+                  [
+                    "6",
+                    "5",
+                    "26.6",
+                    "49"
+                  ],
+                  [
+                    "7",
+                    "6",
+                    "15.0",
+                    "27"
+                  ],
+                  [
+                    "8",
+                    "7",
+                    "8.0",
+                    "15"
+                  ],
+                  [
+                    "9",
+                    "8",
+                    "2.9",
+                    "5"
+                  ],
+                  [
+                    "10",
+                    "9",
+                    "0.6",
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_003",
+                "type": "text",
+                "order": 3,
+                "text": "2) Clockwise Direction (-ve)."
+              },
+              {
+                "id": "observation_004",
+                "type": "table",
+                "order": 4,
+                "columns": [
+                  "Sr.no.",
+                  "Angle (degree)",
+                  "Laser intensity (μW)",
+                  "In (%)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "0",
+                    "54.8",
+                    "100"
+                  ],
+                  [
+                    "2",
+                    "1",
+                    "53.3",
+                    "97"
+                  ],
+                  [
+                    "3",
+                    "2",
+                    "49.5",
+                    "90"
+                  ],
+                  [
+                    "4",
+                    "3",
+                    "43.9",
+                    "80"
+                  ],
+                  [
+                    "5",
+                    "4",
+                    "38.1",
+                    "70"
+                  ],
+                  [
+                    "6",
+                    "5",
+                    "29.0",
+                    "53"
+                  ],
+                  [
+                    "7",
+                    "6",
+                    "19.9",
+                    "36"
+                  ],
+                  [
+                    "8",
+                    "7",
+                    "12.6",
+                    "23"
+                  ],
+                  [
+                    "9",
+                    "8",
+                    "6.8",
+                    "12"
+                  ],
+                  [
+                    "10",
+                    "9",
+                    "1.4",
+                    "3"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_005",
+                "type": "text",
+                "order": 5,
+                "text": "NA = sin θ."
+              },
+              {
+                "id": "observation_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp2/fig_009.webp",
+                "imageFiles": [
+                  "images/exp2/fig_009.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "1) Optical breadboard.\n2) He-Ne Laser Source with stand.\n3) Rotary stage\n4) Rotary stage mount block.\n5) Rotary stage fiber holder with receptacle.\n6) Photo detector cap with receptacle.\n7) Photodetector with stand.\n8) Laser Power Meter (Read out unit, Photo detector head and connecting cable)\n9) 62.5/125 µm multimode optical fiber patch cord\n10) 100/140 µm multimode optical fiber patch cord\n11) Allen Bolts: Laser stand – M6 x 15mm-8 no’s Rotary stage – M6 x 15mm-2 no’s, M6 x 70mm-2 no’s\n12) Allen Keys."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- He-Ne laser source with 1mW output power and 633.5 nm wavelength\n- Laser to fiber coupler with Lens adjustment facility to adjust beam into core of fiber, Coupling Efficiency of >70% for SM fibers and > 90% for MM fibers, Wavelength of operation 180to 2000nm, power handling capacity more than 1 watt\n- Laser power meter with separate sensor unit with stand and separate display unit, power measurement up to 40mW. Si detector with 9 mm diameter. Wavelength of operation 400nm - 1100 nm and calibrated to 633nm.\n- Optical fiber patch chords and accessories required for experimentation purpose\n- 9 µm single mode glass fiber patch chord\n- 62.5µm multimode glass fiber patch chord\n- 100µm multimode glass fiber patch chord\n- 62.5µm multimode glass fiber pigtail\n- FOL-FIBER unit with multimode fiber of 100m, 500m and 1000m length.\n- ST to SC Matting Sleeve –2\n- Optical platform\n- Laser to fiber coupler holder\n- Laser Source holder\n- Fiber Holder with vertical and horizontal positioning facility\n- Rotary stage with angle rotation in steps better than½ degree.\n- Display screenLaser to fiber coupling alignment procedure\n\nNOTE:\nAll experiments described in this manual should be performed in a darkroom, with ambient light reduced to a minimum, to ensure precise and reliable readings.\n\nThe absolute intensity/power values recorded during these experiments are influenced by ambient light conditions and the quality of optical alignment achieved. Consequently, obtaining exact magnitude values as stated in the manual is not essential. What is critical is the nature and trend of the readings -i.e., the shape of the resulting graph (e.g., the intensity distribution pattern, the relative variation with angle, or the decay trend) -as this reflects the correct underlying physical phenomenon being studied.\n\n- Deliverables Optical Bread Board : 01 He-Ne Laser Source : 01 Laser Power Meter : 01 He-Ne Laser height adjustable stand : 02 X-Y-Z Translational stage : 01 Laser to fiber coupler : 01 Rotary Stage : 01 Laser to fiber Coupler holder : 01 Laser to fiber coupler holder base : 01 Rotary Stage Block : 01 : 01 Fiber Holder Stand\na. vertical plate\nb. horizontal plate with receptacle\nc. stand base Rotary Fiber Holder with Receptacle : 01 Fiber Coupler with Groove Fiber holder : 01 Fiber Coupler with Groove Fiber holder Block : 01 Photo detector cap With Receptacle : 01 Photo detector cap With Knife-edge Slit : 01 Photo detector Holder adjustable stand : 01 Photodetector holder : 01\n\nFiber Cable\n(A) 9/125 µm Single mode ST-ST patch cord 1m\n: 01 (B) 62.5/125 µm Multimode ST-ST patch cord 1m\n: 01 (C) 62.5/125 µm Multimode Pigtail\n: 03 (D) 100/140 µm Multimode ST-ST patch cord 1m\n: 01 (E) 62.5/125µm Multimode ST-SC 1m\n: 02 : 01 (F) 3 in 1 Multimode spool (100m, 500m, 1000m)\n\nAllen Key Set\n: 01 Allen Bolt set\n: 01 Fiber cleaver\n: 01 Fiber Stripper\n: 01 Fiber cleaning alcohol\n: 01 Fiber cleaning tissues\n:01 Experimental manual\n: 01"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "Propagation Loss in Multimode optical fiber using cutback method",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Cutback Method\n\n1.\nPerforming the desired measurements on a long length of the fiber under test, 2.\ncutting the fiber under test at a point near the launching end,\n3.\nRepeating the measurements on the short length of fiber, and\n4.\nSubtracting the results obtained on the short length to determine the results for the residual long length.\n\nThe benefit of this technique is that it allows measurement of the fiber characteristics without introducing errors due to variation in the launch conditions. For example, the coupling efficiency of the light source is kept consistent between the initial and the cutback measurements"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_011.webp",
+                "imageFiles": [
+                  "images/exp3/fig_011.webp"
+                ],
+                "caption": "Fig3. Experimental Setup for finding Propagation Loss"
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "The cut should be made to retain 1 meter or more of the fiber, in order to establish equilibrium mode distribution conditions for the second measurement. In a multimode fiber, the lack of an equilibrium mode distribution could introduce errors in the measurement due to output coupling effects. In a single-mode fiber, measuring a shorter cutback fiber could result in significant transmission of cladding modes (light carried in the cladding rather than the core of the optical fiber), distorting the measurement. The errors introduced will result in conservative results (i.e., higher transmission losses and lower bandwidths) than would be realized under equilibrium conditions.\n\nSeveral characteristics may be determined using the same test fiber.\n\nA variation of the cutback technique is the substitution method, in which measurements are made on a full length of fiber, and then on a short length of fiber having the same characteristics (core size, numerical aperture), with the results from the short length being subtracted to give the results for the full length."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp3/fig_010.webp",
+                "imageFiles": [
+                  "images/exp3/fig_010.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Identify the mechanical components, Laser source, and optical fiber, Laser to fiber coupler and Laser power meter mentioned above from the kit.\n- Refer to Fig. 3 for the complete setup layout and component placement on the optical breadboard.\n- Mount the height adjustable stand on the breadboard and set up the laser on it - refer to the assembly reference image for stand assembly and laser mounting.\n\n- Mount the XYZ translational stage on the breadboard in front of the laser - refer to the assembly reference image. Mount the laser-to-fiber coupler holder on the XYZ stage in the orientation shown in the assembly reference image.\n- Power on the laser source and align the beam to the center of the laser-to-fiber coupler holder using the XYZ stage adjustments.\n- Insert the laser-to-fiber coupler into the holder with the ST receptacle facing away from the laser head - refer to the assembly reference image.\n- Fine-adjust the XYZ stage and stand until the laser beam falls on the center of the coupler lens. Confirm a clean circular spot at the ST receptacle output using the white screen. Ensure the back reflection from the coupler lens returns along the same path into the laser exit aperture - this confirms correct alignment.\n- Select the 62.5 µm multimode patch cord. Connect one end to the ST receptacle of the laser-to-fiber coupler.\n- Fix the photo detector cap with receptacle onto the power meter's detector head - refer to the assembly reference image. Connect the other end of the patch cord to the ST receptacle on the photo detector cap.\n- Connect the power meter readout to the detector head using the connecting cable and power it on. Allow a minimum 15-minute warm-up for stable readings.\n- Fine-tune the tilt adjustment screws on the coupler while observing the power meter reading, until the maximum reading is obtained. This ensures maximum intensity is coupled into the fiber.\n- Record this maximum reading as Pi - the input power to be launched into the fiber cables of different lengths.\n- Disconnect the patch cord from the detector head only. Using an ST-to-SC receptacle, connect it to one end of the 100 m fiber cable (FOM 3A model). Connect the other end of the 100 m cable to the power meter head using another 62.5 µm multimode patch cord.\n- Record the reading as Pout1. Using the standard dB formula, calculate the propagation loss for the 100 m cable (this value also includes coupling losses at various stages).\n- Repeat the same procedure with the 500 m fiber cable. Record the reading as Pout2 and calculate the propagation loss.\n- Repeat the same procedure with the 1000 m fiber cable. Record the reading as Pout3 and calculate the propagation loss."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "1) Pi = reading through 1mtr 62.5/125-micron multimode patch cord. Pi = 0.985 mW.\n2) P1out (fiber 1 = 100 meter) = 0.701 mW.\n3) P2out (fiber 2 = 500 meter) = 0.216 mW.\n4) P3out (fiber 3 = 1000 meter) = 0.064 mW."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "1) Optical breadboard.\n2) He-Ne Laser Source with stand.\n3) X-Y-Z Translational stage.\n4) Laser to fiber coupler holder.\n5) Laser to fiber coupler\n6) 62.5/125 µm multimode optical fiber patch cord\n7) Photo detector cap with receptacle.\n8) Photodetector with stand\n9) Laser Power Meter (Read out unit, Photo detector head and connecting cable)\n10) ST to SC optical fiber patch cords - 2 (for spool)\n11) 3 in 1 Multimode Spool (100, 500, 1000 Mtr)\n12) Allen Bolts: Laser stand – M6 x 15mm-8 no’s Translational stage – M6 x 15mm-4 no’s Laser to fiber coupler – M4 x 10mm-4 no’s, M3 x 10mm-3 no’s\n13) Allen Keys."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- He-Ne laser source with 1mW output power and 633.5 nm wavelength\n- Laser to fiber coupler with Lens adjustment facility to adjust beam into core of fiber, Coupling Efficiency of >70% for SM fibers and > 90% for MM fibers, Wavelength of operation 180to 2000nm, power handling capacity more than 1 watt\n- Laser power meter with separate sensor unit with stand and separate display unit, power measurement up to 40mW. Si detector with 9 mm diameter. Wavelength of operation 400nm - 1100 nm and calibrated to 633nm.\n- Optical fiber patch chords and accessories required for experimentation purpose\n- 9 µm single mode glass fiber patch chord\n- 62.5µm multimode glass fiber patch chord\n- 100µm multimode glass fiber patch chord\n- 62.5µm multimode glass fiber pigtail\n- FOL-FIBER unit with multimode fiber of 100m, 500m and 1000m length.\n- ST to SC Matting Sleeve –2\n- Optical platform\n- Laser to fiber coupler holder\n- Laser Source holder\n- Fiber Holder with vertical and horizontal positioning facility\n- Rotary stage with angle rotation in steps better than½ degree.\n- Display screenLaser to fiber coupling alignment procedure\n\nNOTE:\nAll experiments described in this manual should be performed in a darkroom, with ambient light reduced to a minimum, to ensure precise and reliable readings.\n\nThe absolute intensity/power values recorded during these experiments are influenced by ambient light conditions and the quality of optical alignment achieved. Consequently, obtaining exact magnitude values as stated in the manual is not essential. What is critical is the nature and trend of the readings -i.e., the shape of the resulting graph (e.g., the intensity distribution pattern, the relative variation with angle, or the decay trend) -as this reflects the correct underlying physical phenomenon being studied.\n\n- Deliverables Optical Bread Board : 01 He-Ne Laser Source : 01 Laser Power Meter : 01 He-Ne Laser height adjustable stand : 02 X-Y-Z Translational stage : 01 Laser to fiber coupler : 01 Rotary Stage : 01 Laser to fiber Coupler holder : 01 Laser to fiber coupler holder base : 01 Rotary Stage Block : 01 : 01 Fiber Holder Stand\na. vertical plate\nb. horizontal plate with receptacle\nc. stand base Rotary Fiber Holder with Receptacle : 01 Fiber Coupler with Groove Fiber holder : 01 Fiber Coupler with Groove Fiber holder Block : 01 Photo detector cap With Receptacle : 01 Photo detector cap With Knife-edge Slit : 01 Photo detector Holder adjustable stand : 01 Photodetector holder : 01\n\nFiber Cable\n(A) 9/125 µm Single mode ST-ST patch cord 1m\n: 01 (B) 62.5/125 µm Multimode ST-ST patch cord 1m\n: 01 (C) 62.5/125 µm Multimode Pigtail\n: 03 (D) 100/140 µm Multimode ST-ST patch cord 1m\n: 01 (E) 62.5/125µm Multimode ST-SC 1m\n: 02 : 01 (F) 3 in 1 Multimode spool (100m, 500m, 1000m)\n\nAllen Key Set\n: 01 Allen Bolt set\n: 01 Fiber cleaver\n: 01 Fiber Stripper\n: 01 Fiber cleaning alcohol\n: 01 Fiber cleaning tissues\n:01 Experimental manual\n: 01"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "Measurement of coupling efficiency of a Laser to Fiber Coupler (LTFC)",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Coupling loss in fiber optics refers to the power loss that occurs when coupling light from one optical device or medium to another in optical systems, where there is a change in index of refraction (most commonly at a fiber/air interface), a portion of the energy is reflected back into the source component. Another major source of optical coupling loss is geometrical. As an example, two fibers coupled end-to-end may not be precisely aligned, with the result that the two cores overlap somewhat. Light exiting the source fiber at a portion of its core that is not aligned with the core of the receiving fiber will not (in general) be coupled into the second fiber. [Note that while some such light will be coupled into the second fiber, it is not likely to be efficiently coupled, nor will it generally travel in an appropriate mode in the second fiber.] Similarly, even for two perfectly aligned cores, where there is a gap of any significant distance between the two fibers, there will be some geometric loss due to spread of the beam. Some percentage of the light rays exiting the source fiber face will not intersect the second fiber within its entrance cone."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_013.webp",
+                "imageFiles": [
+                  "images/exp4/fig_013.webp"
+                ],
+                "caption": "Fig4. Experimental Setup for Measuring Coupling Efficiency"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp4/fig_012.webp",
+                "imageFiles": [
+                  "images/exp4/fig_012.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Identify the mechanical components, Laser source, optical fiber and Laser power meter mentioned above from the kit.\n- Refer to Fig. 4 for the complete setup layout and component placement on the optical breadboard.\n- Mount the height adjustable stand on the breadboard and set up the laser on it - refer to the assembly reference image for stand assembly and laser mounting.\n- Keep the photo detector head in front of the laser source.\n- Power on the laser source and adjust the stand to align the beam onto the center of the photo detector to obtain the maximum reading on the power meter readout.\n- Connect the power meter readout to the detector head using the connecting cable and power it on. Allow a minimum 15-minute warm-up for stable readings.\n- Record this reading as P1.\n- Mount the laser-to-fiber coupler on the breadboard in front of the laser head - refer to the assembly reference image.\n- Adjust the laser stand and coupler position until the beam falls on the center of the coupler. Confirm a clean circular spot at the coupler output using the white screen. Ensure the back reflection from the coupler returns along the same path into the laser exit aperture - this confirms correct alignment.\n- Fix the prepared fiber pigtail assembly into the laser-to-fiber coupler, with the bare fiber end facing the lens assembly, aligned at the center of the focal spot.\n- Fix the photo detector cap with receptacle onto the power meter's detector head. Connect the other end of the pigtail into the ST receptacle of the photo detector cap.\n- Adjust the X-Y thumbscrews on the laser-to-fiber coupler to obtain the maximum reading on the power meter. Record this reading as P2.\n- Calculate the coupling efficiency of the laser-to-fiber coupler using the formula: (P2/P1) × 100, expressed in %."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "1. With the laser beam directly incident on the photo detector (before coupling), the power meter reading is noted as P1.\n2. After coupling the laser beam into the fiber pigtail through the laser-to-fiber coupler, the power meter reading at the fiber output is noted as P2.\n3. P2 is found to be less than P1, since some optical power is lost during coupling into the fiber.\n4. Adjusting the X-Y thumbscrews of the coupler changes the reading of P2, with the maximum value corresponding to the best alignment of the fiber tip with the focused laser spot.\n5. The coupling efficiency, calculated as (P2/P1) × 100, comes out to be less than 100%, confirming that coupling losses occur at the laser-to-fiber interface."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "1) Optical breadboard.\n2) He-Ne Laser Source with stand.\n3) Laser to fiber coupler with groove fiber holder and it’s block.\n4) 62.5 µm multimode optical fiber pigtail\n5) Photo detector cap with receptacle.\n6) Laser Power Meter (Read out unit, Photo detector head and connecting cable)\n7) Allen Bolts: Laser stand – M6 x 15mm-8 no’s Laser to fiber coupler with groove fiber holder – M6 x 10mm-4 no’s Laser to fiber coupler with groove fiber holder block – M6 x 70mm-4 no’s\n8) Allen Keys."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- He-Ne laser source with 1mW output power and 633.5 nm wavelength\n- Laser to fiber coupler with Lens adjustment facility to adjust beam into core of fiber, Coupling Efficiency of >70% for SM fibers and > 90% for MM fibers, Wavelength of operation 180to 2000nm, power handling capacity more than 1 watt\n- Laser power meter with separate sensor unit with stand and separate display unit, power measurement up to 40mW. Si detector with 9 mm diameter. Wavelength of operation 400nm - 1100 nm and calibrated to 633nm.\n- Optical fiber patch chords and accessories required for experimentation purpose\n- 9 µm single mode glass fiber patch chord\n- 62.5µm multimode glass fiber patch chord\n- 100µm multimode glass fiber patch chord\n- 62.5µm multimode glass fiber pigtail\n- FOL-FIBER unit with multimode fiber of 100m, 500m and 1000m length.\n- ST to SC Matting Sleeve –2\n- Optical platform\n- Laser to fiber coupler holder\n- Laser Source holder\n- Fiber Holder with vertical and horizontal positioning facility\n- Rotary stage with angle rotation in steps better than½ degree.\n- Display screenLaser to fiber coupling alignment procedure\n\nNOTE:\nAll experiments described in this manual should be performed in a darkroom, with ambient light reduced to a minimum, to ensure precise and reliable readings.\n\nThe absolute intensity/power values recorded during these experiments are influenced by ambient light conditions and the quality of optical alignment achieved. Consequently, obtaining exact magnitude values as stated in the manual is not essential. What is critical is the nature and trend of the readings -i.e., the shape of the resulting graph (e.g., the intensity distribution pattern, the relative variation with angle, or the decay trend) -as this reflects the correct underlying physical phenomenon being studied.\n\n- Deliverables Optical Bread Board : 01 He-Ne Laser Source : 01 Laser Power Meter : 01 He-Ne Laser height adjustable stand : 02 X-Y-Z Translational stage : 01 Laser to fiber coupler : 01 Rotary Stage : 01 Laser to fiber Coupler holder : 01 Laser to fiber coupler holder base : 01 Rotary Stage Block : 01 : 01 Fiber Holder Stand\na. vertical plate\nb. horizontal plate with receptacle\nc. stand base Rotary Fiber Holder with Receptacle : 01 Fiber Coupler with Groove Fiber holder : 01 Fiber Coupler with Groove Fiber holder Block : 01 Photo detector cap With Receptacle : 01 Photo detector cap With Knife-edge Slit : 01 Photo detector Holder adjustable stand : 01 Photodetector holder : 01\n\nFiber Cable\n(A) 9/125 µm Single mode ST-ST patch cord 1m\n: 01 (B) 62.5/125 µm Multimode ST-ST patch cord 1m\n: 01 (C) 62.5/125 µm Multimode Pigtail\n: 03 (D) 100/140 µm Multimode ST-ST patch cord 1m\n: 01 (E) 62.5/125µm Multimode ST-SC 1m\n: 02 : 01 (F) 3 in 1 Multimode spool (100m, 500m, 1000m)\n\nAllen Key Set\n: 01 Allen Bolt set\n: 01 Fiber cleaver\n: 01 Fiber Stripper\n: 01 Fiber cleaning alcohol\n: 01 Fiber cleaning tissues\n:01 Experimental manual\n: 01"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "Mode Field Diameter of Multimode & Single mode optical fiber",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "Measurement of Mode Field Diameter of Multimode & Single mode optical fiber"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "In fiber optics, the mode field diameter (MFD) is an expression of distribution of the irradiance, i.e., the optical power per unit area, across the end face of a single-mode fiber.\n\nFor a Gaussian power distribution in a single-mode optical fiber, the mode field diameter is that at which the electric and magnetic field strengths are reduced to 1/e of their maximum values, i.e., the diameter at which power is reduced to 1/e² of the maximum power, because the power is proportional to the square of the field strength."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_015.webp",
+                "imageFiles": [
+                  "images/exp5/fig_015.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp5/fig_016.webp",
+                "imageFiles": [
+                  "images/exp5/fig_016.webp"
+                ],
+                "caption": "Fig5. Experimental Setup for Finding Mode Field Diameter"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp5/fig_014.webp",
+                "imageFiles": [
+                  "images/exp5/fig_014.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Identify the components from the kit: Laser source, laser-to-fiber coupler, optical fibers, and laser power meter.\n- Refer to Fig. 5 for the complete setup layout and component placement on the optical breadboard.\n- Mount the height adjustable stand on the breadboard and set up the laser on it - refer to the assembly reference image for stand assembly and laser mounting.\n- Mount the XYZ translational stage on the breadboard in front of the laser - refer to the assembly reference image. Mount the laser-to-fiber coupler holder on the XYZ stage in the orientation shown in the assembly reference image.\n- Power on the laser source and align the beam to the center of the laser-to-fiber coupler holder using the XYZ stage adjustments.\n- Insert the laser-to-fiber coupler into the holder with the ST receptacle facing away from the laser head - refer to the assembly reference image.\n- Fine-adjust the XYZ stage and stand until the laser beam falls on the center of the coupler lens. Confirm a clean circular spot at the ST receptacle output using the white screen. Ensure the back reflection from the coupler lens returns along the same path into the laser exit aperture - this confirms correct alignment.\n- Select the 62.5/125 µm multimode patch cord. Connect one end to the ST receptacle of the laser-to-fiber coupler.\n- Mount the rotary stage on the breadboard - refer to the assembly reference image.\n- Fix the rotary stage fiber holder at the center of the rotary stage, with the receptacle facing away from the photo detector - refer to the assembly reference image.\n- Connect the other end of the patch cord to the ST receptacle of the rotary stage fiber holder.\n- Fix the photo detector cap with knife-edge slit onto the power meter's detector head - refer to the assembly reference image.\n- Connect the power meter readout to the detector head using the connecting cable and power it on. Allow a minimum 15-minute warm-up for stable readings.\n- With the laser on, observe the bright red circular spot (showing multiple modes) at the end of the patch cord connected to the rotary stage fiber holder. Align the center of this spot to the middle of the knife edge.\n- Loosen the locking screw in front of the rotary stage and set the micrometer to 5 mm on its linear scale (central position). Lock the rotary stage. Set the dial's zero marking to zero on the angular scale - locking the stage still allows fine rotation via the micrometer.\n- Loosen the locking screw again and set the micrometer to 10 mm on its linear scale, then lock the stage.\n- Rotate the stage anticlockwise in 1° steps using the micrometer, noting the power meter reading at each step, up to 8°."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) 9/125-micron Single Mode fiber cable: Observation: - 1) Anticlockwise Direction (+ve)."
+              },
+              {
+                "id": "observation_002",
+                "type": "table",
+                "order": 2,
+                "columns": [
+                  "Sr.no.",
+                  "Angle (degree)",
+                  "Laser intensity (μW)",
+                  "In (%)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "0",
+                    "20",
+                    "82"
+                  ],
+                  [
+                    "2",
+                    "1",
+                    "17.6",
+                    "72"
+                  ],
+                  [
+                    "3",
+                    "2",
+                    "19.6",
+                    "80"
+                  ],
+                  [
+                    "4",
+                    "3",
+                    "12.5",
+                    "51"
+                  ],
+                  [
+                    "5",
+                    "4",
+                    "2.4",
+                    "10"
+                  ],
+                  [
+                    "6",
+                    "5",
+                    "0.4",
+                    "1"
+                  ],
+                  [
+                    "7",
+                    "6",
+                    "0.3",
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_003",
+                "type": "text",
+                "order": 3,
+                "text": "2) Clockwise Direction (-ve)."
+              },
+              {
+                "id": "observation_004",
+                "type": "table",
+                "order": 4,
+                "columns": [
+                  "Sr.no.",
+                  "Angle (degree)",
+                  "Laser intensity (μW)",
+                  "In (%)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "0",
+                    "24.5",
+                    "100"
+                  ],
+                  [
+                    "2",
+                    "1",
+                    "14.6",
+                    "60"
+                  ],
+                  [
+                    "3",
+                    "2",
+                    "22.8",
+                    "93"
+                  ],
+                  [
+                    "4",
+                    "3",
+                    "12.2",
+                    "50"
+                  ],
+                  [
+                    "5",
+                    "4",
+                    "2.0",
+                    "8"
+                  ],
+                  [
+                    "6",
+                    "5",
+                    "0.3",
+                    "1"
+                  ],
+                  [
+                    "7",
+                    "6",
+                    "0.3",
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp5/fig_017.webp",
+                "imageFiles": [
+                  "images/exp5/fig_017.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_006",
+                "type": "text",
+                "order": 6,
+                "text": "B) 62.5/125-micron Multimode fiber cable: Observation: - 1) Anticlockwise Direction (+ve)."
+              },
+              {
+                "id": "observation_007",
+                "type": "table",
+                "order": 7,
+                "columns": [
+                  "Sr.no.",
+                  "Angle (degree)",
+                  "Laser intensity (μW)",
+                  "In (%)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "0",
+                    "39.5",
+                    "99"
+                  ],
+                  [
+                    "2",
+                    "1",
+                    "39.6",
+                    "100"
+                  ],
+                  [
+                    "3",
+                    "2",
+                    "27.5",
+                    "69"
+                  ],
+                  [
+                    "4",
+                    "3",
+                    "24.7",
+                    "62"
+                  ],
+                  [
+                    "5",
+                    "4",
+                    "28.5",
+                    "72"
+                  ],
+                  [
+                    "6",
+                    "5",
+                    "29.7",
+                    "75"
+                  ],
+                  [
+                    "7",
+                    "6",
+                    "4.8",
+                    "12"
+                  ],
+                  [
+                    "8",
+                    "7",
+                    "1.1",
+                    "3"
+                  ],
+                  [
+                    "9",
+                    "8",
+                    "0.4",
+                    "1"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_008",
+                "type": "text",
+                "order": 8,
+                "text": "2) Clockwise Direction (-ve)."
+              },
+              {
+                "id": "observation_009",
+                "type": "table",
+                "order": 9,
+                "columns": [
+                  "Sr.no.",
+                  "Angle (degree)",
+                  "Laser intensity (μW)",
+                  "In (%)"
+                ],
+                "rows": [
+                  [
+                    "1",
+                    "0",
+                    "39.6",
+                    "100"
+                  ],
+                  [
+                    "2",
+                    "1",
+                    "32.8",
+                    "83"
+                  ],
+                  [
+                    "3",
+                    "2",
+                    "32.2",
+                    "81"
+                  ],
+                  [
+                    "4",
+                    "3",
+                    "28.4",
+                    "72"
+                  ],
+                  [
+                    "5",
+                    "4",
+                    "25.0",
+                    "63"
+                  ],
+                  [
+                    "6",
+                    "5",
+                    "20.6",
+                    "52"
+                  ],
+                  [
+                    "7",
+                    "6",
+                    "23.4",
+                    "59"
+                  ],
+                  [
+                    "8",
+                    "7",
+                    "2.8",
+                    "7"
+                  ],
+                  [
+                    "9",
+                    "8",
+                    "0.6",
+                    "2"
+                  ]
+                ]
+              },
+              {
+                "id": "observation_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp5/fig_018.webp",
+                "imageFiles": [
+                  "images/exp5/fig_018.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_011",
+                "type": "text",
+                "order": 11,
+                "text": "PHOTO DETECTOR UNIT\n\nSPECIFICATIONS\n\nMeasuring range\n40.00μ / 400.0μ / 4.000m / 40.00mW\nWavelength range\n400nm to 1100nm\nWavelength\n633nm (He-Ne laser) reference wavelength converts by a table of spectral sensitivity characteristic (Representing value)\nOptical sensor\nSi photodiode(Φ9mm)\nDisplay\nNumeric: 3999 full scale, Bargraph: 42 segments Over display\nthe character 4 appears in the highest digit Battery low warning\nthe character BT appears in the display when the built-in battery is nearly exhausted and battery supply voltage drops Sampling rate\nApprox. 2 times/sec. for numeral display Approx. 20 times/sec. for bar graph.\nOperating temperature /\n0℃～40℃, 80%RH(Max)\nHumidity\nNo condensation\nStorage temperature /\n-10℃～50℃, 80%RH(Max)\nEnvironmental condition\nAltitude 2000m or below, pollution degree II Power consumption\nApprox. 6mW\nSafety standards\nIEC61326-1\nBattery\nLR44 x 2\nSize / Mass\nMain body: H117 x W76 x D18mm/approx. 120g\n\nSensor probe:\nH 84mm x W 16mm x D 10mm\n\nTo install photo detector unit in a holder, refer to the below figure. Holder is mounted on a adjustable stand. Holder has a U grove. Insert Sensor probe in the U grove with sensing area facing out word."
+              },
+              {
+                "id": "observation_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp5/fig_019.webp",
+                "imageFiles": [
+                  "images/exp5/fig_019.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_013",
+                "type": "text",
+                "order": 13,
+                "text": "COMPONENTS & ASSEMBLY REFERENCE IMAGES\n\n1)\nOPTICAL BREADBOARD:"
+              },
+              {
+                "id": "observation_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp5/fig_020.webp",
+                "imageFiles": [
+                  "images/exp5/fig_020.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_015",
+                "type": "text",
+                "order": 15,
+                "text": "2)\nX-Y- Z TRANSLATION STAGE:"
+              },
+              {
+                "id": "observation_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp5/fig_021.webp",
+                "imageFiles": [
+                  "images/exp5/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_017",
+                "type": "text",
+                "order": 17,
+                "text": "3) LASER TO FIBER COUPLER:"
+              },
+              {
+                "id": "observation_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp5/fig_022.webp",
+                "imageFiles": [
+                  "images/exp5/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_019",
+                "type": "image",
+                "order": 19,
+                "imageFile": "images/exp5/fig_023.webp",
+                "imageFiles": [
+                  "images/exp5/fig_023.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_020",
+                "type": "image",
+                "order": 20,
+                "imageFile": "images/exp5/fig_024.webp",
+                "imageFiles": [
+                  "images/exp5/fig_024.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_021",
+                "type": "text",
+                "order": 21,
+                "text": "4) ROTARY STAGE WITH RECEPTICLE:"
+              },
+              {
+                "id": "observation_022",
+                "type": "image",
+                "order": 22,
+                "imageFile": "images/exp5/fig_025.webp",
+                "imageFiles": [
+                  "images/exp5/fig_025.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_023",
+                "type": "text",
+                "order": 23,
+                "text": "5) FIBER HOLDER STAND:"
+              },
+              {
+                "id": "observation_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp5/fig_026.webp",
+                "imageFiles": [
+                  "images/exp5/fig_026.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_025",
+                "type": "text",
+                "order": 25,
+                "text": "6)\nPHOTO DETECTOR HOLDER WITH ADJUSTABLE STAND:"
+              },
+              {
+                "id": "observation_026",
+                "type": "image",
+                "order": 26,
+                "imageFile": "images/exp5/fig_027.webp",
+                "imageFiles": [
+                  "images/exp5/fig_027.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_027",
+                "type": "text",
+                "order": 27,
+                "text": "7) PHOTO DTECTOR CAPS:"
+              },
+              {
+                "id": "observation_028",
+                "type": "image",
+                "order": 28,
+                "imageFile": "images/exp5/fig_028.webp",
+                "imageFiles": [
+                  "images/exp5/fig_028.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_029",
+                "type": "image",
+                "order": 29,
+                "imageFile": "images/exp5/fig_029.webp",
+                "imageFiles": [
+                  "images/exp5/fig_029.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_030",
+                "type": "text",
+                "order": 30,
+                "text": "8)\nHe-Ne LASER SOURCE WITH STAND"
+              },
+              {
+                "id": "observation_031",
+                "type": "image",
+                "order": 31,
+                "imageFile": "images/exp5/fig_030.webp",
+                "imageFiles": [
+                  "images/exp5/fig_030.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_032",
+                "type": "text",
+                "order": 32,
+                "text": "9)\nOPTICAL POWER METER:"
+              },
+              {
+                "id": "observation_033",
+                "type": "image",
+                "order": 33,
+                "imageFile": "images/exp5/fig_031.webp",
+                "imageFiles": [
+                  "images/exp5/fig_031.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_034",
+                "type": "text",
+                "order": 34,
+                "text": "10) 3 IN 1 MULTIMODE FIBER SPOOL (100, 500, 1000 Mtr)"
+              },
+              {
+                "id": "observation_035",
+                "type": "image",
+                "order": 35,
+                "imageFile": "images/exp5/fig_032.webp",
+                "imageFiles": [
+                  "images/exp5/fig_032.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_036",
+                "type": "text",
+                "order": 36,
+                "text": "11) LASER TO FIBER COUPLER WITH GROOVE FIBER HOLDER:"
+              },
+              {
+                "id": "observation_037",
+                "type": "image",
+                "order": 37,
+                "imageFile": "images/exp5/fig_033.webp",
+                "imageFiles": [
+                  "images/exp5/fig_033.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_038",
+                "type": "text",
+                "order": 38,
+                "text": "12) FIBER CABLES:"
+              },
+              {
+                "id": "observation_039",
+                "type": "image",
+                "order": 39,
+                "imageFile": "images/exp5/fig_034.webp",
+                "imageFiles": [
+                  "images/exp5/fig_034.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_040",
+                "type": "image",
+                "order": 40,
+                "imageFile": "images/exp5/fig_035.webp",
+                "imageFiles": [
+                  "images/exp5/fig_035.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_041",
+                "type": "image",
+                "order": 41,
+                "imageFile": "images/exp5/fig_036.webp",
+                "imageFiles": [
+                  "images/exp5/fig_036.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_042",
+                "type": "image",
+                "order": 42,
+                "imageFile": "images/exp5/fig_037.webp",
+                "imageFiles": [
+                  "images/exp5/fig_037.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "1) Optical breadboard.\n2) He-Ne Laser Source with stand\n3) X-Y-Z Translational stage.\n4) Laser to fiber coupler holder.\n5) Laser to fiber coupler\n6) Rotary stage\n7) Rotary stage mount block.\n8) Rotary stage fiber holder with receptacle.\n9) Photo detector cap with knife age slit.\n10) Laser Power Meter (Read out unit, Photo detector head and connecting cable)\n11) 9 µm,62.5 µm single and multimode optical fiber patch cords.\n12) Allen Bolts: Laser stand – M6 x 15mm-8 no’s Translational stage – M6 x 15mm-4 no’s Laser to fiber coupler – M4 x 10mm-4 no’s, M3 x 10mm-3 no’s Rotary stage – M6 x 15mm-2 no’s, M6 x 70mm-2 no’s\n13) Allen Keys."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- He-Ne laser source with 1mW output power and 633.5 nm wavelength\n- Laser to fiber coupler with Lens adjustment facility to adjust beam into core of fiber, Coupling Efficiency of >70% for SM fibers and > 90% for MM fibers, Wavelength of operation 180to 2000nm, power handling capacity more than 1 watt\n- Laser power meter with separate sensor unit with stand and separate display unit, power measurement up to 40mW. Si detector with 9 mm diameter. Wavelength of operation 400nm - 1100 nm and calibrated to 633nm.\n- Optical fiber patch chords and accessories required for experimentation purpose\n- 9 µm single mode glass fiber patch chord\n- 62.5µm multimode glass fiber patch chord\n- 100µm multimode glass fiber patch chord\n- 62.5µm multimode glass fiber pigtail\n- FOL-FIBER unit with multimode fiber of 100m, 500m and 1000m length.\n- ST to SC Matting Sleeve –2\n- Optical platform\n- Laser to fiber coupler holder\n- Laser Source holder\n- Fiber Holder with vertical and horizontal positioning facility\n- Rotary stage with angle rotation in steps better than½ degree.\n- Display screenLaser to fiber coupling alignment procedure\n\nNOTE:\nAll experiments described in this manual should be performed in a darkroom, with ambient light reduced to a minimum, to ensure precise and reliable readings.\n\nThe absolute intensity/power values recorded during these experiments are influenced by ambient light conditions and the quality of optical alignment achieved. Consequently, obtaining exact magnitude values as stated in the manual is not essential. What is critical is the nature and trend of the readings -i.e., the shape of the resulting graph (e.g., the intensity distribution pattern, the relative variation with angle, or the decay trend) -as this reflects the correct underlying physical phenomenon being studied.\n\n- Deliverables Optical Bread Board : 01 He-Ne Laser Source : 01 Laser Power Meter : 01 He-Ne Laser height adjustable stand : 02 X-Y-Z Translational stage : 01 Laser to fiber coupler : 01 Rotary Stage : 01 Laser to fiber Coupler holder : 01 Laser to fiber coupler holder base : 01 Rotary Stage Block : 01 : 01 Fiber Holder Stand\na. vertical plate\nb. horizontal plate with receptacle\nc. stand base Rotary Fiber Holder with Receptacle : 01 Fiber Coupler with Groove Fiber holder : 01 Fiber Coupler with Groove Fiber holder Block : 01 Photo detector cap With Receptacle : 01 Photo detector cap With Knife-edge Slit : 01 Photo detector Holder adjustable stand : 01 Photodetector holder : 01\n\nFiber Cable\n(A) 9/125 µm Single mode ST-ST patch cord 1m\n: 01 (B) 62.5/125 µm Multimode ST-ST patch cord 1m\n: 01 (C) 62.5/125 µm Multimode Pigtail\n: 03 (D) 100/140 µm Multimode ST-ST patch cord 1m\n: 01 (E) 62.5/125µm Multimode ST-SC 1m\n: 02 : 01 (F) 3 in 1 Multimode spool (100m, 500m, 1000m)\n\nAllen Key Set\n: 01 Allen Bolt set\n: 01 Fiber cleaver\n: 01 Fiber Stripper\n: 01 Fiber cleaning alcohol\n: 01 Fiber cleaning tissues\n:01 Experimental manual\n: 01"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}

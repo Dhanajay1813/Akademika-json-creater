@@ -1,0 +1,3577 @@
+{
+  "manuals": {
+    "dcs-a": {
+      "manualId": "dcs-a",
+      "productId": "dcs-a",
+      "categoryId": "digital-communication",
+      "productName": "DCS-A: Advanced Digital Communication Training System",
+      "categoryName": "Digital Communication",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/DIGITAL COMMUNICATIONS/DCS-A_VER-26.0/DCS-A-VER 26.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "Study of BPSK Modulation and Demodulation",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To Study Binary Phase Shift Keying Modulation and Demodulation"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "In BPSK, individual data bits are used to control the Phase of the carrier. During each bit interval, the modulator shifts the carrier to one of two possible Phases, which are 180 Degrees or Π Radians apart. This can be accomplished very simply by using a Bipolar Baseband Signal to Modulate the Carrier’s Amplitude, As shown in Figure 1.1.the Output of Such a Modulator can be represented Mathematically As\nX (T) = R (T) Cos (Ωct + Θ) --Equation 1"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_015.webp",
+                "imageFiles": [
+                  "images/exp1/fig_015.webp"
+                ],
+                "caption": "Figure 1.1"
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "BPSK Modulator\n\nWhere R (T)is the Bipolar Baseband Signal, Ωcis the carrier Frequency, and Θ is the Phase of the unmodulated carrier. If the Output of the Modulator is to be represented in Complex- Envelope form Referenced to the Carrier Frequency, the Modulated Signal is given as X (T) = I (T) + Jq (T) --Equation 2\n\nWhere\nI (T) = R (T) Cos Θ\nQ (T) = R (T) Sin Θ\n\nIn The Special Case of Θ = 0, Equation 2 Reduces To\n\nand the real-valued baseband signal can be used directly as the complex-envelope representation of the modulator output. However, to allow for subsequent phase shifting, the\n\nsignal’s complex-envelope representation should always be implemented as a complexvalued signal. For the special case of θ = 0, the imaginary part of the complex signal is simply set to zero.\n\nBPSK Demodulation\nA Correlation Receiver For BPSK Is Shown In Figure 1.2. The modulated signal is multiplied by the recovered carrier, and this product is integrated over a bit interval. If the integration result is positive, the received bit is considered to be 1; if the integration result is negative, the received bit is considered to be 0."
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp1/fig_016.webp",
+                "imageFiles": [
+                  "images/exp1/fig_016.webp"
+                ],
+                "caption": "Figure1.2 Correlation Receiver for BPSK"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp1/fig_014.webp",
+                "imageFiles": [
+                  "images/exp1/fig_014.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Do the connections as per block diagram shown.\n- Connect the power supply to the kit and switch it on.\n- Select the BPSK Experiment using SW1. Observe the Corresponding Led Indication.\n- Select 8 Bit Data Pattern for Modulation using SW6. Observe the Corresponding Led Indication.\n- Set the Data Pattern as shown in Block Diagram using SW3. Observe the 8 Bit SERIAL DATA at SERIAL DATA Post.\n- Observe the Carrier used for Modulation at SIN 1 and SIN 3 Posts.\n- Connect SERIAL DATA Post to C1 in CARRIER MODULATOR Post.\n- Observe BPSK Modulated Signal at MOD OUT Post of CARRIER MODULATOR.\n- To Demodulate the BPSK Signal Connect MOD OUT to IN20In BPSK Demodulator Section.\n- Observe the Demodulated Signal at OUT 19 Post Of BPSK Demodulator.\n- Compare it with Original Signal i.e. with Signal at SERIAL DATA."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Input Data at SERIAL DATA and C1.\n- Carrier Frequency SIN 1 and Sin 2.\n- BPSK Modulated Signal at Mod OUT.\n- BPSK Demodulated Signal at OUT 19 Post."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- DCS-A Board and Its Power Supply."
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "It is observed that the successful operation of the BPSK detector is fully dependent on the phase components of the transmitted modulated carrier. If the phase reversal of the modulated carrier along with the rising and falling edges of the data is not proper, then the efficient detection of data from BPSK modulated carrier becomes impossible."
+              },
+              {
+                "id": "conclusion_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_017.webp",
+                "imageFiles": [
+                  "images/exp1/fig_017.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp1/fig_018.webp",
+                "imageFiles": [
+                  "images/exp1/fig_018.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Clock & Signal Generation\nOn board 1KHz sine wave with amplitude 0 to 2V.\nOn board Synchronized Carrier of (0°, 90°, 180° and 270°). On board 24 bit variable data pattern (8 bit, 16 bit & 24 bit selectable). 16 bit switch selectable PRBS generator.\nWhite noise source with amplitude 0 to 2Vpp Transmitter clocks: 16 KHz, 32 KHz, 64 KHz, 128 KHz, 256 KHz, 512 KHz & 1.024 MHz\n\nTransmitter Section\nData encoding:\n- Differential encoder.\n- Dibit encoder\n- Tribit encoder.\n- Scrambler\n- CRC\n\nModulation Techniques\n- BPSK, DPSK modulation.\n- QPSK modulation.\n- QAM modulation.\n- MSK Modulation\n- DPCM & ADPCM modulation.\n\nReceiver section\nData Decoding:\n- Differential decoder.\n- Dibit decoder\n- Tribit decoder.\n- Unscrambler.\n- CRC decoding\n\nDemodulation techniques\n- BPSK, DPSK demodulation.\n- QPSK demodulation.\n- QAM demodulation.\n- MSK demodulation\n- DPCM & ADPCM demodulation. Constellation diagrams for QPSK & QAM. Quantization error in DPCM\n\nDigital Base Band transmission\nDigital PAM\nError bit adder & Inter Symbol Interference.\nBit Error Rate (BER) measurement with on board seven segment display. Study of Eye pattern\nBandwidth selectable transmitter & receiver channel Low pass Butterworth filters\n\nAccessories"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [
+                    "",
+                    "DCS-A",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "Jumper Cap",
+                      "5"
+                    ],
+                    [
+                      "4",
+                      "DCS-02 EXP Manual",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "5 PIN DIN CONNECTOR Power Supply",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "Study of DPSK Modulation and Demodulation",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To Study Differential Phase Shift Keying Modulation and Demodulation"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Differential Encoding – is used to provide polarity reversal protection bit streams going through the many communications circuits in the channel can be un-intentionally inverted. Most signal processing circuits cannot tell if the whole stream is inverted. This is also called phase ambiguity. Differential encoding is used to protect against this possibility. It is one of the simplest form of error protection coding done on a baseband sequence prior to modulation.\nA differential coding system consists of a modulo 2 adder operation as shown below.\n\nDin = Data Sequence In\nEout = Differentially Encoded Data Sequence Out"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_020.webp",
+                "imageFiles": [
+                  "images/exp2/fig_020.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "Here is how it works. Let’s take a sequence as shown below. The encoding circuit above has a reference bit (it can be 0 or 1, it doesn’t matter). The incoming data sequence is added to this reference bit and forms the second bit of the encoded sequence. This bit is then added to the next data bit to continue the process as shown below."
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp2/fig_021.webp",
+                "imageFiles": [
+                  "images/exp2/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_005",
+                "type": "text",
+                "order": 5,
+                "text": "Decoding"
+              },
+              {
+                "id": "theory_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp2/fig_022.webp",
+                "imageFiles": [
+                  "images/exp2/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_007",
+                "type": "text",
+                "order": 7,
+                "text": "The Decoding Process Reverses The Above. The Incoming Bits Are Added Together To Recreate The Input Data Sequence.\nThere Are Now Two Possibilities,\n1. That the Received Sequence Was Not Reversed And\n2. That It Was. Let’s See How The Circuit Deals With Each Of These Two Possibilities.\n\nBit Sequence Received Correctly"
+              },
+              {
+                "id": "theory_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp2/fig_023.webp",
+                "imageFiles": [
+                  "images/exp2/fig_023.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp2/fig_024.webp",
+                "imageFiles": [
+                  "images/exp2/fig_024.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_010",
+                "type": "text",
+                "order": 10,
+                "text": "Phase in either case, by the magic of binary numbers, we were able to get the original bit sequence back.\nDifferential encoding as in DEBPSK or DPSK) is another way to apply this same concept. Although the concept is exactly the same, here the purpose of differential encoding is to encode the information in terms of phase changes. DPSK or DEBPSK is used in situations where coherent detection is not possible and the signal transitions are used to decode the data.\n\nSummary\nMain purpose of differential encoding is to protect against polarity reversals of input bit sequences. Hence differentially encoded data sequences have a slightly superior error performance. Differential encoding is also used to provide a way to decode a BPSK signal, called DEBPSK or DPSK. The operation is exactly the same as described above."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp2/fig_019.webp",
+                "imageFiles": [
+                  "images/exp2/fig_019.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Do the connections as per block diagram shown.\n- Connect the power supply to the kit and switch it on.\n- Select the DPSK experiment using SW1. Observe the corresponding led indication.\n- Select 8 bit data pattern for modulation using SW6. Observe the corresponding led indication.\n\n- Set the data pattern as shown in block diagram using SW3.odserve the 8 bit SERIAL DATA at SERIAL DATA post.\n- Observe the carrier used for modulation at SIN 1 and SIN 3 posts.\n- Connect SERIAL DATA to DATA IN 3 of DIFFERENTIAL ENCODERsection. Observe the clock at CLK3post. Compare the differential encoded data at OUT 3 posts with SERIAL DATA.\n- Connect OUT 3 Post to C1 in CARRIER MODULATOR post.\n- Observe DPSK modulated signal at MOD OUT post of CARRIER MODULATOR.\n- Compare modulated signal with OUT 3 of DIFFERENTIAL ENCODER.\n- To demodulate the DPSK signal connect MOD OUT to IN 20in BPSK DEMODULATOR section.\n- Observe the demodulated signal at OUT 19 post of BPSK demodulator.\n- To decode the differentially encoded signal connect OUT 19 to IN 15 of DELAY DEVICE.\n- Connect 1 bit delayed signal at OUT 13 to b (t-1) of DPSK decoder section. Connect OUT 19 to B (t).\n- Observe the decoded signal at OUT 14 of DPSK decoder and compare it with original signal i.e. with signal at SERIAL DATA."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Input Data at SERIAL DATA or Data in 3 of Differential Encoder.\n- Coding Clock at CLK 3 of Differential Encoder.\n- Differentially Encoded Data At Out 3 of Differential Encoder.\n- Carrier Frequency SIN 1 and SIN 2.\n- DPSK Modulated Data at MOD OUT.\n- DPSK De Modulated Signal At OUT 19 of BPSK Demodulator.\n- Delayed Data By One Bit Interval At OUT 13 Of Delay Device.\n- DPSK Decoded Data At OUT 14 of DPSK Decoder."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- DCS-A Board and Its Power Supply"
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "The differential coding of data to be transmitted makes the bit “1” to be transformed into carrier phase variation. In this way the receiver recognizes one bit “1” at a time which detects a phase shift of the modulated carrier, independently from its absolute phase. In this way the BPSK modulation, which can take to the inversion of the demodulated data, is overcome."
+              },
+              {
+                "id": "conclusion_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp2/fig_025.webp",
+                "imageFiles": [
+                  "images/exp2/fig_025.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp2/fig_026.webp",
+                "imageFiles": [
+                  "images/exp2/fig_026.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Clock & Signal Generation\nOn board 1KHz sine wave with amplitude 0 to 2V.\nOn board Synchronized Carrier of (0°, 90°, 180° and 270°). On board 24 bit variable data pattern (8 bit, 16 bit & 24 bit selectable). 16 bit switch selectable PRBS generator.\nWhite noise source with amplitude 0 to 2Vpp Transmitter clocks: 16 KHz, 32 KHz, 64 KHz, 128 KHz, 256 KHz, 512 KHz & 1.024 MHz\n\nTransmitter Section\nData encoding:\n- Differential encoder.\n- Dibit encoder\n- Tribit encoder.\n- Scrambler\n- CRC\n\nModulation Techniques\n- BPSK, DPSK modulation.\n- QPSK modulation.\n- QAM modulation.\n- MSK Modulation\n- DPCM & ADPCM modulation.\n\nReceiver section\nData Decoding:\n- Differential decoder.\n- Dibit decoder\n- Tribit decoder.\n- Unscrambler.\n- CRC decoding\n\nDemodulation techniques\n- BPSK, DPSK demodulation.\n- QPSK demodulation.\n- QAM demodulation.\n- MSK demodulation\n- DPCM & ADPCM demodulation. Constellation diagrams for QPSK & QAM. Quantization error in DPCM\n\nDigital Base Band transmission\nDigital PAM\nError bit adder & Inter Symbol Interference.\nBit Error Rate (BER) measurement with on board seven segment display. Study of Eye pattern\nBandwidth selectable transmitter & receiver channel Low pass Butterworth filters\n\nAccessories"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [
+                    "",
+                    "DCS-A",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "Jumper Cap",
+                      "5"
+                    ],
+                    [
+                      "4",
+                      "DCS-02 EXP Manual",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "5 PIN DIN CONNECTOR Power Supply",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "Study of QPSK Modulation and Demodulation",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To Study Quadrature Phase Shift Keying Modulation and Demodulation"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "QPSK sometimes known as QUATERNARY OR QUADRIPHASE PSK, 4-PSK, OR 4-QAM, QPSK uses four points on the constellation diagram, Equispaced around a circle. With four phases, QPSK can encode two bits per symbol, shown in the diagram with gray coding to minimize the BER — twice the rate of BPSK. Analysis shows that this may be used either to double the data rate compared to a BPSK system while maintaining the bandwidth of the signal or to maintain the data-rate of BPSK but halve the bandwidth needed.\nAs With BPSK, There Are Phase Ambiguity Problems at the Receiver and Differentially Encoded QPSK Is Used More Often In Practice Implementation\nThe Implementation Of QPSK Is More General Than That Of BPSK And Also Indicates The Implementation Of Higher-Order PSK. Writing the Symbols in the Constellation Diagram In Terms Of the Sine and Cosine Waves Used To Transmit Them"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_028.webp",
+                "imageFiles": [
+                  "images/exp3/fig_028.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "This Yields The Four Phases Π/4, 3π/4, 5π/4 And 7π/4 As Needed.\nThis Results In a Two-Dimensional Signal Space with Unit Basis Functions"
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp3/fig_029.webp",
+                "imageFiles": [
+                  "images/exp3/fig_029.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_005",
+                "type": "text",
+                "order": 5,
+                "text": "The First Basis Function Is Used As the In-Phase Component of the Signal and the Second as the Quadrature Component of the Signal.\nHence, the Signal Constellation Consists Of the Signal-Space 4 Points"
+              },
+              {
+                "id": "theory_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp3/fig_030.webp",
+                "imageFiles": [
+                  "images/exp3/fig_030.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_007",
+                "type": "text",
+                "order": 7,
+                "text": "The factors of 1/2 indicate that the total power is split equally between the two carriers. Comparing this basis function with that for BPSK shows clearly how QPSK can be viewed as two independent BPSK signals.\n\nQPSK systems can be implemented in a number of ways. An illustration of the major components of the transmitter and receiver structure are shown below"
+              },
+              {
+                "id": "theory_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp3/fig_031.webp",
+                "imageFiles": [
+                  "images/exp3/fig_031.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_009",
+                "type": "text",
+                "order": 9,
+                "text": "Conceptual transmitter structure for QPSK. The binary data stream is split into the in-phase and quadrature-phase components. These are then separately modulated onto two orthogonal basis functions. In this implementation, two sinusoids are used. Afterwards, the two signals are superimposed, and the resulting signal is the QPSK signal. Note the use of polar non-return-to-zero encoding. These encoders can be placed before for binary data source, but have been placed after to illustrate the conceptual difference between digital and analog signals involved with digital modulation."
+              },
+              {
+                "id": "theory_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp3/fig_032.webp",
+                "imageFiles": [
+                  "images/exp3/fig_032.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_011",
+                "type": "text",
+                "order": 11,
+                "text": "Receiver Structure for QPSK. The matched filters can be replaced with correlates. Each detection device uses a reference threshold value to determine whether a 1 or 0 is detected.\n\nBit Error Rate\nAlthough QPSK can be viewed as a quaternary modulation, it is easier to see it as two independently modulated quadrature carriers. With this interpretation, the even (or odd) bits are used to modulate the in-phase component of the carrier, while the odd (or even) bits are used to modulate the quadrature-phase component of the carrier. BPSK is used on both carriers and they can be independently demodulated.\nAs a result, the probability of bit-error for QPSK is the same as for BPSK"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp3/fig_027.webp",
+                "imageFiles": [
+                  "images/exp3/fig_027.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Do the connections as per block diagram shown.\n- Connect the power supply to the kit and switch it on.\n- Select the QPSK experiment using SW1. Observe the corresponding led indication.\n- Select 8 bit data pattern for modulation using SW6. Observe the corresponding led indication.\n- Set the data pattern as shown in block diagram using SW3.odserve the 8 bit SERIAL DATA at SERIAL DATA post.\n- Observe the carrier used for modulation at SIN 1, SIN 2, SIN 3 and SIN 4 posts.\n- Connect SERIAL DATA to DATA IN 2 of DIBIT ENCODER section. Observe the clock at CLK2 post. Compare the dibit encoded data at even and odd post with even clock and odd clock respectively.\n- Connect EVEN and ODD post to C1 and C2 respectively in CARRIER MODULATOR post.\n- Observe QPSK modulated signal at MOD OUT post of CARRIER MODULATOR.\n- Compare modulated signal with even and odd of dibit encoder.\n- To demodulate the QPSK signal connect MOD OUT to in 23 in QPSK DEMODULATOR section.\n- Observe the demodulated even and odd signal at test point provided.\n- Observe the decoded signal at OUT 22 of QPSK demodulator and compare it with original signal i.e. with signal at SERIAL DATA.\n- To observe the constellation diagram connect X and Y test points from CONSTELLATION OUTPUT section to x and y channel of CRO. Keep CRO in XY mode.\n\nNote: Observe The Intermediate Signals During QPSK Demodulation At Tp1. Change The Jumper Position To Observe Other Signal."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Input Data at SERIAL DATA.\n- Carrier Frequency SIN 1 To SIN 4\n- Dibit Clock Even CLK And Odd CLK\n- Dibit Generated Data I Bit & Q Bit At Dibit Encoder.\n- QPSK Modulated Signal at MOD OUT.\n- Intermediate Signal during Demodulation at Tp1.\n- Recovered Data Bits (Even & Odd Bits) At Even and Odd Test Points.\n- Recovered Data from Even & Odd Bits at OUT 22, the Output of Data Decoder."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- DCS-A Board and Its Power Supply"
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "In BPSK we deal individually with each bit of duration TB. In QPSK we lump two bits together to form a symbol. The symbol can have any one of four possible values corresponding to two-bit sequence 00, 01, 10, and 11. We therefore arrange to make available for transmission four distinct signals. At the receiver each signal represents one symbol and, correspondingly, two bits. When bits are transmitted, as in BPSK, the signal changes occur at the Bit Rate. When Symbols are transmitted the changes occur at the Symbol Rate which is one-half the Bit Rate. Thus the Symbol Time is Ts = 2tb."
+              },
+              {
+                "id": "conclusion_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_033.webp",
+                "imageFiles": [
+                  "images/exp3/fig_033.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp3/fig_034.webp",
+                "imageFiles": [
+                  "images/exp3/fig_034.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Clock & Signal Generation\nOn board 1KHz sine wave with amplitude 0 to 2V.\nOn board Synchronized Carrier of (0°, 90°, 180° and 270°). On board 24 bit variable data pattern (8 bit, 16 bit & 24 bit selectable). 16 bit switch selectable PRBS generator.\nWhite noise source with amplitude 0 to 2Vpp Transmitter clocks: 16 KHz, 32 KHz, 64 KHz, 128 KHz, 256 KHz, 512 KHz & 1.024 MHz\n\nTransmitter Section\nData encoding:\n- Differential encoder.\n- Dibit encoder\n- Tribit encoder.\n- Scrambler\n- CRC\n\nModulation Techniques\n- BPSK, DPSK modulation.\n- QPSK modulation.\n- QAM modulation.\n- MSK Modulation\n- DPCM & ADPCM modulation.\n\nReceiver section\nData Decoding:\n- Differential decoder.\n- Dibit decoder\n- Tribit decoder.\n- Unscrambler.\n- CRC decoding\n\nDemodulation techniques\n- BPSK, DPSK demodulation.\n- QPSK demodulation.\n- QAM demodulation.\n- MSK demodulation\n- DPCM & ADPCM demodulation. Constellation diagrams for QPSK & QAM. Quantization error in DPCM\n\nDigital Base Band transmission\nDigital PAM\nError bit adder & Inter Symbol Interference.\nBit Error Rate (BER) measurement with on board seven segment display. Study of Eye pattern\nBandwidth selectable transmitter & receiver channel Low pass Butterworth filters\n\nAccessories"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [
+                    "",
+                    "DCS-A",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "Jumper Cap",
+                      "5"
+                    ],
+                    [
+                      "4",
+                      "DCS-02 EXP Manual",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "5 PIN DIN CONNECTOR Power Supply",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "Study of MSK Modulation and Demodulation",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To Study Minimum Shift Keying Modulation and Demodulation"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "In Digital Modulation, Minimum-Shift Keying (MSK) is a type of continuous-phase frequency – shift keying that was developed in the late 1960s. Similar to OQPSK, MSK is encoded with bits alternating between quaternary components, with the q component delayed by half the symbol period. However, instead of square pulses as OQPSK uses, MSK encodes each bit as a half sinusoid. This results in a constant-modulus signal, which reduces problems caused by non-linear distortion. In addition to being viewed as related to OQPSK, MSK can also be viewed as a continuous phase frequency shift keyed (CPFSK) signal with a frequency separation of one-half the bit rate.\n\nMinimum shift keying, MSK is a form of FSK (frequency shift keying) or phase shift keying (PSK), MSK uses changes in phase to represent 0's and 1's, with the phase shift used depending on the previous phase value. MSK acts like FSK with minimum difference between the frequencies of the two FSK signals, resulting in a power spectral density that falls off much faster than QPSK (quadrature phase shift keying) so MSK can operate in a smaller radio bandwidth than QPSK. GSM uses a variant of MSK AND QPSK, GMSK (GAUSSIAN MSK)\n\nMinimum frequency-shift keying or minimum-shift keying (MSK) is a particularly spectrally efficient form of coherent FSK. In MSK the difference between the higher and lower frequency is identical to half the bit rate. Consequently, the waveforms used to represent a 0 and 1 bit differ by exactly half a carrier period. This is the smallest FSK modulation index that can be chosen such that the waveforms for 0 and 1 are orthogonal. A variant of MSK called GMSK is used in the GSM mobile phone standard."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp4/fig_036.webp",
+                "imageFiles": [
+                  "images/exp4/fig_036.webp"
+                ],
+                "caption": "Figure 4.3 An Example of MSK."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp4/fig_035.webp",
+                "imageFiles": [
+                  "images/exp4/fig_035.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Do the connections as per block diagram shown.\n- Connect the Power Supply to the Kit And Switch It On.\n- Select the MSK Experiment Using SW1. Observe the Corresponding Led Indication.\n- Select 8 Bit Data Pattern for Modulation using SW6. Observe the Corresponding Led Indication.\n- Set the Data Pattern As Shown In Block Diagram Using SW3.Observe The 8 Bit SERIAL DATA at SERIAL DATA Post.\n- Observe the Carrier Used For Modulation At SIN 1 AndSIN2Posts.\n- Connect SERIAL DATA To C1 In CARRIER MODULATOR Post.\n- Observe MSK Modulated Signal At MOD OUT Post of CARRIER MODULATOR.\n- To Demodulate The MSK Signal Connect MOD OUT to In22In MSK DEMODULATOR Section.\n- Observe the Demodulated Signal At OUT 21 of MSK Decoder And Compare it with Original Signal i.e. with Signal at SERIAL DATA."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Input Data at SERIAL DATA.\n- Carrier Frequency SIN 1 To SIN 2\n- MSK Modulated Signal at MOD OUT.\n- Recovered Data At OUT 21 Post ofMSK Demodulator."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- DCS-A Board and Its Power Supply"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Clock & Signal Generation\nOn board 1KHz sine wave with amplitude 0 to 2V.\nOn board Synchronized Carrier of (0°, 90°, 180° and 270°). On board 24 bit variable data pattern (8 bit, 16 bit & 24 bit selectable). 16 bit switch selectable PRBS generator.\nWhite noise source with amplitude 0 to 2Vpp Transmitter clocks: 16 KHz, 32 KHz, 64 KHz, 128 KHz, 256 KHz, 512 KHz & 1.024 MHz\n\nTransmitter Section\nData encoding:\n- Differential encoder.\n- Dibit encoder\n- Tribit encoder.\n- Scrambler\n- CRC\n\nModulation Techniques\n- BPSK, DPSK modulation.\n- QPSK modulation.\n- QAM modulation.\n- MSK Modulation\n- DPCM & ADPCM modulation.\n\nReceiver section\nData Decoding:\n- Differential decoder.\n- Dibit decoder\n- Tribit decoder.\n- Unscrambler.\n- CRC decoding\n\nDemodulation techniques\n- BPSK, DPSK demodulation.\n- QPSK demodulation.\n- QAM demodulation.\n- MSK demodulation\n- DPCM & ADPCM demodulation. Constellation diagrams for QPSK & QAM. Quantization error in DPCM\n\nDigital Base Band transmission\nDigital PAM\nError bit adder & Inter Symbol Interference.\nBit Error Rate (BER) measurement with on board seven segment display. Study of Eye pattern\nBandwidth selectable transmitter & receiver channel Low pass Butterworth filters\n\nAccessories"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [
+                    "",
+                    "DCS-A",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "Jumper Cap",
+                      "5"
+                    ],
+                    [
+                      "4",
+                      "DCS-02 EXP Manual",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "5 PIN DIN CONNECTOR Power Supply",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- Ch-1: Clk2 Ch-2: SERIAL DATA"
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp4/fig_037.webp",
+                  "imageFiles": [
+                    "images/exp4/fig_037.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "- Ch-1: SERIAL DATA Ch-2: Even"
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp4/fig_038.webp",
+                  "imageFiles": [
+                    "images/exp4/fig_038.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "- Ch-1: SERIAL DATA Ch-2: Odd"
+                },
+                {
+                  "id": "referenceSignal_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/exp4/fig_039.webp",
+                  "imageFiles": [
+                    "images/exp4/fig_039.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "- Ch-1: Odd Ch-2: Mod Out"
+                },
+                {
+                  "id": "referenceSignal_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/exp4/fig_040.webp",
+                  "imageFiles": [
+                    "images/exp4/fig_040.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_009",
+                  "type": "text",
+                  "order": 9,
+                  "text": "- Ch-1: SERIAL DATA Ch-2: OUT 21"
+                },
+                {
+                  "id": "referenceSignal_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/exp4/fig_041.webp",
+                  "imageFiles": [
+                    "images/exp4/fig_041.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp5",
+          "experimentNumber": "Experiment 5",
+          "title": "Study of Scrambler and Unscrambler",
+          "displayOrder": 5,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To Study Data Scrambling and Unscrambling Technique"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Scrambling is a coding operation applied to the message at the transmitter that “randomizes” the bit stream, eliminating long strings of like bits that might impair\nReceiver synchronization. Scrambling also eliminates most periodic bit patterns that could produce undesirable discrete frequency components in the power spectrum. Needless to say, the scrambled sequence must be unscrambled at the receiver so as to preserve all bit sequence transparency. Simple but effective scramblers and unscrambles are built from shift registers.\n\nMessage Scrambling and Unscrambling\nThe binary message sequence MK at the input to the scrambler is mod-2 added to the register output M”K to form the scrambled message M’K which is also fed back to the register input.\nThus,\n\nM”K = M’k-3 M’k-4\n\nM’k = Mk M”K (A)\n\nThe Unscrambler has essentially the reverse Structure of the Scrambler And\nReproduces the Original Message Sequence, Since\nM’k M”K = (Mk M”K) M”K\n= Mk (M”K M”K)\n\n= Mk (0)\n\n= Mk (B)\nEquation (A) And (B) Hold for Any Shift Register Configuration as Long as the\nScrambler And Unscrambler Have Identical Registers."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp5/fig_042.webp",
+                "imageFiles": [
+                  "images/exp5/fig_042.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Do the connections as per block diagram shown.\n- Connect the power supply to the kit and switch it on.\n- Select the Scrambler Experiment Using SW1. Observe The Corresponding Led Indication.\n- Set the Switch SW7 In PRBS Generator Section as per Block Diagram to Generate the Prbs. Observe the 16 Bit PRBS Data at PRBS Data Post.\n- Set the Clock to 16 KHz Using SW2 in Clock Generation Section. Observe the Clock at CLK OUT Post.\n- Connect PRBS Data to IN 6 and CLK OUT To CLK4 Post Of Scrambler.\n- Observe The Scrambled Data At OUT 6 Post Of Scrambler.\n- To Decode The Scrambled Data Connect OUT 6 Posts to IN 7 and CLK4 to CLK 5 Post of Unscrambler.\n- Observe the Decoded Data at OUT 7 Posts and Compare it with PRBS Data.\n- Change the Clock Using SW2 And Observe the Effect On Scrambled and Un- Scrambled Data."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- PRBS at PRBS Data Post of PRBS Generator.\n- Clock For Scrambler And Unscrambler At Clock OUT Post\n- Scrambled Data At OUT 6 Post Of Scrambler.\n- Unscrambled Data At OUT 7 Post of Unscrambler."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- DCS-A Board and Its Power Supply"
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "There is no loss or delay of data in the process of Scrambling and Unscrambling the binary data’s."
+              },
+              {
+                "id": "conclusion_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp5/fig_043.webp",
+                "imageFiles": [
+                  "images/exp5/fig_043.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Clock & Signal Generation\nOn board 1KHz sine wave with amplitude 0 to 2V.\nOn board Synchronized Carrier of (0°, 90°, 180° and 270°). On board 24 bit variable data pattern (8 bit, 16 bit & 24 bit selectable). 16 bit switch selectable PRBS generator.\nWhite noise source with amplitude 0 to 2Vpp Transmitter clocks: 16 KHz, 32 KHz, 64 KHz, 128 KHz, 256 KHz, 512 KHz & 1.024 MHz\n\nTransmitter Section\nData encoding:\n- Differential encoder.\n- Dibit encoder\n- Tribit encoder.\n- Scrambler\n- CRC\n\nModulation Techniques\n- BPSK, DPSK modulation.\n- QPSK modulation.\n- QAM modulation.\n- MSK Modulation\n- DPCM & ADPCM modulation.\n\nReceiver section\nData Decoding:\n- Differential decoder.\n- Dibit decoder\n- Tribit decoder.\n- Unscrambler.\n- CRC decoding\n\nDemodulation techniques\n- BPSK, DPSK demodulation.\n- QPSK demodulation.\n- QAM demodulation.\n- MSK demodulation\n- DPCM & ADPCM demodulation. Constellation diagrams for QPSK & QAM. Quantization error in DPCM\n\nDigital Base Band transmission\nDigital PAM\nError bit adder & Inter Symbol Interference.\nBit Error Rate (BER) measurement with on board seven segment display. Study of Eye pattern\nBandwidth selectable transmitter & receiver channel Low pass Butterworth filters\n\nAccessories"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [
+                    "",
+                    "DCS-A",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "Jumper Cap",
+                      "5"
+                    ],
+                    [
+                      "4",
+                      "DCS-02 EXP Manual",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "5 PIN DIN CONNECTOR Power Supply",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp6",
+          "experimentNumber": "Experiment 6",
+          "title": "Study of Digital Base Band Transmission",
+          "displayOrder": 6,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) Study of Transmission and Reception of Band Limited Pulse Train in Base Band Transmission System.\nB) Study of Eye Pattern.\nC) Measurement of Bit Error Rate Using Digital Data."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp6/fig_044.webp",
+                "imageFiles": [
+                  "images/exp6/fig_044.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_002",
+                "type": "text",
+                "order": 2,
+                "text": "Baseband Requirements\nIn the case of baseband the data bits are transmitted directly as pulses. These pulses may have to be shaped so as\n- To minimize the effect of noise on the received pulses,\n- To minimize the distortions introduced by the transmission medium,\n- To minimize the bandwidth required for transmission of the signals and hence to maximize the throughput of data across the medium,\n- To prevent inter symbol interference (ISI),\n- To reduce crosstalk with other channels using the same medium, etc., etc. In addition various line coding systems may be used\n- To ensure that there is at least one voltage transition per pulse to assist in clock synchronization and data recovery at the receive end\n- To eliminate long term dc voltages on the medium\n- To minimize the bandwidth requirements, and maximize throughput. In general the pulse shape, and coding system is optimized for the particular application and medium, but it may not be possible to optimize all requirements simultaneously. If one bit of data is transmitted per pulse then the pulse is defined as binary (the pulse has only two levels, or only two shapes, corresponding to “1” and “0”). It may be possible to combine a number of data bits into a single multi-level, (or multiple shaped) pulse prior to transmission to give, for example, 3 levels (ternary), 4 levels (quaternary), 5 levels (QUINARY), or in General, M Levels (M-Ary) Coding Prior To Transmission. This Permits More Than 1 Bit of Data to be transmitted per pulse, so that a higher bit rate is achieved. However because there are more voltage levels they are inevitably closer together than in the case of binary so that a lower level of noise/distortion picked up on the transmission\n\nmedium can cause a level to be mis-identified on reception, leading to errors on the received signal. Therefore, if the transmission medium is sufficiently quiet, m-ary coding can be used to increase throughput, where the value of m depends on the noise on the medium.\nProblems are encountered when a digital signal is sent through a channel. This shows the basic stages in a digital signal transmission. Non-return-to-zero (nrz) is assumed. The transmission medium might be a coaxial cable or a copper twisted pair used in local area networks or digital telephone systems. The principles apply to systems using other media and//or codes."
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp6/fig_045.webp",
+                "imageFiles": [
+                  "images/exp6/fig_045.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_004",
+                "type": "text",
+                "order": 4,
+                "text": "Typical waveforms at the points labeled A to F in the system are shown. The original waveform A is attenuated and a noise component is added. Because of finite system response time and propagation delays, the transition between voltage levels becomes indistinct."
+              },
+              {
+                "id": "theory_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp6/fig_046.webp",
+                "imageFiles": [
+                  "images/exp6/fig_046.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_006",
+                "type": "text",
+                "order": 6,
+                "text": "To counteract the distortion the system includes an equalizer. Which reshapes the received waveform, so that the relationship of the equalizer output c to the original binary symbols is much clearer, e.g. If a copper cable to picks up 50 Hz noise from the mains or other electromagnetic interference the equalizer must remove it. Or in the case of pulse spreading leading to ISI, or reflections in the case of radio signals leading to multiple receptions, the equalizer eliminates these also. The input to the equalizer must be protected from overvoltages such as induced lightning and other transients.\nPassing the equalized waveform through a threshold detector (e.g. A Schmitt trigger) generates a binary signal very similar to the transmitted one. If the threshold settings are too small then noise will trigger the detector. If the settings are too large then the data may not trigger the detector. It is important that the slew rate of the comparator used in the detector is fast enough for the data rate.\nIf the noise levels are sufficiently low, and the equalizer and threshold detector are set correctly, the only difference between waveforms A and d is that the transitions are not perfectly in step. The transitions of d will correspond to the threshold-crossings of waveform c which will not precisely mirror those of the original binary waveform. This gives timing\n\nirregularities (jitter) requiring re-timing of the received waveform, else the jitter build up to cause error over a long link or multiple links.\nA regular timing reference signal f - the data clock - is derived from the received waveform itself using a timing extraction circuit (maybe based on a phase locked loop). The clock signal and the output from the threshold detector are processed to give a regenerated digital signal f whose transitions now coincide with the clock transitions.\nWaveforms c and f shows that the combined effect of threshold detection and re-timing is equivalent to sampling waveform c near its peaks and troughs to determine the appropriate binary states. So even in the presence of noise, regenerated signal f can be an almost perfect (delayed) replica of the transmitted signal provided only that the noise is not sufficient to cause an incorrect decision to be made at the threshold detector.\n\nPROCEDURE (A)\n\n- Do the connections as per block diagram shown.\n- Connect the power supply to the kit and switch it on.\n- Select the PAM Experiment using SW1. Observe the Corresponding Led Indication.\n- Set the Switch SW7 in PRBS Generator Section as Per Block Diagram To Generate the PRBS. Observe the 16 Bit PRBS Data at PRBS Data Post.\n- Set the Clock to 16 KHZ using SW2 in Clock Generation Section. Observe the Clock at Clock OUT Post.\n- Connect PRBS Data to IN 1 of PAM GENERATOR. Observe the PAM Data at OUT 1 Post Of PAM GENERATOR. Connect OUT1 Post to IN 5 of Transmission Channel. Set SW8 to Position 1\n- Observe the Output of Transmission Channel at OUT 5 Posts.\n- Connect OUT 5 To In 8 Of Adder. Connect Noise from Noise Generator Section To Noise In Post of Adder. Initially keep Noise to Minimum Level by Rotating P3 Fully Anticlockwise Direction.\n- Observe the Adder Output at OUT 9 Posts. Observe the Adder Output by increasing the Noise by Pot P3.\n- Connect OUT 9 Post to IN 14 Post of Receiver Channel. Set SW11 to Position 1. Observe the Output of Receiver Channel at OUT 12 Posts.\n- Connect OUT 12 to IN 16 of Decision Devise. Observe the Output of Decision Device at Out 15 Posts. Observe the Led Indication by Changing the Noise Level.\n- Connect OUT15 to IN 19 Post of Data Recovery. Observe Clk7 at Test Point, it should be the same Clock which is used to generate PRBS. Observe the received data at OUT18 post of data recovery. Compare it with PRBS.\n- Observe the received data by increasing clock frequency and by increasing noise level. Also observe data by changing transmitter and receiver channel bandwidth."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- PRBS at PRBS Data Post of PRBS Generator.\n- Pam Data At OUT 1 Post of PAM GENERATOR.\n- NOISE at Noise Generator Post.\n- Signal Through Transmitter Channel At OUT 5\n- Adder Output At OUT 8 Post.\n- Signal Through Receiver Channel At OUT 12\n- Output of Decision Device at OUT 15 Post.\n- Output of Data Recovery at OUT 18 Post.\n\n- PRBS at PRBS Data Post of PRBS Generator.\n- Pam Data At OUT 1 Post of PAM GENERATOR.\n- Noise at Noise Generator Post.\n- Signal through Transmitter Channel at OUT 5\n- Adder Output at OUT 8 Post.\n\n- PRBS at PRBS Data Post of PRBS Generator.\n- Error Pulses At Error Pulses I/P Test Point Of Error Bit Adder.\n- Data with Error at OUT 2 Post of Error Bit Adder.\n- BER Clock at CLK 6 Post of BER Meter.\n\nBER Measurement\nThe Noisy Data From The OUT Post Of The Error Bit Adder Is Connected To The Rx Data Of The Ber Meter As Ber Is The Ratio Of Error Bits (Eb) To Total Bits Transmitted (Tb) In A Period Time T Sec I.E.\nBer = Eb/Tb\nE.G. If Prbs Data is transmitted at 32kbits Per Sec for a Period Of 10 Sec.\nThe Total Bits Transmitted In 10 Seconds. (Tb) = 320 Kbits.\nThe Total Out Data with Noise Is Fed To Ber Counter, which compares the two Data Input at Each Clock Input. The Counter Gives The 10 Bit Binary From Error Count (Eb) Which Is Converted Into Decimal Form And Displayed.\nE. G.\n(0000001010 = 10 (Decimal Form))\n\nBER Ratio Then Becomes:\nBer = 10/320*10e³= 0.00003125\ni.e. The Channel Bit Error Rate Ratio Is 3.1*10e³ (3/100000) Or In Other Words We can say that out of 100000 Bits transmitted through the channel, the channel gives 3 bits in error."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- DCS-A Board and Its Power Supply"
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "The Recovered Data has some Delay because of the Transmission and Receiver Filter Response."
+              },
+              {
+                "id": "conclusion_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp6/fig_047.webp",
+                "imageFiles": [
+                  "images/exp6/fig_047.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp6/fig_048.webp",
+                "imageFiles": [
+                  "images/exp6/fig_048.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_004",
+                "type": "text",
+                "order": 4,
+                "text": "PROCEDURE: B\n\n- Do the Connections as per Block Diagram Shown.\n- Connect the Power Supply to the Kit and Switch It On.\n- Select the PAM Experiment using SW1. Observe the Corresponding Led Indication.\n- Set the Switch SW7 in PRBS Generator Section as per Block Diagram to generate the PRBS. Observe the 16 Bit PRBS Data at PRBS Data Post.\n- Set the Clock to 16 KHZ using SW2 in Clock Generation Section. Observe the Clock at Clock OUT Post.\n- Connect PRBS Data to IN 1 of PAM GENERATOR. Observe the Pam Data at OUT 1 Post of PAM GENERATOR.\n- Connect OUT1 Post to IN 5 of Transmission Channel. Set SW8 to Position 5\n- Observe the Output of Transmission Channel at OUT 5 post.\n- Connect OUT 5 to In 8 of Adder. Connect Noise from Noise Generator Section To Noise In Post of Adder. Initially Keep Noise to Minimum Level by rotating P3 Fully Anticlockwise Direction.\n- Observe the Adder Output at OUT 8 post. Observe the Adder Output by increasing the Noise by Pot P3.\n- To Observe Eye Pattern Connect OUT 8 Post of Adder To Y Channel and Clock OUT Post to Ext. Triggering Of CRO.\n- Observe Effect on Eye Pattern by changing the Clock Frequency.\n\nIt is observed that as the clock frequency increases the Eye Opening becomes smaller. With the increase of clock frequencies and the noise the noise margin percentage decreases which means that it becomes less immune to noise. With the increase of noise in the data, the amount of distortion or jitter percentage increases."
+              },
+              {
+                "id": "conclusion_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp6/fig_049.webp",
+                "imageFiles": [
+                  "images/exp6/fig_049.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp6/fig_050.webp",
+                "imageFiles": [
+                  "images/exp6/fig_050.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp6/fig_051.webp",
+                "imageFiles": [
+                  "images/exp6/fig_051.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp6/fig_052.webp",
+                "imageFiles": [
+                  "images/exp6/fig_052.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp6/fig_053.webp",
+                "imageFiles": [
+                  "images/exp6/fig_053.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_010",
+                "type": "text",
+                "order": 10,
+                "text": "PROCEDURE: (C)\n\n- Do the connections as per block diagram shown.\n- Connect the Power Supply to the Kit And Switch It On.\n- Select The PAM Experiment using SW1. Observe the Corresponding Led Indication.\n- Set The Switch SW7 In PRBS Generator Section As Per Block Diagram to Generate The PRBS. Observe the 16 Bit PRBS Data at PRBS Data Post.\n- Set the Clock to 16 KHZ Using SW2 In Clock Generation Section. Observe the Clock at Clock OUT Post.\n- Connect PRBS Data To IN 1 of PAM GENERATOR. Observe the Pam Data at OUT 1 Post of PAM GENERATOR.\n- Connect OUT1 Post To IN 2 Of Error Bit Adder. Keep P1 Fully Anticlockwise Position So That No Error Is Added In Data. Observe The Error Pulses At Test Point Provided.\n- Connect OUT 2 Post of Error Bit Adder to Rx data Post of BER Meter. Also Connect Clock OUT Post to Clk6 Post and PRBS Data Post To In 11 post.\n- To Clear the Display to 0 Press Clear Switch to start the Counting Press Start. The Counting Process will run for Approximately 10 -15 Sec. The Counting Process will indicated By Tc Led.\n- Now Rotate The P1 To Halfway And Start the Ber Process and Observe the Count.\n- Observe the BER Count for Various Positions of Error."
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Clock & Signal Generation\nOn board 1KHz sine wave with amplitude 0 to 2V.\nOn board Synchronized Carrier of (0°, 90°, 180° and 270°). On board 24 bit variable data pattern (8 bit, 16 bit & 24 bit selectable). 16 bit switch selectable PRBS generator.\nWhite noise source with amplitude 0 to 2Vpp Transmitter clocks: 16 KHz, 32 KHz, 64 KHz, 128 KHz, 256 KHz, 512 KHz & 1.024 MHz\n\nTransmitter Section\nData encoding:\n- Differential encoder.\n- Dibit encoder\n- Tribit encoder.\n- Scrambler\n- CRC\n\nModulation Techniques\n- BPSK, DPSK modulation.\n- QPSK modulation.\n- QAM modulation.\n- MSK Modulation\n- DPCM & ADPCM modulation.\n\nReceiver section\nData Decoding:\n- Differential decoder.\n- Dibit decoder\n- Tribit decoder.\n- Unscrambler.\n- CRC decoding\n\nDemodulation techniques\n- BPSK, DPSK demodulation.\n- QPSK demodulation.\n- QAM demodulation.\n- MSK demodulation\n- DPCM & ADPCM demodulation. Constellation diagrams for QPSK & QAM. Quantization error in DPCM\n\nDigital Base Band transmission\nDigital PAM\nError bit adder & Inter Symbol Interference.\nBit Error Rate (BER) measurement with on board seven segment display. Study of Eye pattern\nBandwidth selectable transmitter & receiver channel Low pass Butterworth filters\n\nAccessories"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [
+                    "",
+                    "DCS-A",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "Jumper Cap",
+                      "5"
+                    ],
+                    [
+                      "4",
+                      "DCS-02 EXP Manual",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "5 PIN DIN CONNECTOR Power Supply",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp7",
+          "experimentNumber": "Experiment 7",
+          "title": "Study of QAM Modulation and Demodulation",
+          "displayOrder": 7,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To Study the Quadrature Amplitude Modulation And Demodulation"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Quadrature amplitude modulation (QAM) is both an analog and a digital modulation scheme. It conveys two analog message signals, or two digital bit streams, by changing (modulating) the amplitudes of two carrier waves, using the amplitude-shift keying (ASK) digital modulation scheme or amplitude modulation (AM) analog modulation scheme. These two waves, usually sinusoids, are out of phase with each other by 90° and are thus called quadrature carriers or quadrature components hence the name of the scheme. The modulated waves are summed, and the resulting waveform is a combination of both phase-shift keying (PSK) and amplitudeshift keying (ASK), or in the analog case of phase modulation (pm) and amplitude modulation. In the digital QAM case, a finite number of at least two phases and at least two amplitudes are used. PSK modulators are often designed using the QAM principle, but are not considered as QAM since the amplitude of the modulated carrier signal is constant.\n\nIdeal Structure\nTransmitter\nThe Following Block Diagram Shows The Ideal Structure Of A QAM Transmitter, With A Carrier FrequencyF0 And The Frequency Response Of The Transmitter's Filter Ht:"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp7/fig_055.webp",
+                "imageFiles": [
+                  "images/exp7/fig_055.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "First The Flow Of Bits To Be Transmitted Is Split Into Two Equal Parts: This Process Generates Two Independent Signals To Be Transmitted. They Are Encoded Separately Just Like They Were In An Amplitude-Shift Keying (Ask) Modulator. Then One Channel (The One \"In Phase\") Is Multiplied By A Cosine, While The Other Channel (In \"Quadrature\") Is Multiplied By A Sine. This Way There Is A Phase Of 90° Between Them. They Are Simply Added One To The Other And Sent Through The Real Channel.\n\nThe Sent Signal Can Be Expressed In The Form:"
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp7/fig_056.webp",
+                "imageFiles": [
+                  "images/exp7/fig_056.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_005",
+                "type": "text",
+                "order": 5,
+                "text": "Where Vc [N] And Vs [N] Are The Voltages Applied In Response To The Nth Symbol To The Cosine And Sine Waves Respectively.\n\nReceiver\nThe Receiver Simply performs the Inverse Process of the Transmitter. It’s Ideal Structure is shown in the picture below with Hr the Receive Filter's Frequency Response:"
+              },
+              {
+                "id": "theory_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp7/fig_057.webp",
+                "imageFiles": [
+                  "images/exp7/fig_057.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_007",
+                "type": "text",
+                "order": 7,
+                "text": "Multiplying by a Cosine (Or a Sine) and By a Low-Pass Filter it is possible to extract the component In Phase (Or In Quadrature). Then there is only an ASK Demodulator and the two Flows of Data are Merged back.\nIn Practice, there is an Unknown Phase Delay between the Transmitter and Receiver that must be compensated by Synchronization of the Receiver’s Local Oscillator, i.e. The Sine and Cosine Functions in the above figure. In Mobile Applications, there will often be an offset in the relative Frequency as well, Due to the possible presence of a Doppler Shift proportional to the Relative Velocity o f The Transmitter and Receiver. Both The Phase and Frequency Variations Introduced by the Channel must be compensated by properly tuning Sine and Cosine Components, Which Requires A Phase Reference, And Is Typically Accomplished using a Phase-Locked Loop (PLL).\nIn any application, the low-pass filter will be within Hr (t): here it was shown just to be clearer."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp7/fig_054.webp",
+                "imageFiles": [
+                  "images/exp7/fig_054.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Do the connections as per block diagram shown.\n- Connect the power supply to the kit and switch it on.\n- Select the QAM Experiment using SW1. Observe the corresponding Led Indication.\n- Select 24 Bit Data Pattern For Modulation Using SW6. Observe the Corresponding Led Indication.\n- Set The Data Pattern As Shown In Block Diagram Using SW3, SW4 And SW5.Odserve The 24 Bit SERIAL DATA At SERIAL DATA Post.\n- Observe the Carrier Used For Modulation At SIN 1, Sin 2, Sin3 And Sin4 Posts.\n\n- Connect SERIAL DATA to Data IN 1 of Tribit Encoder Section. Observe The Clock At Clk1 Post. Compare The Tri-Bit Encoded Data At Even, Odd And C Post With Even Clock, Odd Clock And C Clock Respectively.\n- Connect Even, Odd And C Post To C1, C2 And C3 Respectively In CARRIER MODULATOR Post.\n- Observe QAM Modulated Signal At MOD OUT Post Of CARRIER MODULATOR.\n- Compare Modulated Signal With Even, Odd And C Of Tribit Encoder.\n- To Demodulate The QAM Signal Connect MOD OUT To IN 26 Of QAM Demodulator Section.\n- Observe The Demodulated Even, Odd And C Signal At Test Point Provided.\n- Observe The Decoded Signal At OUT 25 Of QAM Demodulator And Compare It With Original Signal I.E With Signal At SERIAL DATA.\n- To Observe The Constellation Diagram Connect X And Y Test Points From Constellation Output Section to X And Y Channel of CRO. Keep CRO In XY Mode.\n\nNote: Observe The Intermediate Signals During QPSK Demodulation At Tp1. Change The Jumper Position To Observe Other Signal."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Input Data at SERIAL DATA.\n- Tribit Encoder Data Even, Odd & C BitAt The Output Of Tribit Encoder.\n- Tribit Encoder Clock at Even Clock, Odd Clock and C Clock.\n- Carrier Signal SIN 1 to SIN 4.\n- QAM Modulated Signal at MOD OUT Of CARRIER MODULATOR.\n- Intermediate Signal during Demodulation at Tp1.\n- Recovered Data Bits (Even, Odd and C Bits) at Even, Odd and C Test Points.\n- Recovered Data from Even, Odd and C Bits at OUT 25, the Output of Data Decoder."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- DCS-A Board and Its Power Supply"
+              }
+            ],
+            "result": [],
+            "conclusion": [
+              {
+                "id": "conclusion_001",
+                "type": "text",
+                "order": 1,
+                "text": "In BPSK We Deal Individually With Each Bit Of Duration Tb. In QAM We Lump Three Bits Together To Form A Symbol. The Symbol Can Have Any One Of Eight Possible Values Corresponding To Three-Bit Sequence. We Therefore Arrange To Make Available For Transmission Eight Distinct Signals. At The Receiver Each Signal Represents One Symbol And, Correspondingly, Three Bits. When Bits Are Transmitted, As In BPSK, The Signal Changes Occur At The Bit Rate. When Symbols Are Transmitted The Changes Occur At The Symbol Rate, Which Is One-Third, The Bit Rate. Thus the Symbol Time Is Ts = 3tb.\n\n- Ch-1: Clock 1 Ch-2: SERIAL DATA"
+              },
+              {
+                "id": "conclusion_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp7/fig_058.webp",
+                "imageFiles": [
+                  "images/exp7/fig_058.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Ch-1: Even Clock Ch-2: Even Data"
+              },
+              {
+                "id": "conclusion_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp7/fig_059.webp",
+                "imageFiles": [
+                  "images/exp7/fig_059.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Ch-1: Odd Clock Ch-2: Odd Data"
+              },
+              {
+                "id": "conclusion_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp7/fig_060.webp",
+                "imageFiles": [
+                  "images/exp7/fig_060.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_007",
+                "type": "text",
+                "order": 7,
+                "text": "- Ch-1: C Clock Ch-2: C Data"
+              },
+              {
+                "id": "conclusion_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp7/fig_061.webp",
+                "imageFiles": [
+                  "images/exp7/fig_061.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Ch-1 : C Data Ch-2: QAM MOD OUT"
+              },
+              {
+                "id": "conclusion_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp7/fig_062.webp",
+                "imageFiles": [
+                  "images/exp7/fig_062.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Ch-1: Even Data @ Tx Ch-2: Even Data @ Rx"
+              },
+              {
+                "id": "conclusion_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp7/fig_063.webp",
+                "imageFiles": [
+                  "images/exp7/fig_063.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_013",
+                "type": "text",
+                "order": 13,
+                "text": "- Ch-1: Odd Data @ Tx Ch-2: Odd Data @ Rx"
+              },
+              {
+                "id": "conclusion_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp7/fig_064.webp",
+                "imageFiles": [
+                  "images/exp7/fig_064.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_015",
+                "type": "text",
+                "order": 15,
+                "text": "- Ch-1: C Data @ Tx Ch-2: C Data @ Rx"
+              },
+              {
+                "id": "conclusion_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp7/fig_065.webp",
+                "imageFiles": [
+                  "images/exp7/fig_065.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_017",
+                "type": "text",
+                "order": 17,
+                "text": "- Ch-1: SERIAL DATA Ch-2: OUT25 QAM Demodulator."
+              },
+              {
+                "id": "conclusion_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp7/fig_066.webp",
+                "imageFiles": [
+                  "images/exp7/fig_066.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "conclusion_019",
+                "type": "text",
+                "order": 19,
+                "text": "- Constellation Diagram In X-Y Mode."
+              },
+              {
+                "id": "conclusion_020",
+                "type": "image",
+                "order": 20,
+                "imageFile": "images/exp7/fig_067.webp",
+                "imageFiles": [
+                  "images/exp7/fig_067.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Clock & Signal Generation\nOn board 1KHz sine wave with amplitude 0 to 2V.\nOn board Synchronized Carrier of (0°, 90°, 180° and 270°). On board 24 bit variable data pattern (8 bit, 16 bit & 24 bit selectable). 16 bit switch selectable PRBS generator.\nWhite noise source with amplitude 0 to 2Vpp Transmitter clocks: 16 KHz, 32 KHz, 64 KHz, 128 KHz, 256 KHz, 512 KHz & 1.024 MHz\n\nTransmitter Section\nData encoding:\n- Differential encoder.\n- Dibit encoder\n- Tribit encoder.\n- Scrambler\n- CRC\n\nModulation Techniques\n- BPSK, DPSK modulation.\n- QPSK modulation.\n- QAM modulation.\n- MSK Modulation\n- DPCM & ADPCM modulation.\n\nReceiver section\nData Decoding:\n- Differential decoder.\n- Dibit decoder\n- Tribit decoder.\n- Unscrambler.\n- CRC decoding\n\nDemodulation techniques\n- BPSK, DPSK demodulation.\n- QPSK demodulation.\n- QAM demodulation.\n- MSK demodulation\n- DPCM & ADPCM demodulation. Constellation diagrams for QPSK & QAM. Quantization error in DPCM\n\nDigital Base Band transmission\nDigital PAM\nError bit adder & Inter Symbol Interference.\nBit Error Rate (BER) measurement with on board seven segment display. Study of Eye pattern\nBandwidth selectable transmitter & receiver channel Low pass Butterworth filters\n\nAccessories"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [
+                    "",
+                    "DCS-A",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "Jumper Cap",
+                      "5"
+                    ],
+                    [
+                      "4",
+                      "DCS-02 EXP Manual",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "5 PIN DIN CONNECTOR Power Supply",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp8",
+          "experimentNumber": "Experiment 8",
+          "title": "Study of ADPCM Modulation and Demodulation",
+          "displayOrder": 8,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To Study The Adaptive Differential Pulse Code Modulation and Demodulation"
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "Adaptive DPCM (ADPCM) is a variant of DPCM (differential pulse-code modulation) that varies the size of the quantization step, to allow further reduction of the required bandwidth for a given signal-to-noise ratio.\nTypically, the adaptation to signal statistics in ADPCM consists simply of an adaptive scale factor before quantizing the difference in the DPCM encoder.\nADPCM is a more efficient version of the digitizing method called PCM (pulse code modulation). It converts analog signals to digital data and is used to transmit analog voice over digital channels. Organizations that establish digital lines between remote sites can transmit both voice and data over these lines by digitizing the voice signals before transmitting. ADPCM uses a lower bit rate than normal PCM, which permits more voice channels to be transmitted over a typical digital line. The difference between samples is used and the coding scale can be dynamically changed to compensate for amplitude and frequency variations.\n\nADPCM Principle\nThe characteristics below are recommended for the conversion of a 64 kbps a-law or µ-law pulse code modulation (PCM) channel to and from a 40-, 32-, 24- or 16-kbps channel. The conversion is applied to the PCM bit stream using an ADPCM transcoding technique. The principal application of 24- and 16-kbps channels is for overload channels carrying voice in digital circuit equipment (DCME).\nThe principal application of 40-kbps channels is to carry data modem signals in DCME, especially for modems operating at greater than 4800 kbps.\nSimplified block diagrams of both the ADPCM encoder and decoder are shown in figure 8.1 and 8.2."
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp8/fig_069.webp",
+                "imageFiles": [
+                  "images/exp8/fig_069.webp"
+                ],
+                "caption": "Figure 8.1 ADPCM Encoder Block Diagram"
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp8/fig_070.webp",
+                "imageFiles": [
+                  "images/exp8/fig_070.webp"
+                ],
+                "caption": "Figure 8.2 ADPCM Decoder Block Diagram"
+              },
+              {
+                "id": "theory_004",
+                "type": "text",
+                "order": 4,
+                "text": "ADPCM Encoder\nSubsequent to the conversion of the a-law or µ-law, PCM input signal to uniform PCM, a difference signal is obtained by subtracting an estimate of the input signal from the input signal itself.\nAn adaptive 31-, 15-, 7-, or 4-level quantized is used to assign five, four, three, or two binary digits, respectively, to the value of the difference signal for transmission to the decoder. An inverse Quantizer produces a quantized difference signal from these same five, four, three or two binary digits, respectively. The signal estimate is added to this quantized difference signal to produce the reconstructed version of the input signal. Both the reconstructed signal and the quantized difference signal are operated upon by an adaptive predictor, which produces the estimate of the input signal, thereby completing the feedback loop.\n\nADPCM Decoder\nThe Decoder includes a structure identical to the feedback portion of the encoder, together with a uniform PCM to a-law or µ -law conversion and a synchronous coding adjustment. The synchronous coding adjustment prevents cumulative distortion occurring on synchronous tandem coding (ADPCM, PCM, ADPCM, etc., digital connections) under certain conditions. The synchronous coding adjustment is achieved by adjusting the PCM output codes in a manner which attempts to eliminate quantizing distortion in the next ADPCM encoding stage."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp8/fig_068.webp",
+                "imageFiles": [
+                  "images/exp8/fig_068.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Do the Connections as per Block Diagram shown.\n- Connect the Power Supply to the Kit And Switch It On.\n- Select The ADPCM Experiment Using SW1. Observe the Corresponding Led Indication.\n- Observe the Sine Wave Signal at Sine Post of Sine Generator. Set Sine Wave Amplitude to 1v Using Pot P2.\n- Set Clock OUT To 64 KHZ Using SW2, Observe Corresponding Led Indication.\n- Connect Sine To IN 13 And Clock OUT To Clk7 Post Of ADPCM Modulation.\n- Observe Sync, Enable And Convert Signals Required For ADPCM Modulation.\n- Observe PCM Encoded Signal At Output Of PCM Encoder Block And ADPCM Signal At OUT 11, The Output Of ADPCM Encoder.\n- To Demodulate This Signal Connect OUT 11 To IN 24 Post Of ADPCM Demodulator.\n- Observe ADPCM Decoded Signal I.E PCM Signal At The Output Of ADPCM Decoder Block.\n- Finally Observe Original Recovered Signal I.E Sine Signal OUT 23 Post Of ADPCM Demodulator.\n- If Further Filtering Require Then Connect OUT 23 To IN 18 Post Of Filter.\n- Vary The Amplitude Of The Input Sine Signal And Observe The Effect On Recovered Signal. Also Observe The Effect Of Clock (128khz And 256khz) On ADPCM Modulated And Demodulated Signal."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Input Analog Signal Sine At Sine Generator\n- ADPCM Clock At Clock OUT Post Of Clock Generator\n- Sync, Enable And Convert Signal Of ADPCM Modulation.\n- PCM Data At PCM Encoder Test Point.\n- ADPCM Data At OUT 11 of ADPCM Modulation.\n- PCM Data At ADPCM Decoder Test Point.\n- Sync, Enable and Convert Signal Of ADPCM Demodulation.\n- Recovered Analog Signal At OUT 23 of ADPCM Demodulation."
+              },
+              {
+                "id": "observation_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp8/fig_071.webp",
+                "imageFiles": [
+                  "images/exp8/fig_071.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp8/fig_072.webp",
+                "imageFiles": [
+                  "images/exp8/fig_072.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- DCS-A Board and Its Power Supply"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Clock & Signal Generation\nOn board 1KHz sine wave with amplitude 0 to 2V.\nOn board Synchronized Carrier of (0°, 90°, 180° and 270°). On board 24 bit variable data pattern (8 bit, 16 bit & 24 bit selectable). 16 bit switch selectable PRBS generator.\nWhite noise source with amplitude 0 to 2Vpp Transmitter clocks: 16 KHz, 32 KHz, 64 KHz, 128 KHz, 256 KHz, 512 KHz & 1.024 MHz\n\nTransmitter Section\nData encoding:\n- Differential encoder.\n- Dibit encoder\n- Tribit encoder.\n- Scrambler\n- CRC\n\nModulation Techniques\n- BPSK, DPSK modulation.\n- QPSK modulation.\n- QAM modulation.\n- MSK Modulation\n- DPCM & ADPCM modulation.\n\nReceiver section\nData Decoding:\n- Differential decoder.\n- Dibit decoder\n- Tribit decoder.\n- Unscrambler.\n- CRC decoding\n\nDemodulation techniques\n- BPSK, DPSK demodulation.\n- QPSK demodulation.\n- QAM demodulation.\n- MSK demodulation\n- DPCM & ADPCM demodulation. Constellation diagrams for QPSK & QAM. Quantization error in DPCM\n\nDigital Base Band transmission\nDigital PAM\nError bit adder & Inter Symbol Interference.\nBit Error Rate (BER) measurement with on board seven segment display. Study of Eye pattern\nBandwidth selectable transmitter & receiver channel Low pass Butterworth filters\n\nAccessories"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [
+                    "",
+                    "DCS-A",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "Jumper Cap",
+                      "5"
+                    ],
+                    [
+                      "4",
+                      "DCS-02 EXP Manual",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "5 PIN DIN CONNECTOR Power Supply",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp9",
+          "experimentNumber": "Experiment 9",
+          "title": "Study of DPCM Modulation and Demodulation",
+          "displayOrder": 9,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "A) To Study The Differential Pulse Code Modulation And Demodulation.\nB) To Study The Quantization Noise."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp9/fig_073.webp",
+                "imageFiles": [
+                  "images/exp9/fig_073.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_002",
+                "type": "text",
+                "order": 2,
+                "text": "Differential pulse code modulation (DPCM) is a procedure of converting an analog into a digital signal in which an analog signal is sampled and then the difference between the actual sample value and its predicted value (predicted value is based on previous sample or samples) is quantized and then encoded forming a digital value.\nDPCM code words represent differences between samples unlike PCM where code words represented a sample value.\nBasic concept of DPCM - coding a difference, is based on the fact that most source signals show significant correlation between successive samples so encoding uses redundancy in sample values which implies lower bit rate.\nRealization of basic concept (described above) is based on a technique in which we have to predict current sample value based upon previous samples (or sample) and we have to encode the difference between actual value of sample and predicted value (the difference between samples can be interpreted as prediction error). Because it's necessary to predict sample value DPCM is form of predictive coding.\nDPCM compression depends on the prediction technique well-conducted prediction techniques lead to good compression rates, in other cases DPCM could mean expansion comparing to regular PCM encoding. DPCM can be treated as a variation of PCM; it also involves the three basic steps of PCM, namely, sampling, quantization and coding, but, in the case of DPCM, what is quantized is the difference between the actual sample and its\nPredictedvalue, as explained belowLet x (t)represent the analog signal that is to be DPCM coded, and let it be sampled with a period ts. The sampling frequency fs = 1 / ts is such that there is no aliasing in the sampling process. Let x (n) = x (t) | t = nts.As tsis a fixed quantity, which is known apriori, it is the integer n that carries the time information of the signal x (t). Quite a few real world signals such as speech signals, biomedical signals (ecg, eeg, etc.), Telemetry signals (temperature inside a space craft, atmospheric pressure, etc.) Do exhibit sample-to-sample correlation. This implies that x (n) and x(n+1) (or x(n) and x(n-1)) do not differ significantly. In fact, given a set of previous msamples, say x (n-1), x (n-2), …., x(n-m), it may be possible for us to predict (or estimate) x(n) to within a small percentage error. Let x^(n) denote the predicted value of x(n) andLet e(n) = x(n) - x^(n). ------equation 1\n\nIn DPCM, it is the error sequence e (n)that is quantized, coded and sent on the channel. At the receiver, samples are reconstructed using the quantized version\nOf the error sequence. If there are no transmission errors, the reconstructed sample sequence y (n)will follow the sequence x (n)to within the limits of quantization error."
+              },
+              {
+                "id": "theory_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp9/fig_074.webp",
+                "imageFiles": [
+                  "images/exp9/fig_074.webp"
+                ],
+                "caption": "Figure 9.1 DPCM Transmitters And Receiver:"
+              },
+              {
+                "id": "theory_004",
+                "type": "text",
+                "order": 4,
+                "text": "In the scheme of fig. 9.1(A), Y (N), the Input to the Predictor, is a Quantized Version Of X(N). That Is,"
+              },
+              {
+                "id": "theory_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp9/fig_075.webp",
+                "imageFiles": [
+                  "images/exp9/fig_075.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_006",
+                "type": "text",
+                "order": 6,
+                "text": "This is essential to enable the Receiver to Track the Predictor in the Transmitter, as will be made clear later on in this section. Let us denote the Quantizer Operation by\n\nEq (N) = Qz [E(N)]\n= E (N) + Q (N) ------Equation 3\n\nWhere Q (N) Is The Quantization Error. Then,\n\nY (N) = X^(N) + Eq(N)\n= X^ (N) + E (N) + Q (N)\n= X (N) + Q (N) = Xq (N) -------Equation 4\n\nThat is, the Predictor Input Differs From The Input Sequence X (N)By The Quantization Error, Which Can Be Assumed To Be Fairly Small (Much Smaller Than X (N)Most Of The Time). In such a situation, Predictor Output X^ (N)Can Be taken as Being Predicted from the Input Sequence X (N) itself If the Predictor Is good Then X^ (N) X (N). As Such, ², The Variance of the Error Quantity E (N) should be much less than ². Therefore, the Quantizer\n\nwith a given number of levels will produce much less Quantization Error, When Compared to Quantization Of X (N)Directly.\n\nPROCEDURE: A\n\n- Do The Connections As Per Block Diagram Shown.\n- Connect The Power Supply To The Kit And Switch It On.\n- Select The DPCM Experiment Using SW1. Observe The Corresponding Led Indication.\n- Observe The Sine Wave Signal At Sine Post Of Sine Generator. Set Sine Wave Amplitude To 1v Using Pot P2.\n- Connect Sine To IN 12 Post Of DPCM Modulation.\n- Observe Quantized Signal At The Output Of Quantized.\n- Observe DPCM Encoded Signal At Output Of Modulator Block Of DPCM Modulation.\n- To Demodulate This Signal Connect OUT10 To IN 21 Post Of DPCM Demodulator.\n- Observe Original Recovered Signal At OUT 20 Post Of DPCM Demodulator.\n- If Further Filtering Require Then Connect OUT 20 To IN 18 Post Of Filter.\n- Vary The Amplitude Of The Input Sine Signal And Observe The Effect On Recovered Signal."
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Input Analog Signal Sine At Sine Generator\n- Quantized Signal at Quantizer Post of DPCM Modulation.\n- DPCM Data at OUT 10 of DPCM Modulation.\n- Recovered Analog Signal At OUT 20 of DPCM Demodulation.\n- Filter Out at OUT 17 Post Of Filter"
+              },
+              {
+                "id": "observation_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp9/fig_076.webp",
+                "imageFiles": [
+                  "images/exp9/fig_076.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_003",
+                "type": "text",
+                "order": 3,
+                "text": "Quantization Noise\n\nIn Source Coding (Analog-To-Digital Conversion And Compression), The Quantization Error Is The Difference Between The Actual Analog Value And Quantized Digital Value Due Is Called Quantization Error. This Error Is Due Either To Rounding Or Truncation. The Error Is Sometimes Considered As An Additional Random Signal Called Quantization Noise."
+              },
+              {
+                "id": "observation_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp9/fig_077.webp",
+                "imageFiles": [
+                  "images/exp9/fig_077.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "observation_005",
+                "type": "text",
+                "order": 5,
+                "text": "Quantization Noise For A 2-Bit ADC The Difference Between The Blue And Red Signals In The Upper Graph Is The Quantization Error, Which Is \"Added\" To The Quantized Signal And Is The Source Of Noise.\n\nPROCEDURE: B\n\n- Do The Connections As Per Block Diagram Shown.\n- Connect The Power Supply To The Kit And Switch It On.\n- Select The DPCM Experiment Using SW1. Observe The Corresponding Led Indication.\n- Observe The Sine Wave Signal At Sine Post Of Sine Generator. Set Sine Wave Amplitude To 1v Using Pot P2.\n- Connect Sine To IN 12 Post Of DPCM Modulation.\n- Observe Quantized Signal At The Output Of Quantized.\n- To Observe the Quantization Noise Connect Quantized Signal To IN 10 And Sine To IN 9 Post Of Quantization Noise Block.\n- Observe Quantization Noise Signal At OUT 9 Post Of Quantization Noise.\n\n- Input Analog Signal Sine At Sine Generator\n- Quantized Signal At Quantizer Post Of DPCM Modulation.\n- Quantization Noise Signal At OUT 9 Posts."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- DCS-A Board and Its Power Supply"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Clock & Signal Generation\nOn board 1KHz sine wave with amplitude 0 to 2V.\nOn board Synchronized Carrier of (0°, 90°, 180° and 270°). On board 24 bit variable data pattern (8 bit, 16 bit & 24 bit selectable). 16 bit switch selectable PRBS generator.\nWhite noise source with amplitude 0 to 2Vpp Transmitter clocks: 16 KHz, 32 KHz, 64 KHz, 128 KHz, 256 KHz, 512 KHz & 1.024 MHz\n\nTransmitter Section\nData encoding:\n- Differential encoder.\n- Dibit encoder\n- Tribit encoder.\n- Scrambler\n- CRC\n\nModulation Techniques\n- BPSK, DPSK modulation.\n- QPSK modulation.\n- QAM modulation.\n- MSK Modulation\n- DPCM & ADPCM modulation.\n\nReceiver section\nData Decoding:\n- Differential decoder.\n- Dibit decoder\n- Tribit decoder.\n- Unscrambler.\n- CRC decoding\n\nDemodulation techniques\n- BPSK, DPSK demodulation.\n- QPSK demodulation.\n- QAM demodulation.\n- MSK demodulation\n- DPCM & ADPCM demodulation. Constellation diagrams for QPSK & QAM. Quantization error in DPCM\n\nDigital Base Band transmission\nDigital PAM\nError bit adder & Inter Symbol Interference.\nBit Error Rate (BER) measurement with on board seven segment display. Study of Eye pattern\nBandwidth selectable transmitter & receiver channel Low pass Butterworth filters\n\nAccessories"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [
+                    "",
+                    "DCS-A",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "Jumper Cap",
+                      "5"
+                    ],
+                    [
+                      "4",
+                      "DCS-02 EXP Manual",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "5 PIN DIN CONNECTOR Power Supply",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- CH-1: SINE CH-2 : QUANTIZED OUT"
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp9/fig_078.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_078.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "- CH-1: SINE CH-2: DPCM MOD OUT at OUT 10"
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp9/fig_079.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_079.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "- CH-1: SINE"
+                },
+                {
+                  "id": "referenceSignal_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/exp9/fig_080.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_080.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "- CH-1: Sine Ch-2: DPCM DEMOD OUT At Out 20."
+                },
+                {
+                  "id": "referenceSignal_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/exp9/fig_081.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_081.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_009",
+                  "type": "text",
+                  "order": 9,
+                  "text": "- CH-1: Sine Ch-2: Filter Output At OUT 17"
+                },
+                {
+                  "id": "referenceSignal_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/exp9/fig_082.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_082.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_011",
+                  "type": "text",
+                  "order": 11,
+                  "text": "- CH-1: Sine Ch-2: Quantization Noise At OUT 9."
+                },
+                {
+                  "id": "referenceSignal_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/exp9/fig_083.webp",
+                  "imageFiles": [
+                    "images/exp9/fig_083.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "exp10",
+          "experimentNumber": "Experiment 10",
+          "title": "Study of CRC Encoding And Decoding",
+          "displayOrder": 10,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To Study Cyclic Redundancy Code Encoding And Decoding."
+              }
+            ],
+            "theory": [
+              {
+                "id": "theory_001",
+                "type": "text",
+                "order": 1,
+                "text": "A Cyclic Redundancy Check (CRC) or polynomial code checksum is a non-secure hash function designed to detect accidental changes to raw computer data, and is commonly used in digital networks and storage devices such as hard disk drives. A CRC-enabled device calculates a short, fixed-length binary sequence, known as the CRC code or just CRC, for each block of data and sends or stores them both together. When a block is read or received the device repeats the calculation; if the new CRC does not match the one calculated earlier, then the block contains a data error and the device may take corrective action such as rereading or requesting the block be sent again.\nCRCs are so called because the check (data verification) code is a redundancy (it adds zero information) and the algorithm is based on cyclic codes. The term CRC may refer to the check code or to the function that calculates it, which accepts data streams of any length as input but always outputs a fixed-length code. CRCs are popular because they are simple to implement in binary hardware, are easy to analyze mathematically, and are particularly good at detecting common errors caused by noise in transmission channels\n\nTheory of Operation\nThe theory of a CRC calculation is straight forward. The data is treated by the CRC algorithm as a binary number. This number is divided by another binary number called the polynomial. The rest of the division is the CRC checksum, which is appended to the transmitted message. The receiver divides the message (including the calculated CRC), by the same polynomial the transmitter used. If the result of this division is zero, then the transmission was successful. However, if the result is not equal to zero, an error occurred during the transmission.\n\nThe Crc-16 Polynomial Is Shown In Equation 1.Below\n\nP(X) = X¹⁶+X¹⁵+X²+1 ------- Equation 1\n\nThe Polynomial can be translated into a binary value, because the divisor is viewed as a Polynomial with Binary Coefficients. For Example, The Crc-16 Polynomial Translates To\n\n1000000000000101b. All Coefficients, Like X² or X¹⁵, are represented by a Logical 1 in the Binary Value.\n\nExample Calculation\nIn this example calculation, the message is two bytes long. In general, the message can have any length in bytes. Before we can start calculating the CRC value 1, the message has to be augmented by n-bits, where n is the length of the polynomial. The crc-16 polynomial has a length of 16-bits; therefore, 16-bits have to be augmented to the original message. In this example calculation, the polynomial has a length of 3-bits; therefore, the message has to be extended by three zeros at the end. An example calculation for a CRC is shown below.\n\nCalculation For Generating A CRC"
+              },
+              {
+                "id": "theory_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp10/fig_085.webp",
+                "imageFiles": [
+                  "images/exp10/fig_085.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_003",
+                "type": "text",
+                "order": 3,
+                "text": "Checking A Message For A CRC Error"
+              },
+              {
+                "id": "theory_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp10/fig_086.webp",
+                "imageFiles": [
+                  "images/exp10/fig_086.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "theory_005",
+                "type": "text",
+                "order": 5,
+                "text": "CRC Hardware Implementation\nThe CRC Calculation is realized with a Shift Register and XOR Gates. Figure 10.1 Shows A CRC Generator for the Crc-16 Polynomial. Each bit of the data is shifted into the CRC Shift Register (Flip-Flops) after being XOR’ED with the CRC’S Most Significant Bit."
+              },
+              {
+                "id": "theory_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp10/fig_087.webp",
+                "imageFiles": [
+                  "images/exp10/fig_087.webp"
+                ],
+                "caption": "Figure 10.1 Hardware CRC-16 Generators"
+              }
+            ],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/exp10/fig_084.webp",
+                "imageFiles": [
+                  "images/exp10/fig_084.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_002",
+                "type": "text",
+                "order": 2,
+                "text": "- Do the connections as per block diagram shown.\n- Connect the power supply to the kit and switch it on.\n- Select the CRC Experiment using SW1. Observe the Corresponding Led Indication.\n- Select 8 Bit Data Pattern for Modulation using SW6. Observe the Corresponding Led Indication.\n- Set the Data Pattern as shown in Block Diagram using SW3.Observe the 8 Bit SERIAL DATA at SERIAL DATA Post.\n- Connect SERIAL DATA To IN 4 Post of CRC Encoder.\n- Observe CRC Encoded Signal At OUT 4 Post of CRC Encoder.\n- Connect OUT 4 to IN 17 Post of CRC Error Generator Block to introduce 2 Bit Manual Error. Introduce Error By Switch SW12.\n- To Decode the Signal Connect OUT 16 to IN 25 Post Of CRC Decoder Block.\n- Observe CRC Decoded and Corrected Signal at OUT 24 Post of CRC Decoder. Calculated CRC at Receiver End is displayed On Led B1 to B3."
+              }
+            ],
+            "observation": [
+              {
+                "id": "observation_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Input Data At SERIAL DATA Post Of Data Generator.\n- CRC Encoded Data At OUT 4 Post Of CRC Encoder.\n- CRC Data with Error At OUT 16 Post Of CRC Error Generator.\n- Calculated CRC At Receiver On Led B1 To B4."
+              }
+            ],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- DCS-A Board and Its Power Supply"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Clock & Signal Generation\nOn board 1KHz sine wave with amplitude 0 to 2V.\nOn board Synchronized Carrier of (0°, 90°, 180° and 270°). On board 24 bit variable data pattern (8 bit, 16 bit & 24 bit selectable). 16 bit switch selectable PRBS generator.\nWhite noise source with amplitude 0 to 2Vpp Transmitter clocks: 16 KHz, 32 KHz, 64 KHz, 128 KHz, 256 KHz, 512 KHz & 1.024 MHz\n\nTransmitter Section\nData encoding:\n- Differential encoder.\n- Dibit encoder\n- Tribit encoder.\n- Scrambler\n- CRC\n\nModulation Techniques\n- BPSK, DPSK modulation.\n- QPSK modulation.\n- QAM modulation.\n- MSK Modulation\n- DPCM & ADPCM modulation.\n\nReceiver section\nData Decoding:\n- Differential decoder.\n- Dibit decoder\n- Tribit decoder.\n- Unscrambler.\n- CRC decoding\n\nDemodulation techniques\n- BPSK, DPSK demodulation.\n- QPSK demodulation.\n- QAM demodulation.\n- MSK demodulation\n- DPCM & ADPCM demodulation. Constellation diagrams for QPSK & QAM. Quantization error in DPCM\n\nDigital Base Band transmission\nDigital PAM\nError bit adder & Inter Symbol Interference.\nBit Error Rate (BER) measurement with on board seven segment display. Study of Eye pattern\nBandwidth selectable transmitter & receiver channel Low pass Butterworth filters\n\nAccessories"
+                },
+                {
+                  "id": "datasheet_002",
+                  "type": "table",
+                  "order": 2,
+                  "columns": [
+                    "",
+                    "DCS-A",
+                    ""
+                  ],
+                  "rows": [
+                    [
+                      "1",
+                      "Short Links PCS2 Patch cord Male To Male",
+                      "15"
+                    ],
+                    [
+                      "2",
+                      "Long Links PCS2 Patch cord Male To Male",
+                      "5"
+                    ],
+                    [
+                      "3",
+                      "Jumper Cap",
+                      "5"
+                    ],
+                    [
+                      "4",
+                      "DCS-02 EXP Manual",
+                      "1"
+                    ],
+                    [
+                      "5",
+                      "5 PIN DIN CONNECTOR Power Supply",
+                      "1"
+                    ],
+                    [
+                      "6",
+                      "Power cord",
+                      "1"
+                    ]
+                  ]
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [
+                {
+                  "id": "circuitDiagram_001",
+                  "type": "image",
+                  "order": 1,
+                  "imageFile": "images/general/fig_002.webp",
+                  "imageFiles": [
+                    "images/general/fig_002.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/general/fig_003.webp",
+                  "imageFiles": [
+                    "images/general/fig_003.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_003",
+                  "type": "image",
+                  "order": 3,
+                  "imageFile": "images/general/fig_004.webp",
+                  "imageFiles": [
+                    "images/general/fig_004.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/general/fig_005.webp",
+                  "imageFiles": [
+                    "images/general/fig_005.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_005",
+                  "type": "image",
+                  "order": 5,
+                  "imageFile": "images/general/fig_006.webp",
+                  "imageFiles": [
+                    "images/general/fig_006.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/general/fig_007.webp",
+                  "imageFiles": [
+                    "images/general/fig_007.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_007",
+                  "type": "image",
+                  "order": 7,
+                  "imageFile": "images/general/fig_008.webp",
+                  "imageFiles": [
+                    "images/general/fig_008.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/general/fig_009.webp",
+                  "imageFiles": [
+                    "images/general/fig_009.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_009",
+                  "type": "image",
+                  "order": 9,
+                  "imageFile": "images/general/fig_010.webp",
+                  "imageFiles": [
+                    "images/general/fig_010.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/general/fig_011.webp",
+                  "imageFiles": [
+                    "images/general/fig_011.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_011",
+                  "type": "image",
+                  "order": 11,
+                  "imageFile": "images/general/fig_012.webp",
+                  "imageFiles": [
+                    "images/general/fig_012.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "circuitDiagram_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/general/fig_013.webp",
+                  "imageFiles": [
+                    "images/general/fig_013.webp"
+                  ],
+                  "caption": ""
+                }
+              ],
+              "referenceSignal": [
+                {
+                  "id": "referenceSignal_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "- CH-1 : SERIAL DATA CH-2 : OUT 4"
+                },
+                {
+                  "id": "referenceSignal_002",
+                  "type": "image",
+                  "order": 2,
+                  "imageFile": "images/exp10/fig_088.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_088.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_003",
+                  "type": "text",
+                  "order": 3,
+                  "text": "- CH-1: IN 17 CH-2: OUT 16 WITHOUT ANY ERROR."
+                },
+                {
+                  "id": "referenceSignal_004",
+                  "type": "image",
+                  "order": 4,
+                  "imageFile": "images/exp10/fig_089.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_089.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_005",
+                  "type": "text",
+                  "order": 5,
+                  "text": "- CH-1: In 17 CH-2: OUT 16 With SW12 First Bit On (Single Error)"
+                },
+                {
+                  "id": "referenceSignal_006",
+                  "type": "image",
+                  "order": 6,
+                  "imageFile": "images/exp10/fig_090.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_090.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_007",
+                  "type": "text",
+                  "order": 7,
+                  "text": "- CH-1: In 17 CH-2 : OUT 16 With SW12 Second Bit On (Single Error)"
+                },
+                {
+                  "id": "referenceSignal_008",
+                  "type": "image",
+                  "order": 8,
+                  "imageFile": "images/exp10/fig_091.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_091.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_009",
+                  "type": "text",
+                  "order": 9,
+                  "text": "- CH-1: In 17 CH-2: OUT 16 With SW12 Both Bit On (2 Bit Error)"
+                },
+                {
+                  "id": "referenceSignal_010",
+                  "type": "image",
+                  "order": 10,
+                  "imageFile": "images/exp10/fig_092.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_092.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_011",
+                  "type": "text",
+                  "order": 11,
+                  "text": "- CH-1: OUT 4 CH-2: 24 Without Any Error Added."
+                },
+                {
+                  "id": "referenceSignal_012",
+                  "type": "image",
+                  "order": 12,
+                  "imageFile": "images/exp10/fig_093.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_093.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_013",
+                  "type": "text",
+                  "order": 13,
+                  "text": "- CH-1 : OUT 4 CH-2 : OUT 24 With One Bit Error Added."
+                },
+                {
+                  "id": "referenceSignal_014",
+                  "type": "image",
+                  "order": 14,
+                  "imageFile": "images/exp10/fig_094.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_094.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_015",
+                  "type": "text",
+                  "order": 15,
+                  "text": "- CH-1: OUT 4 CH-2: OUT 24 With Another One Bit Error Added."
+                },
+                {
+                  "id": "referenceSignal_016",
+                  "type": "image",
+                  "order": 16,
+                  "imageFile": "images/exp10/fig_095.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_095.webp"
+                  ],
+                  "caption": ""
+                },
+                {
+                  "id": "referenceSignal_017",
+                  "type": "text",
+                  "order": 17,
+                  "text": "- CH-1: OUT 4 CH-2: OUT 24 With Two Bit Error Added."
+                },
+                {
+                  "id": "referenceSignal_018",
+                  "type": "image",
+                  "order": 18,
+                  "imageFile": "images/exp10/fig_096.webp",
+                  "imageFiles": [
+                    "images/exp10/fig_096.webp"
+                  ],
+                  "caption": ""
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

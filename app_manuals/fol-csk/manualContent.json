@@ -1,0 +1,638 @@
+{
+  "manuals": {
+    "fol-csk": {
+      "manualId": "fol-csk",
+      "productId": "fol-csk",
+      "categoryId": "fiber-optics",
+      "productName": "FOL-CSK: Fusion Splicing Machine with Connectorization Tool Kit",
+      "categoryName": "Fiber Optics",
+      "contentMode": "blocks",
+      "source": {
+        "pdf": "manual_library/FIBER OPTIC/FOL-CSK_VER-20.0/FOL-CSK_Ver 22.0.pdf",
+        "importedBy": "tools/import_manual_text.py"
+      },
+      "experiments": [
+        {
+          "id": "exp1",
+          "experimentNumber": "Experiment 1",
+          "title": "Connectorisation of Jacketed Glass Fiber",
+          "displayOrder": 1,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To terminate one meter of jacketed glass fiber with ST Connector at both the ends"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Cut one meter of jacketed glass fiber optic cable. The fiber consists of core & clad of glass fiber, buffer coating, fibrous (Kevlar) material and outer jacket.\n- Place the conical strain relief sleeve over the end of fiber such that broader end of sleeve should be kept towards the fiber tip."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp1/fig_002.webp",
+                "imageFiles": [
+                  "images/exp1/fig_002.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "image",
+                "order": 3,
+                "imageFile": "images/exp1/fig_003.webp",
+                "imageFiles": [
+                  "images/exp1/fig_003.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_004",
+                "type": "text",
+                "order": 4,
+                "text": "- Remove the outer jacket coating of about ½ inch using fiber optic jacket stripper.\n- Cut the fibrous (Kevlar) material using blade or scissors.\n- Remove ½ inch of buffer coating using the fiber optic buffer stripper. Select the stripper hole of smaller diameter while removing the buffer. The buffer coating can also be removed chemically. Dip the fiber end in Methylene Chloride so that the coating get dissolved."
+              },
+              {
+                "id": "procedure_005",
+                "type": "image",
+                "order": 5,
+                "imageFile": "images/exp1/fig_004.webp",
+                "imageFiles": [
+                  "images/exp1/fig_004.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_006",
+                "type": "text",
+                "order": 6,
+                "text": "CAUTION: Care should be taken to avoid cutting the bare fiber of while trying to remove the outer and buffer coating.\n\n- Wipe the bare fiber end with optic prep to remove the dust particles, which may have adhered to the fiber. To minimize losses one should ensure to remove all traces of impurities."
+              },
+              {
+                "id": "procedure_007",
+                "type": "image",
+                "order": 7,
+                "imageFile": "images/exp1/fig_005.webp",
+                "imageFiles": [
+                  "images/exp1/fig_005.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_008",
+                "type": "text",
+                "order": 8,
+                "text": "- Insert the fiber end into the connector and ensure that bare fiber emerges out from the ferrule of the connector smoothly. Remove the fiber from the connector.\n- Take an equal amount of resin from each part of the epoxy and mix it thoroughly. Apply a small amount of epoxy inside the housing of the connector and fill it completely using syringe with needle."
+              },
+              {
+                "id": "procedure_009",
+                "type": "image",
+                "order": 9,
+                "imageFile": "images/exp1/fig_006.webp",
+                "imageFiles": [
+                  "images/exp1/fig_006.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp1/fig_007.webp",
+                "imageFiles": [
+                  "images/exp1/fig_007.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Insert the stripped fiber into the connector and gently manipulate the cable without exerting any pressure so that the bare fiber finally emerges from the ferrule. Ensure that all the extra part of bare fiber should protrude out from the ferrule."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp1/fig_008.webp",
+                "imageFiles": [
+                  "images/exp1/fig_008.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "- Clean the connector with cotton swabs to remove the additional epoxy that has come out of the connector.\n- Allow the epoxy to cure for four hours. Take care that the position of the fiber remains unchanged during this process. The fiber is not fixed in that position inside the connector. Curing process can be accelerated by heating at 140⁰F for about one hour. One can use Hair dryer for this purpose.\n\nCAUTION\ni. Care should be taken while applying epoxy to prevent any of it from reaching the connector ferrule. This would block the hole in the ferrule face and render the connector useless.\n\nii. Do not apply pressure while inserting the fiber in the connector. If the fiber breaks, pieces of glass could clog the hole in the connector ferrule.\n- Crimp the back shell of the connector using the crimp tool. Care should be taken for selecting the proper cavity diameter."
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp1/fig_009.webp",
+                "imageFiles": [
+                  "images/exp1/fig_009.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "- Slide the conical protective sleeve over the housing of the connector."
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp1/fig_010.webp",
+                "imageFiles": [
+                  "images/exp1/fig_010.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "- Cut the bare fiber part emerging out of the ferrule using the diamond scribe. Extreme care should be taken while scribing and ensure that the cut is made perpendicularly and about 1 mm of the fiber still protrude out of the ferrule.\n- Wipe the tip of the ferrule with optic prep."
+              },
+              {
+                "id": "procedure_018",
+                "type": "image",
+                "order": 18,
+                "imageFile": "images/exp1/fig_011.webp",
+                "imageFiles": [
+                  "images/exp1/fig_011.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_019",
+                "type": "text",
+                "order": 19,
+                "text": "- Clean the Polishing pad and Polishing tool using tissue paper.\n- Place one sheet of polishing paper on the pad, taking care to avoid wrinkles and bubbles on the sheet. If these sheets are not being used for the first time, ensure that there are no remnants of glass or other impurities on them. Clean them with tissue paper if necessary.\n\n- Hold the connectorised fiber inside the ST polishing disc. This will ensure that the fiber is held at 90⁰while polishing. Rotate the disc over the polishing sheet in the manner of figure of eight pattern. For about 40-50 times or more than that if required."
+              },
+              {
+                "id": "procedure_020",
+                "type": "image",
+                "order": 20,
+                "imageFile": "images/exp1/fig_012.webp",
+                "imageFiles": [
+                  "images/exp1/fig_012.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_021",
+                "type": "image",
+                "order": 21,
+                "imageFile": "images/exp1/fig_013.webp",
+                "imageFiles": [
+                  "images/exp1/fig_013.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_022",
+                "type": "image",
+                "order": 22,
+                "imageFile": "images/exp1/fig_014.webp",
+                "imageFiles": [
+                  "images/exp1/fig_014.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_023",
+                "type": "text",
+                "order": 23,
+                "text": "- Observe the tip of the fiber under Microscope. Switch on the lights of microscope. Concentrate the light beam on the ferrule. Turn the focusing wheel & zoom switch for better visibility. One can view two concentric circle (core and clad) along with some dark spot.\n- Polish the fiber until there are no dark spot observed under the microscope. The core and the clad regions should be clearly visible. The absence of this would mean that either the fiber has slipped inside the ferrule while polishing as the bonding was inadequate or the fiber end has broken inside ferrule, in which case the complete process should be repeated. The perfect mirror finish will ensure maximum coupling of light through the fiber."
+              },
+              {
+                "id": "procedure_024",
+                "type": "image",
+                "order": 24,
+                "imageFile": "images/exp1/fig_015.webp",
+                "imageFiles": [
+                  "images/exp1/fig_015.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_025",
+                "type": "text",
+                "order": 25,
+                "text": "- Repeat the above procedure to terminate the other end of the fiber. The ST connectorised patch chord can now be used as a link between an optical transmitter and a optical receiver. Another patch chord can be connected to this patch chord using an adapter.\n\nSC Type Fast Connector Termination Process."
+              },
+              {
+                "id": "procedure_026",
+                "type": "image",
+                "order": 26,
+                "imageFile": "images/exp1/fig_016.webp",
+                "imageFiles": [
+                  "images/exp1/fig_016.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_027",
+                "type": "text",
+                "order": 27,
+                "text": "Step 1: Lead the cable into the screw cap.\nStep 2: Strip the cable around 50mm with the drop cable tripper; Peel off the fiber coating with a Miller pliers. Clean the fiber with alcohol and dust-free paper, cut the fiber as below length."
+              },
+              {
+                "id": "procedure_028",
+                "type": "image",
+                "order": 28,
+                "imageFile": "images/exp1/fig_017.webp",
+                "imageFiles": [
+                  "images/exp1/fig_017.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_029",
+                "type": "text",
+                "order": 29,
+                "text": "Step 3: Insert and press the cable into the groove and keep the fiber slightly bending. Push the fixed ring forward, close the gland for fixing the drop cable."
+              },
+              {
+                "id": "procedure_030",
+                "type": "image",
+                "order": 30,
+                "imageFile": "images/exp1/fig_018.webp",
+                "imageFiles": [
+                  "images/exp1/fig_018.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_031",
+                "type": "text",
+                "order": 31,
+                "text": "Step 4: Close the screw cap, put SC housing and finish assembling."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "1 meter Jacketed Glass Fiber\nFOL-CSK Connector and Splice installation Kit\n\nPRECAUTIONS\n\nPlease note the following instructions carefully\n- The Connectorisation Kit contains precision mechanical items. Handle the tools with great care.\n- Avoid direct skin contact with the chemicals. Irritation and sensitization might occur on contact, wash areas immediately with water. Do not use solvents for washing in case of eye contact. Wash with water for at least Fifteen minutes and get medical attention.\n- Carry out the experiment in a dust-free & dry environment. During the process, absolute care should be taken to keep the bare fiber free from impurities, in order to minimize losses.\n- Be careful to dispose of the chips of glass fiber while cutting."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Deliverables\n\n- Fiber polishing disc : 01\n- Fiber polishing sheets : 10\n- Fiber polishing pad : 01\n- Fiber optic zoom microscope : 01\n- Fiber optic diamond scribe : 01\n- Jacket stripper : 01\n- Buffer stripper : 01\n- Universal crimp tool : 01\n- Tweezers : 01\n- Optic prep : 01 pack\n- Cotton swabs : 01 pack\n- SC Fast connector : 10\n- Measurement scale : 01\n- Carrying case : 01\n- Single Mode Optical Fiber Cable : 100m\n- Instruction manual : 01"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp2",
+          "experimentNumber": "Experiment 2",
+          "title": "Measurement of Connectorisation Loss",
+          "displayOrder": 2,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To Study of Measurement of Connectorisation Loss"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Take one meter standard glass patch chord\n- Connect one end of the patch chord to optical power source and other end to optical power meter.\n- Switch on the power source and power meter. Select the wavelength in power meter in accordance with the wavelength of the source.\n- Note the reading in power meter.\n- Replace the standard patch chord with the patch chord under test.\n- Note the reading in power meter and find out the difference of the readings.\n- The difference will denote connector loss."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- 1 meter Standard Glass Patch chord\n- Optical Power Source\n- Optical Power Meter"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Deliverables\n\n- Fiber polishing disc : 01\n- Fiber polishing sheets : 10\n- Fiber polishing pad : 01\n- Fiber optic zoom microscope : 01\n- Fiber optic diamond scribe : 01\n- Jacket stripper : 01\n- Buffer stripper : 01\n- Universal crimp tool : 01\n- Tweezers : 01\n- Optic prep : 01 pack\n- Cotton swabs : 01 pack\n- SC Fast connector : 10\n- Measurement scale : 01\n- Carrying case : 01\n- Single Mode Optical Fiber Cable : 100m\n- Instruction manual : 01"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp3",
+          "experimentNumber": "Experiment 3",
+          "title": "Splicing of Jacketed Glass Fiber",
+          "displayOrder": 3,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To join two jacketed glass fiber cables using Ultra Splice."
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Cut one meter of jacketed glass fiber optic cable. The fiber consists of core & clad of glass fiber, buffer coating, fibrous (Kevlar) material and outer jacket."
+              },
+              {
+                "id": "procedure_002",
+                "type": "image",
+                "order": 2,
+                "imageFile": "images/exp3/fig_019.webp",
+                "imageFiles": [
+                  "images/exp3/fig_019.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_003",
+                "type": "text",
+                "order": 3,
+                "text": "- Place the conical strain relief sleeve over the end of fiber such that broader end of sleeve should be kept towards the fiber tip.\n- Remove the outer jacket coating of about 1 inch using fiber optic jacket stripper.\n- Cut the fibrous (Kevlar) material using blade or scissors."
+              },
+              {
+                "id": "procedure_004",
+                "type": "image",
+                "order": 4,
+                "imageFile": "images/exp3/fig_020.webp",
+                "imageFiles": [
+                  "images/exp3/fig_020.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_005",
+                "type": "text",
+                "order": 5,
+                "text": "- Remove ½ inch of buffer coating using the fiber optic buffer stripper. Select the stripper hole of smaller diameter while removing the buffer. The buffer coating can also be removed chemically. Dip the fiber end in Methylene Chloride so that the coating get dissolved."
+              },
+              {
+                "id": "procedure_006",
+                "type": "image",
+                "order": 6,
+                "imageFile": "images/exp3/fig_021.webp",
+                "imageFiles": [
+                  "images/exp3/fig_021.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_007",
+                "type": "text",
+                "order": 7,
+                "text": "CAUTION: Care should be taken to avoid cutting the bare fiber of while trying to remove the outer and buffer coating.\n\n- Wipe the bare fiber end with optic prep to remove the dust particles, which may have adhered to the fiber. To minimize losses one should ensure to remove all traces of impurities."
+              },
+              {
+                "id": "procedure_008",
+                "type": "image",
+                "order": 8,
+                "imageFile": "images/exp3/fig_022.webp",
+                "imageFiles": [
+                  "images/exp3/fig_022.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_009",
+                "type": "text",
+                "order": 9,
+                "text": "- Using a suitable cleaving tool to create a flat end face, cleave the expose fiber at approximately 7mm from the end of the buffer."
+              },
+              {
+                "id": "procedure_010",
+                "type": "image",
+                "order": 10,
+                "imageFile": "images/exp3/fig_023.webp",
+                "imageFiles": [
+                  "images/exp3/fig_023.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_011",
+                "type": "text",
+                "order": 11,
+                "text": "- Secure fiber by twisting the gray locking nut in the clockwise direction until it is finger tight. Be careful not to over-tighten, which can cause unnecessary attenuation. Repeat this procedure for the second fiber, which should contact the first fiber at the center of the glass capillary."
+              },
+              {
+                "id": "procedure_012",
+                "type": "image",
+                "order": 12,
+                "imageFile": "images/exp3/fig_024.webp",
+                "imageFiles": [
+                  "images/exp3/fig_024.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_013",
+                "type": "text",
+                "order": 13,
+                "text": "- Carefully insert fiber into one end of the ULTRA splice until it is centered in the view window. You should be able to visually inspect the fiber location in the glass capillary."
+              },
+              {
+                "id": "procedure_014",
+                "type": "image",
+                "order": 14,
+                "imageFile": "images/exp3/fig_025.webp",
+                "imageFiles": [
+                  "images/exp3/fig_025.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_015",
+                "type": "text",
+                "order": 15,
+                "text": "- It is recommended that a visual fault locator (VFL) be connected to one end of the fiber link for visual assurance of a good splice. The"
+              },
+              {
+                "id": "procedure_016",
+                "type": "image",
+                "order": 16,
+                "imageFile": "images/exp3/fig_026.webp",
+                "imageFiles": [
+                  "images/exp3/fig_026.webp"
+                ],
+                "caption": ""
+              },
+              {
+                "id": "procedure_017",
+                "type": "text",
+                "order": 17,
+                "text": "light from the VFL will be visible through the ULTRA splice window and will fully extinguish upon completion of a good splice.\n- If required, the ULTRA splice can be readjusted or “tuned” for optimal performance by untwisting the gray locking nut (counterclockwise) to make adjustments. Untwist one end only not more than a 1/2 turn. Gently pull back (slightly) and twist the buffer then push back against other fiber.\n\n111\n\nEXPERIMENT NO.4"
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Two pieces of Jacketed Glass Fiber\n- FOL-CSK Connector\n- Splice installation Kit\n\nPRECAUTIONS\n\nPlease note the following instructions carefully\n- The Splicing Kit contains precision mechanical items. Handle the tools with great care.\n- Avoid direct skin contact with the chemicals. Irritation and sensitization might occur on contact, wash areas immediately with water. Do not use solvents for washing in case of eye contact. Wash with water for at least Fifteen minutes and get medical attention.\n- Carry out the experiment in a dust-free & dry environment. During the process, absolute care should be taken to keep the bare fiber free from impurities, in order to minimize losses.\n- Be careful to dispose of the chips of glass fiber while cutting."
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Deliverables\n\n- Fiber polishing disc : 01\n- Fiber polishing sheets : 10\n- Fiber polishing pad : 01\n- Fiber optic zoom microscope : 01\n- Fiber optic diamond scribe : 01\n- Jacket stripper : 01\n- Buffer stripper : 01\n- Universal crimp tool : 01\n- Tweezers : 01\n- Optic prep : 01 pack\n- Cotton swabs : 01 pack\n- SC Fast connector : 10\n- Measurement scale : 01\n- Carrying case : 01\n- Single Mode Optical Fiber Cable : 100m\n- Instruction manual : 01"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        },
+        {
+          "id": "exp4",
+          "experimentNumber": "Experiment 4",
+          "title": "Measurement of Splicing Loss",
+          "displayOrder": 4,
+          "sections": {
+            "objective": [
+              {
+                "id": "objective_001",
+                "type": "text",
+                "order": 1,
+                "text": "To Study Measurement of Splicing Loss1"
+              }
+            ],
+            "theory": [],
+            "functionalBlock": [
+              {
+                "id": "functionalBlock_001",
+                "type": "image",
+                "order": 1,
+                "imageFile": "images/general/fig_001.webp",
+                "imageFiles": [
+                  "images/general/fig_001.webp"
+                ],
+                "caption": ""
+              }
+            ],
+            "procedure": [
+              {
+                "id": "procedure_001",
+                "type": "text",
+                "order": 1,
+                "text": "- Take one meter glass patch chord\n- Connect one end of the patch chord to optical power source and other end to optical power meter.\n- Switch on the power source and power meter. Select the wavelength in power meter in accordance with the wavelength of the source.\n- Note the reading in power meter.\n- Cut the fiber patch chord in two parts.\n- Join these two parts using Ultra splice.\n- Connect spliced patch chord to optical power source and optical power meter.\n- Note the reading in power meter and find out the difference of the readings.\n- The difference will denote Splice loss."
+              }
+            ],
+            "observation": [],
+            "equipments": [
+              {
+                "id": "equipments_001",
+                "type": "text",
+                "order": 1,
+                "text": "- 1 meter Glass Patch chord\n- Optical Power Source\n- Optical Power Meter"
+              }
+            ],
+            "result": [],
+            "conclusion": [],
+            "technicalData": {
+              "datasheet": [
+                {
+                  "id": "datasheet_001",
+                  "type": "text",
+                  "order": 1,
+                  "text": "Deliverables\n\n- Fiber polishing disc : 01\n- Fiber polishing sheets : 10\n- Fiber polishing pad : 01\n- Fiber optic zoom microscope : 01\n- Fiber optic diamond scribe : 01\n- Jacket stripper : 01\n- Buffer stripper : 01\n- Universal crimp tool : 01\n- Tweezers : 01\n- Optic prep : 01 pack\n- Cotton swabs : 01 pack\n- SC Fast connector : 10\n- Measurement scale : 01\n- Carrying case : 01\n- Single Mode Optical Fiber Cable : 100m\n- Instruction manual : 01"
+                }
+              ],
+              "blockDiagram": [],
+              "circuitDiagram": [],
+              "referenceSignal": []
+            }
+          }
+        }
+      ]
+    }
+  }
+}
