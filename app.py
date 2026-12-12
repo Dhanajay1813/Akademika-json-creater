@@ -388,6 +388,7 @@ def section_editor(experiment, section_key, label, technical=False):
 
 
 def sidebar():
+    st.sidebar.caption('New here? Open **How to use this page** on the right.')
     st.sidebar.header('1. Your name')
     st.session_state.typist_name = st.sidebar.text_input('Typist name', value=st.session_state.typist_name, placeholder='e.g. Priya')
 
@@ -537,12 +538,57 @@ def pack_panel():
         st.caption(f'File name: {filename}  ({human_size(len(data))})')
 
 
+HOW_TO_USE = """
+**What this page is for:** you type out experiments from a product manual. When you finish a few, you
+download one file (a *pack*) and send it to Dhananjay. Your typing is then added to the Akademika app.
+
+#### Step by step
+1. **Your name**: type it in the left menu.
+2. **Product**: pick the Category, then the Product whose manual you are typing.
+3. **Open the manual**: click *Manual PDF to type from* and change the **Page** number to move through it.
+4. **Add an experiment**: put in the experiment's number **as it is in the manual** (e.g. 3) and click
+   **Add experiment**. Add only the ones you are doing now, for example 2, 3 or 4 of them.
+5. **Title**: type the experiment title exactly as in the manual.
+6. **Fill the sections**: the tabs (Equipments, Objective, Theory, Functional Block, Procedure, Observation,
+   Result, Conclusion, Technical Data) are what students see in the app. In each tab add blocks:
+   - **Text block**: normal text. Copy it from the PDF, then check it. For a list, put each point on its own
+     line starting with `- ` or `1.` `2.`
+   - **Table block**: upload a CSV/Excel file **or** type it like this, one row per line:
+     `| Vin | Vout |` then `| --- | --- |` then `| 1 | -2 |`
+   - **Image block**: one figure (circuit, block diagram, graph or photo). Cut **only the figure** out of the
+     page with a screenshot tool: no page number, header or logo, and not the whole page. Add the figure
+     name (e.g. FIG 2.1) as the caption.
+   - **Note block**: "Note:", "Caution:" or "Precaution:" boxes from the manual.
+
+   Keep the same order as the manual. Leave a tab empty if the manual has nothing for it. **Delete**
+   removes a block you don't want.
+7. **Download pack**: at the bottom, tick the experiments to send and click **Download pack**. If a list of
+   things to fix appears, fix them first; the button works after that.
+8. **Send** the downloaded `.zip` file to Dhananjay as it is. Don't open it or rename it.
+
+#### Important
+- **Download often.** If this page is refreshed or closed, anything not downloaded is lost.
+- **To continue later:** in the left menu use **Continue a saved pack**, upload your last pack, click
+  **Open this pack**, then pick the same product again. Add more and download a new pack.
+- **One product per pack.** If you type for two products, download one pack for each.
+- **Sending an experiment again** (to fix it) replaces the earlier copy, so always send the full experiment.
+- Check special characters: Ω, µ, °, ±, ×, and powers such as 10³.
+"""
+
+
+def how_to_use_panel():
+    first_visit = not any(work['manual'].get('experiments') for work in st.session_state.work.values())
+    with st.expander('📖 How to use this page (read this first)', expanded=first_visit):
+        st.markdown(HOW_TO_USE)
+
+
 def main():
     init_state()
     sidebar()
     manual = st.session_state.manual
     st.title('Akademika Experiment Filler')
     st.write(f"**{manual.get('productName')}**  ·  {manual.get('categoryName')}")
+    how_to_use_panel()
     reference_pdf_panel()
     experiment = experiments_panel()
     if experiment is not None:
